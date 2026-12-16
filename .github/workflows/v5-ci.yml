@@ -52,3 +52,5 @@ jobs:
         run: python3 tests/v5/scene-smoke.py
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/spacetime-smoke.py
+      - if: matrix.engine == 'chromium'
+        run: python3 tests/v5/home-observatory-smoke.py --width 390 --width 1440

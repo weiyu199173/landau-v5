@@ -4,7 +4,8 @@ if(Array.isArray(globalThis.LandauCourses)&&globalThis.LandauCourses.length&&glo
 const $=id=>document.getElementById(id),all=s=>document.querySelectorAll(s),on=(id,fn)=>$(id).onclick=fn;
 let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,active=-1,frame,resizeTimer;
 const experience=globalThis.LandauExperience;
-const sky=$('sky'),ctx=sky.getContext('2d'),plate=document.createElement('canvas'),filmMotion=$('filmMotion');
+const sky=$('sky'),plate=document.createElement('canvas'),filmMotion=$('filmMotion');
+let ctx;try{ctx=sky.getContext('2d')}catch{}
 if(!ctx)sky.classList.add('skyFallback');
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden)cancelAnimationFrame(frame);
@@ -16,7 +17,7 @@ matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',event=>
 function paint(){
  if(!ctx)return;
  const w=plate.width=sky.width=Math.min(2000,Math.round(sky.clientWidth*1.35)),h=plate.height=sky.height=Math.round(w*sky.clientHeight/sky.clientWidth),m=innerWidth<=720;
- const c=plate.getContext('2d'),img=c.createImageData(w,h),a=img.data,R=m?w*.245:Math.min(w*.149,h*.265),cx=w*(m?.57:.745),cy=h*(m?.30:.47);
+ const c=plate.getContext('2d');if(!c||!(w>0&&h>0))return;const img=c.createImageData(w,h),a=img.data,R=m?w*.245:Math.min(w*.149,h*.265),cx=w*(m?.57:.745),cy=h*(m?.30:.47);
  let seed=734;function rand(){seed=(seed*16807)%2147483647;return seed/2147483647}
  const n=Float32Array.from({length:65536},rand);
  function noise(x,y){let i=Math.floor(x),j=Math.floor(y),t=x-i,u=y-j,k=(i+256*j)&65535;t=t*t*(3-2*t);u=u*u*(3-2*u);return (n[k]*(1-t)+n[(k+1)&65535]*t)*(1-u)+(n[(k+256)&65535]*(1-t)+n[(k+257)&65535]*t)*u}
@@ -46,7 +47,7 @@ function animate(t){
  const z=1+p*(innerWidth<=720?.38:.76)+(paused?0:.014*(1+Math.sin(t/3700)));
  ctx.drawImage(plate,-w*(z-1)*.78,-h*(z-1)*.48,w*z,h*z);
  if(!paused){ctx.globalCompositeOperation='lighter';for(let i=0;i<125;i++){let x=(i*397+t*.007*(1+i%4))%w,y=(i*217+h-Math.sin(i)*t*.002+h*100)%h;ctx.fillStyle='rgba(255,222,170,'+(.32+.29*Math.sin(t*.001+i))+')';ctx.fillRect(x,y,2,2)}ctx.globalCompositeOperation='source-over'}
- document.querySelector('.hero').style.transform='translateY('+(-90*p)+'px)';document.querySelector('.hero').style.opacity=1-p*.92;
+ // The opening art parallax is independent from the accessible instrument and copy.
  }
  if(!paused && scrollY < $('film').offsetHeight)frame=requestAnimationFrame(animate)
 }
@@ -347,12 +348,12 @@ document.addEventListener('keydown',e=>{
 });
 // Keep the entry point through side-panel course changes. Never leave the site
 // on a direct course link, even when session storage is disabled.
-const backLabels={home:'首页',lessons:'课程',books:'选卷',finder:'检索',volumes:'卷目录',waves:'实验室',me:'我的学习'};
+const backLabels={home:'首页',lessons:'课程',books:'选卷',finder:'检索',volumes:'卷目录',waves:'实验室',me:'我的学习',v5Cross:'观察方式',waveComparison:'二维实验','cine-end':'片尾'};
 let source=null,pendingSource=null,restoreSource=null;
-const validSource=x=>x&&typeof x.hash==='string'&&/^#(?:home|lessons|books|finder|volumes|waves|me(?:\/(?:recent|notes|review|formulas|backup))?)$/.test(x.hash);
+const validSource=x=>x&&typeof x.hash==='string'&&/^#(?:home|lessons|books|finder|volumes|waves|v5Cross|waveComparison|cine-end|me(?:\/(?:recent|notes|review|formulas|backup))?)$/.test(x.hash);
 function entryFor(a){
  const section=a.closest('#me')?location.hash:a.closest('#results')?'#finder':a.closest('#volumes')?'#volumes':
-  a.closest('#books')?'#books':a.closest('#lessons')?'#lessons':a.closest('#waves')?'#waves':'#home';
+  a.closest('#books')?'#books':a.closest('#lessons')?'#lessons':a.closest('#waves')?'#waves':a.closest('#waveComparison')?'#waveComparison':a.closest('#v5Cross')?'#v5Cross':a.closest('#cine-end')?'#cine-end':'#home';
  return {hash:section,y:window.scrollY,expanded,q:$('query').value,volume:$('volume').value,
   only:$('only').getAttribute('aria-pressed')==='true',limit:$('results').children.length,
   scene:Array.from($('atlas').querySelectorAll('button')).findIndex(b=>b.getAttribute('aria-pressed')==='true')};
@@ -452,7 +453,7 @@ function route(){
    }
   }
  }
- else{document.title='LANDAU V · 数理炼气篇';cards();if(!plate.dataset.ready){paint();plate.dataset.ready='1'}start();if(['home','books','waves','lessons','finder','volumes'].includes(key))$(key).scrollIntoView()}
+ else{document.title='LANDAU V · 数理炼气篇';cards();if(!plate.dataset.ready){paint();plate.dataset.ready='1'}start();if(['home','books','waves','lessons','finder','volumes','v5Cross','waveComparison','cine-end'].includes(key))$(key).scrollIntoView()}
  if(active<0&&!row){
   const previous=restoreSource||source;
   source=null;restoreSource=null;pendingSource=null;

@@ -3,7 +3,7 @@
   const home = document.getElementById('home');
   if (!home || !('IntersectionObserver' in window)) return;
   const frames = [...home.querySelectorAll(':scope > [data-frame]')];
-  const names = ['引力与光','波形观测','镜头转换','进入课堂','全书星图','下一步'];
+  const names = ['第一项观测','测量光的飞行','选对观察方式','换一个视角','全书星图','下一次测量'];
   const rail = document.createElement('nav');
   rail.className = 'cineRail';
   rail.setAttribute('aria-label','首页六幕导航');

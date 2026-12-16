@@ -45,7 +45,7 @@ function mount(){
  const motion=root.matchMedia('(prefers-reduced-motion: reduce)');
  const motionButton=id('motion'),report=id('why'),shareValue=id('waveShareValue'),shareStatus=id('waveShareStatus');
  const disclose=id('waveSharePanel');
- const anchor=document.getElementById('waves');
+ const anchor=document.getElementById('waveComparison')||document.getElementById('waves');
  function carry(){
   link.href=root.LandauCourseRuntimeReady?encode(state,'course'):origin;
  }
