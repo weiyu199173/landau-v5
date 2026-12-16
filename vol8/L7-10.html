@@ -77,19 +77,19 @@
 
 <h2 id="s-L7-10-02"><span class="term" data-cat="C" data-term="t-vol08-0195" data-block="13" data-start="0" data-end="5" tabindex="0">TT 规范</span>：<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="13" data-start="6" data-end="8" tabindex="0">横向</span>、<span class="term" data-cat="C" data-term="t-vol08-0146" data-block="13" data-start="9" data-end="11" tabindex="0">无迹</span>、两个偏振</h2>
 
-<p>想象一圈检验粒子在真空里自由漂浮，彼此之间没有弹簧，也没有电磁力。<span class="term" data-cat="C" data-term="t-vol08-0112" data-block="14" data-start="33" data-end="36" tabindex="0">引力波</span>经过时，没有谁“推”谁；每一颗都沿自己的测地线走，可测地线之间的距离会变。两颗粒子之间的坐标间隔是 \(\mathrm dx^{i}\)，固有距离的平方按 \(g_{ij}\mathrm dx^{i}\mathrm dx^{j}\) 算，于是距离的相对变化直接由 \(h_{ij}\) 读出。探测器里的镜子就是这圈粒子中的两颗。</p>
+<p>想象一圈检验粒子在真空里自由漂浮，彼此之间没有弹簧，也没有电磁力。<span class="term" data-cat="C" data-term="t-vol08-0112" data-block="14" data-start="33" data-end="36" tabindex="0">引力波</span>经过时，没有谁“推”谁；每一颗都沿自己的测地线走，可测地线之间的距离会变。两颗粒子之间的坐标间隔是 \(\mathrm dx^{i}\)，本卷取号差 \((+,-,-,-)\)。在同一坐标时刻，固有空间距离的平方为 \(\mathrm d\ell^2=-g_{ij}\mathrm dx^i\mathrm dx^j\)。记正定空间度规的扰动为 \(H_{ij}=-h_{ij}^{\rm TT}\)，下文的正号伸缩振幅由 \(H_{ij}\) 读出。探测器里的镜子就是这圈粒子中的两颗。</p>
 
-<p>在真空、远离源的地方，残余<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="15" data-start="13" data-end="15" tabindex="0">规范</span>还能再挤掉四个分量。取 \(h_{0\mu}=0\)、\(h^{i}{}_{i}=0\)、\(\partial_{i}h_{ij}=0\)：第一组消掉时间分量与混合分量，第二组抹掉迹，第三组要求<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="15" data-start="112" data-end="113" tabindex="0">波</span>在传播方向上没有变化，只剩横向。三组合起来叫 TT 规范——transverse、traceless。</p>
+<p>在真空、远离源的地方，残余<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="15" data-start="13" data-end="15" tabindex="0">规范</span>还能再挤掉四个分量。取 \(h_{0\mu}=0\)、\(h^{i}{}_{i}=0\)、\(\partial_{i}h_{ij}=0\)：第一组消掉时间分量与混合分量，第二组抹掉迹，第三组对平面<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="15" data-start="112" data-end="113" tabindex="0">波</span>要求偏振张量与波矢缩并为零。沿 \(z\) 传播时，带 \(z\) 指标的空间扰动分量为零；横向分量仍随 \(t-z/c\) 变化。三组合起来叫 TT 规范——transverse、traceless。</p>
 
 <div class="eq" id="eq-8-3-10-02">
-  \[ h^{TT}_{ij}=h_{+}\,e^{+}_{ij}+h_{\times}\,e^{\times}_{ij},\qquad
+  \[ H_{ij}=h_{+}\,e^{+}_{ij}+h_{\times}\,e^{\times}_{ij},\qquad
      e^{+}=\begin{pmatrix}1&0&0\\0&-1&0\\0&0&0\end{pmatrix},\qquad
      e^{\times}=\begin{pmatrix}0&1&0\\1&0&0\\0&0&0\end{pmatrix}. \]
 </div>
 
-<p>写成矩阵元就是 \(h_{xx}=-h_{yy}=h_{+}\)、\(h_{xy}=h_{yx}=h_{\times}\)，其余为零。沿 \(z\) 传播的波只在 \(xy\) 平面里做“拉伸—压缩”：\(h_{+}\) 把 \(x\) 方向拉长、\(y\) 方向压短，\(h_{\times}\) 沿两条 \(45^{\circ}\) 对角线一拉一压。两种形变都保持面积到一阶，因为矩阵的行列式是 \(1-h_{+}^{2}-h_{\times}^{2}\)，一阶项为零。圆环被拉成椭圆，椭圆的面积不变，形状在变。</p>
+<p>写成矩阵元就是 \(H_{xx}=-H_{yy}=h_{+}\)、\(H_{xy}=H_{yx}=h_{\times}\)，其余为零。沿 \(z\) 传播的波只在 \(xy\) 平面里做“拉伸—压缩”：\(h_{+}\) 把 \(x\) 方向拉长、\(y\) 方向压短，\(h_{\times}\) 沿两条 \(45^{\circ}\) 对角线一拉一压。横向空间度规 \(I+H\) 的行列式是 \(1-h_{+}^{2}-h_{\times}^{2}\)，面积因子为其平方根，所以一阶面积变化为零。圆环被拉成椭圆，椭圆的面积到一阶不变，形状在变。</p>
 
-<p>没有纵模。若有人写一个沿传播方向的压缩，那个分量可以用残余规范消掉；有<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="17" data-start="35" data-end="37" tabindex="0">质量</span>的<span class="term" data-cat="C" data-term="t-vol08-0035" data-block="17" data-start="38" data-end="40" tabindex="0">矢量</span>波才带纵模，引力波无质量，纵模没有位置。把坐标系绕传播轴转 \(45^{\circ}\)，\(+\) 与 \(\times\) 互换；转 \(90^{\circ}\)，\(+\) 回到同一条轴、符号取反。这个变换性质说明它们是<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="17" data-start="153" data-end="155" tabindex="0">张量</span>分量，不是矢量分量。量子化以后，无质量自旋 2 的粒子只有 \(\pm2\) 两个螺旋度态，与这里的两个偏振一一对应。</p>
+<p>没有纵模。若有人写一个沿传播方向的压缩，那个分量可以用残余规范消掉；这个结论来自线性化广义相对论的真空方程及 TT 约束，不是仅凭无质量就能推出。把坐标系绕传播轴转 \(45^{\circ}\)，\(+\) 与 \(\times\) 互换且有一个符号反转；转 \(90^{\circ}\)，\(+\) 回到同一条轴、符号取反。这个变换性质说明它们是<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="17" data-start="153" data-end="155" tabindex="0">张量</span>分量，不是矢量分量。量子化以后，无质量自旋 2 的粒子只有 \(\pm2\) 两个螺旋度态，与这里的两个偏振一一对应。</p>
 
 <figure class="lab" id="fig-tt">
   <div class="lab-head"><span class="fig-no">图 3-09</span><h3>TT 的两个偏振：圆环被拉成椭圆，方向差 \(45^{\circ}\)</h3></div>
@@ -156,7 +156,7 @@
 
 <p>数一遍分量。对称的 \(h_{\mu\nu}\) 有 10 个；坐标变换有 4 个函数，用掉 4 个；真空<span class="term" data-cat="C" data-term="t-vol08-0042" data-block="20" data-start="53" data-end="56" tabindex="0">场方程</span>的时间–时间与时间–空间分量再给 4 条约束，剩 \(10-4-4=2\)。少掉的第一个 4 是“同一物理换坐标”，第二个 4 是“真空不允许那些分量自己传播”。两个偏振不是从 10 个里随便挑的两个，是被两轮减法逼出来的两个。</p>
 
-<p>探测器量的不是 \(h\) 本身，而是两臂长度的相对差 \(\Delta L/L\sim h/2\)。LIGO 的 \(h\sim10^{-21}\)，4 公里臂长对应 \(2\times10^{-18}\ \mathrm m\)。质子半径约 \(0.84\times10^{-15}\ \mathrm m\)，这个位移是质子半径的四百分之一。理论早就写下了 \(h\)，难的是造一把<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="21" data-start="192" data-end="194" tabindex="0">能量</span>到四百分之一质子半径的尺子，还要把地震、海浪、空气声的噪声压到同一水平以下。</p>
+<p>对于垂直入射且偏振与两臂对齐的加型波，单臂变化约为 \(\Delta L_x=+h_{+}L/2\)、\(\Delta L_y=-h_{+}L/2\)；两臂差分为 \(\Delta L_x-\Delta L_y=h_{+}L\)。若 \(h_{+}\sim10^{-21}\)，4 公里单臂的变化约 \(2\times10^{-18}\ \mathrm m\)，两臂差分约 \(4\times10^{-18}\ \mathrm m\)。这些量级说明了探测的难点：必须把如此微小的差分信号与地震、热噪声和其他扰动区分开来。</p>
 
 
 <h2 id="s-L7-10-03"><span class="term" data-cat="C" data-term="t-vol08-0162" data-block="22" data-start="0" data-end="4" tabindex="0">四极辐射</span>：<span class="term" data-cat="C" data-term="t-vol08-0133" data-block="22" data-start="5" data-end="7" tabindex="0">单极</span>与<span class="term" data-cat="C" data-term="t-vol08-0158" data-block="22" data-start="8" data-end="10" tabindex="0">偶极</span>都被<span class="term" data-cat="C" data-term="t-vol08-0082" data-block="22" data-start="12" data-end="15" tabindex="0">守恒律</span>禁掉</h2>

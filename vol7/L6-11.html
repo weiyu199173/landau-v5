@@ -57,7 +57,7 @@
   \[ g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu},\qquad |h_{\mu\nu}|\ll1, \]
 </div>
 
-<p>只保留 \(h\) 的一阶项。<span class="term" data-cat="C" data-term="t-vol07-0110" data-block="7" data-start="15" data-end="17" tabindex="0">弱场</span>不等于没有曲率：<span class="term" data-cat="C" data-term="t-vol07-0008" data-block="7" data-start="25" data-end="27" tabindex="0">潮汐</span>、<span class="term" data-cat="C" data-term="t-vol07-0024" data-block="7" data-start="28" data-end="32" tabindex="0">光线偏折</span>都来自 \(h\) 的导数，只是这些导数小。静态、低速再补两条：\(\partial_{t}g_{\mu\nu}=0\)，\(v\ll c\)。三条合起来，度规只剩下时间分量和一个<span class="term" data-cat="C" data-term="t-vol07-0170" data-block="7" data-start="122" data-end="126" tabindex="0">各向同性</span>的空间部分：</p>
+<p>只保留 \(h\) 的一阶项。<span class="term" data-cat="C" data-term="t-vol07-0110" data-block="7" data-start="15" data-end="17" tabindex="0">弱场</span>不等于没有曲率：<span class="term" data-cat="C" data-term="t-vol07-0008" data-block="7" data-start="25" data-end="27" tabindex="0">潮汐</span>、<span class="term" data-cat="C" data-term="t-vol07-0024" data-block="7" data-start="28" data-end="32" tabindex="0">光线偏折</span>都与度规的导数有关；扰动振幅小不代表导数为零。静态、低速再补两条：\(\partial_{t}g_{\mu\nu}=0\)，\(v\ll c\)。在近静态、非相对论物质的弱场近似中，采用这里的各向同性空间坐标，度规的领头项是时间分量和一个<span class="term" data-cat="C" data-term="t-vol07-0170" data-block="7" data-start="122" data-end="126" tabindex="0">各向同性</span>的空间部分：</p>
 
 <div class="eq" id="eq-7-2-11-02">
   \[
@@ -89,7 +89,7 @@
      h=\eta^{\mu\nu}h_{\mu\nu}=h_{00}-(h_{11}+h_{22}+h_{33})=-\frac{4\Phi}{c^{2}}. \]
 </div>
 
-<p><span class="term" data-cat="C" data-term="t-vol07-0086" data-block="14" data-start="0" data-end="1" tabindex="0">迹</span>是负的，因为空间三个 \(h_{ii}\) 每个都是 \(+2\Phi/c^{2}\)，却被 \(\eta^{ij}=-\delta^{ij}\) 乘了一次负号：\(2-6=-4\)。这个负号在后面决定 \(R\) 的符号，漏掉它，<span class="term" data-cat="T" data-term="t-vol07-0163" data-block="14" data-start="117" data-end="121" tabindex="0">泊松方程</span>就会多出一个错误的因子。</p>
+<p><span class="term" data-cat="C" data-term="t-vol07-0086" data-block="14" data-start="0" data-end="1" tabindex="0">迹</span>中乘在 \(\Phi/c^{2}\) 上的系数是负的（若 \(\Phi\lt0\)，则 \(h\gt0\)）。这是因为空间三个 \(h_{ii}\) 每个都是 \(+2\Phi/c^{2}\)，却被 \(\eta^{ij}=-\delta^{ij}\) 乘了一次负号：\(2-6=-4\)。这个负号在后面决定 \(R\) 的符号，漏掉它，<span class="term" data-cat="T" data-term="t-vol07-0163" data-block="14" data-start="117" data-end="121" tabindex="0">泊松方程</span>就会多出一个错误的因子。</p>
 
 <p>在<span class="term" data-cat="C" data-term="t-vol07-0173" data-block="15" data-start="1" data-end="5" tabindex="0">谐和规范</span> \(\partial^{\lambda}h_{\lambda\mu}=\tfrac12\partial_{\mu}h\) 下，<span class="term" data-cat="C" data-term="t-vol07-0125" data-block="15" data-start="69" data-end="72" tabindex="0">线性化</span><span class="term" data-cat="C" data-term="t-vol07-0036" data-block="15" data-start="72" data-end="76" tabindex="0">里奇张量</span>简化成</p>
 
@@ -220,7 +220,7 @@
 
 <h2 id="s-L6-11-07">数值算例</h2>
 
-<p><b>算例 11.1 · 地球表面：Φ/c²、曲率与<span class="term" data-cat="P" data-term="t-vol07-0018" data-block="45" data-start="23" data-end="25" tabindex="0">牛顿</span>近似的精度。</b>取 \(M_{\oplus}=5.972\times10^{24}\ \mathrm{kg}\)、\(R_{\oplus}=6.371\times10^{6}\ \mathrm m\)、\(\rho_{\oplus}\approx5.5\times10^{3}\ \mathrm{kg\,m^{-3}}\)，求 \(\Phi/c^{2}\)、\(\nabla^{2}\Phi\) 与 \(R\)。</p>
+<p><b>算例 11.1 · 均匀地球模型：Φ/c²、标量曲率与<span class="term" data-cat="P" data-term="t-vol07-0018" data-block="45" data-start="23" data-end="25" tabindex="0">牛顿</span>近似。</b>把地球近似为匀密度球，取下列数值。势在球面内外连续；计算体密度和标量曲率时取紧贴球面的内侧极限。取 \(M_{\oplus}=5.972\times10^{24}\ \mathrm{kg}\)、\(R_{\oplus}=6.371\times10^{6}\ \mathrm m\)、\(\rho_{\oplus}\approx5.5\times10^{3}\ \mathrm{kg\,m^{-3}}\)，求 \(\Phi/c^{2}\)、\(\nabla^{2}\Phi\) 与 \(R\)。</p>
 
 <p><b>势：</b>\(\Phi=-GM/R=-(6.674\times10^{-11})(5.972\times10^{24})/(6.371\times10^{6})=-6.256\times10^{7}\ \mathrm{m^{2}\,s^{-2}}\)。</p>
 
@@ -230,7 +230,7 @@
 
 <p><b>曲率：</b>\(R\approx-2\nabla^{2}\Phi/c^{2}=-2(4.61\times10^{-6})/(8.988\times10^{16})=-1.03\times10^{-22}\ \mathrm{m^{-2}}\)；标尺 \(1/\sqrt{|R|}=9.87\times10^{10}\ \mathrm m\)，约 \(0.66\ \mathrm{AU}\)。</p>
 
-<p><b>量纲：</b>\(\Phi\) 是 \(\mathrm{m^{2}\,s^{-2}}\)，除 \(c^{2}\) 无量纲；\(G\rho\) 是 \(\mathrm{s^{-2}}\)，\(R\) 是 \(\mathrm{m^{-2}}\)。<b>核对：</b>\(G_{00}=2\nabla^{2}\Phi/c^{2}=1.03\times10^{-22}\)，而 \((8\pi G/c^{4})T_{00}=(8\pi G/c^{4})\rho c^{2}=8\pi G\rho/c^{2}=1.03\times10^{-22}\)，两边一致。<b>要点：</b>地球的 \(|\Phi|/c^{2}\sim10^{-9}\)，牛顿近似的相对误差就在这个量级；它小，但一百年的行星轨道会把它攒出来。</p>
+<p><b>量纲：</b>\(\Phi\) 是 \(\mathrm{m^{2}\,s^{-2}}\)，除 \(c^{2}\) 无量纲；\(G\rho\) 是 \(\mathrm{s^{-2}}\)，\(R\) 是 \(\mathrm{m^{-2}}\)。<b>核对：</b>\(G_{00}=2\nabla^{2}\Phi/c^{2}=1.03\times10^{-22}\)，而 \((8\pi G/c^{4})T_{00}=(8\pi G/c^{4})\rho c^{2}=8\pi G\rho/c^{2}=1.03\times10^{-22}\)，两边一致。<b>要点：</b>地球的 \(|\Phi|/c^{2}\sim10^{-9}\)，它反映弱场展开的一个小参数，不是所有观测量的统一相对误差。球面外侧若近似真空，\(\rho=0\) 且 \(R=0\)，但潮汐曲率仍可非零。</p>
 
 <p><b>算例 11.2 · 太阳：<span class="term" data-cat="C" data-term="t-vol07-0174" data-block="51" data-start="13" data-end="18" tabindex="0">史瓦西半径</span>与掠日偏折。</b>取 \(M_{\odot}=1.989\times10^{30}\ \mathrm{kg}\)、\(R_{\odot}=6.96\times10^{5}\ \mathrm{km}\)。</p>
 
@@ -249,12 +249,12 @@
 
 <div class="wrong">
   <span class="tag">把 T00 当成 ρ</span>
-  <p>\(x^{0}=ct\) 时 \(T_{00}=\rho c^{2}\)；只有 \(x^{0}=t\) 时才是 \(\rho\)。混着用会让<span class="term" data-cat="T" data-term="t-vol07-0163" data-block="57" data-start="70" data-end="74" tabindex="0">泊松方程</span>多出或少掉 \(c^{2}\)。要改就整页一起改：<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="57" data-start="99" data-end="101" tabindex="0">坐标</span>、\(T_{00}\)、\(G_{00}\) 的 \(c\) 幂次必须同时换，不能只动右边。</p>
+  <p>\(x^{0}=ct\) 时 \(T_{00}=\rho c^{2}\)；仅把坐标从 \(ct\) 改成以秒计的 \(t\)，协变分量变为 \(T_{tt}=c^{2}T_{00}\)，逆变分量变为 \(T^{tt}=T^{00}/c^{2}\)。二者不能混用。混着用会让<span class="term" data-cat="T" data-term="t-vol07-0163" data-block="57" data-start="70" data-end="74" tabindex="0">泊松方程</span>多出或少掉 \(c^{2}\)。要改就整页一起改：<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="57" data-start="99" data-end="101" tabindex="0">坐标</span>、\(T_{00}\)、\(G_{00}\) 的 \(c\) 幂次必须同时换，不能只动右边。</p>
 </div>
 
 <div class="wrong">
   <span class="tag">以为弱场就是平直时空</span>
-  <p><span class="term" data-cat="C" data-term="t-vol07-0110" data-block="58" data-start="0" data-end="2" tabindex="0">弱场</span>只说明 \(|h|\ll1\)，曲率仍正比于 \(h\) 的二阶导数。地球表面的 \(R\sim-10^{-22}\ \mathrm{m^{-2}}\) 不是零；<span class="term" data-cat="C" data-term="t-vol07-0024" data-block="58" data-start="83" data-end="87" tabindex="0">光线偏折</span>、<span class="term" data-cat="C" data-term="t-vol07-0008" data-block="58" data-start="88" data-end="90" tabindex="0">潮汐</span>、<span class="term" data-cat="C" data-term="t-vol07-0111" data-block="58" data-start="91" data-end="93" tabindex="0">进动</span>全靠这些导数。把弱场当成“没有曲率”，就会把 \(g_{ij}\) 的修正也一起丢掉，偏折立刻少一半。</p>
+  <p><span class="term" data-cat="C" data-term="t-vol07-0110" data-block="58" data-start="0" data-end="2" tabindex="0">弱场</span>只说明 \(|h|\ll1\)，曲率仍正比于 \(h\) 的二阶导数。均匀地球模型的内侧可得 \(R\sim-10^{-22}\ \mathrm{m^{-2}}\)；外侧真空的里奇标量为零，却仍有非零的潮汐曲率。<span class="term" data-cat="C" data-term="t-vol07-0024" data-block="58" data-start="83" data-end="87" tabindex="0">光线偏折</span>、<span class="term" data-cat="C" data-term="t-vol07-0008" data-block="58" data-start="88" data-end="90" tabindex="0">潮汐</span>、<span class="term" data-cat="C" data-term="t-vol07-0111" data-block="58" data-start="91" data-end="93" tabindex="0">进动</span>全靠这些导数。把弱场当成“没有曲率”，就会把 \(g_{ij}\) 的修正也一起丢掉，偏折立刻少一半。</p>
 </div>
 
 <h2 id="s-L6-11-08">练习</h2>
@@ -272,17 +272,17 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>对 \(g_{00}=1+2\Phi/c^{2}\)、\(g_{ij}=-(1-2\Phi/c^{2})\delta_{ij}\)，验证 \(h=-4\Phi/c^{2}\)，并说明为什么不是 \(+4\Phi/c^{2}\)。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(h=\eta^{\mu\nu}h_{\mu\nu}=h_{00}-(h_{11}+h_{22}+h_{33})\)。时间部分 \(h_{00}=2\Phi/c^{2}\)；空间每个 \(h_{ii}=2\Phi/c^{2}\)，三个合计 \(6\Phi/c^{2}\)。故 \(h=2\Phi/c^{2}-6\Phi/c^{2}=-4\Phi/c^{2}\)。</p>
-    <p>负号来自 \(\eta^{ij}=-\delta^{ij}\)：空间<span class="term" data-cat="C" data-term="t-vol07-0086" data-block="66" data-start="34" data-end="35" tabindex="0">迹</span>被负号翻了一次。若<span class="term" data-cat="C" data-term="t-vol07-0002" data-block="66" data-start="44" data-end="46" tabindex="0">号差</span>取 \((-,+,+,+)\)，整体结果反号，但 \(R\) 与 \(G_{00}\) 的组合方式也会跟着换，物理内容不变。比较不同教材时先对齐号差，再对数字。</p>
+    <p>负号来自 \(\eta^{ij}=-\delta^{ij}\)：空间<span class="term" data-cat="C" data-term="t-vol07-0086" data-block="66" data-start="34" data-end="35" tabindex="0">迹</span>被负号翻了一次。若<span class="term" data-cat="C" data-term="t-vol07-0002" data-block="66" data-start="44" data-end="46" tabindex="0">号差</span>取 \((-,+,+,+)\)，若同时把背景与实际度规整体反号，\(\eta^{\mu\nu}\) 与 \(h_{\mu\nu}\) 各变号，缩并的迹 \(h\) 不变。里奇标量的比较还要核对曲率张量的定义。比较不同教材时先对齐号差，再对数字。</p>
   </div></details>
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>用 \(\nabla^{2}\Phi=4\pi G\rho\) 与 \(R\approx-2\nabla^{2}\Phi/c^{2}\)，估算 \(\rho=1\ \mathrm{g\,cm^{-3}}\) 的<span class="term" data-cat="C" data-term="t-vol07-0020" data-block="67" data-start="108" data-end="110" tabindex="0">均匀</span>球内部的<span class="term" data-cat="C" data-term="t-vol07-0118" data-block="67" data-start="114" data-end="118" tabindex="0">标量曲率</span>与<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="67" data-start="119" data-end="123" tabindex="0">曲率标尺</span>，并与地球表面比较。若有人把 \(R\) 的负号丢掉，结论会错在哪？</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>用 \(\nabla^{2}\Phi=4\pi G\rho\) 与 \(R\approx-2\nabla^{2}\Phi/c^{2}\)，估算 \(\rho=1\ \mathrm{g\,cm^{-3}}\) 的<span class="term" data-cat="C" data-term="t-vol07-0020" data-block="67" data-start="108" data-end="110" tabindex="0">均匀</span>球内部的<span class="term" data-cat="C" data-term="t-vol07-0118" data-block="67" data-start="114" data-end="118" tabindex="0">标量曲率</span>与<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="67" data-start="119" data-end="123" tabindex="0">曲率标尺</span>，并与算例 11.1 的匀密度模型内侧比较。若有人把 \(R\) 的负号丢掉，结论会错在哪？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(\rho=1\ \mathrm{g\,cm^{-3}}=10^{3}\ \mathrm{kg\,m^{-3}}\)，\(\nabla^{2}\Phi=4\pi(6.674\times10^{-11})(10^{3})=8.39\times10^{-7}\ \mathrm{s^{-2}}\)。</p>
     <p>\(R\approx-2(8.39\times10^{-7})/(8.988\times10^{16})=-1.87\times10^{-23}\ \mathrm{m^{-2}}\)；标尺 \(1/\sqrt{|R|}=2.31\times10^{11}\ \mathrm m\)，约 \(1.5\ \mathrm{AU}\)。</p>
-    <p>地球表面 \(\rho\approx5.5\times10^{3}\ \mathrm{kg\,m^{-3}}\)、\(R\approx-1.03\times10^{-22}\ \mathrm{m^{-2}}\)。<span class="term" data-cat="C" data-term="t-vol07-0126" data-block="70" data-start="106" data-end="108" tabindex="0">密度</span>小 5.5 倍，曲率也小约 5.5 倍，标尺更大——几何更平。</p>
-    <p>若把负号丢掉，\(R\) 变成正的，等于说<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="71" data-start="21" data-end="23" tabindex="0">物质</span>把时空压成“<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="71" data-start="29" data-end="31" tabindex="0">球面</span>型”而不是“马鞍型”。符号本身不影响 \(|\Phi|\) 的大小，却会和 \(G_{00}=2\nabla^{2}\Phi/c^{2}\) 的正号冲突，后续代 \(R\) 进<span class="term" data-cat="C" data-term="t-vol07-0129" data-block="71" data-start="119" data-end="125" tabindex="0">爱因斯坦张量</span>时系数会错。符号不是装饰，它由 \(R_{\mu\nu}=R^{\rho}{}_{\mu\rho\nu}\) 与号差共同固定。</p>
+    <p>算例地球模型内侧取均匀密度 \(\rho\approx5.5\times10^{3}\ \mathrm{kg\,m^{-3}}\)、\(R\approx-1.03\times10^{-22}\ \mathrm{m^{-2}}\)。<span class="term" data-cat="C" data-term="t-vol07-0126" data-block="70" data-start="106" data-end="108" tabindex="0">密度</span>为原模型的 \(1/5.5\)，所以 \(|R|\) 也为原模型的 \(1/5.5\)，标尺更大。这只比较里奇标量，不比较完整的潮汐曲率。</p>
+    <p>在本卷的度规与曲率定义下，给定<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="71" data-start="16" data-end="18" tabindex="0">物质</span>密度为正时，计算出的里奇标量为负。不能用这个符号把洛伦兹时空判成“球面”或“马鞍”。若只改 \(R\) 而保留其余约定，在 \(G_{00}=R_{00}-\tfrac12 Rg_{00}\) 中会错误抵消两项，得不到<span class="term" data-cat="C" data-term="t-vol07-0129" data-block="71" data-start="132" data-end="137" tabindex="0">爱因斯坦张量</span>的正确时间分量。</p>
   </div></details>
 </div>
 
