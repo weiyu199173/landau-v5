@@ -175,9 +175,9 @@
   \[ \frac1\pi\int_{-\pi}^{\pi}|f(x)|^2\,\mathrm dx=\frac{a_0^2}{2}+\sum_{n=1}^{\infty}\left(a_n^2+b_n^2\right). \]<span class="no">4.2.5</span>
 </div>
 
-<p>证明是把级数代进左边、展开平方、逐项积分。交叉项 \(a_ma_n\cos mx\cos nx\)（\(m\ne n\)）由<span class="term" data-cat="C" data-term="t-vol04-0034" data-block="39" data-start="62" data-end="65" tabindex="0">正交性</span>全部为零，只剩平方项：\(\frac1\pi\left[\frac{a_0^2}{2}\cdot2\pi+\sum(a_n^2+b_n^2)\pi\right]\)，正好是右边。</p>
+<p>先对有限部分和展开平方并积分，再利用三角基的完备性令部分和在 \(L^2\) 中逼近 \(f\)。交叉项 \(a_ma_n\cos mx\cos nx\)（\(m\ne n\)）由<span class="term" data-cat="C" data-term="t-vol04-0034" data-block="39" data-start="62" data-end="65" tabindex="0">正交性</span>全部为零，只剩平方项：\(\frac1\pi\left[(a_0/2)^2\cdot2\pi+\sum(a_n^2+b_n^2)\pi\right]\)，正好是右边。</p>
 
-<p>物理意义直白：若 \(f\) 是振动的位移，左边正比于平均能量，右边是各次<span class="term" data-cat="C" data-term="t-vol04-0101" data-block="40" data-start="37" data-end="39" tabindex="0">谐波</span>能量之和。能量守恒在两种记账方式下必须一致——时域算一遍、频域算一遍，少一分都不行。复形式写起来更对称：</p>
+<p>信号意义直白：对于 \(f\) 的平方积分，左边是归一化平方范数，右边是各次<span class="term" data-cat="C" data-term="t-vol04-0101" data-block="40" data-start="37" data-end="39" tabindex="0">谐波</span>分量的平方贡献之和。信号处理中可称为能量的两种记法；若 f 是振动的位移，实际机械能还得由质量、速度和势能模型确定。复形式写起来更对称：</p>
 
 <div class="eq" id="eq-4-2-7-09">
   \[ \frac{1}{2\pi}\int_{-\pi}^{\pi}|f|^2\,\mathrm dx=\sum_{n=-\infty}^{\infty}|c_n|^2. \]
@@ -189,7 +189,7 @@
 
 <div class="wrong">
   <span class="tag">Parseval 里把 \(a_0\) 项写成 \(a_0^2\)</span>
-  <p>常数项在级数里是 \(a_0/2\)，平方之后的贡献是 \(a_0^2/4\) 乘上区间长度的倒数... 这么绕容易错。可靠的记法：<b>每一项的系数平方，乘上它自己基函数的模方</b>。常数基函数是 \(1\)，模方 \(\frac1\pi\int1^2\mathrm dx=2\)，所以贡献是 \((a_0/2)^2\cdot2=a_0^2/2\)。用 \(f\equiv1\) 自检：左边 \(\frac1\pi\int1=2\)，右边 \(a_0^2/2=2\)（\(a_0=2\)），对上了。写成 \(a_0^2\) 就会得 4，翻倍。</p>
+  <p>常数项在级数里是 \(a_0/2\)，先取这个系数的平方，再乘常数基函数的模方；不要把它误当 \(a_0^2/4\) 乘上区间长度的倒数。可靠的记法：<b>每一项的系数平方，乘上它自己基函数的模方</b>。常数基函数是 \(1\)，模方 \(\frac1\pi\int1^2\mathrm dx=2\)，所以贡献是 \((a_0/2)^2\cdot2=a_0^2/2\)。用 \(f\equiv1\) 自检：左边 \(\frac1\pi\int1=2\)，右边 \(a_0^2/2=2\)（\(a_0=2\)），对上了。写成 \(a_0^2\) 就会得 4，翻倍。</p>
 </div>
 <h2 id="s-L3-07-06">两个算例，一路算到底</h2>
 

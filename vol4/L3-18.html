@@ -153,7 +153,7 @@
   \[ G(x,x')=\sum_n a_n(x')\,y_n(x). \]
 </div>
 
-<p>系数里允许依赖 \(x'\)，因为源点固定时它只是一个参数。代入 \(LG=\delta(x-x')\)，左边逐项变成 \(\sum a_n\lambda_nwy_n\)，右边按<span class="term" data-cat="C" data-term="t-vol04-0248" data-block="34" data-start="89" data-end="92" tabindex="0">完备性</span>展开为 \(\sum y_n(x)y_n(x')/\int wy_n^2\)。比较同一组基下的系数：</p>
+<p>系数里允许依赖 \(x'\)，因为源点固定时它只是一个参数。代入 \(LG=\delta(x-x')\)，左边逐项变成 \(\sum a_n\lambda_nwy_n\)，右边按<span class="term" data-cat="C" data-term="t-vol04-0248" data-block="34" data-start="89" data-end="92" tabindex="0">完备性</span>给出的普通 Dirac δ 为 \(\delta(x-x')=w(x)\sum_n y_n(x)y_n(x')/\int wy_n^2\)，这里取实本征函数。两边共同含有 \(w(x)\)，约去后比较系数：</p>
 
 <div class="eq" id="eq-4-3-18-11">
   \[ a_n(x')\lambda_n=\frac{y_n(x')}{\int_a^bw\,y_n^2\,\mathrm dx}, \]
@@ -169,7 +169,7 @@
 
 <p>公式里 \(1/\lambda_n\) 很说明问题：<span class="term" data-cat="C" data-term="t-vol04-0180" data-block="37" data-start="26" data-end="29" tabindex="0">本征值</span>越大，该<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="37" data-start="33" data-end="34" tabindex="0">模</span>态对点源的响应越弱。高频模“硬”，不容易被一个点激发。这也解释了为什么点源附近的场很尖：要凑出尖峰，必须动用大量高频模，而它们的系数被 \(1/\lambda_n\) 压小，只能靠项数多来补。项数少时，帐篷到处是长波鼓包；项数多了才贴住，但源点两侧的折角永远磨圆，误差按 \(1/N\) 掉——因为系数只按 \(1/n^2\) 衰减。</p>
 
-<p>三种表示是同一件事：分段构造用局部匹配，本征展开用整体谱，<span class="term" data-cat="C" data-term="t-vol04-0256" data-block="38" data-start="29" data-end="32" tabindex="0">镜像法</span>用对称性。<span class="term" data-cat="C" data-term="t-vol04-0025" data-block="38" data-start="37" data-end="39" tabindex="0">解析</span>上完全等价，数值上各有优劣。第 17 课的 Parseval 在这里变成“\(\int G(x,x)\mathrm dx=\sum1/\lambda_n\)”型的求和。</p>
+<p>三种表示是同一件事：分段构造用局部匹配，本征展开用整体谱，<span class="term" data-cat="C" data-term="t-vol04-0256" data-block="38" data-start="29" data-end="32" tabindex="0">镜像法</span>用对称性。<span class="term" data-cat="C" data-term="t-vol04-0025" data-block="38" data-start="37" data-end="39" tabindex="0">解析</span>上完全等价，数值上各有优劣。若逆算子有迹（例如这里的正则一维问题），则 \(\int w(x)G(x,x)\,\mathrm dx=\sum_n1/\lambda_n\)；仅当 \(w=1\) 时可省权。</p>
 
 <h2 id="s-L3-18-05">高维、镜像与<span class="term" data-cat="C" data-term="t-vol04-0234" data-block="39" data-start="6" data-end="9" tabindex="0">泊松核</span></h2>
 
@@ -238,7 +238,7 @@
 
 <p>第一段 \(=0.5\times0.25/2=0.0625\)，第二段同理 \(=0.0625\)，合计 \(0.125\)。直接解 \(-u''=1\) 得 \(u=x(1-x)/2\)，\(u(0.5)=0.125\)，两路一致。图 3-11 的金虚线就是这条抛物线，青点标出的两个读数并列在那里。</p>
 
-<p>量纲：\(x\) 以 m 计、源强为 1（无量纲）时，\(G''\) 的量纲是 \(1/\mathrm m^2\)、δ 的是 \(1/\mathrm m\)，故 \([G]=\mathrm m\)。\(u=\int Gf\) 里若 \(f\) 以 \(1/\mathrm m^2\) 计，则 \(u\) 无量纲。适用条件：源必须在区间内部，端点不能放源。</p>
+<p>量纲：\(x\) 以 m 计、源强为 1（无量纲）时，δ 的量纲是 \(\mathrm m^{-1}\)，整体 \(G''\) 同样是 \(\mathrm m^{-1}\)，而两次空间微分各带 \(\mathrm m^{-1}\)，所以 \([G]=\mathrm m\)。\(u=\int Gf\) 里若 \(f\) 以 \(1/\mathrm m^2\) 计，则 \(u\) 无量纲。适用条件：源必须在区间内部，端点不能放源。</p>
 
 <p><b>算例 18.2。</b>同一问题，用本征展开算 \(G(0.5,0.5)\)，与分段公式比较。</p>
 

@@ -78,13 +78,13 @@
   \[ p(x)=\exp\int\frac{a_1(x)}{a_2(x)}\,\mathrm dx\gt0. \]
 </div>
 
-<p>这一步在常微分方程里叫<span class="term" data-cat="C" data-term="t-vol04-0241" data-block="14" data-start="11" data-end="15" tabindex="0">积分因子</span>。用上它，方程变成 \((py')'+p(a_0/a_2)y=\lambda(p/a_2)y\)。两边乘 \(-1\)，并把 \(\lambda\) 整体换号（仍记作 \(\lambda\)），定义</p>
+<p>这一步在常微分方程里叫<span class="term" data-cat="C" data-term="t-vol04-0241" data-block="14" data-start="11" data-end="15" tabindex="0">积分因子</span>。用上它，方程变成 \((py')'+p(a_0/a_2)y=\lambda(p/a_2)y\)。两边乘 \(-1\)，并把原方程的本征参数记为 \(\lambda_{\mathrm{old}}\)，定义新的 \(\lambda=-\lambda_{\mathrm{old}}\) 和系数</p>
 
 <div class="eq" id="eq-4-3-17-04"><span class="no">(4.3.18)</span>
   \[ -\bigl(py'\bigr)'+qy=\lambda wy,\qquad q=-\frac{p\,a_0}{a_2},\quad w=\frac{p}{a_2}\gt0. \]
 </div>
 
-<p>核对一遍，不靠记忆。展开左边：\(-p'y'-py''+qy\)。把 \(p'/p=a_1/a_2\) 代进去，\(-p'y'=-p(a_1/a_2)y'\)，再整体除以 \(p\)，得到 \(-y''-(a_1/a_2)y'+(q/p)y\)。而 \(q/p=-a_0/a_2\)，于是回到 \(-[y''+(a_1/a_2)y']-(a_0/a_2)y=-(\lambda/a_2)y\)，两边乘 \(-p\) 就是原方程。符号与系数都对得上。</p>
+<p>核对一遍，不靠记忆。展开左边：\(-p'y'-py''+qy\)。把 \(p'/p=a_1/a_2\) 代进去，\(-p'y'=-p(a_1/a_2)y'\)，再整体除以 \(p\)，得到 \(-y''-(a_1/a_2)y'+(q/p)y=(\lambda/a_2)y\)。利用 \(q/p=-a_0/a_2\)，两边乘 \(-a_2\) 得 \(a_2y''+a_1y'+a_0y=-\lambda y=\lambda_{\mathrm{old}}y\)。符号与系数都对得上。</p>
 
 <p>这里出现了三个角色：\(p\) 管“二阶项的权重”，\(q\) 管“零阶项（势）”，\(w\) 管“本征值的权重”。同一个壳子，换三组 \((p,q,w)\) 和区间，就能装下整本特殊函数手册：</p>
 
@@ -99,7 +99,7 @@
   </tbody>
 </table>
 
-<p>读表的方法只有一句：本征函数正交，不是因为它们“长得像正弦”，而是因为它们的算子都能写成同一个散度形式。函数长相是壳子的产物，不是原因。</p>
+<p>读表的方法只有一句：本征函数正交，不是因为它们“长得像正弦”，而是因为同一算子用合适的权与边界条件实现为自伴；写成散度形式只是第一步。函数长相是壳子的产物，不是原因。</p>
 
 <figure class="lab" id="fig-sl-family">
   <div class="lab-head"><span class="fig-no">图 3-09</span><h3>同一族本征函数：阶数越高，<span class="term" data-cat="C" data-term="t-vol04-0070" data-block="18" data-start="13" data-end="15" tabindex="0">零点</span>越多，本征值越大</h3></div>
@@ -167,15 +167,15 @@
   \[ (\bar\lambda-\lambda)\int_a^b w\,|y|^2\,\mathrm dx=-\Bigl[p\,(y\bar y'-\bar y y')\Bigr]_a^b=0. \]
 </div>
 
-<p>右边为零用的是自伴。左边积分 \(\int w|y|^2\gt0\)（\(w\gt0\)，且 \(y\) 不恒为零），所以 \(\bar\lambda=\lambda\)。这里必须用一对共轭函数；只取 \(u=v=y\) 只得到 \(0=0\)。真正的来源是把 \(Ly=\lambda y\) 两边乘 \(\bar y\) 再分部积分：一般边界下右端还要减去端点项 \([p\bar y y']_a^b\)，Dirichlet 或端点 \(y=0\) 时它为零，才得到</p>
+<p>右边为零用的是自伴。左边积分 \(\int w|y|^2\gt0\)（\(w\gt0\)，且 \(y\) 不恒为零），所以 \(\bar\lambda=\lambda\)。这里必须用一对共轭函数；只取 \(u=v=y\) 只得到 \(0=0\)。另一条 Rayleigh 恒等式来自把 \(Ly=\lambda y\) 两边乘 \(w\bar y\) 再分部积分：</p>
 
 <div class="eq" id="eq-4-3-17-11"><span class="no">(4.3.20)</span>
-  \[ \lambda\int_a^b w\,|y|^2\,\mathrm dx=\int_a^b\Bigl(p\,|y'|^2+q\,|y|^2\Bigr)\,\mathrm dx. \]
+  \[ \lambda\int_a^b w\,|y|^2\,\mathrm dx=\int_a^b\Bigl(p\,|y'|^2+q\,|y|^2\Bigr)\,\mathrm dx-\Bigl[p\bar y y'\Bigr]_a^b. \]
 </div>
 
 <p>这条叫 <span class="term" data-cat="T" data-term="t-vol04-0243" data-block="36" data-start="4" data-end="16" tabindex="0">Rayleigh 恒等式</span>，它给的是“本征值等于一个能量比”，不是实谱。两者常被混为一谈：实谱靠 \(u=y,v=\bar y\) 的反对称组合，非负性靠 \(u=v=y\) 的对称组合。拆开看，各自证的东西清清楚楚。</p>
 
-<p>从 (4.3.20) 还能读出一件事：若 \(q\ge0\)，右边是两个非负积分之和，故 \(\lambda\ge0\)。但 \(q\) 完全可以取负。取 \(q=-k^2\)，方程是 \(-y''-k^2y=\lambda y\)，即 \(y''+(\lambda+k^2)y=0\)，Dirichlet 给 \(\lambda_n=(n\pi/L)^2-k^2\)。只要 \(kL\gt\pi\)，最小的本征值就是负的。定理保证的是“实、正交、离散”，从不保证“非负”。</p>
+<p>Dirichlet、Neumann 时端点项为零；Robin 条件一般保留该项。例如用外法向写 \(p\partial_n y+\beta y=0\)，分子会额外加入两端的 \(\beta|y|^2\)。若 \(q\ge0\) 且边界贡献非负，则 \(\lambda\ge0\)。但 \(q\) 完全可以取负。取 \(q=-k^2\)，方程是 \(-y''-k^2y=\lambda y\)，即 \(y''+(\lambda+k^2)y=0\)，Dirichlet 给 \(\lambda_n=(n\pi/L)^2-k^2\)。只要 \(kL\gt\pi\)，最小的本征值就是负的。定理保证的是“实、正交、离散”，从不保证“非负”。</p>
 
 <p><b><span class="term" data-cat="C" data-term="t-vol04-0103" data-block="38" data-start="0" data-end="4" tabindex="0">本征函数</span><span class="term" data-cat="C" data-term="t-vol04-0244" data-block="38" data-start="4" data-end="8" tabindex="0">带权正交</span>。</b>设 \(\lambda_n\ne\lambda_m\)，取 \(u=y_n\)、\(v=y_m\)，同样代入并积分，边界项为零：</p>
 
@@ -203,7 +203,7 @@
 <p><b>谱离散、无界。</b>把方程改写成积分方程（乘上下一课的<span class="term" data-cat="C" data-term="t-vol04-0075" data-block="43" data-start="24" data-end="28" tabindex="0">格林函数</span>），自伴正算子的谱是离散的，唯一的聚点在 \(+\infty\)。直观理由可以从 <span class="term" data-cat="C" data-term="t-vol04-0245" data-block="43" data-start="69" data-end="79" tabindex="0">Rayleigh 商</span>读出来：</p>
 
 <div class="eq" id="eq-4-3-17-13">
-  \[ \lambda=\frac{\int_a^b\bigl(p\,y'^2+q\,y^2\bigr)\mathrm dx}{\int_a^b w\,y^2\,\mathrm dx}. \]
+  \[ \lambda=\frac{\int_a^b\bigl(p\,|y'|^2+q\,|y|^2\bigr)\mathrm dx-[p\bar y y']_a^b}{\int_a^b w\,|y|^2\,\mathrm dx}. \]
 </div>
 
 <p>阶数越高，波形在同样区间里来回振荡越多次，\(y'\) 越大，分子被 \(|y'|^2\) 抬得越高，分母只按振幅缩放。所以本征值只能一级一级往上爬，没有上限。可以排序 \(\lambda_1\lt\lambda_2\lt\cdots\to\infty\)，一维<span class="term" data-cat="C" data-term="t-vol04-0246" data-block="44" data-start="131" data-end="135" tabindex="0">正则问题</span>每个本征值单重。</p>
@@ -307,7 +307,7 @@
 
 <p>系数的光滑性也要看。\(p\) 在某点为零时，方程在那里是<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="77" data-start="29" data-end="31" tabindex="0">奇点</span>，两个线性无关解里通常有一个发散；我们丢掉发散的支，等于替方程选了一个边界条件。这一步合法，但必须点名：它叫“<span class="term" data-cat="C" data-term="t-vol04-0247" data-block="77" data-start="86" data-end="92" tabindex="0">自然边界条件</span>”，不是“忽略奇点”。</p>
 
-<p>最后，自伴保证谱实、正交、离散，却不保证<span class="term" data-cat="C" data-term="t-vol04-0103" data-block="78" data-start="20" data-end="24" tabindex="0">本征函数</span>有初等表达式。绝大多数变系数问题只有数值谱；理论的价值在于先把“能问什么”框住——系数怎么算、能量怎么算、误差按什么收敛，都从同一个恒等式出来。下一课把 \(1/\lambda_n\) 装进一个积分核，点源的响应就有了闭式表达。</p>
+<p>最后，自伴保证谱为实，异本征值的本征函数正交；离散性还需额外条件，例如正则有限区间问题的紧致性。即便谱离散，也不保证<span class="term" data-cat="C" data-term="t-vol04-0103" data-block="78" data-start="20" data-end="24" tabindex="0">本征函数</span>有初等表达式。绝大多数变系数问题只有数值谱；理论的价值在于先把“能问什么”框住——系数怎么算、能量怎么算、误差按什么收敛，都从同一个恒等式出来。下一课把 \(1/\lambda_n\) 装进一个积分核，点源的响应就有了闭式表达。</p>
 
 <h2 id="s-L3-17-08">练习</h2>
 

@@ -169,7 +169,7 @@
 
 <p>被积函数不显含 \(x\)，Beltrami 给 \(y/\sqrt{1+y'^2}=a\)，解为 \(y=a\cosh\frac{x-b}{a}\)，即<span class="term" data-cat="C" data-term="t-vol04-0306" data-block="36" data-start="77" data-end="80" tabindex="0">悬链线</span>；旋转后是悬链面。同一个 EL 机器，喂进“长度”得到直线，喂进“时间”得到摆线，喂进“面积”得到悬链面。目标换一个，方程换一副，算法不变。</p>
 
-<p>换一种做法会错在哪：先猜一条候选曲线，再比较它的 \(J\) 与<span class="term" data-cat="C" data-term="t-vol04-0040" data-block="37" data-start="32" data-end="34" tabindex="0">邻域</span>里几条曲线的 \(J\)，谁小选谁。这样只能证明“在试过的几条里最好”，不能排除一条没试过、但更短的曲线。EL 的作用是把“与无穷多条曲线比较”压缩成“逐点满足一个微分方程”，后者可以解、可以验证。摆线之所以能证明是最快，不是因为它被算出来，而是因为它满足 EL 且端点固定。</p>
+<p>换一种做法会错在哪：先猜一条候选曲线，再比较它的 \(J\) 与<span class="term" data-cat="C" data-term="t-vol04-0040" data-block="37" data-start="32" data-end="34" tabindex="0">邻域</span>里几条曲线的 \(J\)，谁小选谁。这样只能证明“在试过的几条里最好”，不能排除一条没试过、但更短的曲线。EL 的作用是把“与无穷多条曲线比较”压缩成“逐点满足一个微分方程”，后者可以解、可以验证。满足 EL 且端点固定只表明摆线是驻值候选；证明它最快还需论证适用的极小性，不能从一阶方程单独推出。</p>
 
 <h2 id="s-L3-22-04">整体约束与 <span class="term" data-cat="C" data-term="t-vol04-0299" data-block="38" data-start="6" data-end="17" tabindex="0">Lagrange 乘子</span></h2>
 
@@ -207,7 +207,7 @@
   \[ K\mathbf a=\lambda M\mathbf a,\qquad K_{ij}=\int\bigl(p\phi_i'\phi_j'+q\phi_i\phi_j\bigr)\mathrm d x,\quad M_{ij}=\int w\phi_i\phi_j\,\mathrm d x. \]
 </div>
 
-<p>\(N\) 越大，最低本征值越接近真值，而且始终从上方逼近。试探函数选得好，二阶就能到百分之一；选得差，加到十项也未必准。Ritz 法不是“近似解方程”，而是在子空间里做精确变分——把无穷维的驻值条件投影下来，矩阵本征值就是投影后的精确答案。</p>
+<p>若试探子空间逐层包含，最低 Ritz 值随 \(N\) 增大不会升高，且始终不低于真值；要收敛到真值，还须这些空间能在相应能量范数中逼近基态。试探函数选得好，二阶就能到百分之一；选得差，加到十项也未必准。Ritz 法不是“近似解方程”，而是在子空间里做精确变分——把无穷维的驻值条件投影下来，矩阵本征值就是投影后的精确答案。</p>
 
 <div class="wrong">
   <span class="tag">说 Rayleigh 商给出下界</span>
@@ -222,7 +222,7 @@
       <desc>左图是两端为零的试探函数 x 乘一减 x；右图是 Rayleigh 商随参数 a 变化的碗形曲线，最低点在 a 等于零处，值为 10；金色虚线是真值圆周率平方 9.8696，整条曲线都在虚线上方。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>问题 \(-y''=\lambda y\)，\([0,1]\) 两端为零，真值 \(\lambda_1=\pi^2=9.8696\)。左图是试探函数 \(y=x(1-x)\)，右图是它的 Rayleigh 商 \(R(a)\)，取 \(y=x(1-x)(1+ax)\)，金色虚线是真值。碗底在 \(a=0\)，\(R=10\)，与真值差 \(1.32\%\)；曲线整条都在虚线上方，无论 \(a\) 取多少都不会低过 \(\pi^2\)。这个二次族里 \(a=0\) 已经最好，说明“多一个参数”不等于“更准”，试探函数的形式比参数个数更关键。图只画 \(a\in[-1,1.6]\)。</p></figcaption>
+  <figcaption class="lab-foot"><p>问题 \(-y''=\lambda y\)，\([0,1]\) 两端为零，真值 \(\lambda_1=\pi^2=9.8696\)。左图是试探函数 \(y=x(1-x)\)，右图是它的 Rayleigh 商 \(R(a)\)，取 \(y=x(1-x)(1+ax)\)，金色虚线是真值。碗底在 \(a=0\)，\(R=10\)，与真值差 \(1.32\%\)；曲线整条都在虚线上方，无论 \(a\) 取多少都不会低过 \(\pi^2\)。在含二次与三次项的这个试探族里 \(a=0\) 已经最好，说明“多一个参数”不等于“更准”，试探函数的形式比参数个数更关键。图只画 \(a\in[-1,1.6]\)。</p></figcaption>
 </figure>
 
 <h2 id="s-L3-22-06">两个带数的算例</h2>
@@ -241,13 +241,13 @@
   \[ \int_0^1 y^2\,\mathrm d x=\int_0^1(x^2-2x^3+x^4)\,\mathrm d x=\frac13-\frac12+\frac15=\frac{1}{30}. \]
 </div>
 
-<p>商 \(R=(1/3)/(1/30)=10\)。\(10>9.8696\)，确实在上方，相对误差 \(1.32\%\)。二次试探函数两端满足边界，形状与 \(\sin\pi x\) 相近，所以已经相当准。把试探函数扩成 \(y=x(1-x)(1+ax)\) 并令 \(\partial R/\partial a=0\)，碗底仍在 \(a=0\)，\(R\) 仍是 10；这个族没有提供更好的形状。要再降误差，得换一条更贴近 \(\sin\pi x\) 的函数（例如加一项 \(\sin2\pi x\)），参数个数不是关键。量纲：本题 \(x\) 已无量纲化，\(R\) 为纯数；若 \(x\) 有长度量纲，\(R\) 的量纲是长度的负二次方。适用条件：试探函数必须满足齐次边界，否则要补边界项，上界结论也要修正。</p>
+<p>商 \(R=(1/3)/(1/30)=10\)。\(10>9.8696\)，确实在上方，相对误差 \(1.32\%\)。二次试探函数两端满足边界，形状与 \(\sin\pi x\) 相近，所以已经相当准。把试探函数扩成 \(y=x(1-x)(1+ax)\) 并令 \(\partial R/\partial a=0\)，碗底仍在 \(a=0\)，\(R\) 仍是 10；这个族没有提供更好的形状。把新方向写成对中点反对称的 \((x-1/2)x(1-x)\) 后，可以看到它与原二次函数在分子和分母中都无交叉项，且它自身的商更高。加同样反对称的 \(\sin2\pi x\) 也不会改善；可试保持对称的四次方向，或用 \(\sin\pi x\) 直接得到真值。量纲：本题 \(x\) 已无量纲化，\(R\) 为纯数；若 \(x\) 有长度量纲，\(R\) 的量纲是长度的负二次方。适用条件：试探函数必须满足齐次边界，否则要补边界项，上界结论也要修正。</p>
 
 <h2 id="s-L3-22-07">边界：<span class="term" data-cat="C" data-term="t-vol04-0296" data-block="57" data-start="3" data-end="5" tabindex="0">驻值</span>不等于极小</h2>
 
 <p>EL 方程只保证一阶<span class="term" data-cat="C" data-term="t-vol04-0250" data-block="58" data-start="10" data-end="12" tabindex="0">变分</span>为零。判断极小要看二阶变分：沿扰动 \(\eta\) 的二阶项是 \(\tfrac12\int(F_{y'y'}\eta'^2+2F_{y'y}\eta\eta'+F_{yy}\eta^2)\mathrm d x\)。二阶必要条件是最常用的 <span class="term" data-cat="C" data-term="t-vol04-0310" data-block="58" data-start="133" data-end="144" tabindex="0">Legendre 条件</span> \(F_{y'y'}\ge0\)，它对每个 \(x\) 都要成立；若某处为负，驻值不可能是极小，只可能是极大或<span class="term" data-cat="C" data-term="t-vol04-0290" data-block="58" data-start="200" data-end="202" tabindex="0">鞍点</span>。要断言极小，还需强 Legendre 条件 \(F_{y'y'}\gt0\) 与区间内无共轭点的 Jacobi 条件。</p>
 
-<p>物理上的“最小作用量”之所以真能取极小，是因为拉格朗日量对速度是凸的：\(T\) 是速度的二次型，系数为正，所以 \(F_{v v}\gt0\)。换成 \(J=\int(-y'^2)\mathrm d x\)，同一套 EL 给出直线，但它是极大——任何扰动都让 \(J\) 更小。把“驻值”直接读成“最小值”，是这门课最常见的方向性错误。</p>
+<p>速度方向的凸性不能单独保证作用量极小。例如谐振子的二阶变分含 \(\int(m\dot\eta^2-m\omega^2\eta^2)\,\mathrm dt\)，时间区间长于半周期时可选固定端扰动使它为负。换成 \(J=\int(-y'^2)\mathrm d x\)，同一套 EL 给出直线，但它是极大——任何扰动都让 \(J\) 更小。把“驻值”直接读成“最小值”，是这门课最常见的方向性错误。</p>
 
 <p>还有三种情况会让这套推导失效。第一，被积函数不光滑或解出现折角，弱<span class="term" data-cat="C" data-term="t-vol04-0162" data-block="60" data-start="33" data-end="35" tabindex="0">极值</span>要换成 Weierstrass–Erdmann 条件，EL 在折点两侧分别成立。第二，约束不可积（非完整），变分与微分不可交换，乘子只能给出必要条件。第三，边界条件给错：把<span class="term" data-cat="C" data-term="t-vol04-0215" data-block="60" data-start="121" data-end="124" tabindex="0">自由端</span>当<span class="term" data-cat="C" data-term="t-vol04-0213" data-block="60" data-start="125" data-end="128" tabindex="0">固定端</span>，解出的曲线在端点有非零横向力，数值上看似满足方程，实际不是驻值。下一课把这些工具装进一个场里，看它们怎样合成一个完整的场论。</p>
 

@@ -67,7 +67,7 @@
 <p>于是小位移 \(\Delta z=z-z_0\) 的像位移是 \(\Delta w\approx f'(z_0)\Delta z\)。而一个非零<span class="term" data-cat="C" data-term="t-vol04-0001" data-block="11" data-start="72" data-end="74" tabindex="0">复数</span>乘上去，几何上只有一个意思：</p>
 
 <div class="eq" id="eq-4-1-6-02">
-  \[ f'(z_0)=|f'(z_0)|\,\mathrm e^{\mathrm i\alpha},\qquad \Delta w=|f'(z_0)|\,\mathrm e^{\mathrm i\alpha}\,\Delta z. \]<span class="no">4.1.28</span>
+  \[ f'(z_0)=|f'(z_0)|\,\mathrm e^{\mathrm i\alpha},\qquad \mathrm dw=|f'(z_0)|\,\mathrm e^{\mathrm i\alpha}\,\mathrm dz. \]<span class="no">4.1.28</span>
 </div>
 
 <p>\(\mathrm e^{\mathrm i\alpha}\) 把方向转 \(\alpha\)，\(|f'(z_0)|\) 把长度乘一个固定的倍数。关键在于 \(f'(z_0)\) 是一个数，与 \(\Delta z\) 朝哪个方向无关。所以从 \(z_0\) 出发的所有小箭头，都被<b>同一个</b>旋转和<b>同一个</b>缩放作用。两条曲线在 \(z_0\) 相交，各自的切向量同时转 \(\alpha\)，夹角当然不变。</p>
@@ -84,7 +84,7 @@
       <desc>左图两条射线从 z 零出发，一条沿实轴，一条向上倾斜五十度，中间标出夹角 alpha，旁边有一个小方格。右图是它们经解析映射后的像：两条射线整体逆时针转二十五度，臂长乘一点二五倍，小方格仍是方格，夹角仍标着 alpha 五十度。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>左图 \(z\) 平面上两条射线的夹角固定为 \(50^\circ\)。右图是它们的像：整体转过 \(25^\circ\)、臂长乘 \(1.25\)，夹角读数仍是 \(50^\circ\)。旁边那个小方格最说明问题——它在映射后还是方格，没有被压成菱形或长方形。若换成实<span class="term" data-cat="C" data-term="t-vol04-0023" data-block="16" data-start="135" data-end="137" tabindex="0">可微</span>但非解析的映射，例如 \(u=x\)、\(v=2y\)，方格会被拉成长方形，直角立刻变样。只保角、不保长度，这一帧就够看明白。</p></figcaption>
+  <figcaption class="lab-foot"><p>左图 \(z\) 平面上两条射线的夹角固定为 \(50^\circ\)。右图是它们的像：整体转过 \(25^\circ\)、臂长乘 \(1.25\)，夹角读数仍是 \(50^\circ\)。旁边那个小方格最说明问题——它在映射后还是方格，没有被压成菱形或长方形。若换成实<span class="term" data-cat="C" data-term="t-vol04-0023" data-block="16" data-start="135" data-end="137" tabindex="0">可微</span>但非解析的映射，例如 \(u=x\)、\(v=2y\)，轴对齐的方格会被拉成长方形，轴向夹角仍是 \(90^\circ\)；检验斜向才看出差异：水平射线与斜率为 1 的射线原夹角 \(45^\circ\)，像的夹角是 \(\arctan 2\approx63.435^\circ\)。只保角、不保长度，这一帧就够看明白。</p></figcaption>
 </figure>
 
 <h2 id="s-L3-06-02"><span class="term" data-cat="C" data-term="t-vol04-0013" data-block="17" data-start="0" data-end="6" tabindex="0">分式线性变换</span>：圆和直线并成一类</h2>
@@ -181,7 +181,7 @@
 
 <div class="wrong">
   <span class="tag">把“保角”读成“保形”</span>
-  <p>有人以为<span class="term" data-cat="C" data-term="t-vol04-0012" data-block="44" data-start="4" data-end="8" tabindex="0">共形映射</span>把图形原样搬过去，长度、面积都不变。实际只有角度不变：长度按 \(|f'(z)|\) 缩放，面积按 \(|f'(z)|^2\) 缩放，而且这两个倍数逐点不同。翼型的一个小圆孔，搬过去会变成一个小椭圆，孔的面积也变了——这正是映射在做功，不是它在偷懒。</p>
+  <p>有人以为<span class="term" data-cat="C" data-term="t-vol04-0012" data-block="44" data-start="4" data-end="8" tabindex="0">共形映射</span>把图形原样搬过去，长度、面积都不变。实际只有角度不变：长度按 \(|f'(z)|\) 缩放，面积按 \(|f'(z)|^2\) 缩放，而且这两个倍数逐点不同。非临界点的一阶近似把无穷小圆变成缩放旋转后的圆；有限圆孔则可能因为缩放因子逐点变化而变成更一般的曲线，并不必是椭圆。</p>
 </div>
 
 <div class="wrong">
@@ -220,10 +220,10 @@
 <p><b>④ 在标准区域解，再搬回。</b>上半平面的 Dirichlet 解由 Poisson 积分给出（L3-16 会详推）。拿最简单的例子热身：上半平面边界上 \(u=1\)（\(x\lt0\)）、\(u=0\)（\(x\gt0\)），求内部。答案是</p>
 
 <div class="eq" id="eq-4-1-6-13">
-  \[ u(x,y)=\frac{1}{\pi}\arg z=\frac{1}{\pi}\arctan\frac{y}{x}. \]
+  \[ u(x,y)=\frac{\operatorname{Arg}(x+\mathrm iy)}{\pi}=\frac{\operatorname{atan2}(y,x)}{\pi},\qquad y&gt;0. \]
 </div>
 
-<p>验证两件事。调和性：它是幅角的线性函数，而 \(\arg z\) 在<span class="term" data-cat="C" data-term="t-vol04-0026" data-block="55" data-start="34" data-end="36" tabindex="0">割线</span>以外处处调和（与 \(\ln r\) <span class="term" data-cat="C" data-term="t-vol04-0005" data-block="55" data-start="55" data-end="57" tabindex="0">共轭</span>）。边界值：\(x\gt0\) 时 \(\arg z\to0\)，给 \(u=0\)；\(x\lt0\) 时 \(\arg z\to\pi\)，给 \(u=1\)。都对。第二个等号只在 \(x\gt0\) 时成立：\(x\lt0\) 时 \(\arctan(y/x)\) 比 \(\arg z\) 少 \(\pi\)，应写成 \(\arctan(y/x)+\pi\)；\(x=0\) 时取 \(\pi/2\)。这个解只依赖幅角，<span class="term" data-cat="C" data-term="t-vol04-0031" data-block="55" data-start="271" data-end="274" tabindex="0">等值线</span>是从原点发出的射线，等值线与流线互相垂直——正是二维场该有的样子。</p>
+<p>验证两件事。调和性：它是幅角的线性函数，而 \(\arg z\) 在<span class="term" data-cat="C" data-term="t-vol04-0026" data-block="55" data-start="34" data-end="36" tabindex="0">割线</span>以外处处调和（与 \(\ln r\) <span class="term" data-cat="C" data-term="t-vol04-0005" data-block="55" data-start="55" data-end="57" tabindex="0">共轭</span>）。边界值：\(x\gt0\) 时 \(\arg z\to0\)，给 \(u=0\)；\(x\lt0\) 时 \(\arg z\to\pi\)，给 \(u=1\)。都对。\(\operatorname{atan2}\) 区分象限：\(x&lt;0\) 时它在 \((\pi/2,\pi)\)，不会误落到负角；\(x=0\) 时为 \(\pi/2\)。这个解只依赖幅角，<span class="term" data-cat="C" data-term="t-vol04-0031" data-block="55" data-start="271" data-end="274" tabindex="0">等值线</span>是从原点发出的射线，等值线与流线互相垂直——正是二维场该有的样子。</p>
 
 <p>这套<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="56" data-start="2" data-end="3" tabindex="0">模</span>板的物理版本更直观。二维无旋不可压流动有<span class="term" data-cat="C" data-term="t-vol04-0096" data-block="56" data-start="23" data-end="25" tabindex="0">复势</span> \(W(z)\)，平面<span class="term" data-cat="C" data-term="t-vol04-0097" data-block="56" data-start="37" data-end="40" tabindex="0">静电场</span>也有复势，结构一样：<span class="term" data-cat="C" data-term="t-vol04-0008" data-block="56" data-start="50" data-end="52" tabindex="0">实部</span>是势函数，<span class="term" data-cat="C" data-term="t-vol04-0009" data-block="56" data-start="57" data-end="59" tabindex="0">虚部</span>是<span class="term" data-cat="C" data-term="t-vol04-0098" data-block="56" data-start="60" data-end="63" tabindex="0">流函数</span>，两者共轭调和。共形映射保解析、保调和，于是把一个区域里的流动图案搬到另一个区域，流线还是流线，等势线还是等势线。机翼设计、堤坝渗流、电容器边缘效应，用的是同一张图纸。</p>
 
@@ -250,9 +250,9 @@
 
 <h2 id="s-L3-06-07">边界：<span class="term" data-cat="C" data-term="t-vol04-0037" data-block="66" data-start="3" data-end="5" tabindex="0">保角</span>在哪失效，映射又不保什么</h2>
 
-<p>四道边界。第一，\(f'(z_0)=0\) 的点不保角，夹角按<span class="term" data-cat="C" data-term="t-vol04-0041" data-block="67" data-start="31" data-end="33" tabindex="0">主部</span>的次数 \(k\) 放大；<span class="term" data-cat="C" data-term="t-vol04-0085" data-block="67" data-start="46" data-end="48" tabindex="0">翼型</span>后缘、角域顶点都落在这类点上。第二，映射只在区域内一一，边界上的对应要单独核对：边界可以折、可以粘，像可能自交，不一定还是简单曲线。第三，共形不保长度、不保面积，只保局部角度；任何带量纲的量搬过去，都要按 \(|f'|\) 或 \(|f'|^2\) 换回来。第四，<span class="term" data-cat="C" data-term="t-vol04-0095" data-block="67" data-start="180" data-end="190" tabindex="0">Neumann 条件</span>搬家要补 \(|f'|\)，Dirichlet 不补，两者不能混用。</p>
+<p>四道边界。第一，\(f'(z_0)=0\) 的点不保角，夹角按<span class="term" data-cat="C" data-term="t-vol04-0041" data-block="67" data-start="31" data-end="33" tabindex="0">主部</span>的次数 \(k\) 放大；<span class="term" data-cat="C" data-term="t-vol04-0085" data-block="67" data-start="46" data-end="48" tabindex="0">翼型</span>的某些后缘由这样一个映射临界点形成；一般角域顶点是边界点，也可能没有跨过该点的解析延拓，不可一概说导数为零。第二，映射只在区域内一一，边界上的对应要单独核对：边界可以折、可以粘，像可能自交，不一定还是简单曲线。第三，共形不保长度、不保面积，只保局部角度；任何带量纲的量搬过去，都要按 \(|f'|\) 或 \(|f'|^2\) 换回来。第四，<span class="term" data-cat="C" data-term="t-vol04-0095" data-block="67" data-start="180" data-end="190" tabindex="0">Neumann 条件</span>搬家要补 \(|f'|\)，Dirichlet 不补，两者不能混用。</p>
 
-<p>还有一条更大的边界：这套四步流程只保证“调和方程在映射下保持形式”，不保证“任意区域都能搬到标准区域”。能把<span class="term" data-cat="C" data-term="t-vol04-0036" data-block="68" data-start="54" data-end="59" tabindex="0">单连通区域</span>搬到<span class="term" data-cat="C" data-term="t-vol04-0006" data-block="68" data-start="61" data-end="64" tabindex="0">单位圆</span>的是 <span class="term" data-cat="T" data-term="t-vol04-0099" data-block="68" data-start="67" data-end="79" tabindex="0">Riemann 映射定理</span>，它只保证存在，不给显式公式；实际能写出公式的，都是边界由圆弧、直线、射线拼成的区域。翼型之所以好办，正因为它的祖先是一个圆。</p>
+<p>还有一条更大的边界：这套四步流程只保证“调和方程在映射下保持形式”，不保证“任意区域都能搬到标准区域”。能把<span class="term" data-cat="C" data-term="t-vol04-0036" data-block="68" data-start="54" data-end="59" tabindex="0">单连通区域</span>搬到<span class="term" data-cat="C" data-term="t-vol04-0006" data-block="68" data-start="61" data-end="64" tabindex="0">单位圆</span>的是 <span class="term" data-cat="T" data-term="t-vol04-0099" data-block="68" data-start="67" data-end="79" tabindex="0">Riemann 映射定理</span>，它适用于非空、非整个复平面的单连通域，保证存在但不给显式公式；圆弧与直线边界只是常见的显式算例。翼型之所以好办，正因为它的祖先是一个圆。</p>
 
 <p>最后，保角是局部性质，别拿它当全局结论。局部每一点只做旋转加缩放，整体却可能把圆盘扭成月牙；局部角度不变，不代表整体形状相似。把“共形”翻译成“角度不变”，这条界线才不会跨错。</p>
 

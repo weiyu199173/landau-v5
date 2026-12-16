@@ -187,7 +187,7 @@
   \[ J_n(x)=\sum_{k\ge0}\frac{(-1)^k}{k!\,(n+k)!}\Bigl(\frac x2\Bigr)^{n+2k}, \]
 </div>
 
-<p>它在 \(x=0\) 有限，小 \(x\) 行为是 \(x^n/(2^nn!)\)。第二支 \(Y_n\) 在原点对数发散。实心圆柱、圆膜只留 \(J_n\)；环形域（内半径 \(a\gt0\)）两支都要；外向散射问题还要用复值的 Hankel 函数 \(H_n^{(1)}=J_n+\mathrm iY_n\)，因为无穷远要求“只出不进”。</p>
+<p>它在 \(x=0\) 有限，小 \(x\) 行为是 \(x^n/(2^nn!)\)。第二支 \(Y_0\) 在原点对数发散；整数阶 \(n\ge1\) 时 \(Y_n\) 的主发散项与 \(x^{-n}\) 成正比。实心圆柱、圆膜只留 \(J_n\)；环形域（内半径 \(a\gt0\)）两支都要；外向散射问题还要用复值的 Hankel 函数 \(H_n^{(1)}=J_n+\mathrm iY_n\)，因为无穷远要求“只出不进”。</p>
 
 <p>边界 \(R(R_0)=0\) 让 \(k\) 只能取离散值 \(j_{n,k}/R_0\)，其中 \(j_{n,k}\) 是 \(J_n\) 的第 \(k\) 个正零点。<span class="term" data-cat="C" data-term="t-vol04-0034" data-block="39" data-start="86" data-end="89" tabindex="0">正交性</span>带权 \(r\)：</p>
 
@@ -288,9 +288,9 @@
 
 <h2 id="s-L3-19-08">边界：球、柱之外，这套基底什么时候失灵</h2>
 
-<p>这套办法的合法性全押在“<span class="term" data-cat="C" data-term="t-vol04-0240" data-block="70" data-start="12" data-end="15" tabindex="0">可分离</span>”三个字上。球、柱、直角坐标能拆成三个独立的一元方程，是因为边界面恰好是坐标面。椭球、锥体、带凹槽的腔体不具备这个性质：方程拆不开，级数解不存在，只能上数值方法。<span class="term" data-cat="C" data-term="t-vol04-0239" data-block="70" data-start="96" data-end="99" tabindex="0">球坐标</span>也不是万能的，它是 11 种可分离坐标系之一；换一种几何，Legendre 与 Bessel 会一起退场。</p>
+<p>这套办法的合法性全押在“<span class="term" data-cat="C" data-term="t-vol04-0240" data-block="70" data-start="12" data-end="15" tabindex="0">可分离</span>”三个字上。球、柱、直角坐标能拆成三个独立的一元方程，是因为边界面恰好是坐标面。边界不与所用坐标面重合时，同一套分离变量通常不再适用。椭球等一些形状有专门的可分离坐标；一般凹槽或不规则边界常需数值法，不能因此说级数解不存在。<span class="term" data-cat="C" data-term="t-vol04-0239" data-block="70" data-start="96" data-end="99" tabindex="0">球坐标</span>也不是万能的，它是 11 种可分离坐标系之一；换一种几何，Legendre 与 Bessel 会一起退场。</p>
 
-<p>第二条边界更隐蔽：\(l\) 必须是整数，前提是球面是完整的。半球、球冠在赤道上有边，边界条件换成“赤道处有限或给定”，允许的解就对 \(l\) 的半整数取值开放。反过来，若把<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="71" data-start="88" data-end="90" tabindex="0">极点</span>挖掉做成锥面，<span class="term" data-cat="C" data-term="t-vol04-0264" data-block="71" data-start="97" data-end="101" tabindex="0">指标方程</span>的重根会变，对数支不一定被排除。结论随定义域走，不随函数名走。</p>
+<p>第二条边界更隐蔽：\(l\) 必须是整数，前提是球面是完整的。半球或球冠有纬线边界，允许的阶由该处的边界条件重新决定，不存在普遍的半整数规则。反过来，若把<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="71" data-start="88" data-end="90" tabindex="0">极点</span>挖掉做成锥面，<span class="term" data-cat="C" data-term="t-vol04-0264" data-block="71" data-start="97" data-end="101" tabindex="0">指标方程</span>的重根会变，对数支不一定被排除。结论随定义域走，不随函数名走。</p>
 
 <p>第三条是尺度。\(l\) 很大时 \(P_l\) 的<span class="term" data-cat="C" data-term="t-vol04-0070" data-block="72" data-start="26" data-end="28" tabindex="0">零点</span>数太多，逐项求和既慢又不稳，需要第 21 课的驻相与<span class="term" data-cat="C" data-term="t-vol04-0271" data-block="72" data-start="54" data-end="58" tabindex="0">最速下降</span>；\(J_n\) 在大 \(x\) 处也只是“像正弦”，用初等函数替代会丢<span class="term" data-cat="C" data-term="t-vol04-0072" data-block="72" data-start="95" data-end="97" tabindex="0">相位</span>。小 \(x\) 与小 \(n\) 才是幂级数的舒适区。知道什么时候该换工具，比背下前十项更重要。下一课把同样的“边界逼截断”机制搬到<span class="term" data-cat="C" data-term="t-vol04-0272" data-block="72" data-start="164" data-end="167" tabindex="0">谐振子</span>与氢原子：那里逼出来的不是 \(l\)，而是能级。</p>
 

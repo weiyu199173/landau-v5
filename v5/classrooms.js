@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const tables=new Map();
-const editions=Object.freeze({0:['vol1-a','vol1-b','vol1-c'],1:['vol2-a','vol2-b','vol2-c'],2:['vol3-a','vol3-b','vol3-c']});
+const editions=Object.freeze({0:['vol1-a','vol1-b','vol1-c'],1:['vol2-a','vol2-b','vol2-c'],2:['vol3-a','vol3-b','vol3-c'],3:['vol4-a','vol4-b','vol4-c']});
 const make=(doc,tag,text)=>{const el=doc.createElement(tag);if(text)el.textContent=text;return el};
 const add=(parent,tag,text)=>{const el=make(parent.ownerDocument,tag,text);parent.append(el);return el};
 function getTable(volume,doc){
@@ -80,6 +80,7 @@ function mount({paper,course,apply,getReading}){
   root.LandauVol1WaveSequencer?.mount(course.key,lab);
   root.LandauVol2Lab?.mount(course.key,lab);
   root.LandauVol3Lab?.mount(course.key,lab);
+  root.LandauVol4Lab?.mount(course.key,lab);
   const route=make(doc,'section');route.className='v5ClassJourney';route.setAttribute('aria-label','教材小节导学');
   add(route,'h3','逐小节做一遍');add(route,'p','先做每节指定的事，再打开证据核对。可随时读对应原文。');
   const sections=add(route,'div');sections.className='v5ClassChapters';

@@ -6,7 +6,7 @@
 <title>第四卷 · 从初中到朗道场论 第二版</title>
 <meta name="author" content="朱纯">
 <link rel="stylesheet" href="assets/katex.css">
-<link rel="stylesheet" href="assets/base.css?release=fdadb19ab22a">
+<link rel="stylesheet" href="assets/base.css?release=5d53ad4ebff1">
 <link rel="stylesheet" href="../assets/symbols.css">
 <style>
   .toc-ch{
@@ -18,7 +18,16 @@
   .toc-ch .d{font-family:var(--sans); font-size:12px; color:var(--muted)}
   .toc-ch .c{margin-left:auto; font-family:var(--mono); font-size:11px; color:var(--muted)}
 </style>
-<link rel="stylesheet" href="../v5/scene-system.css?release=fdadb19ab22a">
+<link rel="stylesheet" href="../v5/scene-system.css?release=5d53ad4ebff1">
+<style>
+.v5-volume-entry{display:inline-flex;align-items:center;min-height:44px;margin:3px 12px 8px 0;padding:7px 13px;background:#123148;color:#edfaff;border:1px solid #77a5ba;border-radius:4px 13px 4px 13px;text-decoration:none}
+.v5-toc-pair{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 12px}
+.v5-toc-pair .toc-item{min-width:0}
+.v5-toc-class{color:var(--teal);display:inline-flex;align-items:center;min-height:44px;padding-inline:5px;text-underline-offset:4px;white-space:nowrap;font-size:.88rem}
+.v5-toc-class:focus-visible,.v5-volume-entry:focus-visible{outline:2px solid #d9a344;outline-offset:3px}
+@media(max-width:520px){.v5-toc-pair{grid-template-columns:minmax(0,1fr);gap:0}.v5-toc-class{justify-self:end}}
+@media print{.v5-toc-class,.v5-volume-entry{display:none}.v5-toc-pair{display:block}}
+</style>
 </head>
 <body data-v5-scene="deep" data-v5-volume="3">
 
@@ -39,6 +48,7 @@
     <div>
       <div class="series">第 4 卷 · 4 章 · 23 节</div>
       <h1>从复平面<br>到特殊函数<small>从初中到朗道场论 · 第二版</small></h1>
+      <p><a class="v5-volume-entry" href="../index.html#L3-01/ch1">开始第四卷互动课堂 ↗</a><a href="#ch1">查阅原文目录 ↓</a></p>
       <p class="intro">第四卷把物理学家的工具箱打开。复变函数不是“带 i 的微积分”，而是一套把积分变成取值的机器：解析性让围道自由变形，留数让实积分一步算出。傅里叶与拉普拉斯变换把微分方程翻译成代数；偏微分方程再把代数解翻译回空间与时间。</p>
       <p class="intro">23 节课、72 幅手绘图，大半带滑块或按钮。从复平面上的旋转走到留数、δ 函数、分离变量、格林函数、Legendre 与 Bessel，最后用变分法把弦振动拼成场。每一步都接着前三卷的微积分与力学，不把工具当黑箱。本卷采用 SI 单位制，公式中的单位不另作说明。</p>
       <div class="sign">朱纯 著 · 2026 · 第四卷，共 23 节</div>
@@ -111,36 +121,36 @@
     <span class="d">把实轴放到复平面上，解析性让积分只认奇点，不认路径</span><span class="c">6 节</span>
   </div>
   <div class="toc">
-    <a class="toc-item" href="L3-01.html">
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-01.html">
       <span class="no">01</span>
       <span class="tt">复数、复平面与欧拉公式<small>模与辐角 · 棣莫弗 · 开方多值 · 复对数</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-02.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-01 互动课堂" href="../index.html#L3-01/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-02.html">
       <span class="no">02</span>
       <span class="tt">解析函数与柯西–黎曼条件<small>可微与解析 · C–R 方程 · 调和函数 · 解析延拓</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-03.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-02 互动课堂" href="../index.html#L3-02/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-03.html">
       <span class="no">03</span>
       <span class="tt">复积分与柯西定理<small>路径积分 · 柯西定理 · 积分公式 · 高阶导数</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-04.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-03 互动课堂" href="../index.html#L3-03/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-04.html">
       <span class="no">04</span>
       <span class="tt">泰勒级数、洛朗级数与奇点分类<small>收敛圆 · 洛朗环域 · 三类奇点 · 支点</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-05.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-04 互动课堂" href="../index.html#L3-04/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-05.html">
       <span class="no">05</span>
       <span class="tt">留数定理与实积分<small>留数 · 围道积分 · 实积分技巧 · 支割线积分</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-06.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-05 互动课堂" href="../index.html#L3-05/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-06.html">
       <span class="no">06</span>
       <span class="tt">共形映射<small>保角性 · 分式线性变换 · 儒可夫斯基 · 边界对应</small></span>
       <span class="time">4 学时</span>
-    </a>
+    </a><a class="v5-toc-class" aria-label="进入 L3-06 互动课堂" href="../index.html#L3-06/ch1">互动课堂 ↗</a></div>
   </div>
 
   <div class="toc-ch" id="ch2">
@@ -148,36 +158,36 @@
     <span class="d">把函数换成另一组基，微分方程就变成代数方程</span><span class="c">6 节</span>
   </div>
   <div class="toc">
-    <a class="toc-item" href="L3-07.html">
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-07.html">
       <span class="no">07</span>
       <span class="tt">傅里叶级数与正交函数系<small>正交展开 · 系数公式 · 收敛性 · 吉布斯现象</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-08.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-07 互动课堂" href="../index.html#L3-07/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-08.html">
       <span class="no">08</span>
       <span class="tt">傅里叶变换<small>变换对 · 性质 · 高斯变换 · 频域</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-09.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-08 互动课堂" href="../index.html#L3-08/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-09.html">
       <span class="no">09</span>
       <span class="tt">狄拉克 δ 函数与卷积<small>δ 的定义 · 卷积定理 · 滤波 · 冲激响应</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-10.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-09 互动课堂" href="../index.html#L3-09/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-10.html">
       <span class="no">10</span>
       <span class="tt">拉普拉斯变换<small>收敛域 · 变换表 · 逆变换 · 初值定理</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-11.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-10 互动课堂" href="../index.html#L3-10/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-11.html">
       <span class="no">11</span>
       <span class="tt">用变换法解微分方程<small>拉氏解 ODE · 傅氏解 PDE · 传递函数 · 卷积解</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-12.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-11 互动课堂" href="../index.html#L3-11/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-12.html">
       <span class="no">12</span>
       <span class="tt">采样定理与不确定性<small>采样 · 混叠 · 奈奎斯特 · 不确定性</small></span>
       <span class="time">4 学时</span>
-    </a>
+    </a><a class="v5-toc-class" aria-label="进入 L3-12 互动课堂" href="../index.html#L3-12/ch1">互动课堂 ↗</a></div>
   </div>
 
   <div class="toc-ch" id="ch3">
@@ -185,36 +195,36 @@
     <span class="d">三类方程、三种定解条件，分离变量把它们拆成一串常微分方程</span><span class="c">6 节</span>
   </div>
   <div class="toc">
-    <a class="toc-item" href="L3-13.html">
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-13.html">
       <span class="no">13</span>
       <span class="tt">二阶线性偏微分方程的分类<small>椭圆/双曲/抛物 · 特征线 · 标准型 · 判别式</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-14.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-13 互动课堂" href="../index.html#L3-13/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-14.html">
       <span class="no">14</span>
       <span class="tt">波动方程与达朗贝尔解<small>行波 · 特征坐标 · 初始条件 · 反射</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-15.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-14 互动课堂" href="../index.html#L3-14/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-15.html">
       <span class="no">15</span>
       <span class="tt">热传导方程与分离变量<small>热核 · 分离变量 · 本征展开 · 衰减</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-16.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-15 互动课堂" href="../index.html#L3-15/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-16.html">
       <span class="no">16</span>
       <span class="tt">拉普拉斯方程与边值问题<small>调和函数 · 极坐标 · 平均值 · 最大值原理</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-17.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-16 互动课堂" href="../index.html#L3-16/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-17.html">
       <span class="no">17</span>
       <span class="tt">Sturm–Liouville 理论：本征函数的统一框架<small>自伴算子 · 本征值 · 正交完备 · 展开定理</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-18.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-17 互动课堂" href="../index.html#L3-17/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-18.html">
       <span class="no">18</span>
       <span class="tt">格林函数：点源响应与解的积分表示<small>点源 · 格林恒等式 · 镜像法 · 本征展开</small></span>
       <span class="time">4 学时</span>
-    </a>
+    </a><a class="v5-toc-class" aria-label="进入 L3-18 互动课堂" href="../index.html#L3-18/ch1">互动课堂 ↗</a></div>
   </div>
 
   <div class="toc-ch" id="ch4">
@@ -222,31 +232,31 @@
     <span class="d">球、柱、振子各有自己的本征函数；参数一大，就换渐近眼光</span><span class="c">5 节</span>
   </div>
   <div class="toc">
-    <a class="toc-item" href="L3-19.html">
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-19.html">
       <span class="no">19</span>
       <span class="tt">Legendre 与 Bessel：球与柱的基底<small>球谐 · 柱函数 · 递推 · 正交性</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-20.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-19 互动课堂" href="../index.html#L3-19/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-20.html">
       <span class="no">20</span>
       <span class="tt">Hermite 与 Laguerre：谐振子与氢原子<small>生成函数 · 正交多项式 · 量子数 · 节点</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-21.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-20 互动课堂" href="../index.html#L3-20/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-21.html">
       <span class="no">21</span>
       <span class="tt">渐近方法：Laplace、驻相与鞍点<small>渐近级数 · Laplace 法 · 驻相 · 最速下降</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-22.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-21 互动课堂" href="../index.html#L3-21/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-22.html">
       <span class="no">22</span>
       <span class="tt">变分法：驻值、自然边界与 Rayleigh–Ritz<small>泛函 · 欧拉方程 · 自然边界 · 瑞利–里茨</small></span>
       <span class="time">4 学时</span>
-    </a>
-    <a class="toc-item" href="L3-23.html">
+    </a><a class="v5-toc-class" aria-label="进入 L3-22 互动课堂" href="../index.html#L3-22/ch1">互动课堂 ↗</a></div>
+    <div class="v5-toc-pair"><a class="toc-item" href="L3-23.html">
       <span class="no">23</span>
       <span class="tt">综合：从弦振动到场<small>弦模态 · 场展开 · 能量 · 通往第五卷</small></span>
       <span class="time">3 学时</span>
-    </a>
+    </a><a class="v5-toc-class" aria-label="进入 L3-23 互动课堂" href="../index.html#L3-23/ch1">互动课堂 ↗</a></div>
   </div>
 
   <div class="read-note">
@@ -265,8 +275,8 @@
 <script src="assets/auto-render.min.js"></script>
 <script src="assets/core.js"></script>
 <script src="../assets/symbols-data.js"></script>
-<script data-reader-theme="1" src="../assets/paper.js?courses=fdadb19ab22a"></script>
+<script data-reader-theme="1" src="../assets/paper.js?courses=5d53ad4ebff1"></script>
 <script src="../assets/symbols.js"></script>
-<script defer src="../v5/scene-system.js?release=fdadb19ab22a"></script>
+<script defer src="../v5/scene-system.js?release=5d53ad4ebff1"></script>
 </body>
 </html>

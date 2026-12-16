@@ -49,7 +49,7 @@
   \[ c_n=\frac1T\int_{-T/2}^{T/2}f(t)\,\mathrm e^{-\mathrm i\omega_n t}\,\mathrm dt,\qquad \omega_n=\frac{2\pi n}{T}, \]
 </div>
 
-<p>级数是 \(f(t)=\sum_n c_n\mathrm e^{\mathrm i\omega_n t}\)。相邻两条谱线的间距 \(\Delta\omega=2\pi/T\)，所以窗越宽，谱线排得越密。同时 \(c_n\) 前面挂着 \(1/T\)：窗越宽，每条线越矮。两件事按同一比例发生，乘积才不随 \(T\) 变。</p>
+<p>级数是 \(f(t)=\sum_n c_n\mathrm e^{\mathrm i\omega_n t}\)。相邻两条谱线的间距 \(\Delta\omega=2\pi/T\)，所以窗越宽，谱线排得越密。同时 \(c_n\) 前面挂着 \(1/T\)：窗越宽，每条线越矮。在固定物理频率处，当截断变换趋于全轴变换，保持有限的是 \(c_n/\Delta\omega=\hat f_T(\omega_n)/(2\pi)\)，不是二者乘积。逆变换时总和按 \(\Delta\omega\) 加权；不要把一根谱柱的高度当成连续谱密度。 </p>
 
 <p>把 \(c_n\) 拆成两部分。定义<span class="term" data-cat="C" data-term="t-vol04-0121" data-block="6" data-start="18" data-end="22" tabindex="0">截断积分</span></p>
 
@@ -75,7 +75,7 @@
 
 <p>\(1/T\) 没有消失，它变成了 \(\mathrm d\omega/2\pi\)。逆变换前面那个 \(1/(2\pi)\) 不是谁规定的记号，而是“离散求和换成连续积分”的<span class="term" data-cat="C" data-term="t-vol04-0122" data-block="9" data-start="88" data-end="93" tabindex="0">雅可比因子</span>：频率轴上的步长从 \(2\pi/T\) 缩到 \(\mathrm d\omega\)，求和就得补上这个测度。三种常见约定（因子放正变换、放逆变换、或两边各 \(1/\sqrt{2\pi}\)）都能自洽，本卷一律正变换无因子、逆变换挂 \(1/(2\pi)\)，全卷不换。</p>
 
-<p>收敛要一点条件。\(\int|f|\,\mathrm dt\lt\infty\) 时，\(\hat f\) 有界且连续，逆变换在 \(f\) 的连续点回到 \(f\)，在跳跃点回到左右极限的平均值。这条与<span class="term" data-cat="C" data-term="t-vol04-0109" data-block="10" data-start="102" data-end="107" tabindex="0">傅里叶级数</span>的<span class="term" data-cat="T" data-term="t-vol04-0094" data-block="10" data-start="108" data-end="114" tabindex="0">狄利克雷条件</span>同源，不多说了。</p>
+<p>收敛要一点条件。\(\int|f|\,\mathrm dt\lt\infty\) 时，\(\hat f\) 有界且连续；这条条件单独不保证逐点反演。若 \(f,\hat f\) 都绝对可积，普通逆积分在连续点还原 \(f\)；对分段光滑且满足局部 Dirichlet 条件的可积信号，对称截断反演在跳跃点趋于两侧均值。这条与<span class="term" data-cat="C" data-term="t-vol04-0109" data-block="10" data-start="102" data-end="107" tabindex="0">傅里叶级数</span>的<span class="term" data-cat="T" data-term="t-vol04-0094" data-block="10" data-start="108" data-end="114" tabindex="0">狄利克雷条件</span>同源，不多说了。</p>
 
 <h2 id="s-L3-08-02">高斯还是高斯</h2>
 
@@ -129,7 +129,7 @@
   \[ \mathcal F[f(at)]=\frac{1}{|a|}\int f(u)\mathrm e^{-\mathrm i(\omega/a)u}\,\mathrm du=\frac{1}{|a|}\hat f\!\left(\frac{\omega}{a}\right). \]
 </div>
 
-<p>时间压缩 \(a\gt1\)，频谱横向展宽 \(a\) 倍，幅度压低 \(a\) 倍。两个动作配套，才能保住 \(\int\hat f\,\mathrm d\omega=2\pi f(0)\)。漏掉 \(1/|a|\)，能量就不守恒了。</p>
+<p>时间压缩 \(a\gt1\)，频谱横向展宽 \(a\) 倍，幅度压低 \(a\) 倍。两个动作配套，才能保住 \(\int\hat f\,\mathrm d\omega=2\pi f(0)\)。这里不变的是带符号谱积分（按反演存在的意义），不是信号能量；压缩后的平方积分变为原值的 \(1/|a|\)。</p>
 
 <figure class="lab" id="fig-scale">
   <div class="lab-head"><span class="fig-no">图 2-05</span><h3>把脉冲压窄：时域减半，频域翻倍</h3></div>
@@ -138,7 +138,7 @@
     <div class="ctrl"><label for="s-sc">伸缩因子 \(a\) <output id="o-sc">1.5</output></label><input id="s-sc" type="range" min="0.5" max="2.5" step="0.05" value="1.5" data-dp="2"></div>
     <div class="readout" id="scale-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左图青线是原脉冲（宽 \(2\) s），朱红虚线是 \(f(at)\)；右图是两者的频谱。拖 \(a\)：红脉冲变窄，红频谱的<span class="term" data-cat="C" data-term="t-vol04-0126" data-block="26" data-start="63" data-end="65" tabindex="0">主瓣</span>同步变宽、峰值 \(2/a\) 变矮，第一<span class="term" data-cat="C" data-term="t-vol04-0070" data-block="26" data-start="86" data-end="88" tabindex="0">零点</span>从 \(\pi\) 移到 \(\pi/a\)。两条频谱曲线下的面积都等于 \(2\pi\)，所以一边拉宽必然一边压低。\(a=1\) 时两条曲线完全重合。</p></figcaption>
+  <figcaption class="lab-foot"><p>左图青线是原脉冲（宽 \(2\) s），朱红虚线是 \(f(at)\)；右图是两者的频谱。拖 \(a\)：红脉冲变窄，红频谱的<span class="term" data-cat="C" data-term="t-vol04-0126" data-block="26" data-start="63" data-end="65" tabindex="0">主瓣</span>同步变宽、峰值 \(2/a\) 变矮，第一<span class="term" data-cat="C" data-term="t-vol04-0070" data-block="26" data-start="86" data-end="88" tabindex="0">零点</span>从 \(\pi\) 移到 \(a\pi\)（\(a&gt;0\)）。此处相等的是带符号谱积分的对称截断极限 \(2\pi\)，不是绝对面积，也不是平方积分。\(a=1\) 时两条曲线完全重合。</p></figcaption>
 </figure>
 
 <p><b>求导。</b>设 \(f\) 连续<span class="term" data-cat="C" data-term="t-vol04-0023" data-block="27" data-start="13" data-end="15" tabindex="0">可导</span>，且 \(|t|\to\infty\) 时 \(f\to0\)。分部积分：</p>
@@ -167,7 +167,7 @@
 
 <p>旁瓣为什么只按 \(1/\omega\) 掉，而不是更快？因为脉冲有硬边。求导一次，\(f'\) 是两个 δ（下一课正式定义），导数把 \(1/\omega\) 的衰减换成常数谱；反过来，函数越光滑，<span class="term" data-cat="C" data-term="t-vol04-0100" data-block="33" data-start="100" data-end="102" tabindex="0">频谱</span>掉得越快。这条对应关系以后判断“频谱好坏”时一直用。</p>
 
-<p>把脉冲压窄：\(a\) 减半，主瓣宽 \(2\pi/a\) 翻倍，峰值 \(2a\) 减半。峰值乘宽度不变，\(\hat f\) 下的面积也不变——因为 \(\int\hat f\,\mathrm d\omega=2\pi f(0)=2\pi\)。时域越集中，频域越铺开，这是同一枚硬币的两面。</p>
+<p>把脉冲压窄：\(a\) 减半，主瓣宽 \(2\pi/a\) 翻倍，峰值 \(2a\) 减半。峰值乘主瓣宽度不变；\(\hat f\) 的带符号对称截断积分也趋于 \(2\pi f(0)=2\pi\)，但绝对积分发散。时域越集中，频域越铺开，这是同一枚硬币的两面。</p>
 
 <figure class="lab" id="fig-sinc">
   <div class="lab-head"><span class="fig-no">图 2-06</span><h3><span class="term" data-cat="C" data-term="t-vol04-0113" data-block="35" data-start="0" data-end="4" tabindex="0">sinc</span> 的解剖：主瓣、零点、旁瓣</h3></div>
@@ -194,7 +194,7 @@
   \[ \int_{-\infty}^{\infty}|f(t)|^2\,\mathrm dt=\frac{1}{2\pi}\int_{-\infty}^{\infty}|\hat f(\omega)|^2\,\mathrm d\omega. \]
 </div>
 
-<p>时域总能量等于频域能量谱的积分，只差 \(1/(2\pi)\) 这个测度。若把 \(|\hat f|^2/(2\pi)\) 读作“单位频率携带的能量”，这条就是能量守恒的连续版。它也解释了<span class="term" data-cat="C" data-term="t-vol04-0127" data-block="40" data-start="94" data-end="98" tabindex="0">矩形脉冲</span>那里看到的现象：脉冲压窄，\(|f|^2\) 的积分不变，<span class="term" data-cat="C" data-term="t-vol04-0100" data-block="40" data-start="127" data-end="129" tabindex="0">频谱</span>只好变宽变矮。</p>
+<p>时域总能量等于频域能量谱的积分，只差 \(1/(2\pi)\) 这个测度。若把 \(|\hat f|^2/(2\pi)\) 读作“单位频率携带的能量”，这条就是能量守恒的连续版。它也解释了<span class="term" data-cat="C" data-term="t-vol04-0127" data-block="40" data-start="94" data-end="98" tabindex="0">矩形脉冲</span>的信号能量 \(\int|f|^2\,\mathrm dt=2a\)，所以压窄后平方积分降低；其<span class="term" data-cat="C" data-term="t-vol04-0100" data-block="40" data-start="127" data-end="129" tabindex="0">频谱</span>变宽变矮，是伸缩公式的直接结果。</p>
 
 <p>卷积先给定义：\((f*g)(t)=\int f(\tau)g(t-\tau)\,\mathrm d\tau\)。翻转、平移、相乘、积分，四步。它的<span class="term" data-cat="C" data-term="t-vol04-0117" data-block="41" data-start="74" data-end="79" tabindex="0">傅里叶变换</span>是一个乘积：</p>
 
@@ -212,7 +212,7 @@
 
 <p>把 \(\mathrm i\omega\) 换成复变量 \(s=\sigma+\mathrm i\omega\)，<span class="term" data-cat="C" data-term="t-vol04-0117" data-block="46" data-start="57" data-end="62" tabindex="0">傅里叶变换</span>就长成<span class="term" data-cat="C" data-term="t-vol04-0084" data-block="46" data-start="65" data-end="71" tabindex="0">拉普拉斯变换</span> \(\int_0^\infty f\mathrm e^{-st}\mathrm dt\)。傅里叶要求函数自己衰减，拉普拉斯用 \(\mathrm e^{-\sigma t}\) 强行压住增长，代价是只在某个<span class="term" data-cat="C" data-term="t-vol04-0135" data-block="46" data-start="175" data-end="179" tabindex="0">右半平面</span>内收敛。下一课正面处理这件事。</p>
 
-<p>还有一条以后会反复出现的对应：若 \(f(t)=0\)（\(t\lt0\)），则 \(\hat f(\omega)\) 可以延拓成上半平面的<span class="term" data-cat="C" data-term="t-vol04-0025" data-block="47" data-start="70" data-end="74" tabindex="0">解析函数</span>。因果性与解析性绑在一起，<span class="term" data-cat="C" data-term="t-vol04-0081" data-block="47" data-start="87" data-end="91" tabindex="0">色散关系</span>、<span class="term" data-cat="C" data-term="t-vol04-0136" data-block="47" data-start="92" data-end="95" tabindex="0">稳定性</span>判据都从这儿长出来。</p>
+<p>还有一条以后会反复出现的对应：若 \(f\) 绝对可积且 \(f(t)=0\)（\(t&lt;0\)），按本节 \(e^{-\mathrm i\omega t}\) 的正变换约定，\(\hat f\) 可延拓成下半 \(\omega\) 平面的<span class="term" data-cat="C" data-term="t-vol04-0025" data-block="47" data-start="70" data-end="74" tabindex="0">解析函数</span>。这是因为 \(\operatorname{Im}\omega&lt;0\) 时指数模 \(e^{\operatorname{Im}\omega\,t}\) 在 \(t\ge0\) 衰减；用相反的傅里叶指数符号时才是上半平面。因果性与解析性绑在一起，<span class="term" data-cat="C" data-term="t-vol04-0081" data-block="47" data-start="87" data-end="91" tabindex="0">色散关系</span>、<span class="term" data-cat="C" data-term="t-vol04-0136" data-block="47" data-start="92" data-end="95" tabindex="0">稳定性</span>判据都从这儿长出来。</p>
 
 <div class="wrong">
   <span class="tag">\(2\pi\) 在两处各放一次</span>
@@ -1057,7 +1057,7 @@
     var TM=3.2, WM=8;
     function xL(t){ return LX0 + (t+TM)/(2*TM)*(LX1-LX0); }
     function xR(w){ return RX0 + (w/WM)*(RX1-RX0); }
-    function yR(v){ return YB - (v/2.2)*H; }
+    function yR(v){ return YB - (v/4.25)*H; }
 
     var g0 = el('g', {}, svg);
     el('line', {x1:LX0-6, y1:YB, x2:LX1+8, y2:YB, class:'axis'}, g0);
@@ -1067,7 +1067,7 @@
     el('text', {x:LX1-4, y:YB+20, 'font-size':'10.5', fill:'#7c7566', text:'t (s)'}, g0);
     el('text', {x:LX0-4, y:YB-H-24, 'font-size':'11', fill:'#7c7566', text:'f'}, g0);
     el('text', {x:RX1-58, y:YB+20, 'font-size':'10.5', fill:'#7c7566', text:'ω (rad/s)'}, g0);
-    el('text', {x:RX0-10, y:YB-H-24, 'font-size':'11', fill:'#7c7566', text:'|f̂| (s)'}, g0);
+    el('text', {x:RX0-10, y:YB-H-24, 'font-size':'11', fill:'#7c7566', text:'f̂ (s)'}, g0);
     el('text', {x:xL(-1)-4, y:YB+20, 'font-size':'10', fill:'#7c7566', text:'−1'}, g0);
     el('text', {x:xL(1)-2, y:YB+20, 'font-size':'10', fill:'#7c7566', text:'1'}, g0);
 
@@ -1102,14 +1102,14 @@
       }
       el('path', {d:d, fill:'none', stroke:'#a8442c', 'stroke-width':2.2, 'stroke-dasharray':'5 4', 'stroke-linejoin':'round'}, gDyn);
 
-      var z = Math.PI/a;
+      var z = Math.PI*a;
       if(z <= WM){
         el('line', {x1:xR(z), y1:YB-H-10, x2:xR(z), y2:YB+6, stroke:'#a9853f', 'stroke-width':1.2, 'stroke-dasharray':'6 4'}, gDyn);
-        el('text', {x:xR(z)+5, y:YB-H-14, 'font-size':'10', fill:'#a9853f', text:'π/a'}, gDyn);
+        el('text', {x:xR(z)+5, y:YB-H-14, 'font-size':'10', fill:'#a9853f', text:'aπ'}, gDyn);
       }
 
       document.getElementById('scale-read').innerHTML =
-        'a = '+num(a,2)+'　压缩后脉宽 = '+num(2/a,2)+' s　'+
+        'a = '+num(a,2)+'　伸缩后脉宽 = '+num(2/a,2)+' s　'+
         '频谱峰值 = '+num(2/a,3)+' s　第一零点 = '+num(z,2)+' rad/s';
     }
     L.bind('s-sc', draw);

@@ -82,7 +82,7 @@
       <desc>左图横轴为 A、纵轴为 C，两条坐标轴线是 B 等于零时的抛物分界；第二、四象限标双曲，第一、三象限标椭圆，点 (1, −1) 落在双曲区。右图画该点给出的两条实特征方向，斜率分别为正一与负一。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>左边把 \(B=0\) 时的分界画在 \((A,C)\) 平面上：两条坐标轴本身就是分界，轴上为<span class="term" data-cat="C" data-term="t-vol04-0199" data-block="15" data-start="48" data-end="51" tabindex="0">抛物型</span>，第二、四象限双曲，第一、三象限椭圆。青点是 \((A,C)=(1,-1)\)，判别式 \(B^2-AC=1\gt0\)。右边是这一点给出的两条实特征方向，斜率 \(+1\) 与 \(-1\)：它们是直线，因为二阶部分在那里退化，信息可以沿它们携带。把青点挪到第一象限，两条直线会一起消失，只剩一个叉号表示“没有实特征方向”。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边把 \(B=0\) 时的分界画在 \((A,C)\) 平面上：两条坐标轴是分界；除原点外，轴上主部秩为一、为<span class="term" data-cat="C" data-term="t-vol04-0199" data-block="15" data-start="48" data-end="51" tabindex="0">抛物型</span>，第二、四象限双曲，第一、三象限椭圆。原点三个系数都为零，不是二阶方程。青点是 \((A,C)=(1,-1)\)，判别式 \(B^2-AC=1\gt0\)。右边是这一点给出的两条实特征方向，斜率 \(+1\) 与 \(-1\)：它们是直线，因为二阶部分在那里退化，信息可以沿它们携带。把青点挪到第一象限，两条直线会一起消失，只剩一个叉号表示“没有实特征方向”。</p></figcaption>
 </figure>
 
 <p>算例 13.1 走一遍抛物型的全程。判断 \(u_{xx}+2u_{xy}+u_{yy}=0\)：\(A=1\)，\(2B=2\) 故 \(B=1\)，\(C=1\)，判别式 \(1-1=0\)，抛物型。特征方程是</p>
@@ -131,7 +131,7 @@
 
 <p>根的性质立刻把方程分成三类：<span class="term" data-cat="C" data-term="t-vol04-0175" data-block="26" data-start="14" data-end="17" tabindex="0">判别式</span>为正，两个实根，两族实特征线；为零，一个重根，一族；为负，一对<span class="term" data-cat="C" data-term="t-vol04-0005" data-block="26" data-start="48" data-end="50" tabindex="0">共轭</span>复根，实平面上没有特征线。“三类”不是分类学，是一个二次方程根的性质。</p>
 
-<p>和圆锥曲线是同一套代数。\(Ax^2+2Bxy+Cy^2=1\) 的判别式同样把曲线分成双曲线、抛物线、椭圆。区别只在把 \(x,y\) 换成了 \(\partial_x,\partial_y\)，把“图形”换成了“方向”。名字也由此而来：<span class="term" data-cat="C" data-term="t-vol04-0197" data-block="27" data-start="120" data-end="123" tabindex="0">双曲型</span>、<span class="term" data-cat="C" data-term="t-vol04-0199" data-block="27" data-start="124" data-end="127" tabindex="0">抛物型</span>、<span class="term" data-cat="C" data-term="t-vol04-0202" data-block="27" data-start="128" data-end="131" tabindex="0">椭圆型</span>，说的是那个二次型的<span class="term" data-cat="C" data-term="t-vol04-0031" data-block="27" data-start="141" data-end="144" tabindex="0">等高线</span>长什么样，与解的形状无关。</p>
+<p>和圆锥曲线是同一套代数。一般二次曲线 \(Ax^2+2Bxy+Cy^2+Dx+Ey+F=0\) 的二次块有相同的判别式；要出现非退化的抛物线，还要适当的低次项，单看二次层 \(Ax^2+2Bxy+Cy^2=1\) 未必得到抛物线。区别只在把 \(x,y\) 换成了 \(\partial_x,\partial_y\)，把“图形”换成了“方向”。名字也由此而来：<span class="term" data-cat="C" data-term="t-vol04-0197" data-block="27" data-start="120" data-end="123" tabindex="0">双曲型</span>、<span class="term" data-cat="C" data-term="t-vol04-0199" data-block="27" data-start="124" data-end="127" tabindex="0">抛物型</span>、<span class="term" data-cat="C" data-term="t-vol04-0202" data-block="27" data-start="128" data-end="131" tabindex="0">椭圆型</span>，说的是那个二次型的<span class="term" data-cat="C" data-term="t-vol04-0031" data-block="27" data-start="141" data-end="144" tabindex="0">等高线</span>长什么样，与解的形状无关。</p>
 
 <div class="wrong">
   <p><b>特征方程中间项的符号写反。</b>写成 \(A\,\mathrm dy^2+2B\,\mathrm dx\,\mathrm dy+C\,\mathrm dx^2=0\)，多一个加号。自检要取 \(B\ne0\)：取 \(u_{xx}+2u_{xy}-u_{yy}=0\)，\(A=1\)、\(B=1\)、\(C=-1\)，正确特征方程 \(A\lambda^2-2B\lambda+C=0\) 给 \(\lambda^2-2\lambda-1=0\)，两根 \(1\pm\sqrt2\)；把中间项写成加号得 \(\lambda^2+2\lambda-1=0\)，两根同时变号，特征线的斜率跟着翻。判别式 \((-2B)^2-4AC=4(B^2-AC)\) 不变，双曲型不会误判成椭圆型——取 \(B=0\) 的例子中间项恒为零，根本暴露不了符号错。符号错了，后面每一句都跟着错。</p>

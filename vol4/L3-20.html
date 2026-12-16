@@ -261,9 +261,9 @@
   </tbody>
 </table>
 
-<p>两行都是<span class="term" data-cat="C" data-term="t-vol04-0273" data-block="56" data-start="4" data-end="12" tabindex="0">奇异 SL 问题</span>：区间无界，\(p\) 在端点为零或趋于零。边界条件换成“<span class="term" data-cat="C" data-term="t-vol04-0132" data-block="56" data-start="41" data-end="45" tabindex="0">平方可积</span>”或“有界”，<span class="term" data-cat="C" data-term="t-vol04-0137" data-block="56" data-start="52" data-end="55" tabindex="0">离散谱</span>的结论仍然成立。原因不神秘：无穷远要求衰减，衰减把幂级数逼停，停在第几项就是第几个<span class="term" data-cat="C" data-term="t-vol04-0180" data-block="56" data-start="96" data-end="99" tabindex="0">本征值</span>。</p>
+<p>这两行都是<span class="term" data-cat="C" data-term="t-vol04-0273" data-block="56" data-start="4" data-end="12" tabindex="0">奇异 SL 问题</span>：区间无界，\(p\) 在端点为零或趋于零。这里说的是表中多项式算子的谱，不是说原氢原子物理算子的全部谱离散。边界条件换成“<span class="term" data-cat="C" data-term="t-vol04-0132" data-block="56" data-start="41" data-end="45" tabindex="0">平方可积</span>”或“有界”，<span class="term" data-cat="C" data-term="t-vol04-0137" data-block="56" data-start="52" data-end="55" tabindex="0">离散谱</span>的结论仍然成立。原因不神秘：无穷远要求衰减，衰减把幂级数逼停，停在第几项就是第几个<span class="term" data-cat="C" data-term="t-vol04-0180" data-block="56" data-start="96" data-end="99" tabindex="0">本征值</span>。</p>
 
-<p>反面对照是自由粒子。方程 \(-\psi''=k^2\psi\) 的解是 \(\mathrm e^{\pm\mathrm ikx}\)，对任意 \(k\) 都不衰减，不能平方归一，只能归一化成 δ 函数，谱是连续的。束缚与散射的分界，不在方程阶数，而在势在无穷远的行为：势趋于无穷，粒子被关住，谱离散；势趋于常数或零，粒子能跑远，谱连续。</p>
+<p>反面对照是自由粒子。方程 \(-\psi''=k^2\psi\) 的解是 \(\mathrm e^{\pm\mathrm ikx}\)，对任意 \(k\) 都不衰减，不能平方归一，只能归一化成 δ 函数，谱是连续的。束缚与散射的分界，不在方程阶数，而在势在无穷远的行为：谐振子势趋于正无穷，产生离散束缚谱。势趋于常数时，会有远处可传播对应的连续谱，但仍可能同时存在阈值以下的离散束缚能级。氢原子库仑势趋于零，正是兼有负能束缚态与零阈值以上散射连续谱的例子。</p>
 
 <p>所以“<span class="term" data-cat="C" data-term="t-vol04-0265" data-block="58" data-start="3" data-end="6" tabindex="0">量子化</span>”不是量子力学额外加的公设。它是“可归一”三个字的数学翻译，和 L3-19 里“两极有界逼 \(l\) 为整数”是同一条逻辑。把“可归一”换成“有界”，把“平方可积”换成“端点有限”，同一条推理在球面上就给出 \(l\) 的整数性；在圆膜上给出 Bessel <span class="term" data-cat="C" data-term="t-vol04-0070" data-block="58" data-start="136" data-end="138" tabindex="0">零点</span>，在弦上给出半波整数。</p>
 
@@ -317,7 +317,7 @@
 
 <h2 id="s-L3-20-08">边界：<span class="term" data-cat="C" data-term="t-vol04-0137" data-block="71" data-start="3" data-end="6" tabindex="0">离散谱</span>成立的三条前提</h2>
 
-<p>第一，势必须真的把粒子关住。<span class="term" data-cat="C" data-term="t-vol04-0272" data-block="72" data-start="14" data-end="17" tabindex="0">谐振子</span>的 \(x^2\) 与库仑的 \(-1/r\) 都在无穷远给出束缚；一旦势在无穷远趋于常数，连续谱就回来了，δ 函数归一化取代<span class="term" data-cat="C" data-term="t-vol04-0132" data-block="72" data-start="80" data-end="84" tabindex="0">平方可积</span>。判据是势的渐近行为，不是方程长得像不像。</p>
+<p>第一，势必须真的把粒子关住。<span class="term" data-cat="C" data-term="t-vol04-0272" data-block="72" data-start="14" data-end="17" tabindex="0">谐振子</span>的 \(x^2\) 在无穷远升高；氢原子的 \(-1/r\) 则趋于零，只有负能支是束缚态。氢的散射支用 δ 函数归一化，束缚支则仍要求<span class="term" data-cat="C" data-term="t-vol04-0132" data-block="72" data-start="80" data-end="84" tabindex="0">平方可积</span>。要把能量与远处的势能阈值一起比较，不是只看方程长得像不像。</p>
 
 <p>第二，截断必须是“自然截断”，不能外加。<span class="term" data-cat="C" data-term="t-vol04-0284" data-block="73" data-start="20" data-end="24" tabindex="0">递推关系</span>里分子为零给出终止，这是方程自己的性质；如果为了凑一个能级而手动把级数砍断，剩下的函数既不满足方程，也不满足边界，归一化只是形式上的。</p>
 

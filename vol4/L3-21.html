@@ -100,9 +100,9 @@
 
 <p>指数 \(x^{-1/2}\) 从哪来：令 \(u=\sqrt{x|f''(t_0)|}\,(t-t_0)\)，积分变成 \(1/\sqrt{x|f''(t_0)|}\) 乘一个与 \(x\) 无关的常数。峰宽按 \(x^{-1/2}\) 缩，峰高不变，面积自然按 \(x^{-1/2}\) 缩。峰越尖（\(|f''|\) 越大），或者 \(x\) 越大，宽度越窄；宽度与高度一起决定了积分值。</p>
 
-<p>极大点不在内部时，结论换一副样子。设 \(f\) 在 \([0,\infty)\) 上单调下降，最大值在端点 \(t=0\)。把 \(f\) 展开成 \(f(0)+f'(0)t\)，积分近似为 \(g(0)\int_0^\infty \mathrm e^{xf'(0)t}\,\mathrm d t=g(0)/(x|f'(0)|)\)。幂次从 \(x^{-1/2}\) 变成 \(1/x\)，弱了一档。原因很直观：内点峰两侧都能展开，宽度贡献一个平方根；端点只有一侧，被“切掉一半”之后剩下的是一维的指数衰减。判断峰在内点还是端点，是每次动手前的第一件事。</p>
+<p>若主峰在左端点 \(t=0\)、\(f'(0)<0\)、\(g(0)\ne0\)，且远离端点的贡献可忽略，\(f(t)=f(0)+f'(0)t+\cdots\) 给出 \(g(0)\mathrm e^{xf(0)}/(x|f'(0)|)\)。宽度按 \(1/x\) 缩，是线性下降造成的，不是把高斯截半；若端点的导数为零而二阶项非退化，才会出现半高斯与 \(x^{-1/2}\) 尺度。</p>
 
-<p>换一种做法会错在哪：见到 \(\int g\mathrm e^{xf}\) 就套 \(\sqrt{2\pi/(x|f''|)}\)，不先找极大点。若极大在端点，正确的幂次是 \(1/x\)；套内点公式会得出一个不存在的 \(x^{-1/2}\) 主导，数值上还会因为 \(f''\) 在端点没有定义而算出 NaN 或乱数。练习 1 的 \(f=t+t^2\) 就是这种陷阱：<span class="term" data-cat="C" data-term="t-vol04-0286" data-block="21" data-start="187" data-end="189" tabindex="0">驻点</span>在 \(t=-1/2\)，落在区间外，只剩端点贡献。</p>
+<p>换一种做法会错在哪：见到 \(\int g\mathrm e^{xf}\) 就套 \(\sqrt{2\pi/(x|f''|)}\)，不先找极大点。若端点极大且沿积分方向一阶下降，正确尺度是 \(1/x\)；不能照搬以二阶非退化内点为前提的公式。练习 1 的 \(f=t+t^2\) 就是这种陷阱：<span class="term" data-cat="C" data-term="t-vol04-0286" data-block="21" data-start="187" data-end="189" tabindex="0">驻点</span>在 \(t=-1/2\)，落在区间外，只剩端点贡献。</p>
 
 <figure class="lab" id="fig-laplace">
   <div class="lab-head"><span class="fig-no">图 4-05</span><h3>峰越尖，积分越只认峰顶</h3></div>
@@ -112,7 +112,7 @@
       <desc>左图是 x 等于 20 时的被积函数，峰在 t 等于 0，朱红竖线标出高斯宽度 0.224，横线是 e 的负二分之一次方的高度。右图是根号二派除以 x 随 x 下降的曲线，青点标出 x 等于 20 的位置。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>左图是归一化的被积函数 \(\mathrm e^{x f(t)}\)，取 \(x=20\)、\(f(t)=-\tfrac12t^2+0.06t^3\)，峰在 \(t=0\)。朱红两条竖线标出高斯宽度 \(1/\sqrt{x}=0.224\)，横线是 \(\mathrm e^{-1/2}\) 的高度。右图是 \(\sqrt{2\pi/x}\) 随 \(x\) 的下降，青点固定在 \(x=20\)。此点 Laplace 首项 \(0.5605\)，直接数值积分 \(0.5613\)，差 \(0.14\%\)。峰再窄，曲线下面也只剩峰顶那一小块；宽度按 \(x^{-1/2}\) 缩，这是读图能看出的唯一标度。</p></figcaption>
+  <figcaption class="lab-foot"><p>左图是归一化的被积函数 \(\mathrm e^{x f(t)}\)，取 \(x=20\)、\(f(t)=-\tfrac12t^2+0.06t^3\)，峰在 \(t=0\)。朱红两条竖线标出高斯宽度 \(1/\sqrt{x}=0.224\)，横线是 \(\mathrm e^{-1/2}\) 的高度。右图是 \(\sqrt{2\pi/x}\) 随 \(x\) 的下降，青点固定在 \(x=20\)。此点 Laplace 首项 \(0.5605\)，在计算区间 \([-4,4]\) 直接数值积分得 \(0.5613\)，差 \(0.14\%\)。这里不能把三次指数延伸到整个实轴，因为正无穷端会发散。峰再窄，曲线下面也只剩峰顶那一小块；宽度按 \(x^{-1/2}\) 缩，这是读图能看出的唯一标度。</p></figcaption>
 </figure>
 
 <h2 id="s-L3-21-03">驻相：让<span class="term" data-cat="C" data-term="t-vol04-0072" data-block="24" data-start="4" data-end="6" tabindex="0">相位</span>停住</h2>
@@ -151,10 +151,10 @@
   <div class="lab-stage">
     <svg viewBox="0 0 720 380" role="img" aria-label="驻相积分的快速振荡曲线与累积积分收敛到菲涅耳值">
       <title>驻相积分与累积积分平台</title>
-      <desc>左图是 x 等于 8 时余弦 x t 平方在负 1.6 到 1.6 上的快速振荡，右图是从 0 开始累加的积分，很快贴到水平虚线 0.313 上不再变化。</desc>
+      <desc>左图是 x 等于 8 时余弦 x t 平方在负 1.6 到 1.6 上的快速振荡，右图是从 0 开始累加的积分，以越来越小的摆幅围绕实部极限 0.2216 振荡。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>左图是 \(\cos(xt^2)\) 在 \([-1.6,1.6]\) 上的样子，取 \(x=8\)；右图是从 \(0\) 开始累加的积分 \(\int_0^T\cos(xt^2)\,\mathrm d t\)。振荡加密后，累计曲线很快贴到金色虚线 \((1/2)\sqrt{\pi/x}=0.313\) 上，不再变化：后面几圈的贡献两两抵消。对全区间积分，数值 \(|I|=0.663\)，渐近 \(\sqrt{\pi/8}=0.627\)，相位 \(46.8^\circ\)，都朝 Fresnel 值靠拢。差值主要来自区间只取到 \(\pm1.6\)，不是公式错了。</p></figcaption>
+  <figcaption class="lab-foot"><p>左图是 \(\cos(xt^2)\) 在 \([-1.6,1.6]\) 上的样子，取 \(x=8\)；右图是从 \(0\) 开始累加的积分 \(\int_0^T\cos(xt^2)\,\mathrm d t\)。振荡加密后，累计曲线围绕金色虚线 \(\sqrt{\pi/(8x)}\approx0.2216\)（\(x=8\)）继续振荡，摆幅逐渐变小。这是半轴复积分的实部；半轴复积分的模是 \(\tfrac12\sqrt{\pi/x}\approx0.3133\)，不是右图所画的实积分极限。整条实轴的复积分极限为 \(\sqrt{\pi/x}\,\mathrm e^{\mathrm i\pi/4}\)。</p></figcaption>
 </figure>
 
 <h2 id="s-L3-21-04"><span class="term" data-cat="C" data-term="t-vol04-0271" data-block="34" data-start="0" data-end="4" tabindex="0">最速下降</span>：把路径搬到<span class="term" data-cat="C" data-term="t-vol04-0018" data-block="34" data-start="10" data-end="13" tabindex="0">复平面</span></h2>
@@ -162,10 +162,12 @@
 <p>有些积分沿实轴既没有峰，也谈不上“<span class="term" data-cat="C" data-term="t-vol04-0072" data-block="35" data-start="17" data-end="19" tabindex="0">相位</span>停住”，被积函数一路振荡。办法是把积分路径当作复平面上的曲线，整体挪一个位置。设 \(f(z)\) <span class="term" data-cat="C" data-term="t-vol04-0025" data-block="35" data-start="69" data-end="71" tabindex="0">解析</span>，\(\mathrm e^{xf(z)}\) 的<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="35" data-start="95" data-end="96" tabindex="0">模</span>是 \(\mathrm e^{x\mathrm{<span class="term" data-cat="C" data-term="t-vol04-0008" data-block="35" data-start="120" data-end="122" tabindex="0">Re</span>}f}\)。沿 \(\mathrm{Re}f\) 下降的方向走，模迅速变小，积分收敛；沿上升方向走，模指数爆炸。<span class="term" data-cat="C" data-term="t-vol04-0290" data-block="35" data-start="178" data-end="180" tabindex="0">鞍点</span> \(z_0\) 由 \(f'(z_0)=0\) 给出，它是“山口”：有些方向上升，有些方向下降。选一条 \(\mathrm{<span class="term" data-cat="C" data-term="t-vol04-0009" data-block="35" data-start="243" data-end="245" tabindex="0">Im</span>}f=\mathrm{const}\) 的下降线，沿着它 \(\mathrm e^{xf}\) 就<span class="term" data-cat="C" data-term="t-vol04-0053" data-block="35" data-start="294" data-end="296" tabindex="0">退化</span>成实轴上的高斯，<span class="term" data-cat="C" data-term="t-vol04-0291" data-block="35" data-start="304" data-end="314" tabindex="0">Laplace 方法</span>可以原样搬过来：</p>
 
 <div class="eq" id="eq-4-4-21-09">
-  \[ \int_C g(z)\mathrm e^{xf(z)}\,\mathrm d z\sim g(z_0)\sqrt{\frac{2\pi}{x|f''(z_0)|}}\;\mathrm e^{xf(z_0)}. \]
+  \[ \int_C g(z)\mathrm e^{xf(z)}\,\mathrm d z\sim \mathrm e^{\mathrm i\alpha}g(z_0)\sqrt{\frac{2\pi}{x|f''(z_0)|}}\;\mathrm e^{xf(z_0)},\qquad f''(z_0)\mathrm e^{2\mathrm i\alpha}=-|f''(z_0)|. \]
 </div>
 
-<p>路径可以随便挪，前提是积分值不变。Cauchy 定理管的正是这件事：端点不动、路径变形过程中不跨过<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="36" data-start="49" data-end="51" tabindex="0">奇点</span>，积分值就不变。若变形时绕过了<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="36" data-start="66" data-end="68" tabindex="0">极点</span>或<span class="term" data-cat="C" data-term="t-vol04-0026" data-block="36" data-start="69" data-end="71" tabindex="0">割线</span>，必须补上留数或跨割线的跳变。“最速下降”不是换一条好看的路线，而是在保持积分值的前提下，把路线换到最陡的下坡上。</p>
+<p>这里假设一个内点非退化鞍点贡献主项，且 \(g(z_0)\ne0\)。路径在鞍点的有向切线满足 \(z=z_0+\mathrm e^{\mathrm i\alpha}s+O(s^2)\)，\(s\) 随积分方向增加；\(\mathrm dz\) 的因子 \(\mathrm e^{\mathrm i\alpha}\) 不可省。可变形时还须检查无穷远的连接弧没有遗留贡献。</p>
+
+<p>改变路径的前提是积分值不变。Cauchy 定理管的正是这件事：端点不动、路径变形过程中不跨过<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="36" data-start="49" data-end="51" tabindex="0">奇点</span>，积分值就不变。若变形时绕过了<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="36" data-start="66" data-end="68" tabindex="0">极点</span>或<span class="term" data-cat="C" data-term="t-vol04-0026" data-block="36" data-start="69" data-end="71" tabindex="0">割线</span>，必须补上留数或跨割线的跳变。“最速下降”不是换一条好看的路线，而是在保持积分值的前提下，把路线换到最陡的下坡上。</p>
 
 <p>鞍点附近的方向判断可以算得很具体。取 \(f(z)=z^2\)，沿方向 \(z=r(\cos\theta+\mathrm i\sin\theta)\)，有 \(\mathrm{Re}f=r^2\cos2\theta\)，故 \(\partial_r\mathrm{Re}f=2r\cos2\theta\)。\(\theta=\pm90^\circ\) 时导数为 \(-2r\)，沿<span class="term" data-cat="C" data-term="t-vol04-0028" data-block="37" data-start="190" data-end="192" tabindex="0">虚轴</span>下降；\(\theta=0\) 时导数为 \(+2r\)，沿实轴上升；\(\theta=\pm45^\circ\) 时导数为零，是<span class="term" data-cat="C" data-term="t-vol04-0031" data-block="37" data-start="257" data-end="260" tabindex="0">等值线</span>方向，不能当积分路径。原先那张等值线与方向箭头的图，结论就是这三行。</p>
 
@@ -212,7 +214,7 @@
 
 <h2 id="s-L3-21-07">边界：大参数到底要多大</h2>
 
-<p>“渐近”两个字没有给出数值门槛，门槛得自己估。Laplace 法的相对误差量级是 \(1/(x|f''|)\) 与 \(g''/(x|f''|g)\) 的较大者；\(x=20\) 时图 4-05 的误差是 \(0.14\%\)，\(x=2\) 时同一个积分已经差 \(1.5\%\)。Stirling 首项在 \(n=10\) 差 \(0.83\%\)，\(n=1\) 差 \(8\%\)；\(J_0\) 的驻相式在 \(x=10\) 差 \(0.35\%\)，\(x=1\) 时不能用，必须回到幂级数。</p>
+<p>“渐近”两个字没有给出数值门槛，门槛得自己估。在常规非退化内点条件下，领先 Laplace 项的相对修正常见为 \(O(x^{-1})\)，系数还依赖更高阶导数与幅度函数，不是固定误差界。图 4-05 的 \([-4,4]\) 积分在 \(x=20\) 时误差约 \(0.14\%\)，在 \(x=2\) 时约 \(1.5\%\)。Stirling 首项在 \(n=10\) 差 \(0.83\%\)，\(n=1\) 差 \(8\%\)；\(J_0\) 的驻相式在 \(x=10\) 差 \(0.35\%\)，\(x=1\) 时不能用，必须回到幂级数。</p>
 
 <p>尺度再往下走，失效方式不止一种。参数不够大，误差项不再小；<span class="term" data-cat="C" data-term="t-vol04-0286" data-block="55" data-start="29" data-end="31" tabindex="0">驻点</span><span class="term" data-cat="C" data-term="t-vol04-0053" data-block="55" data-start="31" data-end="33" tabindex="0">退化</span>，幂次换阶；两个驻点合并，单点展开失效；区间端点参与，半高斯系数要改；路径跨<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="55" data-start="71" data-end="73" tabindex="0">奇点</span>，还要补留数。把这五条记成一张检查表，比记五个公式稳。真正危险的不是近似本身，而是不知道近似从哪一刻开始不可信。</p>
 
@@ -909,10 +911,10 @@
       sd += (i?'L':'M') + qx.toFixed(1) + ' ' + qy.toFixed(1);
     }
     el('path', {d:sd, fill:'none', style:'stroke:var(--red)', 'stroke-width':'2'}, gDyn);
-    var asym = 0.5*Math.sqrt(Math.PI/XV);
+    var asym = Math.sqrt(Math.PI/(8*XV));
     var ay = YB - asym/maxv*(YB-YT);
     el('line', {x1:X2, y1:ay, x2:X3, y2:ay, style:'stroke:var(--warm)', 'stroke-width':'1.2', 'stroke-dasharray':'5 4'}, gDyn);
-    el('text', {x:X3-78, y:ay-6, 'font-size':'10', style:'fill:var(--warm)', text:'(1/2)√(π/8) = 0.313'}, gDyn);
+    el('text', {x:X3-111, y:ay-6, 'font-size':'10', style:'fill:var(--warm)', text:'√(π/(8x)) = '+asym.toFixed(4)}, gDyn);
     el('circle', {cx:X3, cy:YB-rs[n][1]/maxv*(YB-YT), r:4, style:'fill:var(--red)'}, gDyn);
   })();
 })();

@@ -200,7 +200,7 @@
 
 <p>量纲核对：\(L[h]=\delta\) 两边同量纲。若把系数写成 \((1/RC)\mathrm e^{-t/RC}\)，则 \(h(0^+)=1/(RC)\)，与跳变条件矛盾，还会在方程里留下 \((1/RC)\delta\) 的残差。因果性体现在 \(t\lt0\) 时 \(h=0\)：系统不会提前响应。<span class="term" data-cat="C" data-term="t-vol04-0136" data-block="43" data-start="156" data-end="159" tabindex="0">稳定性</span>要看 \(\int|h|\mathrm dt=RC\lt\infty\)，有界输入给有界输出。</p>
 
-<p>同一个系统在频率域是一个<span class="term" data-cat="C" data-term="t-vol04-0147" data-block="44" data-start="12" data-end="14" tabindex="0">低通</span>：\(H(\mathrm i\omega)=RC/(1+\mathrm i\omega RC)\)。频率越高，归一化增益 \(1/\sqrt{1+(\omega RC)^2}\) 越小，<span class="term" data-cat="C" data-term="t-vol04-0072" data-block="44" data-start="107" data-end="109" tabindex="0">相位</span>滞后越多。图 2-09 把三个频率成分同时送进去，拖<span class="term" data-cat="C" data-term="t-vol04-0148" data-block="44" data-start="135" data-end="139" tabindex="0">截止频率</span>就能看到高频怎样被削掉。</p>
+<p>同一个系统在频率域是一个<span class="term" data-cat="C" data-term="t-vol04-0147" data-block="44" data-start="12" data-end="14" tabindex="0">低通</span>：\(H(\mathrm i\omega)=RC/(1+\mathrm i\omega RC)\)。频率越高，归一化增益 \(1/\sqrt{1+(\omega RC)^2}\) 越小，<span class="term" data-cat="C" data-term="t-vol04-0072" data-block="44" data-start="107" data-end="109" tabindex="0">相位</span>滞后越多。图 2-09 使用单位直流增益的归一化系统；其算符为 \(RC\,\mathrm d/\mathrm dt+1\)，冲激响应是 \(\mathrm e^{-t/RC}/RC\)（\(t\gt0\)），与上方未归一化的例子相差因子 \(1/RC\)。把三个频率成分同时送进去，拖<span class="term" data-cat="C" data-term="t-vol04-0148" data-block="44" data-start="135" data-end="139" tabindex="0">截止频率</span>就能看到高频怎样被削掉。</p>
 
 <figure class="lab" id="fig-lp">
   <div class="lab-head"><span class="fig-no">图 2-09</span><h3>低通：截止频率以下放行，以上削掉</h3></div>

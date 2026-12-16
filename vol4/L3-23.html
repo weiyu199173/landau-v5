@@ -81,10 +81,10 @@
   <div class="lab-stage">
     <svg viewBox="0 0 720 380" role="img" aria-label="三角初始位移的本征模叠加，以及随时间演化的弦形">
       <title>三角初形的本征模叠加与演化</title>
-      <desc>灰色虚线是理想的三角形初位移，青线是前八个正弦模在时间零点的叠加，朱红虚线是零点二五秒时的弦形。尖角附近始终有一道过冲，中点高度从 0.9496 降到 0.4983。</desc>
+      <desc>灰色虚线是理想的三角形初位移，青线是前八个正弦模在时间零点的叠加，朱红虚线是零点二五秒时的弦形。有限项把尖角磨圆，中点高度从 0.9496 降到 0.4983；增加项数会令位移近似一致收敛。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>取 \(L=1\ \mathrm m\)、\(c=1\ \mathrm{m/s}\)，初位移是在 \(x=0.5\) 处拨高 \(1\ \mathrm m\) 的三角形，初速为零。灰色虚线是理想三角形，青色实线是前 \(8\) 项（四个奇模）在 \(t=0\) 的叠加，朱红虚线是 \(t=0.25\ \mathrm s\) 的弦形。\(t=0\) 中点读数 \(0.9496\ \mathrm m\)，误差 \(5.0\%\)；\(t=0.25\ \mathrm s\) 中点 \(0.4983\ \mathrm m\)。尖角附近始终有一道<span class="term" data-cat="C" data-term="t-vol04-0106" data-block="18" data-start="271" data-end="273" tabindex="0">过冲</span>，这是 \(1/n^2\) 收敛与 <span class="term" data-cat="C" data-term="t-vol04-0110" data-block="18" data-start="291" data-end="299" tabindex="0">Gibbs 现象</span>的现场。图固定 \(N=8\) 与 \(t=0.25\)；增大 \(N\) 只会把过冲压窄，不会把它消掉。</p></figcaption>
+  <figcaption class="lab-foot"><p>取 \(L=1\ \mathrm m\)、\(c=1\ \mathrm{m/s}\)，初位移是在 \(x=0.5\) 处拨高 \(1\ \mathrm m\) 的三角形，初速为零。灰色虚线是理想三角形，青色实线是前 \(8\) 项（四个奇模）在 \(t=0\) 的叠加，朱红虚线是 \(t=0.25\ \mathrm s\) 的弦形。\(t=0\) 中点读数 \(0.9496\ \mathrm m\)，误差 \(5.0\%\)；\(t=0.25\ \mathrm s\) 中点 \(0.4983\ \mathrm m\)。有限项在尖角附近会有平滑误差。<span class="term" data-cat="C" data-term="t-vol04-0106" data-block="18" data-start="271" data-end="273" tabindex="0">过冲</span>不能仅凭有限项形状断言；经典 <span class="term" data-cat="C" data-term="t-vol04-0110" data-block="18" data-start="291" data-end="299" tabindex="0">Gibbs 现象</span>可出现在有跳跃的导数的傅里叶近似中，不是这条连续三角位移的固定过冲。位移系数为 \(O(1/n^2)\)，使位移级数绝对且一致收敛，误差随截断阶数下降。图固定 \(N=8\) 与 \(t=0.25\)。</p></figcaption>
 </figure>
 
 <h2 id="s-L3-23-02">场方程就是作用量<span class="term" data-cat="C" data-term="t-vol04-0296" data-block="19" data-start="8" data-end="10" tabindex="0">驻值</span></h2>
@@ -160,7 +160,7 @@
 
 <p><span class="term" data-cat="C" data-term="t-vol04-0081" data-block="37" data-start="0" data-end="4" tabindex="0">色散关系</span> \(\omega^2=c^2k^2+m^2\) 把波分成三类尺度。波数很大（波长短）时，\(m^2/k^2\) 可忽略，\(v_p\approx v_g\approx c\)，波近似“无质量”，<span class="term" data-cat="C" data-term="t-vol04-0321" data-block="37" data-start="102" data-end="106" tabindex="0">几何光学</span>成立。波数很小（波长长）时，\(v_p\approx m/k\to\infty\)，\(v_g\approx c^2k/m\to0\)，整片场几乎同步地上下摆，没有能量向前传。中间那一段，<span class="term" data-cat="C" data-term="t-vol04-0314" data-block="37" data-start="200" data-end="202" tabindex="0">相速</span>与<span class="term" data-cat="C" data-term="t-vol04-0315" data-block="37" data-start="203" data-end="205" tabindex="0">群速</span>分道扬镳，波形在传播中变形。</p>
 
-<p>相速超过 \(c\) 不违反相对论，因为波峰不是信号。信号由<span class="term" data-cat="C" data-term="t-vol04-0217" data-block="38" data-start="30" data-end="32" tabindex="0">波包</span>的包络搬运，包络的速度是群速。真空中群速不超过 \(c\)；在波导、等离子体里，相速常常大于 \(c\)，群速仍小于 \(c\)。把这两者混为一谈，就会得出“波导里可以超光速通信”的错误结论。</p>
+<p>相速超过 \(c\) 不违反相对论，因为波峰不是信号。<span class="term" data-cat="C" data-term="t-vol04-0217" data-block="38" data-start="27" data-end="29" tabindex="0">波包</span>在窄带、弱失真时可用群速近似描述包络峰；这不等于任意信号前沿的速度。此方程主部给出的特征锥限制了首次扰动的传播速度。把这两者混为一谈，就会得出“波导里可以超光速通信”的错误结论。</p>
 
 <div class="wrong">
   <span class="tag">把相速当成信号速度</span>
@@ -203,9 +203,9 @@
 
 <p><b>算例 23.1 · 拨弦：三角初形的<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="50" data-start="18" data-end="19" tabindex="0">模</span>态叠加。</b>取 \(L=1\ \mathrm m\)、\(c=1\ \mathrm{m/s}\)，初位移为在 \(x=0.5\) 处拨高 \(1\ \mathrm m\) 的三角形，初速为零。对三角初形，\(a_n=\dfrac{8\sin(n\pi/2)}{n^2\pi^2}\)，且 \(b_n=0\)。前四个奇模：\(a_1=0.8106\)、\(a_3=-0.09007\)、\(a_5=0.03242\)、\(a_7=-0.01654\)。</p>
 
-<p>\(t=0\) 时，\(x=0.5\) 处 \(\sin(n\pi/2)\) 依次为 \(1,-1,1,-1\)，故 \(u=\sum a_n\sin(n\pi/2)=0.8106+0.09007+0.03242+0.01654=0.9496\ \mathrm m\)。真值是 \(1\ \mathrm m\)，四项误差 \(5.0\%\)，\(1/n^2\) 收敛确实慢。\(t=0.25\ \mathrm s\) 时，乘上 \(\cos(n\pi/4)=(0.7071,-0.7071,-0.7071,0.7071)\)，得 \(u=0.5732-0.0637-0.0229+0.0117=0.4983\ \mathrm m\)。\(t=0.5\ \mathrm s\) 时，所有奇数模的 \(\cos(n\pi/2)=0\)，偶数模系数本就为零，故 \(u=0\) 精确为零。物理上，波从两端反射各走半条弦，正好在 \(t=L/(2c)=0.5\ \mathrm s\) 回到静止（\(t=L/c=1\ \mathrm s\) 时弦形反转成 \(-u_0(x)\)，并不静止）。</p>
+<p>\(t=0\) 时，\(x=0.5\) 处 \(\sin(n\pi/2)\) 依次为 \(1,-1,1,-1\)，故 \(u=\sum a_n\sin(n\pi/2)=0.8106+0.09007+0.03242+0.01654=0.9496\ \mathrm m\)。真值是 \(1\ \mathrm m\)，四项误差 \(5.0\%\)，\(1/n^2\) 收敛确实慢。\(t=0.25\ \mathrm s\) 时，乘上 \(\cos(n\pi/4)=(0.7071,-0.7071,-0.7071,0.7071)\)，得 \(u=0.5732-0.0637-0.0229+0.0117=0.4983\ \mathrm m\)。\(t=0.5\ \mathrm s\) 时，所有奇数模的 \(\cos(n\pi/2)=0\)，偶数模系数本就为零，故 \(u=0\) 精确为零。在 \(t=L/(2c)=0.5\ \mathrm s\)，全弦穿过平衡位置，但一般仍有速度；在 \(t=L/c=1\ \mathrm s\)，位移为 \(-u_0(x)\)，各模的速度都为零，弦才在反向极值处瞬时静止。</p>
 
-<p>量纲：\(a_n\) 与位移同量纲（m）；\(\omega_n=n\pi c/L\) 的单位是 \(\mathrm s^{-1}\)。适用条件：小振幅、理想柔性弦、两端固定；四项截断只用于演示收敛速度，工程计算要取到 \(n\sim20\)。</p>
+<p>量纲：\(a_n\) 与位移同量纲（m）；\(\omega_n=n\pi c/L\) 的单位是 \(\mathrm s^{-1}\)。适用条件：小振幅、理想柔性弦、两端固定；四项截断只用于演示；位移的绝对一致尾误差可用 \(\sum_{n>N}|a_n|=O(N^{-1})\) 估算，应按所需精度选阶数。</p>
 
 <p><b>算例 23.2 · 平面波的能量与<span class="term" data-cat="C" data-term="t-vol04-0314" data-block="53" data-start="17" data-end="19" tabindex="0">相速</span><span class="term" data-cat="C" data-term="t-vol04-0315" data-block="53" data-start="19" data-end="21" tabindex="0">群速</span>。</b>取 \(c=1\)、\(m=1\)、\(k=3\)、振幅 \(A=0.5\)（自然单位）。频率 \(\omega=\sqrt{c^2k^2+m^2}=\sqrt{9+1}=\sqrt{10}=3.1623\)。速度 \(v_p=\omega/k=1.0541\)、\(v_g=c^2k/\omega=3/3.1623=0.9487\)，乘积 \(v_pv_g=1.0000=c^2\)。</p>
 
@@ -215,7 +215,7 @@
   \[ \langle\mathcal H\rangle=\tfrac14A^2\bigl(\omega^2+c^2k^2+m^2\bigr)=\tfrac14A^2\cdot2\omega^2=\tfrac12A^2\omega^2. \]
 </div>
 
-<p>代入得 \(\langle\mathcal H\rangle=\tfrac12\times0.25\times10=1.25\)。量纲：自然单位下 \(\omega\)、\(k\)、\(m\) 同为能量单位，\(v_p,v_g\) 无量纲；\(\langle\mathcal H\rangle\) 是能量密度（每单位长度）。适用条件：线性、单色、无限介质；有限<span class="term" data-cat="C" data-term="t-vol04-0217" data-block="55" data-start="180" data-end="182" tabindex="0">波包</span>要叠加，并注意群速<span class="term" data-cat="C" data-term="t-vol04-0082" data-block="55" data-start="191" data-end="193" tabindex="0">色散</span>。\(v_p=1.0541>c\) 是允许的，它不搬信息；\(v_g=0.9487\lt c\) 才是信号速度，且 \(k\to\infty\) 时 \(v_g\to c\)，质量可忽略。</p>
+<p>代入得 \(\langle\mathcal H\rangle=\tfrac12\times0.25\times10=1.25\)。量纲：自然单位下 \(\omega\)、\(k\)、\(m\) 同为能量单位，\(v_p,v_g\) 无量纲；\(\langle\mathcal H\rangle\) 是能量密度（每单位长度）。适用条件：线性、单色、无限介质；有限<span class="term" data-cat="C" data-term="t-vol04-0217" data-block="55" data-start="180" data-end="182" tabindex="0">波包</span>要叠加，并注意群速<span class="term" data-cat="C" data-term="t-vol04-0082" data-block="55" data-start="191" data-end="193" tabindex="0">色散</span>。\(v_p=1.0541>c\) 是允许的，它不搬信息；\(v_g=0.9487\lt c\) 是该窄带波包的群速，而不是任意信号前沿的速度；当 \(k\to\infty\) 时 \(v_g\to c\)，质量可忽略。</p>
 
 <h2 id="s-L3-23-07">边界：这套工具箱在什么尺度失效</h2>
 
@@ -642,10 +642,10 @@
 <summary><span class="gloss-entry-name">群速</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一整包波（包络）前进的速度，等于 ω 对 k 的导数。信息和能量按这个速度走。</dd>
+<dt>这是什么</dt><dd class="gloss-what">一整包波（包络）前进的速度，等于 ω 对 k 的导数。窄带弱失真时它近似描述包络峰速度，不能一般性地当成信号前沿的速度。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
-<dt>用在哪里</dt><dd class="gloss-where">算信号速度；分析波包扩散。</dd>
+<dt>用在哪里</dt><dd class="gloss-where">估计窄带包络传播；分析波包扩散。</dd>
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">

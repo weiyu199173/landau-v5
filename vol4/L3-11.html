@@ -65,7 +65,7 @@
 
 <p>核对。\(t=0\)：\(1\cdot(1+0)=1\)，初值对上。求导：\(y'=\mathrm e^{-t}\left[-\cos2t-\frac12\sin2t-2\sin2t+\cos2t\right]=\mathrm e^{-t}\left(-\frac52\sin2t\right)\)，\(t=0\) 给 \(0\)，速度初值也对上。全程没有出现待定常数 \(A\)、\(B\)：初值在第一步就被吃进 \(sY-y(0)\) 里了。</p>
 
-<p>更值得看的是极点。\(s=-1\pm2\mathrm i\) 的<span class="term" data-cat="C" data-term="t-vol04-0008" data-block="9" data-start="32" data-end="34" tabindex="0">实部</span> \(-1\) 是衰减率，<span class="term" data-cat="C" data-term="t-vol04-0009" data-block="9" data-start="47" data-end="49" tabindex="0">虚部</span> \(2\ \mathrm{rad/s}\) 是振荡角频率。这两个数不必解方程就能从分母读出：分母是 \(s\) 的二次式，根的位置就是解的形态。实部为负则衰减，实部为正则增长，虚部为零则单调。图 2-13 把这条读法画成了可拖的实验。</p>
+<p>更值得看的是极点。\(s=-1\pm2\mathrm i\) 的<span class="term" data-cat="C" data-term="t-vol04-0008" data-block="9" data-start="32" data-end="34" tabindex="0">实部</span> \(-1\) 是衰减率，<span class="term" data-cat="C" data-term="t-vol04-0009" data-block="9" data-start="47" data-end="49" tabindex="0">虚部</span> \(2\ \mathrm{rad/s}\) 是振荡角频率。这两个数不必解方程就能从分母读出：分母是 \(s\) 的二次式，根的位置就是解的形态。实部决定单个指数模态的衰减或增长，虚部给振荡频率。没有振荡不代表多个实模态任意叠加都单调。图 2-13 把这条读法画成了可拖的实验。</p>
 
 <p>把解写成单一余弦，包络与时相就露出来了。振幅 \(\sqrt{1+1/4}=\sqrt{1.25}\approx1.118\)，<span class="term" data-cat="C" data-term="t-vol04-0072" data-block="10" data-start="64" data-end="66" tabindex="0">相位</span> \(\varphi=\arctan(1/2)\approx0.4636\ \mathrm{rad}\)：</p>
 
@@ -126,7 +126,7 @@
     <div class="ctrl"><label for="s-im">虚部 \(\omega_d\) <output id="o-im">2</output> rad/s</label><input id="s-im" type="range" min="0" max="4" step="0.1" value="2" data-dp="1"></div>
     <div class="readout" id="pole-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边是 \(s\) 平面，两个<span class="term" data-cat="C" data-term="t-vol04-0005" data-block="24" data-start="15" data-end="17" tabindex="0">共轭</span>极点 \(s=\sigma\pm\mathrm i\omega_d\)；右边是它对应的 \(y=\mathrm e^{\sigma t}\left(\cos\omega_d t-\frac{\sigma}{\omega_d}\sin\omega_d t\right)\)，初值仍是 \(y(0)=1\)、\(y'(0)=0\)。拖 \(\sigma\) 穿过 \(0\)：极点半平面一换，曲线从衰减翻成增长。拖 \(\omega_d\) 到 \(0\)：两个极点并在实轴上，振荡消失，只剩指数下降（此时 \(y=(1-\sigma t)\mathrm e^{\sigma t}\)，是一条先鼓后落的曲线）。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边是 \(s\) 平面，两个<span class="term" data-cat="C" data-term="t-vol04-0005" data-block="24" data-start="15" data-end="17" tabindex="0">共轭</span>极点 \(s=\sigma\pm\mathrm i\omega_d\)；右边是它对应的 \(y=\mathrm e^{\sigma t}\left(\cos\omega_d t-\frac{\sigma}{\omega_d}\sin\omega_d t\right)\)，初值仍是 \(y(0)=1\)、\(y'(0)=0\)。拖 \(\sigma\) 穿过 \(0\)：极点半平面一换，曲线从衰减翻成增长。拖 \(\omega_d\) 到 \(0\)：两个极点并在实轴上，振荡消失，响应变为 \(y=(1-\sigma t)\mathrm e^{\sigma t}\)。这里 \(\sigma<0\) 时单调趋零，\(\sigma=0\) 时常值，\(\sigma>0\) 时该初态的响应绝对值最终增长，有时会跨过零。</p></figcaption>
 </figure>
 
 <p>两个算例把数值坐实。算例 11.2 取 \(a=1\ \mathrm{m^2/s}\)、\(x=1\ \mathrm m\)、\(t=1\ \mathrm s\)，则 \(z=x/(2\sqrt{at})=0.5\)，\(\mathrm{<span class="term" data-cat="C" data-term="t-vol04-0165" data-block="25" data-start="119" data-end="122" tabindex="0">erf</span>}(0.5)\approx0.5205\)，\(u\approx1-0.5205=0.4795\)。一米深处，一秒之后温度约为边界值的一半——扩散长度 \(2\sqrt{at}=2\ \mathrm m\)，与距离同量级，正好落在过渡带上。再把时间放到 \(t=4\ \mathrm s\)：\(z=1/4=0.25\)，\(\mathrm{erf}(0.25)\approx0.2763\)，\(u\approx0.7237\)。时间翻四倍，温度从 \(0.48\) 升到 \(0.72\)，因为扩散长度翻倍，探头的相对深度减半。</p>

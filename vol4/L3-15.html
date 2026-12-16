@@ -209,7 +209,7 @@
 <p>三类边界写成</p>
 
 <div class="eq" id="eq-4-3-15-16">
-  \[ \text{Dirichlet}:\ u=0;\qquad \text{Neumann}:\ u_x=0;\qquad \text{Robin}:\ -k u_x=h(u-u_{\mathrm{env}}). \]
+  \[ \text{Dirichlet}:\ u=0;\qquad \text{Neumann}:\ u_x=0;\qquad \text{Robin}:\ -k\partial_n u=h(u-u_{\mathrm{env}}). \]
 </div>
 
 <p>Dirichlet 是两端固定温度。上面用的谱 \(\lambda_n=(n\pi/L)^2\)、\(n\ge1\) 全为正，所有<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="46" data-start="65" data-end="66" tabindex="0">模</span>指数归零，整条曲线向零下沉。</p>
@@ -220,7 +220,7 @@
   <p><b>绝热棒仍令温度趋于零。</b>解 Neumann 问题时把解写成只有 \(n\ge1\) 的余弦级数，于是 \(t\to\infty\) 时温度归零。零模被漏掉了。正确极限是初值的平均 \(\frac1L\int_0^Lu_0\,\mathrm dx\)：绝热边界把总热量锁死，棒不会冷却到零，只会把起伏抹平，留下一个常数。这个错误在数值上不容易露馅——开头几十步看起来一直对，只有跑得足够久才暴露。</p>
 </div>
 
-<p><span class="term" data-cat="C" data-term="t-vol04-0224" data-block="49" data-start="0" data-end="8" tabindex="0">Robin 边界</span>把内部导热与外部对流接起来，<span class="term" data-cat="C" data-term="t-vol04-0180" data-block="49" data-start="22" data-end="25" tabindex="0">本征值</span>由<span class="term" data-cat="C" data-term="t-vol04-0225" data-block="49" data-start="26" data-end="30" tabindex="0">超越方程</span> \(\tan(\mu L)=\frac{h}{k\mu}\) 给出，没有初等显式解。它夹在两者之间：\(h\to\infty\) 时边壁被强行拉到环境温度，<span class="term" data-cat="C" data-term="t-vol04-0053" data-block="49" data-start="109" data-end="111" tabindex="0">退化</span>为 Dirichlet；\(h\to0\) 时边壁几乎不散热，退化为 Neumann。第 17 课的 <span class="term" data-cat="T" data-term="t-vol04-0105" data-block="49" data-start="162" data-end="177" tabindex="0">Sturm–Liouville</span> 理论会把这三类边界放进同一个框架。</p>
+<p><span class="term" data-cat="C" data-term="t-vol04-0224" data-block="49" data-start="0" data-end="8" tabindex="0">Robin 边界</span>把内部导热与外部对流接起来，<span class="term" data-cat="C" data-term="t-vol04-0180" data-block="49" data-start="22" data-end="25" tabindex="0">本征值</span>由<span class="term" data-cat="C" data-term="t-vol04-0225" data-block="49" data-start="26" data-end="30" tabindex="0">超越方程</span>给出，而具体式子要看两端边界。若两端具有相同的对流系数，置 \(\beta=h/k\) 并令 \(\mu\gt0\)，左端 \(X'(0)=\beta X(0)\)，右端 \(X'(L)=-\beta X(L)\)（外法向方向相反），特征式为 \((\beta^2-\mu^2)\sin(\mu L)+2\beta\mu\cos(\mu L)=0\)。它夹在两者之间：\(h\to\infty\) 时边壁被强行拉到环境温度，<span class="term" data-cat="C" data-term="t-vol04-0053" data-block="49" data-start="109" data-end="111" tabindex="0">退化</span>为 Dirichlet；\(h\to0\) 时边壁几乎不散热，退化为 Neumann。第 17 课的 <span class="term" data-cat="T" data-term="t-vol04-0105" data-block="49" data-start="162" data-end="177" tabindex="0">Sturm–Liouville</span> 理论会把这三类边界放进同一个框架。</p>
 
 <p>本征值非负还有一条不依赖显式解的证明。对零边界，</p>
 

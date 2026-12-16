@@ -85,10 +85,10 @@
   <div class="lab-stage">
     <svg viewBox="0 0 720 400" role="img" aria-label="复平面上的半圆围道，半径四，实轴段从负四到四，虚轴上两个极点正负 i，右侧列出弧上界与乘积">
       <title>补大圆弧的围道</title>
-      <desc>赭色阴影是上半平面半径四的大半圆，青色粗线是实轴上从负四到四的积分段，金色弧线是补上的大弧。虚轴上正 i 是朱红实心点，在围道内；负 i 是空心点，在围道外。右侧文字给出弧上的界 M 等于十五分之一，乘积 R 乘 M 等于零点二六七，随半径增大趋于零。</desc>
+      <desc>赭色阴影是上半平面半径四的大半圆，青色粗线是实轴上从负四到四的积分段，金色弧线是补上的大弧。虚轴上正 i 是朱红实心点，在围道内；负 i 是空心点，在围道外。右侧文字给出弧上的界 M 等于十五分之一，乘积 R 乘 M 约为零点二六七；完整半圆的积分模上界还要乘 π，约为零点八三八，随半径增大趋于零。</desc>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>阴影半圆是补上的大弧 \(C_R\)，半径固定 \(R=4\)；青色粗线是实轴上要算的那一段 \([-4,4]\)。被积函数的奇点在 \(z=\pm\mathrm i\)：朱红实心在围道内，空心在围道外。取 \(|f|\sim1/<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="16" data-start="115" data-end="118" tabindex="0">|z|</span>^2\)，弧上的界 \(M(R)=1/(R^2-1)=1/15\approx0.0667\)，乘弧长得到 \(R\,M(R)=4/15\approx0.2667\)。半径一旦拉大，这个乘积按 \(1/R\) 掉下去，弧上的积分跟着消失。若被积函数只按 \(1/|z|\) 衰减，\(R\,M(R)\) 会钉在 \(1\) 附近不动——差一次幂，结论差一个世界。</p></figcaption>
+  <figcaption class="lab-foot"><p>阴影半圆是补上的大弧 \(C_R\)，半径固定 \(R=4\)；青色粗线是实轴上要算的那一段 \([-4,4]\)。被积函数的奇点在 \(z=\pm\mathrm i\)：朱红实心在围道内，空心在围道外。取 \(|f|\sim1/<span class="term" data-cat="C" data-term="t-vol04-0007" data-block="16" data-start="115" data-end="118" tabindex="0">|z|</span>^2\)，弧上的界 \(M(R)=1/(R^2-1)=1/15\approx0.0667\)，半圆弧长为 \(\pi R\)，所以积分模至多 \(\pi R\,M(R)=4\pi/15\approx0.8378\)。只检测是否趋零时，常数 \(\pi\) 可以略去。半径一旦拉大，这个乘积按 \(1/R\) 掉下去，弧上的积分跟着消失。若被积函数只按 \(1/|z|\) 衰减，\(R\,M(R)\) 会钉在 \(1\) 附近不动——差一次幂，结论差一个世界。</p></figcaption>
 </figure>
 
 <p>图 1-10 把门槛画成了一行乘法。大弧是否“抹得掉”，看的是 \(R\) 乘上弧上的最大模，而不是单看模。弧长随 \(R\) 线性增长，模必须掉得比 \(1/R\) 更快，乘积才归零。</p>
@@ -248,7 +248,7 @@
   <p>\(\int_{-\infty}^{\infty}\frac{\mathrm dx}{1+x^2}\) 用<span class="term" data-cat="T" data-term="t-vol04-0077" data-block="54" data-start="53" data-end="58" tabindex="0">大圆弧引理</span>好使，于是有人拿同一套去算 \(\int_{-\infty}^{\infty}\frac{\mathrm dx}{1+x}\)，理由是“分母也是一次幂”。可这个函数在实轴上有极点 \(x=-1\)，而且次数只差一次：弧上的界是 \(\mathrm{const}/R\)，乘 \(\pi R\) 得常数，大弧不消失。差别不在技巧，在被积函数本身：一个收敛，一个发散（它的柯西<span class="term" data-cat="C" data-term="t-vol04-0019" data-block="54" data-start="244" data-end="246" tabindex="0">主值</span>为 \(0\)，不是 \(\mathrm i\pi\)；\(\mathrm i\pi\) 属于 \(\mathrm{P.V.}\int \mathrm e^{\mathrm ix}\,\mathrm dx/x\)）。</p>
 </div>
 
-<p>实轴上出现极点时，围道要在极点处挖一个小半圆绕过去。设 \(x_0\) 是实轴上一阶极点，上半平面补大弧，在 \(x_0\) 处挖半径 \(\varepsilon\) 的上半小圆。总围道内没有<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="55" data-start="96" data-end="98" tabindex="0">奇点</span>，总积分为零；大弧按约当引理消失；实轴两段相加取 \(\varepsilon\to0\) 就是主值；剩下小半圆那一段。<span class="term" data-cat="C" data-term="t-vol04-0047" data-block="55" data-start="157" data-end="160" tabindex="0">参数化</span> \(z=x_0+\varepsilon\mathrm e^{\mathrm i\theta}\)，\(\theta\) 从 \(\pi\) 走到 \(0\)（顺时针），得</p>
+<p>实轴上出现极点时，围道要在极点处挖一个小半圆绕过去。设 \(x_0\) 是实轴上一阶极点，上半平面补大弧，在 \(x_0\) 处挖半径 \(\varepsilon\) 的上半小圆。若没有别的内点极点，总围道内没有<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="55" data-start="96" data-end="98" tabindex="0">奇点</span>，此时总积分为零；一般则等于上半平面内部留数和乘 \(2\pi\mathrm i\)。在满足大弧消失的条件时，实轴两段相加取 \(\varepsilon\to0\) 就是主值；剩下小半圆那一段。<span class="term" data-cat="C" data-term="t-vol04-0047" data-block="55" data-start="157" data-end="160" tabindex="0">参数化</span> \(z=x_0+\varepsilon\mathrm e^{\mathrm i\theta}\)，\(\theta\) 从 \(\pi\) 走到 \(0\)（顺时针），得</p>
 
 <div class="eq" id="eq-4-1-5-19">
   \[ \int_{\text{小半圆}}f\,\mathrm dz\ \longrightarrow\ -\mathrm i\pi\operatorname{Res}(f,x_0),\qquad \mathrm{P.V.}\int_{-\infty}^{\infty}f(x)\,\mathrm dx=2\pi\mathrm i\!\!\sum_{\operatorname{Im}z_k\gt0}\!\!\operatorname{Res}+\mathrm i\pi\!\!\sum_{\text{实轴}}\!\!\operatorname{Res}. \]
@@ -291,7 +291,7 @@
 
 <h2 id="s-L3-05-07">边界：门槛、<span class="term" data-cat="C" data-term="t-vol04-0019" data-block="67" data-start="6" data-end="8" tabindex="0">主值</span>与拆项</h2>
 
-<p>三道门槛要一起查。第一道是<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="68" data-start="13" data-end="15" tabindex="0">奇点</span>位置：围道必须圈住该圈的点、避开不该圈的点；实轴上有<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="68" data-start="41" data-end="43" tabindex="0">极点</span>时要挖小半圆，代价是半个留数。第二道是衰减：<span class="term" data-cat="C" data-term="t-vol04-0071" data-block="68" data-start="65" data-end="69" tabindex="0">有理函数</span>要 \(q\ge p+2\)，带 \(\mathrm e^{\mathrm iax}\) 的可以放宽到 \(q\ge p+1\)，但这个放宽靠的是<span class="term" data-cat="C" data-term="t-vol04-0079" data-block="68" data-start="142" data-end="146" tabindex="0">振荡因子</span>的指数衰减，不是靠“分母够高”。第三道是方向：上半平面的围道取逆时针，小半圆从 \(\pi\) 走到 \(0\)，主值公式里的 \(\mathrm i\pi\) 带负号；方向错一次，整页结果翻号。</p>
+<p>三道门槛要一起查。第一道是<span class="term" data-cat="C" data-term="t-vol04-0050" data-block="68" data-start="13" data-end="15" tabindex="0">奇点</span>位置：围道必须圈住该圈的点、避开不该圈的点；实轴上有<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="68" data-start="41" data-end="43" tabindex="0">极点</span>时要挖小半圆，代价是半个留数。第二道是衰减：<span class="term" data-cat="C" data-term="t-vol04-0071" data-block="68" data-start="65" data-end="69" tabindex="0">有理函数</span>要 \(q\ge p+2\)，带 \(\mathrm e^{\mathrm iax}\) 的可以放宽到 \(q\ge p+1\)，但这个放宽靠的是<span class="term" data-cat="C" data-term="t-vol04-0079" data-block="68" data-start="142" data-end="146" tabindex="0">振荡因子</span>的指数衰减，不是靠“分母够高”。第三道是方向：上半平面的围道取逆时针，上方的小半圆从 \(\pi\) 走到 \(0\)，小弧积分贡献 \(-\mathrm i\pi\operatorname{Res}\)；移到等式右边，主值公式中的实轴极点项是 \(+\mathrm i\pi\operatorname{Res}\)；方向错一次，整页结果翻号。</p>
 
 <p>主值不是万能补丁。挖洞必须对称，换一种挖法——比如只从一侧逼近——答案就变。物理里是否允许这种对称，要看问题本身有没有对称性，不能因为公式好写就默认成立。同理，把条件收敛的积分拆成两项分别算，是把“两项合在一起才收敛”这件事拆散了；这类积分必须整块走围道。</p>
 

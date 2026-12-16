@@ -167,7 +167,7 @@
     </div>
     <div class="readout" id="unc-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左图是波形 \(f(t)\)（按峰值归一），右图是归一化的频谱幅度。青线是当前形状，灰虚线是同一 \(\sigma\) 下的高斯作参照。把 \(\sigma\) 从 \(0.6\) 拖到 \(2\)：左图变窄时右图明显变宽，两个宽度读数交换大小，但乘积那一栏纹丝不动。换成三角或双边指数，乘积立刻跳到更大的值。</p></figcaption>
+  <figcaption class="lab-foot"><p>左图是波形 \(f(t)\)（按峰值归一），右图是归一化的频谱幅度。青线是当前形状，灰虚线是同一 \(\sigma\) 下的高斯作参照。把 \(\sigma\) 从 \(0.6\) 拖到 \(2\)：左图变宽时右图明显变窄，两个宽度读数交换大小，但乘积那一栏纹丝不动。换成三角或双边指数，乘积立刻跳到更大的值。</p></figcaption>
 </figure>
 
 <p>量子力学里的那条不等式是同一件事换了单位。波函数 \(\psi(x)\) 与动量空间波函数 \(\phi(p)\) 互为<span class="term" data-cat="C" data-term="t-vol04-0117" data-block="38" data-start="60" data-end="65" tabindex="0">傅里叶变换</span>，\(p=\hbar k\)，于是</p>
@@ -190,19 +190,19 @@
 <p>实际采样只能取有限长的一段，\(N\) 个点。这在数学上等于把无限长信号乘一个窗 \(w(t)\)，最常用的是<span class="term" data-cat="C" data-term="t-vol04-0112" data-block="43" data-start="55" data-end="58" tabindex="0">矩形窗</span>（在记录区间内为 \(1\)，外面为 \(0\)）。时域相乘，频域<span class="term" data-cat="C" data-term="t-vol04-0114" data-block="43" data-start="91" data-end="93" tabindex="0">卷积</span>，观测到的<span class="term" data-cat="C" data-term="t-vol04-0100" data-block="43" data-start="98" data-end="100" tabindex="0">频谱</span>是</p>
 
 <div class="eq" id="eq-4-2-12-12">
-  \[ \hat f_{\text{obs}}=\hat f*\hat w. \]
+  \[ \hat f_{\text{obs}}=\frac{1}{2\pi}(\hat f*\hat w). \]
 </div>
 
 <p>矩形窗的频谱是 <span class="term" data-cat="C" data-term="t-vol04-0113" data-block="44" data-start="8" data-end="12" tabindex="0">sinc</span>，它有<span class="term" data-cat="C" data-term="t-vol04-0126" data-block="44" data-start="15" data-end="17" tabindex="0">主瓣</span>，也有一串衰减很慢的<span class="term" data-cat="C" data-term="t-vol04-0115" data-block="44" data-start="27" data-end="29" tabindex="0">旁瓣</span>。于是两个后果。</p>
 
 <p>第一是泄漏。一个纯粹的单频信号，被截断之后频谱不再是一根竖线，而是 sinc 型的主瓣加两侧的旁瓣。能量从那一根线“漏”到了邻近频率上。录得越短，主瓣越宽，漏得越厉害。</p>
 
-<p>第二是分辨率。记录长度 \(T_{\text{rec}}\) 决定频率分辨率 \(\Delta f\sim1/T_{\text{rec}}\)。要分开相差 \(1\ \mathrm{Hz}\) 的两个音，至少要录 \(1\ \mathrm{s}\)；要分开 \(0.1\ \mathrm{Hz}\)，至少要 \(10\ \mathrm{s}\)。这不是算法限制，是 \(\Delta t\Delta\omega\ge\tfrac12\) 的直接后果：时间窗口给定，频率窗口就有下限。</p>
+<p>第二是分辨率。记录长度 \(T_{\text{rec}}\) 给传统傅里叶谱的主瓣分辨提供量级 \(\Delta f\sim1/T_{\text{rec}}\)。主瓣宽度与窗种类有关；有先验的参数拟合不是同一个估计问题，不受这条经验分辨尺度的绝对约束。</p>
 
 <p>补救的办法是换窗。<span class="term" data-cat="C" data-term="t-vol04-0196" data-block="47" data-start="9" data-end="12" tabindex="0">汉宁窗</span>、汉明窗、Blackman 窗让两端逐渐降到零，旁瓣被压低一两个数量级，泄漏随之减少。代价是主瓣变宽，分辨率下降。压低旁瓣与保持分辨率不可兼得，这正是那条不等式在工程里的样子——窗函数无非是在两个宽度之间选一个折中点。</p>
 
 <div class="note">
-  <p><b>三个数一起记比背公式有用。</b><span class="term" data-cat="C" data-term="t-vol04-0181" data-block="48" data-start="13" data-end="16" tabindex="0">采样率</span>决定副本间距，带宽决定副本胖瘦，两者一比就知道有没有<span class="term" data-cat="C" data-term="t-vol04-0182" data-block="48" data-start="42" data-end="44" tabindex="0">混叠</span>；记录长度决定频率分辨率，它与采样率无关——采样率再高，只录 \(1\ \mathrm{ms}\)，也分不开 \(1\ \mathrm{kHz}\) 附近的两个音。最后，任何“先采样后修混叠”的说法都不成立，抗混叠滤波只能放在 ADC 前面。</p>
+  <p><b>三个数一起记比背公式有用。</b><span class="term" data-cat="C" data-term="t-vol04-0181" data-block="48" data-start="13" data-end="16" tabindex="0">采样率</span>决定副本间距，带宽决定副本胖瘦，两者一比就知道有没有<span class="term" data-cat="C" data-term="t-vol04-0182" data-block="48" data-start="42" data-end="44" tabindex="0">混叠</span>；记录长度决定通常的谱主瓣尺度；单纯提高采样率不会让它变窄。只录 \(1\ \mathrm{ms}\)，通常的傅里叶谱不能可靠分开 \(1\ \mathrm{kHz}\) 附近彼此仅差几赫兹的两个音。最后，任何“先采样后修混叠”的说法都不成立，抗混叠滤波只能放在 ADC 前面。</p>
 </div>
 
 <h2 id="s-L3-12-06">练习</h2>
