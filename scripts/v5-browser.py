@@ -1,6 +1,7 @@
 """Run the actual entry pages at the GitHub Pages project prefix."""
 import functools
 import http.server
+import os
 from pathlib import Path
 import re
 import sys
@@ -29,7 +30,8 @@ with http.server.ThreadingHTTPServer(
     base = f"http://127.0.0.1:{server.server_port}{PREFIX}"
     engines = sys.argv[1:] or ["chromium", "webkit"]
     for engine in engines:
-        browser = getattr(pw, engine).launch()
+        binary = os.environ.get('LANDAU_CHROMIUM') if engine == 'chromium' else None
+        browser = getattr(pw, engine).launch(**({'executable_path': binary} if binary else {}))
         try:
             validation = browser.new_page()
             validation.goto(base + "tests/reading.html", wait_until="load")
