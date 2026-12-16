@@ -16,7 +16,7 @@ const NINE_SHOTS=[
  [1.19,1.14,-2.9,1.75,.8,-1.45],    // follow the curved edge
  [1.237,1.105,1.5,-1.25,-.7,1.35]   // pull back to the final wide shot
 ];
-const NINE_WINDOWS=[[.20,.79],[.28,.79],[.19,.76],[.25,.84],[.27,.72],[.21,.83],[.20,.78],[.16,.85]];
+const NINE_WINDOWS=[[.20,.79],[.28,.79],[.19,.76],[.25,.84],[.19,.80],[.21,.83],[.20,.78],[.16,.85]];
 const EPS=.0001,clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)),mix=(a,b,k)=>a+(b-a)*k;
 const smooth=(n,a,b)=>{const x=clamp((n-a)/(b-a));return x*x*(3-2*x)};
 const LEGACY_CAMERAS=[

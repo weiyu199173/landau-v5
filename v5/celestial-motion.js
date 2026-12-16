@@ -49,8 +49,8 @@ function mount(home){
   left=clamp(left);const bridge=readOnly?0:clamp((1-highest)*.46,0,.23);
   const step=Math.floor(phase),cut=CUTS[step]??'retreat',fraction=phase-step;
   attr(sky,'data-celestial-cut',cut);
-  css(sky,'--cel-cut-travel',((fraction-.5)*36).toFixed(2)+'%');
-  css(sky,'--cel-cut-angle',((fraction-.5)*28).toFixed(2)+'deg');
+  css(home,'--cel-cut-travel',((fraction-.5)*36).toFixed(2)+'%');
+  css(home,'--cel-cut-angle',((fraction-.5)*28).toFixed(2)+'deg');
   attr(home,'data-celestial-motion',readOnly?'static':'continuous');attr(home,'data-celestial-active',id);
   css(home,'--cel-matte-left',(.76-.61*left).toFixed(4));css(home,'--cel-matte-left-mid',(.51-.38*left).toFixed(4));
   css(home,'--cel-matte-right',(.19+.53*left).toFixed(4));css(home,'--cel-matte-right-mid',(.12+.34*left).toFixed(4));
