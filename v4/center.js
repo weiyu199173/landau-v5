@@ -147,26 +147,42 @@ function render({courses,learning,route,reportSave}){
  }
  if(tab==='backup'){
   const box=block();
-  box.innerHTML='<h3>备份与恢复</h3><p>备份包含本机互动课的答案、笔记、收藏与进度。文件仅在此设备处理，请妥善保管。原版教材和旧演示页记录不在其中。</p>'+
-   '<button id="downloadData">导出 JSON</button> <button id="chooseData">选择备份文件</button> <button id="restoreLast">撤销上次替换</button>'+
+  box.innerHTML='<h3>备份与恢复</h3><p>备份包含本机互动课的答案、笔记、收藏与进度。文件仅在此设备处理，请妥善保管。V4 的原件不会改动；导入前会先预览并确认。</p>'+
+   '<button id="downloadData">导出 JSON</button> <button id="chooseData">选择备份文件</button> <button id="readLegacy">读取本机 V4 记录</button> <button id="downloadRaw" hidden>下载未识别的原始记录</button> <button id="restoreLast">撤销上次替换</button>'+
    '<input id="loadData" hidden type="file" accept=".json,application/json"><p id="backupResult" role="status"></p><div id="backupActions" hidden><button id="acceptData">确认替换本机记录</button> <button id="rejectData">取消</button></div>';
   const msg=el('backupResult'),actions=el('backupActions'),file=el('loadData');
   let candidate=null;
   el('restoreLast').disabled=!learning.canUndo();
-  el('downloadData').onclick=()=>{
-   const a=document.createElement('a'),url=URL.createObjectURL(new Blob([learning.exportText()],{type:'application/json'}));
-   a.download='landau-iv-'+Date.now()+'.json';a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),15000);
+  function download(text,name){
+   const link=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+   link.download=name+'-'+Date.now()+'.json';link.href=url;link.click();
+   setTimeout(()=>URL.revokeObjectURL(url),15000);
    if(actions.hidden)msg.textContent='已生成备份，请确认文件已保存。';
-  };
+  }
+  const original=learning.unreadableText?.();
+  if(original!==null&&original!==undefined){
+   el('downloadRaw').hidden=false;
+   el('downloadRaw').onclick=()=>download(original,'landau-v5-original');
+  }
+  el('downloadData').onclick=()=>download(learning.exportText(),'landau-v5');
   function cancel(){candidate=null;actions.hidden=true;file.value='';msg.textContent='已取消，本机记录未改变。'}
+  function preview(text,source='备份文件'){
+   if(!text){msg.textContent='没有可读取的本机 V4 记录，也可从文件导入。';return}
+   const info=learning.preview(text);candidate=text;
+   msg.textContent=source+'：导入 '+info.count+' 节，覆盖 '+info.conflicts+' 节，移除 '+info.removed+' 节。将替换全部 V5 互动课记录和目标，并保留一次恢复点。V4 原件不会改动。';
+   actions.hidden=false;
+  }
   el('chooseData').onclick=()=>{cancel();file.click()};
+  el('readLegacy').onclick=()=>{
+   cancel();
+   try{preview(learning.legacyText(),'本机 V4 记录')}
+   catch{msg.textContent='无法读取本机 V4 记录。可尝试从 V4 导出的文件导入。'}
+  };
   file.onchange=async()=>{
    const selected=file.files[0];if(!selected)return;
    try{
     const text=await selected.text();if(selected!==file.files[0])return;
-    const info=learning.preview(text);candidate=text;
-    msg.textContent='导入 '+info.count+' 节，覆盖 '+info.conflicts+' 节，移除 '+info.removed+' 节。将替换全部互动课记录和目标，并保留一次恢复点。';
-    actions.hidden=false;
+    preview(text);
    }catch{cancel();msg.textContent='备份格式、版本或课号无效。本机记录未改变。'}
   };
   el('rejectData').onclick=cancel;
@@ -174,7 +190,7 @@ function render({courses,learning,route,reportSave}){
   el('acceptData').onclick=()=>{
    try{
     if(candidate==='undo')learning.undo();else learning.replace(candidate);
-    render({courses,learning,route,reportSave});el('backupResult').textContent='替换完成。可在这里撤销上一次替换。';
+    status();render({courses,learning,route,reportSave});el('backupResult').textContent='替换完成。可在这里撤销上一次替换。';
    }catch{msg.textContent='未能替换。请检查可用空间、存储权限和其他页面的更新。'}
   }
  }

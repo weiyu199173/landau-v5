@@ -65,3 +65,27 @@ test('首次打开原文立即对照，字体迟到、手动阅读和隐藏恢�
  win.scrollY=550;controls[2].onclick();offset=600;controls[1].onclick();flush();assert.equal(win.scrollY,670);
  nodes.pinText.onclick();events.wheel();win.scrollY=730;flush();assert.equal(win.scrollY,730);
 });
+test('独立阅读保留原生导航，加载中使用最后请求的本课锚点',()=>{
+ const elements={},checks=[],scrolled=[];
+ const cache={};
+ const frame={clientHeight:250,isConnected:true,setAttribute(){},removeAttribute(){},
+  contentWindow:{scrollY:0,scrollTo(x){scrolled.push(x.top)}}};
+ frame.contentDocument={URL:'https://example.invalid/vol7/L6-02.html',
+  getElementById:id=>id==='s-L6-02-02'?cache[id]??=( {isConnected:true,getBoundingClientRect:()=>({top:420})}):null,
+  addEventListener(){}};
+ elements.desk={dataset:{},querySelectorAll:()=>[],querySelector:()=>({})};
+ elements.original={replaceChildren(){},append(){}};
+ elements.fullText={id:'fullText',getAttribute(){return this.href}};
+ elements.pinText={};
+ const context={window:{},document:{getElementById:id=>elements[id],
+  createElement:tag=>tag==='iframe'?frame:{remove(){},setAttribute(){}}},requestAnimationFrame(){}};
+ require('node:vm').runInNewContext(read('v4/reading.js'),context);
+ context.window.LandauReading({key:'L6-02',url:'vol7',anchor:'s-L6-02-01'});
+ const nav=context.window.LandauReaderNavigate;
+ assert.equal(nav('L6-03','s-L6-03-02'),false);
+ assert.equal(nav('L6-02','s-L6-02-01'),true);assert.equal(nav('L6-02','s-L6-02-02'),true);
+ frame.onload();assert.deepEqual(scrolled,[404]);
+ assert.equal(elements.fullText.href,'vol7/L6-02.html#s-L6-02-02');
+ elements.desk.onclick({target:{closest:sel=>sel==='a'?elements.fullText:null},preventDefault(){checks.push('blocked')}});
+ assert.deepEqual(checks,[]);
+});

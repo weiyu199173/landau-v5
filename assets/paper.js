@@ -5,7 +5,7 @@
   var SELF = (document.currentScript && document.currentScript.src) || '';
   /* 站点根：统一去掉卷目录与 assets/paper.js，避免生成 /volN/search.html 这类死链 */
   // A versioned volume must open the matching classroom, not a cached batch.
-  const courseQuery=SELF.match(/[?]courses=[a-f0-9]+$/)?.[0]||'';
+  const courseQuery=SELF.match(/[?]courses=[a-f0-9]{12}$/)?.[0]||'';
   var SITE = (function () {
     try {
       var u = new URL(SELF, location.href);
@@ -79,7 +79,7 @@
     if(entry && (Object.prototype.hasOwnProperty.call(targets,from)||course)){
       fallback=from;name=course?'课堂':targets[from];
     }
-    back.href=SITE+'index.html'+fallback;
+    back.href=SITE+'index.html'+courseQuery+fallback;
     if(entry && entry.reader && /^(?:(?:sample|vol[2-8])\/(?:index|L[0-7]-\d{2})|search|symbols|spec)\.html$/.test(entry.reader)){
       back.href=SITE+entry.reader;
       name=entry.reader==='search.html'?'搜索':entry.reader==='symbols.html'?'符号表':entry.reader.endsWith('/index.html')?'本卷目录':'原文';
@@ -236,7 +236,7 @@
         entries.unshift(['#'+id[1],'返回互动短课']);
       }
       entries.forEach(function(entry){
-        var a=document.createElement('a');a.href=SITE+'index.html'+entry[0];a.textContent=entry[1];back.appendChild(a);
+        var a=document.createElement('a');a.href=SITE+'index.html'+courseQuery+entry[0];a.textContent=entry[1];back.appendChild(a);
       });
       head.parentNode.insertBefore(back,head);
     }

@@ -1,0 +1,42 @@
+name: Landau V5 checks
+on:
+  pull_request:
+  push:
+    branches: [main, 'v5/**']
+permissions:
+  contents: read
+concurrency:
+  group: v5-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 v4/build_catalog.py --check
+      - run: node v4/build_courses.cjs --check
+      - run: node v4/build_scenes.cjs --check
+      - run: node scripts/v5-release.cjs --check
+      - run: node --test tests/*.test.cjs
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install playwright==1.51.0
+      - run: python3 -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python3 scripts/v5-browser.py ${{ matrix.engine }}

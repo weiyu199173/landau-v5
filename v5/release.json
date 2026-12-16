@@ -1,0 +1,35 @@
+{
+  "format": "landau-v5-release",
+  "version": 1,
+  "release": "8d2bc9efd22f",
+  "volumes": [
+    "sample/index.html",
+    "vol2/index.html",
+    "vol3/index.html",
+    "vol4/index.html",
+    "vol5/index.html",
+    "vol6/index.html",
+    "vol7/index.html",
+    "vol8/index.html"
+  ],
+  "assets": {
+    "assets/paper.js": "15ef5624ac38b1456563adb46e79f3184883a91efd4ab76cf8e202240526f98e",
+    "assets/symbols.js": "622bd7cf62050536897bfd22ab14008f5fab059b0a5a8e6fe750ec282d0a0391",
+    "sample/assets/katex.css": "3dc63c3f2b93f3a8e1f492640a5fea96553119fb790e1f5cfecb409fbaa8237c",
+    "sample/assets/katex.min.js": "2ec26e326d3b141856db1c4d46c07ac3618923c7032d4fcf65f66718ea5cda00",
+    "v4/catalog.js": "8197ab9d8e5a6ade462a1027c4df3ec67d4b4442e156b59c3753a98eb09b8a4d",
+    "v4/center.css": "2111356ef14d8ae7436b9bc3184b4d6350a9bf7a6e070c47fca3a439d7e86502",
+    "v4/center.js": "781950581e50bf49b32002bdc2fd76a6dad9a53877fa41992f1b20b47f3e325d",
+    "v4/cinema.css": "2b386a1a600ed0d2508fc8de2ffa3443d3bc7f8e4370a2f6991b8c3412fd6476",
+    "v4/cinema.js": "17e44b6e33cae3a7492135f540d149c0ed4881d56b601f5a841dac67741710b1",
+    "v4/courses.js": "4bfbbc7315d13f43eeaaa5a420e22ef9203fdf9d8ab6f1499592b85b1d4bc0ef",
+    "v4/experiments.js": "aeacc7b405307a014ddf54c2e96f09105dc94ea9ba613cde46f78390beba0a91",
+    "v4/learning.js": "e68c9ad3fa016814f821bdd9ab1abd9daee73286683795322f755536099d7a67",
+    "v4/math.js": "1b9bb4531df32db3d14eda058134e28ba63cbc1b2514d5b5236ef7a69598e159",
+    "v4/reading.css": "a1da5349ab11ff85609e77d8419ea2061fea6f91c9f1d7162856513996b0f995",
+    "v4/reading.js": "95b0cce250dae1b6ace9d479daa356761ccc47bc8038725880bbb6ee7f697202",
+    "v4/space.css": "50b5a9c185e2697193437d1b148af4471214d6fac88bd713fc32c5562676cf4e",
+    "v4/studio.css": "9d76931f6a105eb2edc7ad5fa409051d90993eff9e4f515a2c35203365269f22",
+    "v4/studio.js": "46d49fb27fbd487a13f235510856a4a66a2f25a78a0b89aaf35960e704d22702"
+  }
+}

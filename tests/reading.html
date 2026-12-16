@@ -2,19 +2,33 @@
 <pre id="result">RUN</pre><script>
 const result=document.getElementById('result');
 function assert(ok,msg){if(!ok)throw Error(msg)}
+function event(target,type,label,timeout=7000){
+ return new Promise((resolve,reject)=>{
+  const done=()=>{clearTimeout(timer);resolve()};
+  const timer=setTimeout(()=>{target.removeEventListener(type,done);reject(Error('等待超时：'+label))},timeout);
+  target.addEventListener(type,done,{once:true});
+ });
+}
+async function waitUntil(check,label,timeout=7000){
+ const end=performance.now()+timeout;
+ do{const value=check();if(value)return value;await new Promise(r=>setTimeout(r,30))}while(performance.now()<end);
+ throw Error('等待超时：'+label);
+}
 async function openPage(url,width){
  const frame=document.createElement('iframe');
  frame.width=width;frame.height=800;
- const ready=new Promise(done=>frame.onload=done);
+ const ready=event(frame,'load',url);
  if(url.startsWith('index.html')){
   const html=await (await fetch('../index.html')).text();
-  const init='<script>const factory=LandauLearning.create;LandauLearning.create=c=>factory(c,()=>({getItem:()=>null,setItem:()=>{}}));<\/script>';
+  const init='<script>const factory=LandauLearning.create;LandauLearning.create=c=>{const m=new Map();return factory(c,()=>({getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)}))};<\/script>';
   frame.srcdoc=html.replace('<title>', '<base href="'+new URL('../',location.href)+'"><title>').replace('<script src="v4/studio.js',init+'<script src="v4/studio.js');
  }else frame.src='../'+url;
  document.body.append(frame);await ready;
  if(frame.srcdoc){
+  const changed=event(frame.contentWindow,'hashchange','切换到 L0-01');
   frame.contentWindow.location.hash='L0-01';
-  await new Promise(done=>frame.contentWindow.addEventListener('hashchange',done,{once:true}));
+  await changed;
+  await waitUntil(()=>frame.contentDocument.querySelector('#slider'),'首课已渲染');
  }
  return frame;
 }
@@ -41,7 +55,7 @@ async function openPage(url,width){
   view('text');
   view('pair');
   const book=get('#original iframe');
-  await new Promise(done=>book.addEventListener('load',done,{once:true}));
+  await waitUntil(()=>book.contentDocument?.getElementById('s-L0-01-01'),'首节原文载入');
   const doc=book.contentDocument;
   assert(doc.getElementById('s-L0-01-01')&&doc.documentElement.dataset.embedded,'原文');
   assert(get('#paper').clientHeight>0&&book.clientHeight>0,'分屏');
@@ -52,13 +66,18 @@ async function openPage(url,width){
   assert(book.contentDocument===doc&&input===get('#slider')&&input.value==='8','切换保留');
   assert([...d.querySelectorAll('#results a')].every(a=>a.hash.startsWith('#L')),'首页课堂入口');
   const win=frame.contentWindow;
-  await new Promise(done=>{
-   win.addEventListener('hashchange',()=>get('#original iframe').addEventListener('load',done,{once:true}),{once:true});
-   win.location.hash='L6-02/ch1';
-  });
+  const changed=event(win,'hashchange','切换到度规');
+  win.location.hash='L6-02/ch1';await changed;
+  assert(!get('#original iframe'),'导学模式不应预加载原文');
+  view('pair');
+  await waitUntil(()=>get('#original iframe')?.contentDocument?.getElementById('s-L6-02-02'),'度规对照原文');
   assert(get("#courseBack").getAttribute("href").startsWith("vol7/index.html")&&get("#courseBack").hash==="#ch1","返回原章节");
   assert(get("#paper").textContent.includes("极坐标")&&get("#fullText").hash==="#s-L6-02-02","度规互动课与原文");
   assert(get('#paper').scrollWidth<=get('#paper').clientWidth+2,'导读溢出');
+  const leaving=event(frame,'load','独立阅读实跳');
+  get('#fullText').click();
+  await leaving;
+  assert(frame.contentWindow.location.pathname.endsWith('/vol7/L6-02.html')&&frame.contentWindow.location.hash==='#s-L6-02-02','独立阅读原生导航');
   result.textContent+=' 对照 '+width;
   frame.remove();
  }
