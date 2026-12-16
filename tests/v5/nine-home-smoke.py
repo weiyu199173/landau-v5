@@ -46,18 +46,24 @@ with s["host"]() as url, sync_playwright() as p:
             page.evaluate("Promise.all([...document.querySelectorAll('.journey-layer img')].map(img=>img.decode()))")
             page.wait_for_function("LandauHomeJourney.getState()?.ready.every(Boolean)")
             page.screenshot(path=str(args.shots/f"{width}-01.png"))
+        anchors=[]
         for n,eid in enumerate(chapters[1:],2):
             ch=chapter(page,eid)
             expect(ch.get_by_text("读对应课节")).to_have_count(1)
             expect(ch.get_by_text("进入本卷")).to_have_count(1)
+            rect=ch.locator(".nineBench").bounding_box()
+            assert rect and rect["x"]>=0 and rect["x"]+rect["width"]<=width+1, (eid,rect)
             if width>=1280:
-                rect=ch.locator(".nineBench").bounding_box()
-                assert rect and rect["x"]+rect["width"] < width*.55, (eid,rect)
+                assert rect["width"] < width*.61, (eid,rect)
+                anchors.append((rect["x"]+rect["width"]/2)/width)
             if args.shots:
                 page.evaluate("(id)=>document.getElementById(id).scrollIntoView()",eid)
                 page.wait_for_function("(name)=>window.LandauHomeJourney?.getState()?.scene === name",arg=scenes[n-1])
                 page.evaluate("new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)))")
                 page.screenshot(path=str(args.shots/f"{width}-{n:02}.png"))
+        if width>=1280:
+            assert any(x<.39 for x in anchors) and any(x>.61 for x in anchors),anchors
+            assert len(set(round(x*10) for x in anchors))>=3,anchors
         zero_error(page,width)
         page.locator('[data-p="180"]').click()
         expect(page.locator("#amp")).to_have_text("0.00 A")

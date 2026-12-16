@@ -5,17 +5,18 @@ if(root.LandauHomeJourney)return;
 const SCENES=Object.freeze(['black-hole','moon','comet','rings','binary','neutron-star','pillars','lens','galaxy']);
 const LEGACY=Object.freeze(['black-hole','neutron-star','pillars','rings','galaxy','afterglow']);
 const NINE_SHOTS=[
- // [end-scale addition, start/end x in vw, start/end y in vh]; each remains an art-only move.
- [.13,.45,-2.1,.38,-.65],      // crossing the black-hole silhouette
- [.15,3.1,-2.45,.9,-.95],     // Moon: the rim slides into view
- [.14,3.7,-3.1,1.3,-.6],      // comet: follow the tail
- [.12,3.5,-2.65,.6,-.85],     // rings: travel along the plane
- [.14,2.85,-2.45,1.15,-1.1],  // binary: open the separation
- [.15,3.55,-2.7,.9,-1.25],    // neutron star: approach the beam
- [.13,3.65,-3.0,1.2,-.75],    // pillars: track the dust silhouette
- [.13,3.15,-2.35,.8,-1.0],    // lens: move across the arc
- [.17,3.45,-2.9,1.25,-1.3]    // galaxy: reveal the spiral
+ // [start/end overscan, start/end x in vw, start/end y in vh]
+ [1.091,1.228,.45,-2.2,.4,-1.2],    // approach the black-hole rim
+ [1.204,1.103,2.9,1.0,3.5,-1.7],    // rise and pull back from the Moon
+ [1.096,1.143,-3.4,3.35,-2.0,1.9],  // cross diagonally with the comet
+ [1.106,1.222,3.55,-3.4,.6,-1.7],   // skim across the ring plane
+ [1.152,1.191,1.7,-1.8,2.7,-2.3],   // open the vertical separation
+ [1.11,1.169,-2.6,1.0,-1.9,1.7],    // bend into the light beam
+ [1.1,1.237,2.05,-2.1,.6,-.3],      // push into stellar dust
+ [1.19,1.14,-2.9,1.75,.8,-1.45],    // follow the curved edge
+ [1.237,1.105,1.5,-1.25,-.7,1.35]   // pull back to the final wide shot
 ];
+const NINE_WINDOWS=[[.20,.79],[.28,.79],[.19,.76],[.25,.84],[.27,.72],[.21,.83],[.20,.78],[.16,.85]];
 const EPS=.0001,clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)),mix=(a,b,k)=>a+(b-a)*k;
 const smooth=(n,a,b)=>{const x=clamp((n-a)/(b-a));return x*x*(3-2*x)};
 const LEGACY_CAMERAS=[
@@ -39,7 +40,7 @@ function interpolate(anchors,y){
 function desired(phase,reduced=false,count=SCENES.length){
  // A chapter owns its arrival, then two neighboring plates overlap for 60% of the leg.
  // Exact chapter phases 0…8 are pure holds, independent of chapter height.
- const timing=count===SCENES.length?Array.from({length:8},(_,i)=>[i+.20,i+.80]):count<=3?[[.74,2.18],[2.48,4.28]]:[[.24,1.18],[1.25,2.20],[2.29,3.23],[3.29,4.24],[4.31,5]];
+ const timing=count===SCENES.length?NINE_WINDOWS.map(([a,b],i)=>[i+a,i+b]):count<=3?[[.74,2.18],[2.48,4.28]]:[[.24,1.18],[1.25,2.20],[2.29,3.23],[3.29,4.24],[4.31,5]];
  const w=[1];
  for(let i=0;i<count-1;i++){
   const k=smooth(phase,...timing[i]);for(let j=0;j<w.length;j++)w[j]*=1-k;w.push(k);
@@ -49,10 +50,10 @@ function desired(phase,reduced=false,count=SCENES.length){
 }
 function camera(index,phase,edition=SCENES.length){
  if(edition===SCENES.length){
-  const [z,x0,x1,y0,y1]=NINE_SHOTS[index]??NINE_SHOTS[0];
+  const [z0,z1,x0,x1,y0,y1]=NINE_SHOTS[index]??NINE_SHOTS[0];
   const k=smooth(phase,index-1,index+1);
   // Overscan from 1.045+ covers a ~3.7vw move even on a narrow viewport.
-  return {zoom:1.082+z*k,x:mix(x0,x1,k),y:mix(y0,y1,k)};
+  return {zoom:mix(z0,z1,k),x:mix(x0,x1,k),y:mix(y0,y1,k)};
  }
  const table=LEGACY_CAMERAS[index]??LEGACY_CAMERAS[0];let a=table[0],b=table[0];
  if(phase>=table.at(-1)[0])a=b=table.at(-1);
@@ -93,7 +94,9 @@ function mount(home){
  mounted?.dispose();
  const doc=home.ownerDocument,w=doc.defaultView??root;
  const sky=home.querySelector('.journey-sky');if(!sky)return null;
- const toggle=home.querySelector('#filmMotion');let stillMode=false;
+ const toggle=home.querySelector('#filmMotion'),dock=doc.getElementById('filmMotionDock');
+ const storeKey='landau.v5.stillSky';let stillMode=false;
+ try{stillMode=w.sessionStorage?.getItem(storeKey)==='true'}catch{}
  const find=id=>sky.querySelector('[data-journey-scene="'+id+'"]');
  const frameNodes=[...home.querySelectorAll('[data-frame]')];
  const nine=frameNodes.some(el=>el.getAttribute('data-frame')==='09')||!!find('moon');
@@ -159,9 +162,16 @@ function mount(home){
   const chapter=String(Math.min(scenes.length,Math.floor(phase+.5)+1)).padStart(2,'0');
   const mode=usable?(reduced?'reduced':'continuous'):'static';
   value={phase,progress:phase/endPhase,chapter,weights,scene:scenes[dominant],mode};
-  if(toggle){const label=media?.matches?'系统低动态已开启':stillMode?'恢复流动镜头':'改用静态观览';
+  const label=media?.matches?'系统低动态已开启':stillMode?'恢复流动镜头':'改用静态观览';
+  if(toggle){
    if(toggle.textContent!==label)toggle.textContent=label;
-   attr(toggle,'aria-pressed',reduced);toggle.disabled=!!media?.matches;
+   attr(toggle,'aria-pressed',reduced);if(toggle.disabled!==!!media?.matches)toggle.disabled=!!media?.matches;
+  }
+  if(dock){
+   const hide=phase<.55||!usable||!!media?.matches;
+   if(dock.hidden!==hide&&!(hide&&doc.activeElement===dock))dock.hidden=hide;
+   attr(dock,'aria-label',label);attr(dock,'title',label);attr(dock,'aria-pressed',reduced);
+   if(dock.disabled!==!!media?.matches)dock.disabled=!!media?.matches;
   }
   attr(home,'data-journey-mode',mode);attr(home,'data-journey-ready',usable);
   attr(home,'data-journey-scene',value.scene);
@@ -195,7 +205,10 @@ function mount(home){
   listen(image,'error',()=>{states[i].ready=false;states[i].failed=true;attr(layer,'data-journey-image-error','true');schedule()});
   if(image.complete&&image.getAttribute('src')&&!image.naturalWidth)states[i].failed=true;
  }
- listen(toggle,'click',()=>{stillMode=!stillMode;updateGeometry()});
+ const toggleMotion=()=>{stillMode=!stillMode;try{w.sessionStorage?.setItem(storeKey,String(stillMode))}catch{}updateGeometry()};
+ listen(toggle,'click',toggleMotion);
+ listen(dock,'click',toggleMotion);
+ listen(dock,'blur',schedule);
  listen(w,'scroll',schedule,{passive:true});
  listen(w,'resize',()=>{size();schedule()},{passive:true});
  listen(w,'orientationchange',()=>{size(true);schedule()},{passive:true});
@@ -214,7 +227,7 @@ function mount(home){
  const getState=()=>({...value,scenes:scenes.slice(),weights:value.weights.slice(),ready:states.map(s=>s.ready)});
  const dispose=()=>{
   if(disposed)return;disposed=true;if(raf)cancel(raf);observer?.disconnect();visibility?.disconnect();off.forEach(fn=>fn());
-  home.removeAttribute('data-journey-mode');home.removeAttribute('data-journey-scene');home.removeAttribute('data-journey-ready');
+  home.removeAttribute('data-journey-mode');home.removeAttribute('data-journey-scene');home.removeAttribute('data-journey-ready');if(dock)dock.hidden=true;
   if(mounted?.home===home)mounted=null;
  };
  mounted={home,dispose,getState};size(true);schedule();return dispose;

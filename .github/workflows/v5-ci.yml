@@ -56,3 +56,5 @@ jobs:
         run: python3 tests/v5/nine-home-smoke.py --width 390 --width 1440
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/home-journey-seams.py --width 390 --width 1440
+      - if: matrix.engine == 'chromium'
+        run: python3 tests/v5/celestial-recut-smoke.py

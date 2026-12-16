@@ -83,3 +83,16 @@
 }
 @media print{#home .journey-sky{display:none!important}}
 @media(forced-colors:active){#home .journey-sky{display:none!important}}
+
+/* Home motion stays in the header, off the canvas and the experimental controls. */
+.v5Header .journeyMotionDock{
+ flex:0 0 auto;box-sizing:border-box;width:44px;height:44px;padding:0;display:grid;place-items:center;
+ color:#e9f5ff;background:#0b1625f3;border:1px solid #a7cad478;border-radius:50%;
+}
+.v5Header .journeyMotionDock[hidden],body.study .v5Header .journeyMotionDock,body:has(#home[hidden]) .v5Header .journeyMotionDock{display:none}
+.v5Header .journeyMotionDock:focus-visible{outline:2px solid #ffe7ac;outline-offset:3px}
+.v5Header .journeyMotionDock span{box-sizing:border-box;width:12px;height:12px;border-inline:3px solid currentColor}
+.v5Header .journeyMotionDock[aria-pressed=true] span{width:0;height:0;border:7px solid transparent;border-inline-start:10px solid currentColor;border-inline-end:0;translate:1px 0}
+@media(max-width:380px){
+ .v5Header .journeyMotionDock{width:36px;border-radius:12px}
+}
