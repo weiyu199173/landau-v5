@@ -7,6 +7,8 @@ const indexes=volumes.map(dir=>dir+'/index.html');
 const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
 const resource=/(<(?:script|link)\b[^<>]*?\b(?:src|href)=")([^"]+)(")/gi;
 const theme=/<script data-reader-theme="1" src="\.\.\/assets\/paper\.js(?:\?courses=[a-f0-9]+)?"><\/script>/;
+const sharedScene=/(<(?:script|link)\b[^<>]*?\b(?:src|href)="\.\.\/v5\/scene-system\.(?:js|css))(?:\?release=[a-f0-9]{12})?/gi;
+const sceneRefs=(html,release='')=>html.replace(sharedScene,(_all,base)=>base+(release?'?release='+release:''));
 const symbols='<script src="../assets/symbols.js"></script>';
 function sitePath(url){
  const m=url.match(/^(\.?\/)?([a-z0-9._/-]+\.(?:js|css))(?:\?[^#]*)?$/i);
@@ -20,7 +22,7 @@ function generate(read){
   return prefix+(p??url)+suffix;
  };
  const normalized=home.replace(meta,'').replace(resource,visit);
- const hierarchy=indexes.map(p=>[p,read(p).toString().replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
+ const hierarchy=indexes.map(p=>[p,sceneRefs(read(p).toString()).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
  const assets=Object.fromEntries([...paths].sort().map(p=>[p,hash(read(p))]));
  const release=hash(JSON.stringify([normalized,hierarchy,assets])).slice(0,12);
  const updated=normalized.replace(resource,(all,prefix,url,suffix)=>{
@@ -34,7 +36,7 @@ function generate(read){
  for(const p of indexes){
   const html=read(p).toString();
   assert.ok(html.includes(symbols),p+' 缺少教材目录脚本');
-  out[p]=theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols);
+  out[p]=sceneRefs(theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols),release);
  }
  out['v5/release.json']=JSON.stringify({format:'landau-v5-release',version:1,release,volumes:indexes,assets},null,2)+'\n';
  return {release,out};
