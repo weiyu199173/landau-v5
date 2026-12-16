@@ -1,0 +1,192 @@
+/* Continuous, scroll-coupled home scene. Never moves the scroll position, changes geometry or owns the foreground. */
+(function(root){
+'use strict';
+if(root.LandauHomeJourney)return;
+const SCENES=['black-hole','neutron-star','pillars','rings','galaxy','afterglow'];
+const EPS=.0001,clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)),mix=(a,b,k)=>a+(b-a)*k;
+const smooth=(n,a,b)=>{const x=clamp((n-a)/(b-a));return x*x*(3-2*x)};
+const CAMERAS=[
+ // Each control is [chapter phase, zoom, horizontal viewport %, vertical viewport %].
+ [[0,1.035,0,0],[1.15,1.13,-1.4,-.7],[2.27,1.245,-4.4,-2.2]],
+ [[.6,1.19,4.4,1.1],[1.98,1.095,1.1,.15],[2.84,1.14,-1.45,-.72],[4.28,1.235,-3.25,-1.9]],
+ [[1.38,1.19,4.55,1.5],[2.39,1.105,1.65,.3],[3.76,1.17,-.5,-.55],[5,1.225,-1.8,-1.3]],
+ [[2.30,1.186,4.1,1.05],[3.13,1.102,1.02,.12],[4.45,1.19,-2.7,-1.22]],
+ [[3.32,1.19,3.9,1.1],[4.23,1.112,1.12,.35],[5,1.18,-1.4,-1.18]],
+ [[4.24,1.13,2.7,.92],[5,1.205,-.66,-.39]]
+];
+function interpolate(anchors,y){
+ if(!anchors.length)return 0;
+ if(y<=anchors[0].y)return anchors[0].phase;
+ for(let i=1;i<anchors.length;i++){
+  const a=anchors[i-1],b=anchors[i];
+  if(y<=b.y)return mix(a.phase,b.phase,clamp((y-a.y)/Math.max(1,b.y-a.y)));
+ }
+ return anchors.at(-1).phase;
+}
+function desired(phase,reduced=false,count=3){
+ const timing=count<=3?[[.74,2.18],[2.48,4.28]]:[[.24,1.18],[1.25,2.20],[2.29,3.23],[3.29,4.24],[4.31,5]];
+ const w=[1];
+ for(let i=0;i<count-1;i++){
+  const k=smooth(phase,...timing[i]);for(let j=0;j<w.length;j++)w[j]*=1-k;w.push(k);
+ }
+ if(!reduced)return w;
+ const top=w.indexOf(Math.max(...w));return w.map((_,i)=>i===top?1:0);
+}
+function camera(index,phase){
+ const table=CAMERAS[index];let a=table[0],b=table[0];
+ if(phase>=table.at(-1)[0])a=b=table.at(-1);
+ else for(let i=1;i<table.length;i++){if(phase<=table[i][0]){a=table[i-1];b=table[i];break}}
+ const k=a===b?0:smooth(phase,a[0],b[0]);
+ return {zoom:mix(a[1],b[1],k),x:mix(a[2],b[2],k),y:mix(a[3],b[3],k)};
+}
+function allocate(w,ready,admit){
+ const result=w.map(()=>0);
+ for(let i=0;i<w.length;i++){
+  if(!w[i])continue;
+  const self=ready[i]?admit[i]:0;
+  result[i]+=w[i]*self;
+  if(self>=1)continue;
+  // While an image is missing or warming, keep the nearest other completed shot, not a black flash.
+  let other=-1;
+  for(let d=1;d<ready.length;d++){
+   if(i-d>=0&&ready[i-d]){other=i-d;break}
+   if(i+d<ready.length&&ready[i+d]){other=i+d;break}
+  }
+  if(other<0&&ready[i])other=i;
+  if(other>=0)result[other]+=w[i]*(1-self);
+ }
+ const sum=result.reduce((a,b)=>a+b,0);
+ return sum>EPS?result.map(x=>x/sum):result;
+}
+function alphas(weights){
+ const a=weights.map(()=>0);let remaining=1;
+ // CSS paints front-to-back in reverse order. An opaque lower layer avoids the midpoint loss of two half-opacity images.
+ for(let i=weights.length-1;i>=0;i--){
+  a[i]=remaining>1e-12?clamp(weights[i]/remaining):0;
+  remaining=Math.max(0,remaining-weights[i]);
+ }
+ return a;
+}
+let mounted=null;
+function mount(home){
+ if(!home?.ownerDocument)return null;
+ if(mounted?.home===home)return mounted.dispose;
+ mounted?.dispose();
+ const doc=home.ownerDocument,w=doc.defaultView??root;
+ const sky=home.querySelector('.journey-sky');if(!sky)return null;
+ const toggle=home.querySelector('#filmMotion');let stillMode=false;
+ const find=id=>sky.querySelector('[data-journey-scene="'+id+'"]');
+ const layers=SCENES.map(find);
+ while(layers.length>3&&!layers.at(-1))layers.pop();
+ if(!layers.slice(0,3).every(Boolean))return null;
+ const scenes=SCENES.slice(0,layers.length),opening=()=>scenes.map((_,i)=>i===0?1:0);
+ const frames=[...home.querySelectorAll('[data-frame]')].map(el=>({el,phase:Number(el.getAttribute('data-frame'))-1})).filter(o=>Number.isInteger(o.phase)&&o.phase>=0&&o.phase<=5).sort((a,b)=>a.phase-b.phase);
+ if(frames.length<2)return null;
+ const media=w.matchMedia?.('(prefers-reduced-motion: reduce)'),forced=w.matchMedia?.('(forced-colors: active)');
+ const now=()=>w.performance?.now?.()??Date.now();
+ const request=w.requestAnimationFrame?.bind(w)??(cb=>w.setTimeout(()=>cb(now()),16));
+ const cancel=w.cancelAnimationFrame?.bind(w)??w.clearTimeout.bind(w);
+ const off=[],states=layers.map(layer=>({ready:false,failed:!layer,since:0}));
+ const older=new WeakMap();
+ let disposed=false,raf=0,dirty=true,observer=null,visibility=null,anchors=[],viewport=0,nativeHeight=0,nativeWidth=0,inView=true;
+ let value={phase:0,progress:0,chapter:'01',weights:opening(),scene:scenes[0],mode:'static'};
+ const listen=(el,type,callback,opts)=>{if(!el)return;el.addEventListener(type,callback,opts);off.push(()=>el.removeEventListener(type,callback,opts));};
+ const attr=(el,k,v)=>{const s=String(v);if(el.getAttribute(k)!==s)el.setAttribute(k,s)};
+ function css(el,key,val){
+  let p=older.get(el);if(!p){p={};older.set(el,p)}
+  if(p[key]!==val){el.style.setProperty(key,val);p[key]=val}
+ }
+ function size(force=false){
+  const vw=doc.documentElement.clientWidth||w.innerWidth,vh=doc.documentElement.clientHeight||w.innerHeight;
+  if(force||!viewport||Math.abs(vw-nativeWidth)>1||Math.abs(vh-nativeHeight)>82){
+   nativeWidth=vw;nativeHeight=vh;viewport=vh;dirty=true;
+  }
+ }
+ function measure(scroll){
+  size();
+  anchors=frames.map(({el,phase},i)=>{
+   const r=el.getBoundingClientRect();
+   let y=scroll+r.top+(i===0?Math.min(r.height*.27,viewport*.34):Math.min(r.height*.42,viewport*.62));
+   if(i===0)y=Math.min(y,scroll+home.getBoundingClientRect().top+viewport*.49);
+   return {phase,y};
+  });
+  for(let i=1;i<anchors.length;i++)anchors[i].y=Math.max(anchors[i-1].y+1,anchors[i].y);
+  dirty=false;
+ }
+ function schedule(){
+  if(!raf&&!disposed&&!doc.hidden&&inView&&!home.hidden)raf=request(paint);
+ }
+ function paint(time){
+  raf=0;if(disposed||doc.hidden||home.hidden||!inView)return;
+  const scroll=w.scrollY||doc.documentElement.scrollTop||0;
+  if(dirty)measure(scroll);
+  const phase=clamp(interpolate(anchors,scroll+viewport*.54),0,5),reduced=!!media?.matches||stillMode;
+  const target=desired(phase,reduced,scenes.length),ready=states.map(x=>x.ready);
+  const stamp=Number.isFinite(time)?time:now();
+  const admit=states.map(x=>!x.ready?0:reduced||x.since===0?1:smooth(stamp-x.since,0,220));
+  // Until the opening poster can render, leave the underlying V5 intro intact.
+  const usable=!forced?.matches&&(ready[0]||(states[0].failed&&phase>=1.14&&ready.some(Boolean)));
+  const weights=usable?allocate(target,ready,admit):opening();
+  const opacity=alphas(weights),dominant=weights.indexOf(Math.max(...weights));
+  const chapter=String(Math.min(6,Math.floor(phase+.5)+1)).padStart(2,'0');
+  const mode=usable?(reduced?'reduced':'continuous'):'static';
+  value={phase,progress:phase/5,chapter,weights,scene:scenes[dominant],mode};
+  if(toggle){const label=media?.matches?'系统低动态已开启':stillMode?'恢复流动镜头':'改用静态观览';
+   if(toggle.textContent!==label)toggle.textContent=label;
+   attr(toggle,'aria-pressed',reduced);toggle.disabled=!!media?.matches;
+  }
+  attr(home,'data-journey-mode',mode);attr(home,'data-journey-ready',usable);
+  attr(home,'data-journey-scene',value.scene);
+  attr(sky,'data-journey-chapter',chapter);
+  css(sky,'--journey-progress',(phase/5).toFixed(5));
+  if(usable)css(home,'--journey-hero-alpha',reduced?'0':(1-smooth(phase,.01,.82)).toFixed(4));
+  else css(home,'--journey-hero-alpha','1');
+  for(const [i,layer] of layers.entries()){
+   if(!layer)continue;
+   const cam=reduced?{zoom:1.07,x:0,y:0}:camera(i,phase);
+   css(layer,'--journey-opacity',(ready[i]?opacity[i]:0).toFixed(4));
+   css(layer,'--journey-zoom',cam.zoom.toFixed(5));
+   css(layer,'--journey-x',cam.x.toFixed(4)+'vw');
+   css(layer,'--journey-y',cam.y.toFixed(4)+'vh');
+   attr(layer,'data-journey-visible',usable&&ready[i]&&opacity[i]>EPS);
+  }
+  if(usable&&!reduced&&target.some((weight,i)=>weight>EPS&&ready[i]&&admit[i]<1))schedule();
+ }
+ function updateGeometry(){dirty=true;schedule()}
+ for(const [i,layer] of layers.entries()){
+  if(!layer)continue;
+  const image=layer.matches('img')?layer:layer.querySelector('img');
+  if(!image){states[i].ready=true;continue} // CSS poster or a root-authored native SVG.
+  if(image.complete&&image.naturalWidth>0){states[i].ready=true;continue}
+  listen(image,'load',()=>{states[i].ready=true;states[i].failed=false;states[i].since=now();schedule()});
+  listen(image,'error',()=>{states[i].ready=false;states[i].failed=true;attr(layer,'data-journey-image-error','true');schedule()});
+  if(image.complete&&image.getAttribute('src')&&!image.naturalWidth)states[i].failed=true;
+ }
+ listen(toggle,'click',()=>{stillMode=!stillMode;updateGeometry()});
+ listen(w,'scroll',schedule,{passive:true});
+ listen(w,'resize',()=>{size();schedule()},{passive:true});
+ listen(w,'orientationchange',()=>{size(true);schedule()},{passive:true});
+ listen(w,'hashchange',updateGeometry);
+ listen(w,'pageshow',updateGeometry);
+ listen(doc,'visibilitychange',()=>{if(doc.hidden&&raf){cancel(raf);raf=0}else updateGeometry()});
+ if(media?.addEventListener)listen(media,'change',updateGeometry);
+ if(forced?.addEventListener)listen(forced,'change',updateGeometry);
+ if(typeof w.ResizeObserver==='function'){observer=new w.ResizeObserver(updateGeometry);for(const {el} of frames)observer.observe(el);}
+ if(typeof w.IntersectionObserver==='function'){
+  visibility=new w.IntersectionObserver(entries=>{inView=entries[0]?.isIntersecting??true;
+   if(inView)updateGeometry();else if(raf){cancel(raf);raf=0}
+  });
+  visibility.observe(home);
+ }
+ const getState=()=>({...value,scenes:scenes.slice(),weights:value.weights.slice(),ready:states.map(s=>s.ready)});
+ const dispose=()=>{
+  if(disposed)return;disposed=true;if(raf)cancel(raf);observer?.disconnect();visibility?.disconnect();off.forEach(fn=>fn());
+  home.removeAttribute('data-journey-mode');home.removeAttribute('data-journey-scene');home.removeAttribute('data-journey-ready');
+  if(mounted?.home===home)mounted=null;
+ };
+ mounted={home,dispose,getState};size(true);schedule();return dispose;
+}
+root.LandauHomeJourney=Object.freeze({mount,getState:()=>mounted?.getState()??null,interpolate,desired,camera,alphas,allocate});
+const boot=()=>mount(root.document?.getElementById('home'));
+if(root.document?.readyState==='loading')root.document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})(globalThis);

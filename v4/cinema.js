@@ -61,7 +61,7 @@
  }
  function draw(el){
   const i=Number(el.dataset.film);
-  if(!el.isConnected||!colours[i])return;
+  if(!el.isConnected||!colours[i]||el.closest('#home.journey-home'))return;
   const source=scene(i);if(!source)return;
   const small=el.matches('.toc-item,.result');
   const canvas=document.createElement('canvas');
@@ -98,13 +98,13 @@
  document.addEventListener('visibilitychange',pump);
  function find(node){
   if(node.nodeType!==1||node.matches('canvas,svg,.katex'))return;
-  if(node.matches('[data-film]'))observer.observe(node);
-  node.querySelectorAll('[data-film]').forEach(e=>observer.observe(e));
+  if(node.matches('[data-film]')&&!node.closest('#home.journey-home'))observer.observe(node);
+  node.querySelectorAll('[data-film]').forEach(e=>{if(!e.closest('#home.journey-home'))observer.observe(e);});
  }
  find(document.body);
  new MutationObserver(records=>{
   for(const r of records){
-   if(r.type==='attributes')observer.observe(r.target);
+   if(r.type==='attributes'){if(!r.target.closest('#home.journey-home'))observer.observe(r.target);}
    else for(const node of r.addedNodes)find(node);
   }
  }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-film']});

@@ -1,264 +1,299 @@
 #!/usr/bin/env python3
-"""Landau V5 L5-01 original procedural film. Python 3 + Pillow + NumPy + FFmpeg.
-No stock textures, models, music or external asset paths. Noto CJK is a system font.
-Run from repo root:
-  python v5/spacetime/media/render-retarded-light.py --out v5/spacetime/media
+"""Original Landau V5 ‘after the black hole’ film (L5-01).
+Python 3, NumPy, Pillow, FFmpeg/libvpx, a system Noto Sans CJK. Scene art is
+deterministic and procedural without external images. Optional --plates uses
+authorized project plates: the first two are original concept art. The
+third may be the JWST NIRCam ‘Pillars of Creation’ image; use --jwst for
+on-screen credit when providing it. See README.md for the full credit.
+No online font, texture or reference asset is needed during rendering.
 """
 from __future__ import annotations
 import argparse, math, shutil, subprocess
-from pathlib import Path
 from functools import lru_cache
+from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageChops,ImageOps
 
 W,H,FPS,DURATION=1280,720,24,15
-INTRO=2*FPS
-FRAMES_PER_MODEL_SECOND=4*FPS
-A_FRAME=INTRO+FRAMES_PER_MODEL_SECOND
-B_FRAME=INTRO+2*FRAMES_PER_MODEL_SECOND
+START,A_ARRIVES,B_ARRIVES=48,144,240
 BEACONS=np.array([[0.,0.,0.],[1.,0.,0.],[2.,0.,0.]])
-ICE=(146,223,243)
-FOG=(112,153,187)
-TEAL=(108,255,216)
-GOLD=(255,198,131)
-WHITE=(233,245,255)
-NAVY=(8,18,28)
-FONT_REG='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'
-FONT_BOLD='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
+INK=(5,14,24); TEXT=(238,247,251); DIM=(154,188,205)
+AQUA=(123,242,221); GOLD=(255,209,150); WAIT=(123,162,180)
+MESH=(35,69,82)
 
 @lru_cache(None)
-def font(size, bold=False):
-    f=Path(FONT_BOLD if bold else FONT_REG)
-    if f.is_file():
-        return ImageFont.truetype(str(f),size,index=2)
-    proc=subprocess.run(['fc-match','-f','%{file}','sans:lang=zh-cn'],capture_output=True,text=True,check=True)
-    return ImageFont.truetype(proc.stdout.strip(),size)
+def ft(size,bold=False):
+    p=Path('/usr/share/fonts/opentype/noto')/('NotoSansCJK-Bold.ttc' if bold else 'NotoSansCJK-Regular.ttc')
+    if p.is_file(): return ImageFont.truetype(str(p),size,index=2)
+    a=subprocess.run(['fc-match','-f','%{file}','sans:lang=zh-cn'],capture_output=True,text=True,check=True)
+    return ImageFont.truetype(a.stdout.strip(),size)
 
-def model(frame):
-    # 1 world length unit = 1 light-second; the wave propagates at 1 world unit / s.
-    # Event semantics use integers, avoiding floating-point arrival boundary wobble.
-    return max(0,(frame-INTRO)/FRAMES_PER_MODEL_SECOND), frame>=INTRO, frame>=A_FRAME, frame>=B_FRAME
+def caption(d,p,s,size,color=TEXT,bold=False,anchor='mm'):
+    d.text(p,s,font=ft(size,bold),fill=color,anchor=anchor)
 
-def smooth(a,b,x):
-    q=max(0,min(1,(x-a)/(b-a)))
-    return q*q*(3-2*q)
+def eased(lo,hi,t):
+    x=max(0,min(1,(t-lo)/(hi-lo)))
+    return x*x*(3-2*x)
 
-def sky():
-    """Seeded procedural dark sky, soft dust band, and a deliberately non-model horizon."""
-    rng=np.random.default_rng(1749)
-    y,x=np.mgrid[0:360,0:640]
-    dust=np.maximum(0,1-np.abs(y-(228-.18*x))/145.0)
-    radial=np.exp(-(((x-515)/205)**2+((y-135)/160)**2))
-    halo=np.exp(-(((x-123)/170)**2+((y-240)/165)**2))
-    horizon=np.sqrt(((x-358)/1.05)**2+(y-538)**2)
-    edge=np.exp(-((horizon-284)/8)**2)
-    cut=1-.79*(horizon<281)
-    grain=rng.normal(0,0.64,x.shape)
-    rgb=np.stack([(3+3*dust+6*radial+2*halo+6*edge)*cut+grain,
-                  (8+6*dust+9*radial+5*halo+13*edge)*cut+grain,
-                  (18+13*dust+10*radial+13*halo+19*edge)*cut+0.9*grain],axis=-1)
-    im=Image.fromarray(np.uint8(np.clip(rgb,0,255))).resize((W,H),Image.Resampling.BICUBIC)
-    d=ImageDraw.Draw(im)
-    for _ in range(156):
-        sx,sy=rng.uniform(0,W),rng.uniform(0,575)
-        if (((sx/2-358)/1.05)**2+(sy/2-538)**2)<283**2 or (540<sx<760 and sy<210):
-            continue
-        a=int(rng.uniform(19,91))
-        col=(a,min(255,a+14),min(255,a+35))
-        d.point((int(sx),int(sy)), fill=col)
-        if a>87:
-            d.ellipse((sx-1.1,sy-1.1,sx+1.1,sy+1.1),fill=col)
-    return im
-SKY=sky()
-DEG=math.pi/180
-TH=np.linspace(0,2*math.pi,93)
-COS=np.cos(TH)
-SIN=np.sin(TH)
+def values(frame):
+    return max(0,(frame-START)/96), frame>=START, frame>=A_ARRIVES, frame>=B_ARRIVES
 
-def camera(video):
-    # Convenience parameters only. This view transforms no physical state or event.
-    move=smooth(0.0,9.,video)
-    settle=smooth(10.,14.8,video)
-    a=(-112+27*move-7*settle)*DEG
-    b=(17+4*move-2*settle)*DEG
-    target=np.array([.97+0.13*move,0.,0.0])
-    offset=(5.51+0.7*move+0.15*settle)*np.array([math.cos(b)*math.cos(a),math.cos(b)*math.sin(a),math.sin(b)])
-    pos=target+offset
-    forward=-offset/np.linalg.norm(offset)
-    right=np.cross(forward,np.array([0.,0.,1.]))
-    right/=np.linalg.norm(right)
-    up=np.cross(right,forward)
-    def project(points):
-        delta=np.asarray(points)-pos
-        dist=delta@forward
-        # All visible assets stay in front of the camera over this sequence.
-        sx=640+1135*(delta@right)/np.maximum(.01,dist)
-        sy=344-1135*(delta@up)/np.maximum(.01,dist)
-        return [(float(x),float(y)) for x,y in zip(sx,sy)]
-    return project
+def paper(bg, seed):
+    d=ImageDraw.Draw(bg)
+    rng=np.random.default_rng(seed)
+    for k in range(250):
+        x,y=rng.integers([0,0],[W,580])
+        l=int(12+rng.beta(1.3,3.)*110)
+        if k%27==0:
+            d.line((x-3,y,x+3,y),fill=(l+7,l+10,l+19),width=1)
+            d.line((x,y-2,x,y+2),fill=(l+4,l+9,l+15),width=1)
+        d.point((x,y),fill=(l+24,l+29,l+39))
+    return bg
 
-def ring3(center, r, plane):
-    a=np.zeros((len(TH),3))
-    a[:,plane[0]]=COS*r
-    a[:,plane[1]]=SIN*r
-    return a+center
+PW,PH=704,396
+Y,X=np.mgrid[:PH,:PW]
+def soft_noise(seed):
+    gen=np.random.default_rng(seed)
+    field=np.zeros((PH,PW))
+    for size,a in [(5,1),(11,.48),(23,.28),(49,.17),(96,.08),(176,.045)]:
+        low=Image.fromarray(np.float32(gen.normal(0,1,(size,int(size*1.78)))))
+        field+=a*np.asarray(low.resize((PW,PH),Image.Resampling.BICUBIC))
+    return field
 
-def mix(a,b,t):
-    return tuple(int(x+(y-x)*t) for x,y in zip(a,b))
+def to_plate(chs,seed):
+    im=Image.fromarray(np.uint8(np.clip(np.stack(chs,axis=-1),0,255))).resize((W,H),Image.Resampling.BICUBIC)
+    sky=paper(Image.new('RGB',(W,H)),seed)
+    return ImageChops.screen(im,sky)
 
-def label(draw,xy,msg,sz,fill=WHITE,b=False,anchor='mm'):
-    draw.text(xy,msg,font=font(sz,b),fill=fill,anchor=anchor,stroke_width=0)
+def black_hole():
+    f=soft_noise(19);g=soft_noise(142)
+    x=X-500;y=Y-125
+    xp=.96*x-.28*y;yp=.28*x+.96*y
+    r=np.sqrt((xp*.98)**2+(yp*1.05)**2)
+    edge=np.exp(-((r-92+.8*f)/2.0)**2)
+    band=np.exp(-np.abs(r-94)/7.)
+    face=(r>=90)
+    sheet=np.exp(-np.abs(yp-12+4*f)/3.9)
+    disk=sheet*np.exp(-np.abs(xp)/166)*((np.abs(xp)>86)|(yp>13))
+    crown=.16+.82*np.clip(.53+xp/155+.1*g,0,1)
+    fire=(edge*.86+band*.25)*crown+disk*(.73+.41*g)
+    nearGlow=np.exp(-(np.hypot(xp,yp)/118)**2)
+    dust=np.clip(.39*f+.47,0,1)*np.exp(-(yp/114)**2)
+    oc=np.where(face,1.,.06)
+    return to_plate([oc*(3+26*dust+82*nearGlow)+244*fire,
+                     oc*(7+18*dust+35*nearGlow)+143*fire,
+                     oc*(15+28*dust+20*nearGlow)+63*fire],11)
 
-def diamond(d,x,y,r,stroke,fill=NAVY):
-    d.polygon([(x-r,y),(x,y-r*.65),(x+r,y),(x,y+r*.65)],fill=fill,outline=stroke,width=2)
+def neutron():
+    f=soft_noise(708);g=soft_noise(94)
+    x=X-497;y=Y-125
+    r=np.hypot(x,y)
+    u=.82*x+.57*y;v=-.57*x+.82*y
+    gl=np.exp(-(r/92)**2)
+    beam=np.exp(-np.abs(u-1.4*f)/(4+.055*np.abs(v)))*np.exp(-np.abs(v)/122)
+    inner=np.exp(-(r/13.)**2)
+    rings=(np.exp(-np.abs(r-26)/3.5)*.55+np.exp(-np.abs(r-46)/6)*.24)*np.clip(.55+g*.18,0,1)
+    bubble=np.clip(.42+.47*f,0,1)*np.exp(-((y+7-0.25*x)/93)**2)
+    i=.38*beam+1.24*inner+.53*rings
+    return to_plate([3+14*bubble+17*gl+230*i,
+                    8+21*bubble+45*gl+249*i,
+                    18+45*bubble+65*gl+255*i],21)
 
-def frame(i):
-    sec=i/FPS
-    t,firing,a,b=model(i)
-    im=SKY.copy()
-    beam=Image.new('RGBA',(W,H))
-    glow=Image.new('RGBA',(W//2,H//2))
-    p=camera(sec)
-    d=ImageDraw.Draw(im)
-    bd=ImageDraw.Draw(beam)
-    gd=ImageDraw.Draw(glow)
-    sx,sy=p(BEACONS)[0]
-    # Oblique, bounded local grid with physically equidistant divisions.
-    for lane in np.arange(-1.55,1.551,.32):
-        d.line(p([[-.62,lane,-.28],[2.72,lane,-.28]]),fill=(26,47,67),width=1)
-    for col in np.arange(-.60,2.641,.20):
-        d.line(p([[col,-1.51,-.28],[col,1.51,-.28]]),fill=(24,43,62),width=1)
-    base=p([[0,0,-.12],[2,0,-.12]])
-    d.line(base, fill=(85,152,179), width=2)
-    dashed=p([[2,0,-.12],[2.72,0,-.12]])
-    d.line(dashed, fill=(40,70,92), width=1)
+def pillars():
+    f=soft_noise(928);detail=soft_noise(611);fog=soft_noise(390)
+    # Three tapered, irregular molecular-cloud silhouettes rising against an emission nebula.
+    depths=[]
+    for x0,y0,xf,w in [(367,57,.42,53),(473,103,.36,36),(559,133,.30,23)]:
+        q=np.maximum(0,Y-y0)
+        spine=x0+xf*q+9*np.sin(q/43)+9*f
+        width=w*(.32+.68*np.minimum(1,q/183))+4.5*detail
+        pen=np.minimum(width-np.abs(X-spine), (Y-y0)*.77+12*f)
+        depths.append(pen)
+    depth=np.maximum.reduce(depths)
+    mask=np.clip(depth/12+.35,0,1)
+    rim=np.exp(-np.abs(depth-1)/5.2)
+    ripple=np.clip(.3+.50*detail+.14*fog,0,1)
+    back=np.exp(-(((X-478)/270)**2+((Y-130)/183)**2))
+    neb=(.60+.4*np.clip(fog,-1,1))*back
+    light=neb*(1-.87*mask)+mask*(.09+.23*ripple)
+    return to_plate([5+135*light+93*rim*back*(.8+.4*ripple),
+                     8+75*light+52*rim*back*(.8+.4*ripple),
+                     20+79*neb*(1-mask)+21*mask*(.35+ripple)+26*rim*back],118)
 
-    if firing and t>0:
-        radius=t
-        # These are three great-circle sections of the same spherical wave surface.
-        alpha=1-.35*smooth(1.9,2.8,t)
-        for plane,shade in [((0,1),(100,220,255)),((0,2),(131,189,255)),((1,2),(112,156,255))]:
-            curve=p(ring3(BEACONS[0],radius,plane))
-            bd.line(curve,fill=(*shade,int(105*alpha)),width=2)
-            gd.line([(x/2,y/2) for x,y in curve],fill=(*shade,int(145*alpha)),width=4)
-        wx,wy=p([[t,0,0]])[0]
-        bd.ellipse((wx-4,wy-4,wx+4,wy+4),fill=(193,246,255,240))
-        gd.ellipse((wx/2-9,wy/2-9,wx/2+9,wy/2+9),fill=(95,225,255,180))
+def scene_sources(folder):
+    if not folder:
+        return black_hole(),neutron(),pillars()
+    folder=Path(folder)
+    sets=[('black-hole.webp','black-hole-desktop.webp','horizon.webp','black-hole.png'),
+          ('neutron-star.webp','neutron.webp','neutron.png'),
+          ('pillars.webp','pillars-desktop.webp','pillars-original.png')]
+    out=[]
+    for j,names in enumerate(sets):
+        f=next((folder/n for n in names if (folder/n).is_file()),None)
+        if f is None:raise SystemExit(f'Missing --plates source(s) in {folder}: {names}')
+        with Image.open(f) as raw:
+            # Wide crop of the vertical NIRCam original without squashing the towers.
+            if j<2:
+                top=ImageOps.fit(raw.convert('RGB'),(W,458),Image.Resampling.LANCZOS,
+                                 centering=(.50,.56))
+                plate=Image.new('RGB',(W,H),(4,9,16))
+                plate.paste(top,(0,0))
+                out.append(plate)
+            else:
+                out.append(ImageOps.fit(raw.convert('RGB'),(W,H),Image.Resampling.LANCZOS,
+                           centering=(.50,.28) if raw.height>raw.width else (.50,.50)))
+    return tuple(out)
 
-    for j,(x,y) in enumerate(p(BEACONS)):
-        center=BEACONS[j]
-        lit=[True,a,b][j]
-        tint=[GOLD,TEAL,TEAL][j] if lit else FOG
-        # Detector scaffold depth is a visual symbol, not an object-size measurement.
-        outline=p(ring3(center,0.105,(1,2)))
-        outer=p(ring3(center+np.array([.022,0,0]),.147,(1,2)))
-        d.line(outline,fill=mix((25,52,71),tint,.68),width=2)
-        d.line(outer,fill=mix((21,41,59),tint,.37),width=1)
-        d.line(p([center+[0,0,-.18],center+[0,0,.19]]),fill=mix(FOG,tint,.3),width=1)
-        rad=7 if j==0 else 5
-        d.ellipse((x-rad,y-rad,x+rad,y+rad),fill=NAVY if not lit else tint,outline=tint,width=2)
-        if lit:
-            from_event=(i-[INTRO,A_FRAME,B_FRAME][j])/FPS
-            if 0<=from_event<0.80:
-                flare=9+from_event*36
-                bd.ellipse((x-flare,y-flare,x+flare,y+flare),outline=(*tint,int(190*(1-from_event/.80))),width=2)
-            r0=13 if j==0 else 10
-            gd.ellipse((x/2-r0,y/2-r0,x/2+r0,y/2+r0),fill=(*tint,146))
-    glow=glow.filter(ImageFilter.GaussianBlur(6)).resize((W,H),Image.Resampling.BILINEAR)
-    im=Image.alpha_composite(im.convert('RGBA'),glow)
-    im=Image.alpha_composite(im,beam).convert('RGB')
-    d=ImageDraw.Draw(im)
+SHADE=Image.new('RGBA',(W,H))
+SD=ImageDraw.Draw(SHADE)
+for yy in range(H):
+    low=eased(278,497,yy)
+    high=.45*(1-eased(7,225,yy))
+    SD.line((0,yy,W,yy),fill=(3,10,19,int(255*max(high,.95*low))),width=1)
 
-    # All teaching text is inside the central safe area; optional HTML/WEBVTT
-    # supplies the same operation and event information at narrower layouts.
-    title='光需要多久才能抵达？'
-    tag='LANDAU  V   /   L5–01  ·  场的传播延迟'
-    label(d,(640,44),tag,17,ICE)
-    label(d,(640,91),title,40,WHITE,True)
-    timer=f'模型时间   t = {t:0.2f} s'
-    d.rounded_rectangle((451,123,829,174),radius=8,fill=(9,24,36),outline=(70,124,151),width=1)
-    label(d,(640,147),timer,27,ICE,True)
-    label(d,(640,204),'静止的同一惯性系   /   真空   /   距离刻度：光秒',20,FOG)
-    points=p(BEACONS)
-    for j,(x,y) in enumerate(points):
-        tx=(438,640,842)[j]
-        ty=481
-        states=['待发射' if not firing else '发射 0.00 s','到达 1.00 s' if a else '等待信号','到达 2.00 s' if b else '等待信号']
-        ts=['源   ·   0','A   ·   1 光秒','B   ·   2 光秒']
-        st=[firing,a,b][j]
-        line_col=(94,148,164) if st else (55,83,107)
-        d.line([(x,y+20),(x,412),(tx,441)],fill=line_col,width=1)
-        width=184
-        d.rounded_rectangle((tx-width//2,441,tx+width//2,520),radius=8, fill=(9,23,36),
-                outline=(90,145,158) if st else (48,83,108),width=2 if st else 1)
-        label(d,(tx,461),ts[j],22,GOLD if j==0 else ICE,True)
-        label(d,(tx,495),states[j],21,TEAL if st and j else WHITE if st else FOG,st)
-    msg='先看距离，再预测谁会先收到。'
-    if firing:msg='波前向外传播；相机移动不会改变距离或到达时刻。'
-    if a:msg='A 先响：它离源只有 1 光秒。'
-    if b:msg='距离翻倍，单程延迟也翻倍：Δt = d/c。'
-    label(d,(640,571),msg,25,WHITE,True)
-    label(d,(640,610),'距离按物理单位标注；设备图标大小为示意。时间为慢放的模型时间。',18,FOG)
-    d.line((280,646,1000,646),fill=(55,89,118),width=1)
-    d.line((280,646,280+int(720*min(sec/DURATION,1)),646),fill=(98,187,205),width=2)
-    for tick,txt in [(2,'发射'),(6,'A 收到'),(10,'B 收到')]:
-        x=280+720*tick/DURATION
-        done=sec>=tick
-        diamond(d,x,646,5,TEAL if done else FOG,TEAL if done else NAVY)
-        label(d,(x,675),txt,18,TEAL if done else FOG)
-    return im
+def crop_at(base,z,cx,cy):
+    w,h=W/z,H/z
+    x=max(0,min(W-w,cx-w/2)); y=max(0,min(H-h,cy-h/2))
+    return base.transform((W,H),Image.Transform.EXTENT,(x,y,x+w,y+h),Image.Resampling.BILINEAR)
+
+def scenery(bp,s):
+    black=crop_at(bp[0],1.02+.48*eased(0,4.15,s),W*(.56+.1*eased(0,4.15,s)),H*.42)
+    if s<3.30:return black
+    star=crop_at(bp[1],1.31-.265*eased(3.8,8.1,s),W*(.67-.14*eased(4.3,8.,s)),H*.43)
+    if s<4.20:return Image.blend(black,star,eased(3.30,4.20,s))
+    if s<7.35:return star
+    pillars=crop_at(bp[2],1.19+.10*eased(7.35,15.,s),W*(.61-.11*eased(7.35,15,s)),H*.49)
+    if s<8.25:return Image.blend(star,pillars,eased(7.35,8.25,s))
+    return pillars
+
+theta=np.linspace(0.,math.tau,61)
+def wire(center,r,plane):
+    q=np.zeros((len(theta),3))
+    q[:,plane[0]]=r*np.cos(theta);q[:,plane[1]]=r*np.sin(theta)
+    return q+center
+
+def project(s):
+    # Same view volume is used in every shot. Only observation camera rotates.
+    yaw=math.radians(-122+44*eased(1.4,12.3,s));pitch=math.radians(20-.65*eased(7,12,s))
+    origin=np.array([1.,0.,0.])
+    delta=6*np.array([math.cos(yaw)*math.cos(pitch),math.sin(yaw)*math.cos(pitch),math.sin(pitch)])
+    pos=origin+delta; f=-delta/np.linalg.norm(delta)
+    r=np.cross(f,[0,0,1]);r/=np.linalg.norm(r);u=np.cross(r,f)
+    def p(points):
+        off=np.asarray(points)-pos
+        z=np.maximum(.7,off@f)
+        return list(zip(640+1490*(off@r)/z,500-1130*(off@u)/z))
+    return p
+
+def frame(i,bp,jwst=False):
+    s=i/FPS
+    t,emit,a,b=values(i)
+    scene=Image.alpha_composite(scenery(bp,s).convert('RGBA'),SHADE).convert('RGB')
+    lab=Image.new('RGB',(W,230),(4,14,23));w=ImageDraw.Draw(lab)
+    p=project(s)
+    def floor(points):
+        return [(x,y-392) for x,y in p(points)]
+    for lr in [-.6,-.3,0,.3,.6]:
+        w.line(floor([[-.25,lr,-.18],[2.85,lr,-.18]]),fill=MESH,width=1)
+    for ix in np.arange(-.2,2.901,.20):
+        w.line(floor([[ix,-.6,-.18],[ix,.6,-.18]]),fill=MESH,width=1)
+    w.line(floor([[0,0,0],[2,0,0]]),fill=(93,149,160),width=2)
+    if emit and t>0:
+        # Cross-sections of one 3D vacuum wavefront. Clipped to the separate lab.
+        for axes,color in [((0,1),(74,177,195)),((1,2),(50,119,158)),((0,2),(60,142,169))]:
+            w.line(floor(wire(BEACONS[0],t,axes)),fill=color,width=2)
+        x,y=floor([[t,0,0]])[0]
+        w.ellipse((x-3,y-3,x+3,y+3),fill=(188,255,251))
+    for j,(x,y) in enumerate(floor(BEACONS)):
+        st=(emit,a,b)[j]; k=GOLD if j==0 else AQUA if st else WAIT
+        rr=13 if j==0 else 11
+        w.ellipse((x-rr,y-rr,x+rr,y+rr),outline=k,width=2)
+        w.ellipse((x-4,y-4,x+4,y+4),fill=k if st else INK,outline=k,width=1)
+        done=(START,A_ARRIVES,B_ARRIVES)[j]
+        if 0<=i-done<16:
+            q=16+1.2*(i-done)
+            w.ellipse((x-q,y-q,x+q,y+q),outline=tuple(int(c*(.85-(i-done)*.035)) for c in k),width=1)
+        tx=(367,640,913)[j]
+        w.line((x,y+15,x,y+24,tx,159),fill=(82,139,152),width=1)
+        caption(w,(tx,178),('源 · 0','A · 1 光秒','B · 2 光秒')[j],26,TEXT,True)
+        caption(w,(tx,211),('发射 · 0.00 秒','收到 · 1.00 秒','收到 · 2.00 秒')[j] if st else
+                ('等待发射' if j==0 else '等待收光'),23,k if st else DIM,True)
+    scene.paste(lab,(0,392))
+    d=ImageDraw.Draw(scene)
+    chapter=('吸积盘','中子星','创生之柱')[0 if s<3.75 else 1 if s<7.8 else 2]
+    main=('向黑暗靠近','一道光，何时被看见？','相同的光速，不同的抵达')[0 if s<3.75 else 1 if s<7.8 else 2]
+    caption(d,(71,70),'LANDAU  V   /   OBSERVATORY',19,(159,218,226),False,'lm')
+    caption(d,(71,124),main,49,TEXT,True,'lm')
+    caption(d,(71,174),chapter+(' · Webb 近红外影像' if jwst and s>=7.8 else ' · 深空概念背景'),23,(242,210,174),False,'lm')
+    if jwst and s>=7.8:
+        d.rounded_rectangle((875,303,1224,339),radius=6,fill=(7,13,21))
+        caption(d,(1207,321),'JWST · NASA, ESA, CSA, STScI',18,(224,236,244),False,'rm')
+    d.line((0,354,W,354),fill=(61,121,133),width=1)
+    d.rectangle((0,355,W,393),fill=(6,20,28))
+    caption(d,(73,373),'独立观测模型  /  真空、静止源与探测点',22,DIM,True,'lm')
+    caption(d,(1201,373),f'模型时间  {t:0.2f} s',25,AQUA,True,'rm')
+    d.rectangle((0,622,W,H),fill=(4,12,19))
+    if b:
+        bottom='距离翻倍，单程收光时间也翻倍   ·   Δt = d / c'
+    elif a:
+        bottom='A 已收光。再等 1 秒的模型时间，才到 B。'
+    elif emit:
+        bottom='波前向外走。换镜头不改变探测点的实际距离。'
+    else:
+        bottom='先判一判：哪座探测站会先收到？'
+    caption(d,(640,655),bottom,29,TEXT,True)
+    caption(d,(640,693),'背景不参与传播计算；设备图标大小为示意。',19,DIM)
+    return scene
 
 VTT="""WEBVTT
 
 00:00:00.000 --> 00:00:02.000
-真空中，源和两台探测器在同一惯性系静止；A、B 距源分别为 1、2 光秒。
+吸积盘、中子星、创生之柱是独立的概念背景。
+下方是真空传播模型，A、B 分别距源 1、2 光秒。
 
 00:00:02.000 --> 00:00:06.000
-模型时间 t = 0：波前从源发出。时钟是模型读数，镜头变化不改变物理距离。
+模型时间 0 秒：源发出光，波前向外传播。
+相机移动和背景转换不改变物理距离。
 
 00:00:06.000 --> 00:00:10.000
-模型时间 t = 1 秒：A 收到，B 尚未收到。
+模型时间 1 秒：A 首次收光；B 还在等待。
+这里显示的是单程到达，不含回波。
 
-00:00:10.000 --> 00:00:13.000
-模型时间 t = 2 秒：B 收到。真空中单程传播时间等于距离除以光速。
-
-00:00:13.000 --> 00:00:15.000
-距离翻倍，传播延迟翻倍。设备大小是示意；读物理距离时看光秒标签。
+00:00:10.000 --> 00:00:15.000
+模型时间 2 秒：B 首次收光。
+距离翻倍，真空中单程传播时间也翻倍。
 """
 
 def main():
-    parser=argparse.ArgumentParser()
-    parser.add_argument('--out',type=Path,default=Path(__file__).parent)
-    parser.add_argument('--stills-only',action='store_true')
-    parser.add_argument('--verify-stills',type=Path,
-        help='Optional work folder for first/second-arrival and adjacent frame inspection')
-    args=parser.parse_args()
-    if not shutil.which('ffmpeg') and not args.stills_only:
-        raise SystemExit('ffmpeg is required for WebM')
+    ag=argparse.ArgumentParser()
+    ag.add_argument('--out',type=Path,default=Path(__file__).parent)
+    ag.add_argument('--plates',type=Path)
+    ag.add_argument('--jwst',action='store_true',help='credit JWST NIRCam when your third plate is the official image')
+    ag.add_argument('--verify-stills',type=Path)
+    ag.add_argument('--stills-only',action='store_true')
+    args=ag.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
-    assert model(A_FRAME-1)[2:] == (False,False)
-    assert model(A_FRAME) == (1.0,True,True,False)
-    assert model(B_FRAME-1)[2:] == (True,False)
-    assert model(B_FRAME) == (2.0,True,True,True)
-    frame(A_FRAME+14).save(args.out/'retarded-light-poster.png',optimize=True)
-    (args.out/'retarded-light.vtt').write_text(VTT,encoding='utf-8')
+    if args.jwst and not args.plates: raise SystemExit('--jwst requires an authorized matching third plate')
+    bp=scene_sources(args.plates)
+    assert values(START)==(0.,True,False,False)
+    assert values(A_ARRIVES)==(1.,True,True,False) and values(A_ARRIVES-1)[2:]==(False,False)
+    assert values(B_ARRIVES)==(2.,True,True,True) and values(B_ARRIVES-1)[2:]==(True,False)
+    (args.out/'retarded-light.vtt').write_text(VTT.replace('吸积盘、中子星、创生之柱是独立的概念背景。','吸积盘、中子星概念图与韦布创生之柱影像均只作背景。') if args.jwst else VTT,encoding='utf8')
+    frame(18,bp,args.jwst).save(args.out/'retarded-light-poster.webp',quality=82,method=6)
     if args.verify_stills:
         args.verify_stills.mkdir(parents=True,exist_ok=True)
-        for i in [0, INTRO, A_FRAME-1, A_FRAME, B_FRAME-1, B_FRAME]:
-            frame(i).save(args.verify_stills/f'wave-{i:03d}.png',optimize=True)
-    if args.stills_only:
-        return
+        for i in [18,48,96,143,144,192,239,240,334]:
+            frame(i,bp,args.jwst).save(args.verify_stills/f'film-{i:03d}.webp',quality=85)
+    if args.stills_only:return
+    if not shutil.which('ffmpeg'):raise SystemExit('ffmpeg with libvpx is required')
     dest=args.out/'retarded-light.webm'
-    cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}',
-         '-r',str(FPS),'-i','pipe:0','-an','-c:v','libvpx-vp9','-deadline','good','-cpu-used','5',
-         '-row-mt','1','-threads','4','-pix_fmt','yuv420p','-b:v','425k','-crf','32',
-         '-g','72','-metadata','title=LANDAU V L5-01 retarded light','-f','webm',str(dest)]
-    with subprocess.Popen(cmd,stdin=subprocess.PIPE) as ff:
-        for i in range(DURATION*FPS):
-            ff.stdin.write(frame(i).tobytes())
+    command=['ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}',
+            '-r',str(FPS),'-i','pipe:0','-an','-c:v','libvpx-vp9','-deadline','good','-cpu-used','5','-row-mt','1',
+            '-threads','4','-pix_fmt','yuv420p','-b:v','650k','-crf','30','-g','72','-metadata',
+            'title=LANDAU V L5-01 — through deep time','-f','webm',str(dest)]
+    with subprocess.Popen(command,stdin=subprocess.PIPE) as ff:
+        for i in range(FPS*DURATION):ff.stdin.write(frame(i,bp,args.jwst).tobytes())
         ff.stdin.close()
-        if ff.wait():
-            raise SystemExit('ffmpeg failed')
-    print(f'{dest} {dest.stat().st_size} bytes; {W}x{H}, {FPS} fps, {DURATION}s; arrival frames A={A_FRAME}, B={B_FRAME}')
-if __name__=='__main__':
-    main()
+        if ff.wait():raise SystemExit('ffmpeg encoding failed')
+    print(dest, dest.stat().st_size, 'bytes; film/model time checks:',START/24,A_ARRIVES/24,B_ARRIVES/24)
+if __name__=='__main__':main()

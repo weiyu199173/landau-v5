@@ -4,8 +4,8 @@ if(Array.isArray(globalThis.LandauCourses)&&globalThis.LandauCourses.length&&glo
 const $=id=>document.getElementById(id),all=s=>document.querySelectorAll(s),on=(id,fn)=>$(id).onclick=fn;
 let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,active=-1,frame,resizeTimer;
 const experience=globalThis.LandauExperience;
-const sky=$('sky'),plate=document.createElement('canvas'),filmMotion=$('filmMotion');
-let ctx;try{ctx=sky.getContext('2d')}catch{}
+const sky=$('sky'),plate=document.createElement('canvas'),homeJourney=$('home')?.classList?.contains?.('journey-home'),filmMotion=homeJourney?null:$('filmMotion');
+let ctx;try{if(!homeJourney)ctx=sky.getContext('2d')}catch{}
 if(!ctx)sky.classList.add('skyFallback');
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden)cancelAnimationFrame(frame);
@@ -78,8 +78,12 @@ const courses=[...featured].sort((a,b)=>a.key.localeCompare(b.key));
 const books=['从数轴到波','从极限到方程','从约束到相空间','从复平面到特殊函数','从光速到四维时空','从场到电磁波','从等效原理到弯曲时空','从作用量到场方程'];
 
 const places=['月面波纹','环行星','双星轨道','相位星轨','光锥','极光','引力透镜','连续场'];
-function sceneImage(i){
- return '<img class="orbitImage" loading="lazy" decoding="async" alt="" src="v4/scenes/'+(i+1)+'.svg">';
+const homeArt=Boolean($('home')?.classList?.contains?.('journey-home'));
+const homePlaces=['行星环','脉冲星远景','事件视界','创生之柱','旋臂','脉冲星的光','环面','星系余光'];
+function sceneImage(i,homepage=false){
+ const path=homepage&&homeArt?'v5/sky/volume-'+(i+1)+'.webp'+volumeRelease:'v4/scenes/'+(i+1)+'.svg';
+ return '<img class="orbitImage" loading="lazy" decoding="async" alt="" src="'+path+'">';
+
 }
 function mountAtlas(){
 
@@ -95,7 +99,7 @@ function mountAtlas(){
   const dir=i?'vol'+(i+1):'sample';
   keys.forEach((key,j)=>key.setAttribute('aria-pressed',String(i===j)));
   $('atlasView').dataset.film=String(i);
-  $('atlasView').innerHTML=sceneImage(i)+'<small>第 '+(i+1)+' 卷　/　'+places[i]+'</small><h3>'+books[i]+'</h3><div>'+
+  $('atlasView').innerHTML=sceneImage(i,true)+'<small>第 '+(i+1)+' 卷　/　'+ (homeArt?homePlaces:places)[i]+'</small><h3>'+books[i]+'</h3><div>'+
    (entry?'<a href="#'+entry.key+'">体验短课 ↗</a>':'')+'<a href="'+volumeHome(dir)+'">分卷开场 ↗</a><a href="#finder" id="filterBook">本卷课程 ↓</a></div>';
   $('filterBook').onclick=()=>{
    $('volume').value=String(i);$('query').value='';$('only').setAttribute('aria-pressed','false');
@@ -123,7 +127,7 @@ function reportSave(){
 }
 let expanded=false;
 function cards(){
- $('cards').innerHTML=featured.slice(0,expanded?featured.length:3).map(c=>'<a class="card" href="#'+c.key+'"><small>'+c.book+'　/　'+c.key+'</small><div class="trailer" aria-hidden="true" data-film="'+Number(c.key[1])+'" data-take="'+Number(c.key.slice(-2))+'">'+sceneImage(Number(c.key[1]))+'</div><h3>'+c.title+'</h3><p>'+c.q+'</p><span>'+(get(c.key)?.post===c.right?'已通过 · 回顾':get(c.key)?'继续学习':'进入课程')+'　→</span></a>').join('');
+ $('cards').innerHTML=featured.slice(0,expanded?featured.length:3).map(c=>'<a class="card" href="#'+c.key+'"><small>'+c.book+'　/　'+c.key+'</small><div class="trailer" aria-hidden="true" data-film="'+Number(c.key[1])+'" data-take="'+Number(c.key.slice(-2))+'">'+sceneImage(Number(c.key[1]),true)+'</div><h3>'+c.title+'</h3><p>'+c.q+'</p><span>'+(get(c.key)?.post===c.right?'已通过 · 回顾':get(c.key)?'继续学习':'进入课程')+'　→</span></a>').join('');
  const more=$('moreLessons');
  if(more){
   more.hidden=courses.length<=3;

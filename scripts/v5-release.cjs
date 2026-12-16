@@ -4,10 +4,11 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {createHash}=require('node:crypto');
 const volumes=['sample','vol2','vol3','vol4','vol5','vol6','vol7','vol8'];
 const indexes=volumes.map(dir=>dir+'/index.html');
+const homeSky=['horizon','neutron','pillars','rings','galaxy','afterglow'].flatMap(p=>[p+'.webp',p+'-mobile.webp']).concat(['charge.webp','globe.webp'],volumes.map((_,i)=>'volume-'+(i+1)+'.webp')).map(p=>'v5/sky/'+p);
 const utilities=['foundation.html','search.html','symbols.html','progress.html','spec.html','notes/manage.html'];
 const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
 const body=/<body\b[^>]*>/i;
-const resource=/(<(?:script|link)\b[^<>]*?\b(?:src|href)=")([^"]+)(")/gi;
+const resource=/(<(?:script|link|source|track|img|video)\b[^<>]*?\b(?:srcset|src|href|poster)=")([^"]+)(")/gi;
 const theme=/<script data-reader-theme="1" src="\.\.\/assets\/paper\.js(?:\?courses=[a-f0-9]+)?"><\/script>/;
 const sharedScene=/(<(?:script|link)\b[^<>]*?\b(?:src|href)="(?:\.\.\/)?v5\/(?:scene-system\.(?:js|css)|observatory\.css))(?:\?release=[a-f0-9]{12})?/gi;
 const sceneRefs=(html,release='')=>html.replace(sharedScene,(_all,base)=>base+(release?'?release='+release:''));
@@ -15,12 +16,12 @@ const volumeBase=/(<link\b[^<>]*?\bhref="assets\/base\.css)(?:\?release=[a-f0-9]
 const baseRefs=(html,release='')=>html.replace(volumeBase,(_all,base)=>base+(release?'?release='+release:''));
 const symbols='<script src="../assets/symbols.js"></script>';
 function sitePath(url){
- const m=url.match(/^(\.?\/)?([a-z0-9._/-]+\.(?:js|css))(?:\?[^#]*)?$/i);
+ const m=url.match(/^(\.?\/)?([a-z0-9._/-]+\.(?:js|css|webp|webm|vtt))(?:\?[^#]*)?$/i);
  return m&&!m[2].split('/').includes('..')?m[2]:null;
 }
 function hash(value){return createHash('sha256').update(value).digest('hex')}
 function generate(read){
- const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css','v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
+ const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css',...homeSky,'v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
  const visit=(_all,prefix,url,suffix)=>{
   const p=sitePath(url);if(p)paths.add(p);
   return prefix+(p??url)+suffix;
