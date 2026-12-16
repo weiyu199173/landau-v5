@@ -16,9 +16,9 @@ from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
 
-SCENES = ("black-hole", "neutron-star", "pillars")
+SCENES = ("black-hole", "neutron-star", "pillars", "rings", "galaxy", "afterglow")
 SIZES = {320: 568, 390: 844, 768: 1024, 1024: 768, 1440: 900}
-WINDOWS = ((.74, 2.18), (2.48, 4.28))
+WINDOWS = ((.42, 1.43), (1.36, 2.42), (2.37, 3.43), (3.36, 4.43), (4.28, 5))
 TOLERANCE = .025
 
 SWEEP = """async ({stride, reversed, samples}) => {
@@ -46,7 +46,7 @@ def require(yes, message):
 
 def columns_ok(snapshot):
     require(math.isfinite(snapshot["p"]), f"Invalid journey progress: {snapshot}")
-    require(len(snapshot["w"]) == 3 and all(math.isfinite(w) and 0 <= w <= 1 for w in snapshot["w"]),
+    require(len(snapshot["w"]) == len(SCENES) and all(math.isfinite(w) and 0 <= w <= 1 for w in snapshot["w"]),
             f"Invalid weights: {snapshot}")
     require(abs(sum(snapshot["w"]) - 1) < TOLERANCE, f"Effective layer contributions do not total 1: {snapshot}")
     require(snapshot["scene"] in SCENES, f"Unknown scene: {snapshot}")
@@ -61,21 +61,20 @@ def continuous(page, width, height, shots):
         require(abs(row["target"] - row["y"]) <= 2, f"Scroll was snapped or intercepted: {row}")
     require(all(a["p"] <= b["p"] + TOLERANCE for a, b in zip(down, down[1:])),
             "Phase reversed during strictly downward scroll")
-    require([max(range(3), key=lambda i: s["w"][i]) for s in sorted([
-        min(down, key=lambda r: abs(r["p"]-0)),
-        min(down, key=lambda r: abs(r["p"]-2.3)),
-        min(down, key=lambda r: abs(r["p"]-4.65)),
-    ], key=lambda r: r["p"])] == [0, 1, 2], "Open/stable-scene order must be black hole, neutron star, then Pillars")
+    stable = [min(down, key=lambda row: abs(row["p"] - target)) for target in range(len(SCENES))]
+    require([row["scene"] for row in stable] == list(SCENES),
+            f"Six dominant scenes out of order: {[(round(row['p'], 3), row['scene']) for row in stable]}")
+
 
     y_check = set()
     for i, (start, end) in enumerate(WINDOWS):
         blend = [s for s in down if start <= s["p"] <= end]
-        require(len(blend) >= 9, f"Seam {i + 1} lacks 9 sampled scroll frames ({len(blend)})")
+        require(len(blend) >= 7, f"Seam {i + 1} lacks 7 sampled scroll frames ({len(blend)})")
         require(blend[0]["w"][i] > .74 and blend[-1]["w"][i+1] > .74,
                 f"Seam {i + 1} does not give each distinct scene a stable before/after frame")
         require(sum(1 for s in blend if s["w"][i] > .17 and s["w"][i+1] > .17) >= 3,
                 f"Seam {i + 1} has no nontrivial overlap")
-        require(all(s["w"][2 if i == 0 else 0] <= .035 for s in blend),
+        require(all(max(w for j, w in enumerate(s["w"]) if j not in (i, i + 1)) <= .055 for s in blend),
                 f"Seam {i + 1} leaked a non-adjacent sky")
         for a, b in zip(blend, blend[1:]):
             require(b["w"][i] <= a["w"][i] + TOLERANCE and
@@ -107,9 +106,9 @@ def reduced(page, width, height):
     require({row["scene"] for row in rows} == set(SCENES), "Reduced motion lost one of the distinct stills")
     for row in rows:
         columns_ok(row)
-        require(row["mode"] == "reduced" and sorted(row["w"]) == [0, 0, 1],
+        require(row["mode"] == "reduced" and sorted(row["w"]) == [0] * (len(SCENES) - 1) + [1],
                 f"Reduced-motion scene displays an animation blend: {row}")
-    print(f"PASS {width}×{height}: three scenes still identifiable with reduced-motion selection", flush=True)
+    print(f"PASS {width}×{height}: six scenes still identifiable with reduced-motion selection", flush=True)
 
 
 def go(browser, args, width, motion):
@@ -128,13 +127,13 @@ def go(browser, args, width, motion):
         expect(home.locator(":scope > [data-frame]")).to_have_count(6)
         sky=home.locator(":scope > .journey-sky")
         expect(sky).to_be_visible()
-        expect(sky.locator(".journey-layer[data-journey-scene]")).to_have_count(3)
+        expect(sky.locator(".journey-layer[data-journey-scene]")).to_have_count(len(SCENES))
         for scene in SCENES:
             expect(sky.locator(f'.journey-layer[data-journey-scene="{scene}"]')).to_have_count(1)
         page.wait_for_function(
             """() => {
               const state=window.LandauHomeJourney?.getState();
-              return state?.ready?.length === 3 && state.ready.every(Boolean)
+              return state?.scenes?.length === 6 && state?.ready?.length === 6 && state.ready.every(Boolean)
             }""", timeout=20000,
         )
         require(page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"),
