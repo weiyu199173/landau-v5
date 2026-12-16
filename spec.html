@@ -8,11 +8,14 @@
 <link rel="stylesheet" href="sample/assets/katex.css">
 <link rel="stylesheet" href="sample/assets/base.css">
 <script src="assets/paper.js"></script>
+<link rel="stylesheet" href="v5/scene-system.css?release=c7faa9732c3c">
+<link rel="stylesheet" href="v5/observatory.css?release=c7faa9732c3c">
+<meta name="landau-release" content="c7faa9732c3c">
 </head>
-<body>
+<body data-v5-observatory="spec">
 
 <header class="topbar">
-  <a class="brand" href="index.html"><b>LANDAU IV</b><span>阅读设计</span></a>
+  <a class="brand" href="index.html"><b>LANDAU V</b><span>阅读设计</span></a>
   <nav class="topnav" aria-label="导航">
     <a href="index.html#books">八卷目录</a>
     <a href="index.html#L3-01">互动示例</a>
@@ -21,7 +24,7 @@
 </header>
 
 <main class="spec">
-<div class="utilityScene" aria-hidden="true"><img src="v4/scenes/4.svg" alt=""><span>LANDAU IV　 /　视觉标准</span></div>
+<div class="observatory-banner" aria-hidden="true"><span>MISSION DESIGN · 06</span><strong>观测界面的设计</strong></div>
 
 
 <h1>从选卷到专注阅读</h1>
@@ -31,7 +34,7 @@
 <p><a href="index.html#L3-01">试试复数乘法</a>。把转角从 0° 调到 360°，观察坐标读数和走过的路径。再按「专注」，比较两种阅读布局。</p>
 <h2>图示与实验</h2>
 <p>卷首场景帮助辨认主题。课堂实验使用有量纲和边界条件的模型。遇到陌生符号，可在<a href="symbols.html">符号表</a>核对当前卷中的含义。</p>
-<details class="historical"><summary>查看第二版原始规范 · 历史存档</summary>
+<details class="historical" data-v5-card="quiet"><summary>查看第二版原始规范 · 历史存档</summary>
 <div class="kicker"><span>第二版 · 施工图</span></div>
 <h2>视觉与图文规范</h2>
 <p class="standfirst" style="max-width:40em">这份文件不解释“为什么好看”，只规定第二版长什么样、图怎么画、交互怎么响应、哪些写法一律不许出现。样章里每一个像素和每一句话，都应该能在这里找到依据。</p>
@@ -295,5 +298,6 @@
 <script src="sample/assets/katex.min.js"></script>
 <script src="sample/assets/auto-render.min.js"></script>
 <script src="sample/assets/core.js"></script>
+<script src="v5/scene-system.js?release=c7faa9732c3c" defer></script>
 </body>
 </html>

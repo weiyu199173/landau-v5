@@ -68,14 +68,34 @@
   canvas.className='filmPlate';canvas.setAttribute('aria-hidden','true');
   const take=Number(el.dataset.take||0);
   canvas.width=small?320:960;canvas.height=small?148:440;
-  const ctx=canvas.getContext('2d'),zoom=1+(take%5)*.061;
+  const ctx=canvas.getContext('2d'),zoom=1+(take%5)*.061;if(!ctx)return;
   const w=960/zoom,h=440/zoom;
   ctx.drawImage(source,(960-w)*.66,(440-h)*(take%4)/4,w,h,0,0,canvas.width,canvas.height);
   el.querySelector('.filmPlate')?.remove();el.prepend(canvas);
  }
+ // Individual plates are static; bound CPU work instead of rendering a whole scroll group at once.
+ if(typeof IntersectionObserver!=='function'||typeof MutationObserver!=='function')return;
+ const still=matchMedia('(prefers-reduced-motion: reduce)'),queue=new Set();
+ let scheduled=false;
+ function pump(){
+  if(scheduled||document.hidden||!queue.size)return;
+  scheduled=true;
+  const later=window.requestIdleCallback?fn=>window.requestIdleCallback(fn,{timeout:260}):fn=>setTimeout(fn,48);
+  later(()=>{
+   scheduled=false;
+   if(document.hidden)return;
+   const el=queue.values().next().value;
+   if(el){queue.delete(el);if(!still.matches||!el.matches('.reel,.trailer,.backdrop'))draw(el);}
+   pump();
+  });
+ }
  const observer=new IntersectionObserver(entries=>{
-  for(const item of entries)if(item.isIntersecting){observer.unobserve(item.target);draw(item.target)}
- },{rootMargin:'160px'});
+  for(const {target,isIntersecting} of entries){
+   if(isIntersecting){queue.add(target);observer.unobserve(target)}
+  }
+  pump();
+ },{rootMargin:'120px'});
+ document.addEventListener('visibilitychange',pump);
  function find(node){
   if(node.nodeType!==1||node.matches('canvas,svg,.katex'))return;
   if(node.matches('[data-film]'))observer.observe(node);

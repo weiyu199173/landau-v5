@@ -47,3 +47,5 @@ jobs:
         run: python3 tests/v5/integration-smoke.py
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/production-smoke.py
+      - if: matrix.engine == 'chromium'
+        run: python3 tests/v5/scene-smoke.py

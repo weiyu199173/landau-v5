@@ -26,11 +26,14 @@
 @media (max-width:720px){.sr-page{padding:30px 16px 70px}}
 </style>
 <script src="assets/paper.js"></script>
+<link rel="stylesheet" href="v5/scene-system.css?release=c7faa9732c3c">
+<link rel="stylesheet" href="v5/observatory.css?release=c7faa9732c3c">
+<meta name="landau-release" content="c7faa9732c3c">
 </head>
-<body>
+<body data-v5-observatory="search">
 
 <header class="topbar">
-  <a class="brand" href="index.html"><b>LANDAU IV</b><span>搜索</span></a>
+  <a class="brand" href="index.html"><b>LANDAU V</b><span>搜索</span></a>
   <nav class="topnav" aria-label="导航">
     <a href="index.html#books">八卷目录</a>
     <a href="symbols.html">符号</a>
@@ -39,7 +42,7 @@
 </header>
 
 <main class="sr-page">
-<div class="utilityScene" aria-hidden="true"><img src="v4/scenes/5.svg" alt=""><span>LANDAU IV　 /　正文索引</span></div>
+<div class="observatory-banner" aria-hidden="true"><span>SIGNAL INDEX · 01</span><strong>在星图里找一条线索</strong></div>
 
   <h1>全书搜索</h1>
   <p class="intro">按标题、节名与正文片段检索，结果直接跳到对应小节。索引由 178 节正文生成，不收录公式源码。</p>
@@ -86,7 +89,7 @@
     hits.slice(0,80).forEach(function(h){
       var d = h.d;
       var a = document.createElement('a');
-      a.className = 'sr-item';
+      a.className = 'sr-item'; a.dataset.v5Card = 'orbit'; a.setAttribute('data-v5-glide','');
       a.href = d.l ? (d.v===1?'sample':'vol'+d.v) + '/' + d.l + '.html' + (d.a ? '#' + d.a : '') : '#';
       a.innerHTML = '<div class="sr-top"><span class="sr-badge">' + volName[d.v] + ' · ' + d.l + '</span>' +
         '<span class="sr-title">' + mark(d.t, term) + '</span>' +
@@ -102,5 +105,6 @@
 })();
 </script>
 <script src="assets/landau-pack.js"></script>
+<script src="v5/scene-system.js?release=c7faa9732c3c" defer></script>
 </body>
 </html>

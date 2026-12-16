@@ -6,8 +6,13 @@
 <title>学习进度 · 从初中到朗道场论 第二版</title>
 <meta name="author" content="朱纯">
 <link rel="stylesheet" href="sample/assets/base.css">
+<script src="assets/paper.js"></script>
+<link rel="stylesheet" href="assets/paper.css">
+<link rel="stylesheet" href="v5/scene-system.css?release=c7faa9732c3c">
+<link rel="stylesheet" href="v5/observatory.css?release=c7faa9732c3c">
+<meta name="landau-release" content="c7faa9732c3c">
 </head>
-<body>
+<body data-v5-observatory="progress">
 
 <header class="topbar">
   <a class="brand" href="index.html"><b>从初中到朗道场论</b><span>第二版 · 学习进度</span></a>
@@ -23,6 +28,7 @@
 
 <main class="wrap">
 <article class="lesson progress-page">
+<div class="observatory-banner" aria-hidden="true"><span>FLIGHT LOG · 03</span><strong>你的航迹</strong></div>
   <header class="lesson-head">
     <div class="kicker"><span>边学边注 · 进度总览</span></div>
     <h1>学习进度</h1>
@@ -105,7 +111,7 @@
     host.innerHTML='';
     manifest.volumes.forEach(function(v){
       var sec=document.createElement('section');
-      sec.className='prog-vol';
+      sec.className='prog-vol'; sec.dataset.v5Card='quiet';
       var h=document.createElement('h2');
       h.textContent=v.name;
       var cnt=document.createElement('span');
@@ -172,5 +178,6 @@
 </script>
 
 <script src="assets/landau-pack.js"></script>
+<script src="v5/scene-system.js?release=c7faa9732c3c" defer></script>
 </body>
 </html>

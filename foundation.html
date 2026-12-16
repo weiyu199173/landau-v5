@@ -30,8 +30,11 @@
   .hint{font-family:var(--sans); font-size:13px; line-height:1.8; color:var(--muted)}
 </style>
 <script src="assets/paper.js"></script>
+<link rel="stylesheet" href="v5/scene-system.css?release=c7faa9732c3c">
+<link rel="stylesheet" href="v5/observatory.css?release=c7faa9732c3c">
+<meta name="landau-release" content="c7faa9732c3c">
 </head>
-<body>
+<body data-v5-observatory="foundation">
 
 <header class="topbar">
   <a class="brand" href="index.html"><b>从初中到朗道场论</b><span>第二版 · 基座</span></a>
@@ -45,6 +48,7 @@
 
 <main class="wrap">
 <article class="lesson">
+<div class="observatory-banner" aria-hidden="true"><span>WORKBENCH · 05</span><strong>仪器台上的第一束光</strong></div>
 
 <header class="lesson-head">
   <div class="kicker"><span>基座 · 活示例</span></div>
@@ -87,7 +91,7 @@
 
 <p>判断标准很简单：现象本身是动态的，而且读者不动手就抓不住——双摆的小角度差导致指数分离、光锥里拖事件点看 <code>s²</code> 变号。能用一张静态 SVG 说清的结构与定义，就别挂组件，用静态 SVG 加可展开推导。一节最多一个重组件，默认不自动播放。</p>
 
-<figure class="lab" id="demo-dp-fig">
+<figure class="lab" data-v5-card="quiet" id="demo-dp-fig">
   <div class="lab-head"><span class="fig-no">示例 A</span><h3>双摆：可跑、可暂停、可切慢模 / 快模</h3></div>
   <div id="demo-dp"></div>
   <figcaption class="lab-foot"><p>点「开始」看末端轨迹；切「慢模 / 快模」看两个角同相与反相。读数给出 <code>t</code>、两个角、能量与能量漂移，漂移应保持在千分之一量级。</p></figcaption>
@@ -105,7 +109,7 @@ Lab.widgets.doublePendulum(document.getElementById('demo-dp'), {
 
 <p class="hint">返回 <code>{ play, pause, reset, setMode('slow'|'fast'|'free'), destroy }</code>。组件内部固定用滑块 id <code>s-dp-t1</code> / <code>s-dp-t2</code>，所以一页只能挂一个双摆。</p>
 
-<figure class="lab" id="demo-lc-fig">
+<figure class="lab" data-v5-card="quiet" id="demo-lc-fig">
   <div class="lab-head"><span class="fig-no">示例 B</span><h3>光锥：拖事件点，读 s² 与因果类型</h3></div>
   <div id="demo-lc"></div>
   <figcaption class="lab-foot"><p>横轴 <code>x</code>，纵轴 <code>ct</code>。点可以拖动，也可以用方向键微调。<code>s² = t² − x²</code>：大于零类时、等于零类光、小于零类空。窄栏里把 <code>compact</code> 设成 <code>true</code>，省掉右侧图例。</p></figcaption>
@@ -181,5 +185,6 @@ Lab.widgets.lightCone(document.getElementById('demo-lc'), {
   });
 })();
 </script>
+<script src="v5/scene-system.js?release=c7faa9732c3c" defer></script>
 </body>
 </html>
