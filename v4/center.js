@@ -37,12 +37,14 @@ function render({courses,learning,route,reportSave}){
  const data=learning.data(),stats=summary(courses,data),rows=stats.rows;
  const recent=rows[0];
  const id=recent?.c.key||courses[0].key;
+ const nextQuestion=recent?(recent.r.pre==null?recent.c.ask:!recent.passed?recent.c.quiz:recent.c.objective):'';
+ const sameRun=recent&&Number.isInteger(recent.r.n)?'上次参数：'+recent.c.label+' '+recent.r.n/recent.c.scale+recent.c.unit:'';
  const when=at=>at?new Date(at).toLocaleDateString('zh-CN',{month:'short',day:'numeric'}):'旧版记录';
  const badges={review:stats.due,notes:rows.filter(x=>x.r.note?.trim()).length,formulas:rows.filter(x=>x.r.favorite).length};
  const actions=Object.entries(sections).map(([key,title])=>'<a '+(key===tab?'aria-current="page"':'')+' href="#me/'+key+'">'+title+(badges[key]?' · '+badges[key]:'')+'</a>').join('');
  const days=Array.from('一二三四五六日',(d,i)=>'<span class="'+(stats.days.has(i)?'lit':'')+'">'+d+'<b>'+(stats.days.has(i)?'✓':'·')+'</b></span>').join('');
- el('me').innerHTML='<div class="eyebrow">个人学习中心　 /　LANDAU IV</div><div class="line"><h1>我的学习</h1><a href="#lessons">浏览互动课程 ↗</a></div>'+
- '<div class="meHero"><div class="nextUp"><img class="orbitImage" alt="" src="v4/scenes/'+(Number(id[1])+1)+'.svg"><small>'+(recent?recent.c.book+'　/　'+id+'　·　'+steps[recent.r.step||0]:'第一卷　/　L0-01')+'</small><h2>'+(recent?recent.c.title:courses[0].title)+'</h2><p>'+(recent?recent.c.q:'从第一节互动短课开始。进度会保存在这台设备上。')+'</p><a class="cta" href="#'+id+'">'+(recent?'继续学习':'开始第一课')+'　↗</a></div>'+
+ el('me').innerHTML='<div class="eyebrow">个人学习中心　 /　LANDAU V</div><div class="line"><h1>我的学习</h1><a href="#lessons">浏览互动课程 ↗</a></div>'+
+ '<div class="meHero"><div class="nextUp"><img class="orbitImage" alt="" src="v4/scenes/'+(Number(id[1])+1)+'.svg"><small>'+(recent?recent.c.book+'　/　'+id+'　·　'+steps[recent.r.step||0]:'第一卷　/　L0-01')+'</small><h2>'+(recent?recent.c.title:courses[0].title)+'</h2><p>'+(recent?nextQuestion:'从第一节互动短课开始。进度会保存在这台设备上。')+'</p>'+(sameRun?'<p>'+sameRun+'</p>':'')+'<a class="cta" href="#'+id+'">'+(recent?'继续学习':'开始第一课')+'　↗</a></div>'+
  '<div class="week"><div class="line"><b>本周答题　'+stats.days.size+' / '+data.goal+' 天</b><label>目标 <select id="goal" aria-label="每周答题目标">'+Array.from({length:7},(_,i)=>'<option value="'+(i+1)+'" '+(data.goal===i+1?'selected':'')+'>'+(i+1)+' 天</option>').join('')+'</select></label></div>'+
  '<div class="days">'+days+'</div><div class="line"><span>独立练习　'+(stats.attempts?stats.correct+' / '+stats.attempts+' 次正确':'暂无作答')+'</span><span>重练　'+stats.retries+' 次</span></div>'+
  '<small>周一开始，按本机日期统计。预测计入天数，不计入练习正确率。</small></div></div>'+
@@ -72,16 +74,21 @@ function render({courses,learning,route,reportSave}){
    const current=data.last===c.key;
    return '<a data-state="'+state+'" '+(current?'aria-current="step" ':'')+'aria-label="'+c.key+' '+c.title+' '+title+(current?' 上次位置':'')+'" href="#'+c.key+'"><b aria-hidden="true">'+icon+'</b>'+c.key+'<small>'+title+'</small></a>';
   }).join('')+'</div>';
-  body.append(journey);
+  const allRecent=document.createElement('details');allRecent.className='v5Journey';
+  const moreRecent=document.createElement('summary');moreRecent.textContent='更早的学习记录';allRecent.append(moreRecent);
   if(!rows.length)empty('完成一次短课体验后，这里会显示你的学习记录。');
-  for(const x of rows){
+  for(const [i,x] of rows.entries()){
    const row=block(),{c,r}=x;
+   if(i>=3)allRecent.append(row);
    row.innerHTML='<div class="line"><a href="#'+c.key+'">'+label(x)+'</a><a href="#'+c.key+'">'+steps[r.step||0]+' →</a></div>'+
     '<div class="line"><span>'+(r.pre==null?'未预测':'已预测')+'　·　'+(x.passed?'练习已通过':x.wrong?'建议重练':'未完成独立练习')+'　·　'+(x.delayed?'曾通过间隔复测':'未通过间隔复测')+'</span>'+
     '<label>自评 <select aria-label="'+c.title+'自评"><option value="">未自评</option>'+['初识','理解','能独立应用'].map(t=>'<option '+(r.self===t?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div>';
    const select=row.querySelector('select');select.options[0].disabled=true;
    select.onchange=()=>{learning.update(c.key,{self:select.value});status()};
   }
+  if(rows.length>3)body.append(allRecent);
+  const starMap=document.createElement('details');starMap.className='v5Journey';
+  const fold=document.createElement('summary');fold.textContent='查看全书学习星图';starMap.append(fold,journey);body.append(starMap);
  }
  if(tab==='review'){
   const items=rows.filter(x=>x.mistakes||x.last||x.passed).sort((x,y)=>Number(y.due)-Number(x.due));
@@ -91,6 +98,10 @@ function render({courses,learning,route,reportSave}){
    const row=block(),{c}=x;
    row.innerHTML='<div class="line"><div>'+label(x)+'</div><span>'+(x.wrong?'待订正':x.due?'今天复习':x.delayed?'已通过复测':'已答对')+' · 历史错误 '+x.mistakes+' 次</span></div><p>'+c.quiz+'</p>'+
     '<button class="retry">独立重练</button>　<a href="#'+c.key+'">回到原课 ↗</a><div class="retryArea"></div>';
+   if(typeof c.reviewContext==='string'&&c.reviewContext.trim()){
+    const context=document.createElement('p');context.className='v5ReviewContext';context.textContent=c.reviewContext;
+    row.querySelector('.line').after(context);
+   }
    const area=row.querySelector('.retryArea'),trigger=row.querySelector('.retry');
    trigger.onclick=()=>{
     trigger.hidden=true;
