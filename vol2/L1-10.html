@@ -181,9 +181,9 @@
   \[ 0.1-0.005+0.0003333-0.000025+0.000002=0.0953103. \]
 </div>
 
-<p>真值 \(\ln1.1=0.09531018\)，<span class="term" data-cat="C" data-term="t-vol02-0017" data-block="43" data-start="25" data-end="27" tabindex="0">误差</span>约 \(1.5\times10^{-7}\)，而下一项 \(x^6/6=1.67\times10^{-7}\)——误差正好被下一项夹住，<span class="term" data-cat="C" data-term="t-vol02-0110" data-block="43" data-start="95" data-end="99" tabindex="0">交错级数</span>的误差界在这里兑现。只有五项就拿到六位<span class="term" data-cat="C" data-term="t-vol02-0073" data-block="43" data-start="118" data-end="122" tabindex="0">有效数字</span>，原因是 \(x=0.1\) 离<span class="term" data-cat="C" data-term="t-vol02-0025" data-block="43" data-start="138" data-end="140" tabindex="0">边界</span> 1 很远，每项都缩到十分之一以下。</p>
+<p>真值 \(\ln1.1=0.09531018\)，<span class="term" data-cat="C" data-term="t-vol02-0017" data-block="43" data-start="25" data-end="27" tabindex="0">误差</span>约 \(1.5\times10^{-7}\)，而下一项 \(x^6/6=1.67\times10^{-7}\)——误差正好被下一项夹住，<span class="term" data-cat="C" data-term="t-vol02-0110" data-block="43" data-start="95" data-end="99" tabindex="0">交错级数</span>的误差界在这里兑现。这组数据按五位<span class="term" data-cat="C" data-term="t-vol02-0073" data-block="43" data-start="118" data-end="122" tabindex="0">有效数字</span>舍入后可核对一致，原因是 \(x=0.1\) 离<span class="term" data-cat="C" data-term="t-vol02-0025" data-block="43" data-start="138" data-end="140" tabindex="0">边界</span> 1 很远，每项都缩到十分之一以下。</p>
 
-<p>换成 \(x=0.9\)，同样的项数只能给到两位有效数字。<span class="term" data-cat="C" data-term="t-vol02-0020" data-block="44" data-start="29" data-end="31" tabindex="0">级数</span>的好坏不只取决于项数，还取决于“离边界多远”。实际计算 \(\ln\) 时要把<span class="term" data-cat="C" data-term="t-vol02-0114" data-block="44" data-start="70" data-end="73" tabindex="0">自变量</span>先折算到 1 附近，就是为了这个。</p>
+<p>换成 \(x=0.9\)，同样的五项得约 \(0.692073\)，而 \(\ln1.9\approx0.641854\)，绝对误差约 \(0.050219\)（约 7.8%）。<span class="term" data-cat="C" data-term="t-vol02-0020" data-block="44" data-start="29" data-end="31" tabindex="0">级数</span>的好坏不只取决于项数，还取决于“离边界多远”。实际计算 \(\ln\) 时要把<span class="term" data-cat="C" data-term="t-vol02-0114" data-block="44" data-start="70" data-end="73" tabindex="0">自变量</span>先折算到 1 附近，就是为了这个。</p>
 
 <div class="wrong">
   <span class="tag">两种方法算出不同系数还说都对</span>

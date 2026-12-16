@@ -168,7 +168,7 @@
     <desc>三个节点从左到右依次是 x 等于 1、u 等于 x 平方加 1 等于 2、y 等于根号 u 等于 1.414。第一段箭头标放大倍数 2，第二段标 0.354，两段相乘得整条链的斜率 0.707。</desc>
     <g class="scene"></g>
   </svg></div>
-  <figcaption class="lab-foot"><p>取 \(u=x^{2}+1\)、\(y=\sqrt u\)，在 \(x=1\) 处：第一段放大 \(2\) 倍，\(u\) 从 1 走到 2；第二段放大 \(0.354\) 倍，\(y\) 从 1 走到 \(1.414\)。整条链的<span class="term" data-cat="C" data-term="t-vol02-0009" data-block="34" data-start="116" data-end="118" tabindex="0">斜率</span>是 \(2\times0.354=0.707\)。把 \(x\) 挪到 0，第一段倍数为零，整条链的斜率也就为零；挪到 ±1，两段都接近 1，乘出来仍温和。哪一级卡住，整条链就卡住。</p></figcaption>
+  <figcaption class="lab-foot"><p>取 \(u=x^{2}+1\)、\(y=\sqrt u\)，在 \(x=1\) 处：第一段放大 \(2\) 倍，\(u\) 从 1 走到 2；第二段放大 \(0.354\) 倍，\(y\) 从 1 走到 \(1.414\)。整条链的<span class="term" data-cat="C" data-term="t-vol02-0009" data-block="34" data-start="116" data-end="118" tabindex="0">斜率</span>是 \(2\times0.354=0.707\)。把 \(x\) 挪到 0，第一段倍数为零，整条链的斜率也就为零；挪到 ±1，第一因子为 ±2，第二因子约 0.354，乘出约 ±0.707。哪一级卡住，整条链就卡住。</p></figcaption>
 </figure>
 
 <div class="wrong">
@@ -191,7 +191,7 @@
   \[ F'(x)=2x\sin x+x^{2}\cos x. \]
 </div>
 
-<p>\(x=1\) 时 \(F'(1)=2\sin1+\cos1\approx2(0.84147)+0.54030=2.22324\)。用 \(h=10^{-4}\) 的差商核对，得 \(2.2232\)，四位<span class="term" data-cat="C" data-term="t-vol02-0073" data-block="41" data-start="103" data-end="107" tabindex="0">有效数字</span>对得上。</p>
+<p>\(x=1\) 时 \(F'(1)=2\sin1+\cos1\approx2(0.84147)+0.54030=2.22324\)。用 \(h=10^{-4}\) 的差商核对，得约 \(2.2233944\)，四位<span class="term" data-cat="C" data-term="t-vol02-0073" data-block="41" data-start="103" data-end="107" tabindex="0">有效数字</span>对得上。</p>
 
 <p>\(G(x)=(3x+1)^{5}\)，<span class="term" data-cat="T" data-term="t-vol02-0065" data-block="42" data-start="20" data-end="24" tabindex="0">链式法则</span>给出 \(G'(x)=15(3x+1)^{4}\)。在 \(x=1\) 处 \(15\times4^{4}=3840\)，差商同样给出 \(3840\)。这种核对值得养成习惯：法则不是新定义，而是定义推出来的捷径，任何时候怀疑，回差商验一次就好。</p>
 

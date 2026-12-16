@@ -68,7 +68,7 @@
     <div class="ctrl"><label for="s-y0">初值 \(y(0)\) <output id="o-y0">0.50</output></label><input id="s-y0" type="range" min="-1.2" max="1.2" step="0.05" value="0.5" data-dp="2"></div>
     <div class="readout" id="field-read">y(0) = 0.50　C = 0.50　y(1) = 0.824</div>
   </div>
-  <figcaption class="lab-foot"><p>灰线段是<span class="term" data-cat="C" data-term="t-vol02-0009" data-block="12" data-start="4" data-end="6" tabindex="0">斜率</span>场 \(y'=xy\)，淡青是一族<span class="term" data-cat="C" data-term="t-vol02-0212" data-block="12" data-start="23" data-end="27" tabindex="0">积分曲线</span> \(y=Ce^{x^2/2}\)，朱红那条由滑块给出的 \(C=y(0)\) 决定。拖到 0 得到常数解 \(y\equiv0\)——它也在族里，对应 \(C=0\)。曲线向两侧指数般地分开：\(x=1\) 时乘 \(e^{0.5}=1.6487\)，\(y(0)=0.5\) 变成 0.824；\(x=1.6\) 时乘 \(e^{1.28}=3.597\)。它们永不相交，这正是方向场每点只有一个斜率的结果。</p></figcaption>
+  <figcaption class="lab-foot"><p>灰线段是<span class="term" data-cat="C" data-term="t-vol02-0009" data-block="12" data-start="4" data-end="6" tabindex="0">斜率</span>场 \(y'=xy\)，淡青是一族<span class="term" data-cat="C" data-term="t-vol02-0212" data-block="12" data-start="23" data-end="27" tabindex="0">积分曲线</span> \(y=Ce^{x^2/2}\)，朱红那条由滑块给出的 \(C=y(0)\) 决定。拖到 0 得到常数解 \(y\equiv0\)——它也在族里，对应 \(C=0\)。曲线向两侧指数般地分开：\(x=1\) 时乘 \(e^{0.5}=1.6487\)，\(y(0)=0.5\) 变成 0.824；\(x=1.6\) 时乘 \(e^{1.28}=3.597\)。它们永不相交，这正是方向场每个方向场点仅标一个斜率，不代表通过它的积分曲线必唯一的结果。</p></figcaption>
 </figure>
 
 <h2 id="s-L1-23-03"><span class="term" data-cat="C" data-term="t-vol02-0213" data-block="13" data-start="0" data-end="2" tabindex="0">通解</span>、<span class="term" data-cat="C" data-term="t-vol02-0214" data-block="13" data-start="3" data-end="5" tabindex="0">特解</span>、<span class="term" data-cat="C" data-term="t-vol02-0215" data-block="13" data-start="6" data-end="8" tabindex="0">奇解</span></h2>
@@ -105,11 +105,11 @@
 
 <p><span class="term" data-cat="C" data-term="t-vol02-0216" data-block="24" data-start="0" data-end="4" tabindex="0">任意常数</span>的位置也容易写错。从 \(\ln|y|=\frac{x^2}{2}+C_1\) 还原，得 \(y=\pm e^{C_1}e^{x^2/2}\)，把 \(\pm e^{C_1}\) 合并成新<span class="term" data-cat="C" data-term="t-vol02-0024" data-block="24" data-start="98" data-end="100" tabindex="0">常数</span> \(C\)。写成 \(y=e^{x^2/2}+C\) 是错的：加法常数不在指数外与指数内等价。</p>
 
-<h2 id="s-L1-23-05">唯一性要 Lipschitz</h2>
+<h2 id="s-L1-23-05">Lipschitz 是唯一性的充分条件</h2>
 
 <p>给定<span class="term" data-cat="C" data-term="t-vol02-0132" data-block="26" data-start="2" data-end="4" tabindex="0">初值</span>，<span class="term" data-cat="C" data-term="t-vol02-0213" data-block="26" data-start="5" data-end="7" tabindex="0">通解</span>里的 \(C\) 被唯一确定，但这不等于<span class="term" data-cat="C" data-term="t-vol02-0046" data-block="26" data-start="27" data-end="29" tabindex="0">方程</span>只有一个解。<span class="term" data-cat="T" data-term="t-vol02-0219" data-block="26" data-start="35" data-end="42" tabindex="0">存在唯一性定理</span>（Picard–Lindelöf）的条件是：\(f\) 在初值附近<span class="term" data-cat="C" data-term="t-vol02-0026" data-block="26" data-start="75" data-end="77" tabindex="0">连续</span>，且对 \(y\) 满足 <span class="term" data-cat="C" data-term="t-vol02-0220" data-block="26" data-start="90" data-end="102" tabindex="0">Lipschitz 条件</span>——存在 \(L\)，使 \(|f(x,y_1)-f(x,y_2)|\le L|y_1-y_2|\)。</p>
 
-<p>\(f(y)=2\sqrt y\) 在 \(y=0\) 处不满足：\(\dfrac{|f(y)-f(0)|}{|y-0|}=\dfrac{2}{\sqrt y}\to\infty\)。于是 \(y(0)=0\) 这一个初值，解不止一条。</p>
+<p>\(f(y)=2\sqrt y\) 在 \(y=0\) 处不满足：\(\dfrac{|f(y)-f(0)|}{|y-0|}=\dfrac{2}{\sqrt y}\to\infty\)。因此不能用该定理保证唯一。下面显式构造多条满足 \(y(0)=0\) 的解，才证明本题不唯一。</p>
 
 <figure class="lab" id="fig-patch">
   <div class="lab-head"><span class="fig-no">图 4-03</span><h3>同一个起点，无穷多条出路</h3></div>
@@ -118,7 +118,7 @@
     <div class="ctrl"><label for="s-a">拼接点 \(a\) <output id="o-a">0.50</output></label><input type="range" id="s-a" min="0" max="2" step="0.02" value="0.5" data-dp="2"></div>
     <div class="readout" id="patch-read">a = 0.50　拼接点 (0.50, 0.00)　y(2.00) = 2.250</div>
   </div>
-  <figcaption class="lab-foot"><p>所有<span class="term" data-cat="C" data-term="t-vol02-0054" data-block="29" data-start="2" data-end="4" tabindex="0">曲线</span>都从 \((0,0)\) 出发、都满足 \(y'=2\sqrt y\)：先沿 \(y\equiv0\) 走，到 \(x=a\) 再拐上 \((x-a)^2\)。在拼接点两段的值与<span class="term" data-cat="C" data-term="t-vol02-0029" data-block="29" data-start="93" data-end="95" tabindex="0">导数</span>都是 0，接缝光滑，所以每一段都合法。\(a=0\) 给 \(y=x^2\)，\(a=2\) 给“一直趴着”的 \(y\equiv0\)。无穷多条解对应同一个初值——Lipschitz 条件在 \(y=0\) 处失效，唯一性定理管不到这里。把 \(a\) 拖到 2，右端那截抛物线缩到<span class="term" data-cat="C" data-term="t-vol02-0093" data-block="29" data-start="237" data-end="239" tabindex="0">端点</span>，剩下的就是那条<span class="term" data-cat="C" data-term="t-vol02-0215" data-block="29" data-start="247" data-end="249" tabindex="0">奇解</span>。</p></figcaption>
+  <figcaption class="lab-foot"><p>所有<span class="term" data-cat="C" data-term="t-vol02-0054" data-block="29" data-start="2" data-end="4" tabindex="0">曲线</span>都从 \((0,0)\) 出发、都满足 \(y'=2\sqrt y\)：先沿 \(y\equiv0\) 走，到 \(x=a\) 再拐上 \((x-a)^2\)。在拼接点两段的值与<span class="term" data-cat="C" data-term="t-vol02-0029" data-block="29" data-start="93" data-end="95" tabindex="0">导数</span>都是 0，接缝光滑，所以每一段都合法。\(a=0\) 给 \(y=x^2\)，\(a=2\) 在图示 \([0,2]\) 一直为零，随后沿 \((x-2)^2\) 上升；恒零另是一条解。无穷多条解对应同一个初值——Lipschitz 条件在 \(y=0\) 处失效，唯一性定理管不到这里。把 \(a\) 拖到 2，右端那截抛物线缩到<span class="term" data-cat="C" data-term="t-vol02-0093" data-block="29" data-start="237" data-end="239" tabindex="0">端点</span>，剩下的就是那条<span class="term" data-cat="C" data-term="t-vol02-0215" data-block="29" data-start="247" data-end="249" tabindex="0">奇解</span>。</p></figcaption>
 </figure>
 
 <h2 id="s-L1-23-06">算例 2.23　¹⁴C <span class="term" data-cat="C" data-term="t-vol02-0210" data-block="30" data-start="12" data-end="14" tabindex="0">衰变</span></h2>
@@ -156,7 +156,7 @@
 <div class="wrong">
   <span class="tag">默认解唯一</span>
   <p>对 \(y'=2\sqrt y\)、\(y(0)=0\) 只写 \(y=x^2\)。</p>
-  <p>\(y\equiv0\) 与所有分段解也满足同一<span class="term" data-cat="C" data-term="t-vol02-0132" data-block="42" data-start="24" data-end="26" tabindex="0">初值</span>。唯一性需要 \(f\) 对 \(y\) 满足 Lipschitz，而 \(\sqrt y\) 在 0 处不满足。题目没给唯一性条件时，只写一条解就是不完整的。</p>
+  <p>\(y\equiv0\) 与所有分段解也满足同一<span class="term" data-cat="C" data-term="t-vol02-0132" data-block="42" data-start="24" data-end="26" tabindex="0">初值</span>。上述唯一性定理的充分条件之一是 \(f\) 对 \(y\) 满足 Lipschitz，而 \(\sqrt y\) 在 0 处不满足。题目没给唯一性条件时，只写一条解就是不完整的。</p>
 </div>
 
 <h2 id="s-L1-23-07">练习</h2>
@@ -253,7 +253,7 @@
 <li class="gloss-occ" data-block="16" data-start="116" data-end="118" data-snippet="方程"><button type="button" class="gloss-jump" data-block="16" data-start="116" data-end="118" data-snippet="方程">通解、特解、奇解 · 方程</button></li>
 <li class="gloss-occ" data-block="20" data-start="68" data-end="70" data-snippet="方程"><button type="button" class="gloss-jump" data-block="20" data-start="68" data-end="70" data-snippet="方程">通解、特解、奇解 · 方程</button></li>
 <li class="gloss-occ" data-block="22" data-start="105" data-end="107" data-snippet="方程"><button type="button" class="gloss-jump" data-block="22" data-start="105" data-end="107" data-snippet="方程">丢解：除法吃掉的那一支 · 方程</button></li>
-<li class="gloss-occ" data-block="26" data-start="27" data-end="29" data-snippet="方程"><button type="button" class="gloss-jump" data-block="26" data-start="27" data-end="29" data-snippet="方程">唯一性要 Lipschitz · 方程</button></li>
+<li class="gloss-occ" data-block="26" data-start="27" data-end="29" data-snippet="方程"><button type="button" class="gloss-jump" data-block="26" data-start="27" data-end="29" data-snippet="方程">Lipschitz 是唯一性的充分条件 · 方程</button></li>
 <li class="gloss-occ" data-block="38" data-start="39" data-end="41" data-snippet="方程"><button type="button" class="gloss-jump" data-block="38" data-start="39" data-end="41" data-snippet="方程">算例 2.23　¹⁴C 衰变 · 方程</button></li>
 <li class="gloss-occ" data-block="40" data-start="67" data-end="69" data-snippet="方程"><button type="button" class="gloss-jump" data-block="40" data-start="67" data-end="69" data-snippet="方程">算例 2.23　¹⁴C 衰变 · 方程</button></li>
 <li class="gloss-occ" data-block="51" data-start="63" data-end="65" data-snippet="方程"><button type="button" class="gloss-jump" data-block="51" data-start="63" data-end="65" data-snippet="方程">练习 · 方程</button></li>
@@ -326,7 +326,7 @@
 <li class="gloss-occ" data-block="12" data-start="112" data-end="114" data-snippet="曲线"><button type="button" class="gloss-jump" data-block="12" data-start="112" data-end="114" data-snippet="曲线">把两个方向的累积拆开 · 曲线</button></li>
 <li class="gloss-occ" data-block="18" data-start="53" data-end="55" data-snippet="曲线"><button type="button" class="gloss-jump" data-block="18" data-start="53" data-end="55" data-snippet="曲线">通解、特解、奇解 · 曲线</button></li>
 <li class="gloss-occ" data-block="20" data-start="173" data-end="175" data-snippet="曲线"><button type="button" class="gloss-jump" data-block="20" data-start="173" data-end="175" data-snippet="曲线">通解、特解、奇解 · 曲线</button></li>
-<li class="gloss-occ" data-block="29" data-start="2" data-end="4" data-snippet="曲线"><button type="button" class="gloss-jump" data-block="29" data-start="2" data-end="4" data-snippet="曲线">唯一性要 Lipschitz · 曲线</button></li>
+<li class="gloss-occ" data-block="29" data-start="2" data-end="4" data-snippet="曲线"><button type="button" class="gloss-jump" data-block="29" data-start="2" data-end="4" data-snippet="曲线">Lipschitz 是唯一性的充分条件 · 曲线</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol02-0138" data-cat="C" data-name="微分方程" data-status="pending">
@@ -357,7 +357,7 @@
 <li class="gloss-occ" data-block="2" data-start="98" data-end="100" data-snippet="导数"><button type="button" class="gloss-jump" data-block="2" data-start="98" data-end="100" data-snippet="导数">本节开头 · 导数</button></li>
 <li class="gloss-occ" data-block="16" data-start="79" data-end="81" data-snippet="导数"><button type="button" class="gloss-jump" data-block="16" data-start="79" data-end="81" data-snippet="导数">通解、特解、奇解 · 导数</button></li>
 <li class="gloss-occ" data-block="20" data-start="61" data-end="63" data-snippet="导数"><button type="button" class="gloss-jump" data-block="20" data-start="61" data-end="63" data-snippet="导数">通解、特解、奇解 · 导数</button></li>
-<li class="gloss-occ" data-block="29" data-start="93" data-end="95" data-snippet="导数"><button type="button" class="gloss-jump" data-block="29" data-start="93" data-end="95" data-snippet="导数">唯一性要 Lipschitz · 导数</button></li>
+<li class="gloss-occ" data-block="29" data-start="93" data-end="95" data-snippet="导数"><button type="button" class="gloss-jump" data-block="29" data-start="93" data-end="95" data-snippet="导数">Lipschitz 是唯一性的充分条件 · 导数</button></li>
 <li class="gloss-occ" data-block="55" data-start="71" data-end="73" data-snippet="导数"><button type="button" class="gloss-jump" data-block="55" data-start="71" data-end="73" data-snippet="导数">练习 · 导数</button></li>
 </ul>
 </div></details>
@@ -518,7 +518,7 @@
 <li class="gloss-occ" data-block="18" data-start="51" data-end="53" data-snippet="通解"><button type="button" class="gloss-jump" data-block="18" data-start="51" data-end="53" data-snippet="通解">通解、特解、奇解 · 通解</button></li>
 <li class="gloss-occ" data-block="18" data-start="89" data-end="91" data-snippet="通解"><button type="button" class="gloss-jump" data-block="18" data-start="89" data-end="91" data-snippet="通解">通解、特解、奇解 · 通解</button></li>
 <li class="gloss-occ" data-block="23" data-start="126" data-end="128" data-snippet="通解"><button type="button" class="gloss-jump" data-block="23" data-start="126" data-end="128" data-snippet="通解">丢解：除法吃掉的那一支 · 通解</button></li>
-<li class="gloss-occ" data-block="26" data-start="5" data-end="7" data-snippet="通解"><button type="button" class="gloss-jump" data-block="26" data-start="5" data-end="7" data-snippet="通解">唯一性要 Lipschitz · 通解</button></li>
+<li class="gloss-occ" data-block="26" data-start="5" data-end="7" data-snippet="通解"><button type="button" class="gloss-jump" data-block="26" data-start="5" data-end="7" data-snippet="通解">Lipschitz 是唯一性的充分条件 · 通解</button></li>
 <li class="gloss-occ" data-block="44" data-start="16" data-end="18" data-snippet="通解"><button type="button" class="gloss-jump" data-block="44" data-start="16" data-end="18" data-snippet="通解">练习 · 通解</button></li>
 <li class="gloss-occ" data-block="56" data-start="143" data-end="145" data-snippet="通解"><button type="button" class="gloss-jump" data-block="56" data-start="143" data-end="145" data-snippet="通解">练习 · 通解</button></li>
 </ul>
@@ -556,7 +556,7 @@
 <li class="gloss-occ" data-block="18" data-start="48" data-end="50" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="18" data-start="48" data-end="50" data-snippet="奇解">通解、特解、奇解 · 奇解</button></li>
 <li class="gloss-occ" data-block="20" data-start="126" data-end="128" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="20" data-start="126" data-end="128" data-snippet="奇解">通解、特解、奇解 · 奇解</button></li>
 <li class="gloss-occ" data-block="23" data-start="70" data-end="72" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="23" data-start="70" data-end="72" data-snippet="奇解">丢解：除法吃掉的那一支 · 奇解</button></li>
-<li class="gloss-occ" data-block="29" data-start="247" data-end="249" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="29" data-start="247" data-end="249" data-snippet="奇解">唯一性要 Lipschitz · 奇解</button></li>
+<li class="gloss-occ" data-block="29" data-start="247" data-end="249" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="29" data-start="247" data-end="249" data-snippet="奇解">Lipschitz 是唯一性的充分条件 · 奇解</button></li>
 <li class="gloss-occ" data-block="38" data-start="88" data-end="90" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="38" data-start="88" data-end="90" data-snippet="奇解">算例 2.23　¹⁴C 衰变 · 奇解</button></li>
 <li class="gloss-occ" data-block="47" data-start="58" data-end="60" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="47" data-start="58" data-end="60" data-snippet="奇解">练习 · 奇解</button></li>
 <li class="gloss-occ" data-block="56" data-start="161" data-end="163" data-snippet="奇解"><button type="button" class="gloss-jump" data-block="56" data-start="161" data-end="163" data-snippet="奇解">练习 · 奇解</button></li>
@@ -623,7 +623,7 @@
 <li class="gloss-occ" data-block="17" data-start="63" data-end="65" data-snippet="端点"><button type="button" class="gloss-jump" data-block="17" data-start="63" data-end="65" data-snippet="端点">通解、特解、奇解 · 端点</button></li>
 <li class="gloss-occ" data-block="17" data-start="107" data-end="109" data-snippet="端点"><button type="button" class="gloss-jump" data-block="17" data-start="107" data-end="109" data-snippet="端点">通解、特解、奇解 · 端点</button></li>
 <li class="gloss-occ" data-block="20" data-start="155" data-end="157" data-snippet="端点"><button type="button" class="gloss-jump" data-block="20" data-start="155" data-end="157" data-snippet="端点">通解、特解、奇解 · 端点</button></li>
-<li class="gloss-occ" data-block="29" data-start="237" data-end="239" data-snippet="端点"><button type="button" class="gloss-jump" data-block="29" data-start="237" data-end="239" data-snippet="端点">唯一性要 Lipschitz · 端点</button></li>
+<li class="gloss-occ" data-block="29" data-start="237" data-end="239" data-snippet="端点"><button type="button" class="gloss-jump" data-block="29" data-start="237" data-end="239" data-snippet="端点">Lipschitz 是唯一性的充分条件 · 端点</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol02-0048" data-cat="C" data-name="区间" data-status="pending">
@@ -667,10 +667,10 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="26" data-start="2" data-end="4" data-snippet="初值"><button type="button" class="gloss-jump" data-block="26" data-start="2" data-end="4" data-snippet="初值">唯一性要 Lipschitz · 初值</button></li>
-<li class="gloss-occ" data-block="26" data-start="71" data-end="73" data-snippet="初值"><button type="button" class="gloss-jump" data-block="26" data-start="71" data-end="73" data-snippet="初值">唯一性要 Lipschitz · 初值</button></li>
-<li class="gloss-occ" data-block="27" data-start="109" data-end="111" data-snippet="初值"><button type="button" class="gloss-jump" data-block="27" data-start="109" data-end="111" data-snippet="初值">唯一性要 Lipschitz · 初值</button></li>
-<li class="gloss-occ" data-block="29" data-start="174" data-end="176" data-snippet="初值"><button type="button" class="gloss-jump" data-block="29" data-start="174" data-end="176" data-snippet="初值">唯一性要 Lipschitz · 初值</button></li>
+<li class="gloss-occ" data-block="26" data-start="2" data-end="4" data-snippet="初值"><button type="button" class="gloss-jump" data-block="26" data-start="2" data-end="4" data-snippet="初值">Lipschitz 是唯一性的充分条件 · 初值</button></li>
+<li class="gloss-occ" data-block="26" data-start="71" data-end="73" data-snippet="初值"><button type="button" class="gloss-jump" data-block="26" data-start="71" data-end="73" data-snippet="初值">Lipschitz 是唯一性的充分条件 · 初值</button></li>
+<li class="gloss-occ" data-block="27" data-start="109" data-end="111" data-snippet="初值"><button type="button" class="gloss-jump" data-block="27" data-start="109" data-end="111" data-snippet="初值">Lipschitz 是唯一性的充分条件 · 初值</button></li>
+<li class="gloss-occ" data-block="29" data-start="174" data-end="176" data-snippet="初值"><button type="button" class="gloss-jump" data-block="29" data-start="174" data-end="176" data-snippet="初值">Lipschitz 是唯一性的充分条件 · 初值</button></li>
 <li class="gloss-occ" data-block="42" data-start="24" data-end="26" data-snippet="初值"><button type="button" class="gloss-jump" data-block="42" data-start="24" data-end="26" data-snippet="初值">算例 2.23　¹⁴C 衰变 · 初值</button></li>
 <li class="gloss-occ" data-block="51" data-start="5" data-end="7" data-snippet="初值"><button type="button" class="gloss-jump" data-block="51" data-start="5" data-end="7" data-snippet="初值">练习 · 初值</button></li>
 <li class="gloss-occ" data-block="53" data-start="38" data-end="40" data-snippet="初值"><button type="button" class="gloss-jump" data-block="53" data-start="38" data-end="40" data-snippet="初值">练习 · 初值</button></li>
@@ -689,7 +689,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="26" data-start="35" data-end="42" data-snippet="存在唯一性定理"><button type="button" class="gloss-jump" data-block="26" data-start="35" data-end="42" data-snippet="存在唯一性定理">唯一性要 Lipschitz · 存在唯一性定理</button></li>
+<li class="gloss-occ" data-block="26" data-start="35" data-end="42" data-snippet="存在唯一性定理"><button type="button" class="gloss-jump" data-block="26" data-start="35" data-end="42" data-snippet="存在唯一性定理">Lipschitz 是唯一性的充分条件 · 存在唯一性定理</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol02-0026" data-cat="C" data-name="连续" data-status="pending">
@@ -703,7 +703,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="26" data-start="75" data-end="77" data-snippet="连续"><button type="button" class="gloss-jump" data-block="26" data-start="75" data-end="77" data-snippet="连续">唯一性要 Lipschitz · 连续</button></li>
+<li class="gloss-occ" data-block="26" data-start="75" data-end="77" data-snippet="连续"><button type="button" class="gloss-jump" data-block="26" data-start="75" data-end="77" data-snippet="连续">Lipschitz 是唯一性的充分条件 · 连续</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol02-0220" data-cat="C" data-name="Lipschitz 条件" data-status="pending">
@@ -717,8 +717,8 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="26" data-start="90" data-end="102" data-snippet="Lipschitz 条件"><button type="button" class="gloss-jump" data-block="26" data-start="90" data-end="102" data-snippet="Lipschitz 条件">唯一性要 Lipschitz · Lipschitz 条件</button></li>
-<li class="gloss-occ" data-block="29" data-start="178" data-end="190" data-snippet="Lipschitz 条件"><button type="button" class="gloss-jump" data-block="29" data-start="178" data-end="190" data-snippet="Lipschitz 条件">唯一性要 Lipschitz · Lipschitz 条件</button></li>
+<li class="gloss-occ" data-block="26" data-start="90" data-end="102" data-snippet="Lipschitz 条件"><button type="button" class="gloss-jump" data-block="26" data-start="90" data-end="102" data-snippet="Lipschitz 条件">Lipschitz 是唯一性的充分条件 · Lipschitz 条件</button></li>
+<li class="gloss-occ" data-block="29" data-start="178" data-end="190" data-snippet="Lipschitz 条件"><button type="button" class="gloss-jump" data-block="29" data-start="178" data-end="190" data-snippet="Lipschitz 条件">Lipschitz 是唯一性的充分条件 · Lipschitz 条件</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol02-0221" data-cat="C" data-name="半衰期" data-status="pending">

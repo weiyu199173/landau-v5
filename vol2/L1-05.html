@@ -138,7 +138,7 @@
   \[ \frac{a^{x+h}-a^{x}}{h}=a^{x}\cdot\frac{a^{h}-1}{h}. \]
 </div>
 
-<p>于是 \((a^{x})'=a^{x}\cdot L(a)\)，其中 \(L(a)=\lim_{h\to0}(a^{h}-1)/h\) 只跟底数有关。取 \(a=2\)，\(h=0.001\) 时 \((2^{0.001}-1)/0.001\approx0.6931\)，正是 \(\ln2\)；取 \(a=2.71828\)，同法得 \(0.9999\)。底数稍小，倍数小于 1；稍大，大于 1。恰好让这个倍数为 1 的底数，就被定义为 \(e\)。</p>
+<p>于是 \((a^{x})'=a^{x}\cdot L(a)\)，其中 \(L(a)=\lim_{h\to0}(a^{h}-1)/h\) 只跟底数有关。取 \(a=2\)，\(h=0.001\) 时 \((2^{0.001}-1)/0.001\approx0.693387\)，接近极限 \(\ln2\approx0.693147\)；取 \(a=2.71828\)，同法得约 \(1.0005\)。底数稍小，倍数小于 1；稍大，大于 1。恰好让这个倍数为 1 的底数，就被定义为 \(e\)。</p>
 
 <div class="eq" id="eq-2-1-5-06">
   \[ (a^{x})'=a^{x}\ln a,\qquad (e^{x})'=e^{x}. \]
@@ -178,7 +178,7 @@
   \[ (\ln|x|)'=\frac1x\quad(x\ne0), \]
 </div>
 
-<p>两侧都成立。负半轴上的<span class="term" data-cat="C" data-term="t-vol02-0029" data-block="41" data-start="11" data-end="13" tabindex="0">导数</span>仍是正的：\(|x|\) 在那边是 \(-x\)，\(\ln|x|\) 随 \(x\) 增大而增大。</p>
+<p>两侧都成立。负半轴上的<span class="term" data-cat="C" data-term="t-vol02-0029" data-block="41" data-start="11" data-end="13" tabindex="0">导数</span>是负的：\(|x|\) 在那边是 \(-x\)，\(x\) 向零靠近时 \(\ln|x|\) 下降，导数 \(1/x<0\)。</p>
 
 <p>用<span class="term" data-cat="C" data-term="t-vol02-0057" data-block="42" data-start="1" data-end="3" tabindex="0">差商</span>再走一遍，能看清两法同源：\(\ln(x+h)-\ln x=\ln(1+h/x)\)，除以 \(h\) 得 \(\frac1x\cdot\frac{\ln(1+t)}{t}\)，\(t=h/x\)。而 \(\ln(1+t)/t\to1\)，结果还是 \(1/x\)。</p>
 
@@ -218,7 +218,7 @@
 
 <p>所以 \(f''(0)=-2\)。用<span class="term" data-cat="C" data-term="t-vol02-0057" data-block="50" data-start="18" data-end="20" tabindex="0">差商</span>核对：\(f'(0)=1\)，\(f'(0.01)\approx0.98010\)，差商 \((0.98010-1)/0.01=-1.990\)，与 \(-2\) 相差约 \(0.5\%\)，<span class="term" data-cat="C" data-term="t-vol02-0017" data-block="50" data-start="116" data-end="118" tabindex="0">误差</span>随 \(h\) 线性缩小。</p>
 
-<p>量纲上，\(e^{-x}\) 的指数必须无量纲，所以这里的 \(x\) 是纯数。物理里应写成 \(e^{-t/\tau}\sin\omega t\)：\(\tau\) 的单位是 s，\(\omega\) 的单位是 \(\mathrm{s^{-1}}\)，指数与<span class="term" data-cat="C" data-term="t-vol02-0088" data-block="51" data-start="130" data-end="132" tabindex="0">相位</span>都无量纲。合理性：\(f\) 在 0 附近像 \(x\)，二阶导为负说明<span class="term" data-cat="C" data-term="t-vol02-0054" data-block="51" data-start="168" data-end="170" tabindex="0">曲线</span>向下弯，与 \(\sin x\) 在 0 处由增转减一致。</p>
+<p>量纲上，\(e^{-x}\) 的指数必须无量纲，所以这里的 \(x\) 是纯数。物理里应写成 \(e^{-t/\tau}\sin\omega t\)：\(\tau\) 的单位是 s，\(\omega\) 的单位是 \(\mathrm{s^{-1}}\)，指数与<span class="term" data-cat="C" data-term="t-vol02-0088" data-block="51" data-start="130" data-end="132" tabindex="0">相位</span>都无量纲。合理性：\(f\) 在 0 附近像 \(x\)，二阶导为负说明<span class="term" data-cat="C" data-term="t-vol02-0054" data-block="51" data-start="168" data-end="170" tabindex="0">曲线</span>向下弯。单独的 \(\sin x\) 在零点有拐点，两侧都递增；这里乘上衰减因子后 \(f\) 在零点仍递增，但 \(f''(0)=-2\)。</p>
 
 <h2 id="s-L1-05-07"><span class="term" data-cat="C" data-term="t-vol02-0025" data-block="52" data-start="0" data-end="2" tabindex="0">边界</span>：<span class="term" data-cat="C" data-term="t-vol02-0090" data-block="52" data-start="3" data-end="7" tabindex="0">二阶导数</span>不是自动有的</h2>
 

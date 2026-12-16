@@ -60,7 +60,7 @@
   <div class="lab-head"><span class="fig-no">图 3-04</span><h3>间隙除以距离，必须落到零</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 320" role="img" aria-label="三个方向上的间隙与距离之比都随距离落到零，反例则停在非零高度">
     <title>间隙与距离之比随步长趋于零</title>
-    <desc>横轴是沿方向走过的距离 t，纵轴是曲面与切平面的间隙除以距离。三条实线或虚线分别对应方向角 0 度、45 度、90 度，斜率依次为 1、1.5、2，全部过原点。灰色的水平虚线标出反例 xy 除以 x 平方加 y 平方沿对角线方向的比值，它停在 0.354，不落回零。</desc>
+    <desc>横轴是沿方向走过的距离 t，纵轴是曲面与切平面的间隙除以距离。三条实线或虚线分别对应方向角 0 度、45 度、90 度，斜率依次为 1、1.5、2，全部过原点。灰色的水平虚线标出反例 x 平方乘 y 除以 x 平方加 y 平方沿对角线方向的比值，它停在 0.354，不落回零。</desc>
     <line class="grid" x1="283.3" y1="36" x2="283.3" y2="272"/>
     <line class="grid" x1="486.7" y1="36" x2="486.7" y2="272"/>
     <line class="grid" x1="690" y1="36" x2="690" y2="272"/>
@@ -88,10 +88,10 @@
     <text class="lbl" x="380" y="121">θ = 45°：斜率 1.5</text>
     <text class="lbl" x="300" y="66">θ = 90°：斜率 2</text>
   </svg></div>
-  <figcaption class="lab-foot"><p>三条线都从原点出发，方向角越大，线越陡：斜率分别是 \(1\)、\(1.5\)、\(2\)。这个斜率就是 \(f=x^{2}+2y^{2}\) 在 \(P=(1,1)\) 沿该方向的<span class="term" data-cat="C" data-term="t-vol02-0166" data-block="10" data-start="91" data-end="95" tabindex="0">方向导数</span>除以距离后的<span class="term" data-cat="C" data-term="t-vol02-0024" data-block="10" data-start="101" data-end="103" tabindex="0">常数</span>，\(\theta=45^\circ\) 时方向导数 \(D=4.243\)。线过不过原点，是“<span class="term" data-cat="C" data-term="t-vol02-0171" data-block="10" data-start="151" data-end="153" tabindex="0">可微</span>”与“仅<span class="term" data-cat="C" data-term="t-vol02-0165" data-block="10" data-start="157" data-end="159" tabindex="0">偏导</span>存在”的分水岭。灰色虚线是反例 \(xy/(x^{2}+y^{2})\) 沿 \(y=x\) 的比值：它停在 \(0.354\)，不落回横轴。把斜板架上去，两条轴线上贴住，斜着推仍然翘，就是这个高度。</p></figcaption>
+  <figcaption class="lab-foot"><p>三条线都从原点出发，方向角越大，线越陡：斜率分别是 \(1\)、\(1.5\)、\(2\)。这里画的是线性近似余项除以距离。沿单位方向走距离 t，这一比值是 t(cos²θ+2sin²θ)；它的一阶系数不是原函数的方向导数。一个方向的误差比值不归零已经可以否证可微；要确认可微必须对所有趋近方式统一趋零。这是“<span class="term" data-cat="C" data-term="t-vol02-0171" data-block="10" data-start="151" data-end="153" tabindex="0">可微</span>”与“仅<span class="term" data-cat="C" data-term="t-vol02-0165" data-block="10" data-start="157" data-end="159" tabindex="0">偏导</span>存在”的分水岭。灰色虚线是反例 \(x^2y/(x^{2}+y^{2})\) 沿 \(y=x\) 的比值：它停在 \(0.354\)，不落回横轴。把斜板架上去，两条轴线上贴住，斜着推仍然翘，就是这个高度。</p></figcaption>
 </figure>
 
-<p>换成 L1-17 那个反例 \(f=xy/(x^{2}+y^{2})\)（原点补 \(f(0,0)=0\)），沿 \(y=x\) 走 \(h\)，高差是 \(h^{2}/(2h^{2})\cdot h=h/2\)，距离是 \(\sqrt2\,|h|\)，比值 \(1/(2\sqrt2)\approx0.354\)。它不随 \(h\to0\) 落到零。两个偏导在原点都是 0，斜板被压成水平面，可曲面沿对角线始终比水平面高出与距离同阶的一截。</p>
+<p>换成 L1-17 练习中的反例 \(f=x^2y/(x^{2}+y^{2})\)（原点补 \(f(0,0)=0\)），沿 \(y=x\) 取 \((h,h)\)、\(h>0\)，高差是 \(h^{3}/(2h^{2})=h/2\)，距离是 \(\sqrt2\,|h|\)，比值 \(1/(2\sqrt2)\approx0.354\)。它不随 \(h\to0\) 落到零。两个偏导在原点都是 0，斜板被压成水平面，可曲面沿对角线始终比水平面高出与距离同阶的一截。</p>
 
 <h2 id="s-L1-18-02"><span class="term" data-cat="C" data-term="t-vol02-0171" data-block="12" data-start="0" data-end="2" tabindex="0">可微</span>：换一把尺子量小量</h2>
 
@@ -123,8 +123,8 @@
 
 <div class="wrong">
   <span class="tag">偏导存在就自动可微</span>
-  <p>对 \(xy/(x^{2}+y^{2})\) 说：<span class="term" data-cat="C" data-term="t-vol02-0064" data-block="20" data-start="25" data-end="27" tabindex="0">原点</span>两个偏导都是 0，所以可微，所以连续。</p>
-  <p>可微要验证 \(\Delta f-\nabla f\cdot\Delta\mathbf r=o(\rho)\)。原点处 \(\nabla f=(0,0)\)，沿 \(y=x\) 有 \(\Delta f=h/2\)、\(\rho=\sqrt2\,|h|\)，比值 \(1/(2\sqrt2)\ne0\)，不可微；这个<span class="term" data-cat="C" data-term="t-vol02-0022" data-block="21" data-start="158" data-end="160" tabindex="0">函数</span>在原点本来也不连续。偏导只查了两条轴，斜方向没人管。</p>
+  <p>对 \(x^2y/(x^{2}+y^{2})\) 说：<span class="term" data-cat="C" data-term="t-vol02-0064" data-block="20" data-start="25" data-end="27" tabindex="0">原点</span>两个偏导都是 0，所以可微，所以连续。</p>
+  <p>可微要验证 \(\Delta f-\nabla f\cdot\Delta\mathbf r=o(\rho)\)。原点处 \(\nabla f=(0,0)\)，沿 \(y=x\) 取 \(h>0\) 有 \(\Delta f=h/2\)、\(\rho=\sqrt2\,|h|\)，比值 \(1/(2\sqrt2)\ne0\)，不可微；这个<span class="term" data-cat="C" data-term="t-vol02-0022" data-block="21" data-start="158" data-end="160" tabindex="0">函数</span>在原点其实连续（\(|f|\le|y|\)），但不可微。偏导只查了两条轴，斜方向没人管。</p>
 </div>
 
 <div class="wrong">

@@ -175,7 +175,7 @@
 <div class="wrong">
   <span class="tag">把 o(xⁿ) 当成具体误差</span>
   <p>写 \(e^{x}=1+x+\frac{x^{2}}{2}+o(x^{2})\)，然后说“误差是 \(x^{3}\) 量级，大约 \(10^{-3}\)”。</p>
-  <p>\(o(x^{2})\) 只说明“比 \(x^{2}\) 更快趋于 0”，它是一个定性的等级，不是数值。\(x=0.1\) 与 \(x=0.01\) 时它差着一千倍。要报数，必须用拉格朗日余项或交错级数的下一项，给出具体上界。</p>
+  <p>\(o(x^{2})\) 只说明“比 \(x^{2}\) 更快趋于 0”，它是一个定性的等级，不是数值。单靠小 o 不能断定两点的误差倍数；本例若另算出余项首项是 \(x^3/6\)，才可说两处误差的量级约差一千倍。要报数，必须用拉格朗日余项或交错级数的下一项，给出具体上界。</p>
 </div>
 
 <p>这条展开的失效<span class="term" data-cat="C" data-term="t-vol02-0025" data-block="42" data-start="7" data-end="9" tabindex="0">边界</span>有三处。第一，它只保证在展开点附近；\((x-a)^{n+1}\) 一旦变大，固定阶数的多项式必然跟不上。第二，它要求 \(f\) 在 \(a\) 到 \(x\) 之间 \(n+1\) 阶<span class="term" data-cat="C" data-term="t-vol02-0051" data-block="42" data-start="103" data-end="105" tabindex="0">可导</span>，\(M\) 也必须是这段<span class="term" data-cat="C" data-term="t-vol02-0048" data-block="42" data-start="118" data-end="120" tabindex="0">区间</span>上的上界，不能拿别处的<span class="term" data-cat="C" data-term="t-vol02-0043" data-block="42" data-start="131" data-end="134" tabindex="0">最大值</span>来充数。第三，它不负责告诉你<span class="term" data-cat="C" data-term="t-vol02-0020" data-block="42" data-start="148" data-end="150" tabindex="0">级数</span>在多大范围<span class="term" data-cat="C" data-term="t-vol02-0011" data-block="42" data-start="155" data-end="157" tabindex="0">收敛</span>——那是下一章<span class="term" data-cat="T" data-term="t-vol02-0112" data-block="42" data-start="164" data-end="168" tabindex="0">比值判别</span>与<span class="term" data-cat="C" data-term="t-vol02-0113" data-block="42" data-start="169" data-end="172" tabindex="0">幂级数</span>半径的活。\(\ln(1+x)\) 在 \(x=1\) 处还能碰巧收敛，在 \(|x|&gt;1\) 就彻底作废，单看余项公式并不会提醒这一点。</p>

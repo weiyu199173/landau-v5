@@ -1,3 +1,14 @@
 {
-  "0": {"title":"第一卷","lessons":30,"sections":199,"review":"VOL1-CLASSROOM-QA.md"}
+  "0": {
+    "title": "第一卷",
+    "lessons": 30,
+    "sections": 199,
+    "review": "VOL1-CLASSROOM-QA.md"
+  },
+  "1": {
+    "title": "第二卷",
+    "lessons": 28,
+    "sections": 197,
+    "review": "VOL2-CLASSROOM-QA.md"
+  }
 }

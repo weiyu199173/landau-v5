@@ -43,3 +43,5 @@
 #paper .vol1WaveSliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:5px 14px;margin:10px 0}
 #paper .vol1WaveSliders label{color:#dceaf7;font-size:.84rem}
 #paper .vol1WaveSliders input[type=range]{display:block;width:100%;min-height:38px;margin:0}
+#paper .v5Vol2Extra .v5ClassMoves label{display:flex;min-inline-size:min(12rem,100%);flex:1 1 12rem;flex-direction:column;gap:4px;color:#dceaf7}
+#paper .v5Vol2Extra .v5ClassMoves input{width:100%;min-height:40px}

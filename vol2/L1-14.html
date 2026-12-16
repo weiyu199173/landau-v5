@@ -137,7 +137,7 @@
 
 <p>边界项常常“看起来可以丢”，其实未必。\(\int_0^\pi x\sin x\,\mathrm dx\) 取 \(u=x\)、\(v=-\cos x\)，边界项是 \([-x\cos x]_0^\pi=\pi\)，而剩下的 \(\int_0^\pi\cos x\,\mathrm dx=0\)。整块面积全靠边界项，丢掉它答案就是 0。</p>
 
-<p>什么时候它真的为零？\(u(a)=u(b)=0\)，或者 \(v(a)=v(b)\)。这两种情形可以事先看出来，其余情况都得老老实实代。</p>
+<p>什么时候它真的为零？需要 \(u(b)v(b)=u(a)v(a)\)。例如 \(u(a)=u(b)=0\) 足够；仅有 \(v(a)=v(b)\) 一般不够（试 \(u=x,v=1\) 在 \([0,1]\)）。</p>
 
 <figure class="lab" id="fig-bnd">
   <div class="lab-head"><span class="fig-no">图 2-18</span><h3>面积全在边界项里</h3></div>

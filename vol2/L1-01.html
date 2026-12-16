@@ -58,9 +58,9 @@
   <div class="lab-head"><span class="fig-no">图 1-01</span><h3>割线往切线靠，靠的不是“看着像”</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="匀加速位移图上从同一点出发的三条割线，随着时间间隔缩小依次贴近切线">
     <title>三条割线逼近切线</title>
-    <desc>青线是 s 等于 t 平方，四条线都过点 (1,1)。朱红实线对应 Δt 等于 1，斜率 3；朱红点线对应 Δt 等于 0.1，斜率 2.1；朱红细虚线对应 Δt 等于 0.01，斜率 2.001；金色虚线是切线，斜率 2。间隔越小，割线越贴近切线，但三条割线都不与切线重合。</desc>
+    <desc>青线是 s 等于 t 平方，四条线都过点 (1,1)。朱红实线对应 Δt 等于 1，斜率 3；朱红点线对应 Δt 等于 0.1，斜率 2.1；朱红细虚线对应 Δt 等于 0.01，斜率 2.01；金色虚线是切线，斜率 2。间隔越小，割线越贴近切线，但三条割线都不与切线重合。</desc>
   </svg></div>
-  <figcaption class="lab-foot"><p>青线是 \(s=t^{2}\)。四条线都过 \((1,1)\)：金色虚线是切线，<span class="term" data-cat="C" data-term="t-vol02-0009" data-block="7" data-start="40" data-end="42" tabindex="0">斜率</span> \(2\)；三条朱红线是 \(\Delta t=1,\ 0.1,\ 0.01\) 的割线，斜率分别是 \(3,\ 2.1,\ 2.001\)。把 \(\Delta t\) 每缩小十倍，割线与切线的夹角就小一截，可斜率永远比 2 多出 \(\Delta t\) 这一项。差在变小，不等于差是零——要跨过这一步，靠的不是再画一条更近的线，而是本节要写的那句话。</p></figcaption>
+  <figcaption class="lab-foot"><p>青线是 \(s=t^{2}\)。四条线都过 \((1,1)\)：金色虚线是切线，<span class="term" data-cat="C" data-term="t-vol02-0009" data-block="7" data-start="40" data-end="42" tabindex="0">斜率</span> \(2\)；三条朱红线是 \(\Delta t=1,\ 0.1,\ 0.01\) 的割线，斜率分别是 \(3,\ 2.1,\ 2.01\)。把 \(\Delta t\) 每缩小十倍，割线与切线的夹角就小一截，可斜率永远比 2 多出 \(\Delta t\) 这一项。差在变小，不等于差是零——要跨过这一步，靠的不是再画一条更近的线，而是本节要写的那句话。</p></figcaption>
 </figure>
 
 <h2 id="s-L1-01-01">三次数都靠近 2，凭什么说就是 2</h2>
@@ -71,7 +71,7 @@
   \[ a_n=\begin{cases}2, & n\ \text{是完全平方数},\\[2pt] \dfrac1n, & \text{其余}.\end{cases} \]
 </div>
 
-<p>前几项是 \(2,\ 2,\ \tfrac13,\ \tfrac14,\ 2,\ \tfrac16,\dots\)，跳得厉害。可你要是只从第 5 项看到第 8 项，会觉得“在往 0 掉”。问题在于平方数有无穷多个，每隔一段就冒出一次 \(2\)。无论你把观察窗口推到多远，后面总还有一项离 0 差着 2。它不<span class="term" data-cat="C" data-term="t-vol02-0011" data-block="10" data-start="154" data-end="156" tabindex="0">收敛</span>。</p>
+<p>前几项是 \(2,\ \tfrac12,\ \tfrac13,\ 2,\ \tfrac15,\ \tfrac16,\dots\)，跳得厉害。可你要是只从第 5 项看到第 8 项，会觉得“在往 0 掉”。问题在于平方数有无穷多个，每隔一段就冒出一次 \(2\)。无论你把观察窗口推到多远，后面总还有一项离 0 差着 2。它不<span class="term" data-cat="C" data-term="t-vol02-0011" data-block="10" data-start="154" data-end="156" tabindex="0">收敛</span>。</p>
 
 <p>反过来，\(a_n=1/n\) 每一项都不等于 0，却规规矩矩地收敛到 0。所以“<span class="term" data-cat="C" data-term="t-vol02-0005" data-block="11" data-start="41" data-end="43" tabindex="0">极限</span>”既不是“最终等于”，也不是“看着像”。它说的是：<b>你报一个<span class="term" data-cat="C" data-term="t-vol02-0004" data-block="11" data-start="72" data-end="74" tabindex="0">精度</span>，我就能给出一个起点，从这起点往后，所有项都关在这个精度里。</b></p>
 
@@ -727,7 +727,7 @@
       var cuts = [
         {dt: 1,    k: 3,     dash: '',    w: 2.0, op: 1,   t0: 0.55, t1: 1.95, label: 'Δt = 1：k = 3'},
         {dt: 0.1,  k: 2.1,   dash: '6 4', w: 1.8, op: .95, t0: 0.45, t1: 2.25, label: 'Δt = 0.1：k = 2.1'},
-        {dt: 0.01, k: 2.001, dash: '2 3', w: 1.6, op: .9,  t0: 0.35, t1: 2.6,  label: 'Δt = 0.01：k = 2.001'}
+        {dt: 0.01, k: 2.01, dash: '2 3', w: 1.6, op: .9,  t0: 0.35, t1: 2.6,  label: 'Δt = 0.01：k = 2.01'}
       ];
       cuts.forEach(function(c){
         el('line', {
