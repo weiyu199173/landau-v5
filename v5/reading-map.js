@@ -130,6 +130,8 @@
       close();
       const key = current();
       mountWorksheet(key);
+      const paper = document.getElementById('paper');
+      if (paper) globalThis.LandauV5SectionChecks?.mount(key,paper,atlas[key],globalThis.LandauReaderNavigate);
       toggle.hidden = !key;
       modes.classList.toggle('v5-mapAvailable', Boolean(key));
       if (!key) { list.replaceChildren(); return; }
