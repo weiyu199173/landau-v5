@@ -67,8 +67,8 @@ function render({courses,learning,route,reportSave}){
   const task=todo?['#me/review','复习《'+todo.c.title+'》']:pick?['#'+pick.c.key,'完成《'+pick.c.title+'》的独立练习']:fresh?['#'+fresh.key,'探索《'+fresh.title+'》']:['#books','浏览下一卷原文'];
   body.innerHTML='<div class="daily">今日建议　<a href="'+task[0]+'">'+task[1]+' →</a></div>';
 
-  const journey=document.createElement('section');journey.className='journey';
-  journey.innerHTML='<h3>学习星图　·　'+rows.filter(x=>x.passed).length+' / '+courses.length+' 节练习答对</h3><div class="trail">'+courses.map(c=>{
+  const journey=document.createElement('details');journey.className='journey';
+  journey.innerHTML='<summary>学习星图　·　'+rows.filter(x=>x.passed).length+' / '+courses.length+' 节练习答对</summary><div class="trail">'+courses.map(c=>{
    const x=rows.find(row=>row.c.key===c.key);
    const [state,icon,title]=!x?['new','○','未开始']:x.due?['review','◇','待复习']:x.passed?['passed','✦','已答对']:['visited','◐','学习中'];
    const current=data.last===c.key;
@@ -87,8 +87,7 @@ function render({courses,learning,route,reportSave}){
    select.onchange=()=>{learning.update(c.key,{self:select.value});status()};
   }
   if(rows.length>3)body.append(allRecent);
-  const starMap=document.createElement('details');starMap.className='v5Journey';
-  const fold=document.createElement('summary');fold.textContent='查看全书学习星图';starMap.append(fold,journey);body.append(starMap);
+  body.append(journey);
  }
  if(tab==='review'){
   const items=rows.filter(x=>x.mistakes||x.last||x.passed).sort((x,y)=>Number(y.due)-Number(x.due));

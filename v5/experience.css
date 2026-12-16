@@ -50,9 +50,9 @@
 .waveBridge p{font-size:15px;margin:5px 0}
 .waveBridge a{color:#a4f6e5}
 .v5CourseTree>summary{padding:8px;display:list-item;font-size:15px;color:#a8d1da}
-#me details.v5Journey{padding:15px 0;border-top:1px solid #a2c6dc30;margin-top:18px}
-#me details.v5Journey>summary{color:#b9e6db;font-weight:600;padding:10px 0}
-#me details.v5Journey .journey{padding:6px 0 12px;border:0}
+#me details.v5Journey,#me details.journey{padding:15px 0;border-top:1px solid #a2c6dc30;margin-top:18px}
+#me details.v5Journey>summary,#me details.journey>summary{color:#b9e6db;font-weight:600;padding:10px 0}
+#me details.journey .trail{padding-top:6px}
 #me .v5ReviewContext{color:#c4e8e8;padding-left:12px;border-left:2px solid #75bcad;font-size:16px}
 #finder .result{grid-template-columns:minmax(55px,75px) minmax(0,1fr) auto auto}
 #finder .resultTitle{min-width:0;overflow-wrap:anywhere}
