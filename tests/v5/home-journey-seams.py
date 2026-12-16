@@ -18,9 +18,9 @@ from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
 
-SCENES = ("black-hole", "neutron-star", "pillars", "rings", "galaxy", "afterglow")
+SCENES = ("black-hole","moon","comet","rings","binary","neutron-star","pillars","lens","galaxy")
 SIZES = {320: 568, 390: 844, 768: 1024, 1024: 768, 1440: 900}
-WINDOWS = ((.20, 1.22), (1.21, 2.24), (2.25, 3.27), (3.25, 4.28), (4.27, 5))
+WINDOWS = tuple((i+.12, i+.87) for i in range(8))
 TOLERANCE = .025
 
 SWEEP = """async ({stride, reversed, samples}) => {
@@ -108,9 +108,9 @@ def reduced(page, width, height):
     require({row["scene"] for row in rows} == set(SCENES), "Reduced motion lost one of the distinct stills")
     for row in rows:
         columns_ok(row)
-        require(row["mode"] == "reduced" and sorted(row["w"]) == [0]*5+[1],
+        require(row["mode"] == "reduced" and sorted(row["w"]) == [0]*8+[1],
                 f"Reduced-motion scene displays an animation blend: {row}")
-    print(f"PASS {width}×{height}: six scenes still identifiable with reduced-motion selection", flush=True)
+    print(f"PASS {width}×{height}: nine scenes still identifiable with reduced-motion selection", flush=True)
 
 
 def go(browser, args, width, motion):
@@ -126,7 +126,7 @@ def go(browser, args, width, motion):
         response=page.goto(args.url, wait_until="domcontentloaded")
         require(response and response.ok, f"Homepage is unreachable: {args.url}")
         home=page.locator("#home")
-        expect(home.locator(":scope > [data-frame]")).to_have_count(6)
+        expect(home.locator(":scope > [data-frame]")).to_have_count(9)
         sky=home.locator(":scope > .journey-sky")
         expect(sky).to_be_visible()
         expect(sky.locator(".journey-layer[data-journey-scene]")).to_have_count(len(SCENES))
@@ -135,7 +135,7 @@ def go(browser, args, width, motion):
         page.wait_for_function(
             """() => {
               const state=window.LandauHomeJourney?.getState();
-              return state?.ready?.length === 6 && state.ready.every(Boolean)
+              return state?.ready?.length === 9 && state.ready.every(Boolean)
             }""", timeout=20000,
         )
         require(page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"),

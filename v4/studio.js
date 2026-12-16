@@ -352,12 +352,12 @@ document.addEventListener('keydown',e=>{
 });
 // Keep the entry point through side-panel course changes. Never leave the site
 // on a direct course link, even when session storage is disabled.
-const backLabels={home:'首页',lessons:'课程',books:'选卷',finder:'检索',volumes:'卷目录',waves:'实验室',me:'我的学习',v5Cross:'观察方式',waveComparison:'二维实验','cine-end':'片尾'};
+const backLabels={'volume-2':'第二卷','volume-3':'第三卷','volume-4':'第四卷','volume-5':'第五卷','volume-7':'第七卷',home:'首页',lessons:'课程',books:'选卷',finder:'检索',volumes:'卷目录',waves:'实验室',me:'我的学习',v5Cross:'观察方式',waveComparison:'二维实验','cine-end':'片尾'};
 let source=null,pendingSource=null,restoreSource=null;
-const validSource=x=>x&&typeof x.hash==='string'&&/^#(?:home|lessons|books|finder|volumes|waves|v5Cross|waveComparison|cine-end|me(?:\/(?:recent|notes|review|formulas|backup))?)$/.test(x.hash);
+const validSource=x=>x&&typeof x.hash==='string'&&/^#(?:home|lessons|books|finder|volumes|waves|volume-[23457]|v5Cross|waveComparison|cine-end|me(?:\/(?:recent|notes|review|formulas|backup))?)$/.test(x.hash);
 function entryFor(a){
  const section=a.closest('#me')?location.hash:a.closest('#results')?'#finder':a.closest('#volumes')?'#volumes':
-  a.closest('#books')?'#books':a.closest('#lessons')?'#lessons':a.closest('#waves')?'#waves':a.closest('#waveComparison')?'#waveComparison':a.closest('#v5Cross')?'#v5Cross':a.closest('#cine-end')?'#cine-end':'#home';
+  a.closest('#waveComparison')?'#waveComparison':a.closest('.nineChapter[id]')?'#'+a.closest('.nineChapter[id]').id:a.closest('#books')?'#books':a.closest('#lessons')?'#lessons':a.closest('#waves')?'#waves':a.closest('#v5Cross')?'#v5Cross':a.closest('#cine-end')?'#cine-end':'#home';
  return {hash:section,y:window.scrollY,expanded,q:$('query').value,volume:$('volume').value,
   only:$('only').getAttribute('aria-pressed')==='true',limit:$('results').children.length,
   scene:Array.from($('atlas').querySelectorAll('button')).findIndex(b=>b.getAttribute('aria-pressed')==='true')};
@@ -457,7 +457,7 @@ function route(){
    }
   }
  }
- else{document.title='LANDAU V · 数理炼气篇';cards();if(!plate.dataset.ready){paint();plate.dataset.ready='1'}start();if(['home','books','waves','lessons','finder','volumes','v5Cross','waveComparison','cine-end'].includes(key))$(key).scrollIntoView()}
+ else{document.title='LANDAU V · 数理炼气篇';cards();if(!plate.dataset.ready){paint();plate.dataset.ready='1'}start();if(['finder','volumes','atlas','nineIndex'].includes(key)){const deck=$('nineIndex');if(deck)deck.open=true}if(['home','books','waves','lessons','finder','volumes','atlas','nineIndex','v5Cross','waveComparison','cine-end'].includes(key)||/^volume-[23457]$/.test(key))$(key)?.scrollIntoView()}
  if(active<0&&!row){
   const previous=restoreSource||source;
   source=null;restoreSource=null;pendingSource=null;

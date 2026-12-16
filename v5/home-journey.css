@@ -6,7 +6,7 @@
 #home:is([data-journey-mode="continuous"],[data-journey-mode="reduced"]){position:relative;isolation:isolate}
 #home:is([data-journey-mode="continuous"],[data-journey-mode="reduced"])>.journey-sky{display:block}
 .journey-sky .journey-layer{
- position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;pointer-events:none;
+ position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;pointer-events:none;z-index:var(--journey-stack,0);
  opacity:var(--journey-opacity,0);transform-origin:50% 50%;
  transform:translate3d(var(--journey-x,0px),var(--journey-y,0px),0) scale(var(--journey-zoom,1.035));
  background-position:var(--journey-focus-x,50%) var(--journey-focus-y,50%);background-size:cover;background-repeat:no-repeat
@@ -15,23 +15,27 @@
  width:100%;height:100%;display:block;max-width:none;max-height:none;object-fit:cover;
  object-position:var(--journey-focus-x,50%) var(--journey-focus-y,50%);margin:0
 }
-.journey-sky .journey-layer[data-journey-scene="black-hole"]{z-index:0;--journey-face:#111528}
-.journey-sky .journey-layer[data-journey-scene="neutron-star"]{z-index:1;--journey-face:#11223b}
-.journey-sky .journey-layer[data-journey-scene="pillars"]{z-index:2;--journey-face:#270f27}
-.journey-sky .journey-layer[data-journey-scene="rings"]{z-index:3;--journey-face:#24191e}
-.journey-sky .journey-layer[data-journey-scene="galaxy"]{z-index:4;--journey-face:#18132a}
-.journey-sky .journey-layer[data-journey-scene="afterglow"]{z-index:5;--journey-face:#10192d}
+.journey-sky .journey-layer[data-journey-scene="black-hole"]{--journey-face:#111528}
+.journey-sky .journey-layer[data-journey-scene="moon"]{--journey-face:#17243b}
+.journey-sky .journey-layer[data-journey-scene="comet"]{--journey-face:#172238}
+.journey-sky .journey-layer[data-journey-scene="rings"]{--journey-face:#24191e}
+.journey-sky .journey-layer[data-journey-scene="binary"]{--journey-face:#1c122b}
+.journey-sky .journey-layer[data-journey-scene="neutron-star"]{--journey-face:#11223b}
+.journey-sky .journey-layer[data-journey-scene="pillars"]{--journey-face:#270f27}
+.journey-sky .journey-layer[data-journey-scene="lens"]{--journey-face:#222038}
+.journey-sky .journey-layer[data-journey-scene="galaxy"]{--journey-face:#18132a}
+.journey-sky .journey-layer[data-journey-scene="afterglow"]{--journey-face:#10192d}
 .journey-sky .journey-layer[data-journey-image-error="true"]{background-color:var(--journey-face,#10172c)}
 .journey-sky .journey-layer[data-journey-visible="false"]{visibility:hidden}
 .journey-sky .journey-layer[data-journey-visible="true"]{will-change:opacity,transform}
 .journey-sky::after{
- content:"";position:absolute;z-index:6;inset:0;pointer-events:none;
+ content:"";position:absolute;z-index:20;inset:0;pointer-events:none;
  background:
   linear-gradient(90deg,#040710d4 0%,#050a15a8 23%,#060b1735 51%,#060a1718 78%,#080a1b42 100%),
   linear-gradient(0deg,#070a15a8 0%,#080b180b 34%,transparent 76%,#070a1375 100%)
 }
 .journey-sky::before{
- content:"";position:absolute;z-index:6;inset:0;pointer-events:none;opacity:.3;
+ content:"";position:absolute;z-index:20;inset:0;pointer-events:none;opacity:.3;
  background-image:
   radial-gradient(circle at 18% 29%,#eaf8ff 0 .8px,transparent 1.4px),
   radial-gradient(circle at 66% 68%,#a3ddfa 0 .62px,transparent 1.35px),

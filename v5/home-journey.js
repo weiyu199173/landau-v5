@@ -2,10 +2,23 @@
 (function(root){
 'use strict';
 if(root.LandauHomeJourney)return;
-const SCENES=['black-hole','neutron-star','pillars','rings','galaxy','afterglow'];
+const SCENES=Object.freeze(['black-hole','moon','comet','rings','binary','neutron-star','pillars','lens','galaxy']);
+const LEGACY=Object.freeze(['black-hole','neutron-star','pillars','rings','galaxy','afterglow']);
+const NINE_SHOTS=[
+ // [end-scale addition, start/end x in vw, start/end y in vh]; each remains an art-only move.
+ [.13,.45,-2.1,.38,-.65],      // crossing the black-hole silhouette
+ [.15,3.1,-2.45,.9,-.95],     // Moon: the rim slides into view
+ [.14,3.7,-3.1,1.3,-.6],      // comet: follow the tail
+ [.12,3.5,-2.65,.6,-.85],     // rings: travel along the plane
+ [.14,2.85,-2.45,1.15,-1.1],  // binary: open the separation
+ [.15,3.55,-2.7,.9,-1.25],    // neutron star: approach the beam
+ [.13,3.65,-3.0,1.2,-.75],    // pillars: track the dust silhouette
+ [.13,3.15,-2.35,.8,-1.0],    // lens: move across the arc
+ [.17,3.45,-2.9,1.25,-1.3]    // galaxy: reveal the spiral
+];
 const EPS=.0001,clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)),mix=(a,b,k)=>a+(b-a)*k;
 const smooth=(n,a,b)=>{const x=clamp((n-a)/(b-a));return x*x*(3-2*x)};
-const CAMERAS=[
+const LEGACY_CAMERAS=[
  // Each control is [chapter phase, zoom, horizontal viewport %, vertical viewport %].
  [[0,1.035,0,0],[1.15,1.13,-1.4,-.7],[2.27,1.245,-4.4,-2.2]],
  [[.6,1.19,4.4,1.1],[1.98,1.095,1.1,.15],[2.84,1.14,-1.45,-.72],[4.28,1.235,-3.25,-1.9]],
@@ -23,8 +36,10 @@ function interpolate(anchors,y){
  }
  return anchors.at(-1).phase;
 }
-function desired(phase,reduced=false,count=3){
- const timing=count<=3?[[.74,2.18],[2.48,4.28]]:[[.24,1.18],[1.25,2.20],[2.29,3.23],[3.29,4.24],[4.31,5]];
+function desired(phase,reduced=false,count=SCENES.length){
+ // A chapter owns its arrival, then two neighboring plates overlap for 60% of the leg.
+ // Exact chapter phases 0…8 are pure holds, independent of chapter height.
+ const timing=count===SCENES.length?Array.from({length:8},(_,i)=>[i+.20,i+.80]):count<=3?[[.74,2.18],[2.48,4.28]]:[[.24,1.18],[1.25,2.20],[2.29,3.23],[3.29,4.24],[4.31,5]];
  const w=[1];
  for(let i=0;i<count-1;i++){
   const k=smooth(phase,...timing[i]);for(let j=0;j<w.length;j++)w[j]*=1-k;w.push(k);
@@ -32,8 +47,14 @@ function desired(phase,reduced=false,count=3){
  if(!reduced)return w;
  const top=w.indexOf(Math.max(...w));return w.map((_,i)=>i===top?1:0);
 }
-function camera(index,phase){
- const table=CAMERAS[index];let a=table[0],b=table[0];
+function camera(index,phase,edition=SCENES.length){
+ if(edition===SCENES.length){
+  const [z,x0,x1,y0,y1]=NINE_SHOTS[index]??NINE_SHOTS[0];
+  const k=smooth(phase,index-1,index+1);
+  // Overscan from 1.045+ covers a ~3.7vw move even on a narrow viewport.
+  return {zoom:1.082+z*k,x:mix(x0,x1,k),y:mix(y0,y1,k)};
+ }
+ const table=LEGACY_CAMERAS[index]??LEGACY_CAMERAS[0];let a=table[0],b=table[0];
  if(phase>=table.at(-1)[0])a=b=table.at(-1);
  else for(let i=1;i<table.length;i++){if(phase<=table[i][0]){a=table[i-1];b=table[i];break}}
  const k=a===b?0:smooth(phase,a[0],b[0]);
@@ -46,12 +67,10 @@ function allocate(w,ready,admit){
   const self=ready[i]?admit[i]:0;
   result[i]+=w[i]*self;
   if(self>=1)continue;
-  // While an image is missing or warming, keep the nearest other completed shot, not a black flash.
+  // Prefer a completed preceding shot while an image warms or fails. Never fill the gap with black.
   let other=-1;
-  for(let d=1;d<ready.length;d++){
-   if(i-d>=0&&ready[i-d]){other=i-d;break}
-   if(i+d<ready.length&&ready[i+d]){other=i+d;break}
-  }
+  for(let j=i-1;j>=0;j--)if(ready[j]&&admit[j]>0){other=j;break}
+  if(other<0)for(let j=i+1;j<ready.length;j++)if(ready[j]&&admit[j]>0){other=j;break}
   if(other<0&&ready[i])other=i;
   if(other>=0)result[other]+=w[i]*(1-self);
  }
@@ -76,11 +95,17 @@ function mount(home){
  const sky=home.querySelector('.journey-sky');if(!sky)return null;
  const toggle=home.querySelector('#filmMotion');let stillMode=false;
  const find=id=>sky.querySelector('[data-journey-scene="'+id+'"]');
- const layers=SCENES.map(find);
- while(layers.length>3&&!layers.at(-1))layers.pop();
- if(!layers.slice(0,3).every(Boolean))return null;
- const scenes=SCENES.slice(0,layers.length),opening=()=>scenes.map((_,i)=>i===0?1:0);
- const frames=[...home.querySelectorAll('[data-frame]')].map(el=>({el,phase:Number(el.getAttribute('data-frame'))-1})).filter(o=>Number.isInteger(o.phase)&&o.phase>=0&&o.phase<=5).sort((a,b)=>a.phase-b.phase);
+ const frameNodes=[...home.querySelectorAll('[data-frame]')];
+ const nine=frameNodes.some(el=>el.getAttribute('data-frame')==='09')||!!find('moon');
+ const order=nine?SCENES:LEGACY,layers=order.map(find);
+ if(nine&&layers.filter(Boolean).length<2)return null;
+ if(!nine){while(layers.length>3&&!layers.at(-1))layers.pop();if(!layers.slice(0,3).every(Boolean))return null}
+ const scenes=order.slice(0,layers.length),endPhase=scenes.length-1,opening=()=>scenes.map((_,i)=>i===0?1:0);
+ const seen=new Set();
+ const frames=frameNodes.map(el=>({el,phase:Number(el.getAttribute('data-frame'))-1})).filter(o=>{
+  if(!Number.isInteger(o.phase)||o.phase<0||o.phase>endPhase||seen.has(o.phase))return false;
+  seen.add(o.phase);return true;
+ }).sort((a,b)=>a.phase-b.phase);
  if(frames.length<2)return null;
  const media=w.matchMedia?.('(prefers-reduced-motion: reduce)'),forced=w.matchMedia?.('(forced-colors: active)');
  const now=()=>w.performance?.now?.()??Date.now();
@@ -104,10 +129,13 @@ function mount(home){
  }
  function measure(scroll){
   size();
+  const homeRect=home.getBoundingClientRect(),top=scroll+homeRect.top,bottom=scroll+homeRect.bottom;
   anchors=frames.map(({el,phase},i)=>{
    const r=el.getBoundingClientRect();
-   let y=scroll+r.top+(i===0?Math.min(r.height*.27,viewport*.34):Math.min(r.height*.42,viewport*.62));
-   if(i===0)y=Math.min(y,scroll+home.getBoundingClientRect().top+viewport*.49);
+   let y=scroll+r.top+(nine?Math.min(r.height*.48,viewport*.56):(i===0?Math.min(r.height*.27,viewport*.34):Math.min(r.height*.42,viewport*.62)));
+   if(i===0)y=nine?top+viewport*.54:Math.min(y,top+viewport*.49);
+   // The last shot must be reachable even when the closer is shorter than one viewport.
+   if(nine&&i===frames.length-1&&Number.isFinite(bottom))y=Math.min(y,Math.max(top,bottom-viewport)+viewport*.54);
    return {phase,y};
   });
   for(let i=1;i<anchors.length;i++)anchors[i].y=Math.max(anchors[i-1].y+1,anchors[i].y);
@@ -120,17 +148,17 @@ function mount(home){
   raf=0;if(disposed||doc.hidden||home.hidden||!inView)return;
   const scroll=w.scrollY||doc.documentElement.scrollTop||0;
   if(dirty)measure(scroll);
-  const phase=clamp(interpolate(anchors,scroll+viewport*.54),0,5),reduced=!!media?.matches||stillMode;
+  const phase=clamp(interpolate(anchors,scroll+viewport*.54),0,endPhase),reduced=!!media?.matches||stillMode;
   const target=desired(phase,reduced,scenes.length),ready=states.map(x=>x.ready);
   const stamp=Number.isFinite(time)?time:now();
   const admit=states.map(x=>!x.ready?0:reduced||x.since===0?1:smooth(stamp-x.since,0,220));
   // Until the opening poster can render, leave the underlying V5 intro intact.
-  const usable=!forced?.matches&&(ready[0]||(states[0].failed&&phase>=1.14&&ready.some(Boolean)));
+  const usable=!forced?.matches&&(ready[0]||(states[0].failed&&phase>=(nine ? .80 : 1.14)&&ready.some(Boolean)));
   const weights=usable?allocate(target,ready,admit):opening();
   const opacity=alphas(weights),dominant=weights.indexOf(Math.max(...weights));
-  const chapter=String(Math.min(6,Math.floor(phase+.5)+1)).padStart(2,'0');
+  const chapter=String(Math.min(scenes.length,Math.floor(phase+.5)+1)).padStart(2,'0');
   const mode=usable?(reduced?'reduced':'continuous'):'static';
-  value={phase,progress:phase/5,chapter,weights,scene:scenes[dominant],mode};
+  value={phase,progress:phase/endPhase,chapter,weights,scene:scenes[dominant],mode};
   if(toggle){const label=media?.matches?'系统低动态已开启':stillMode?'恢复流动镜头':'改用静态观览';
    if(toggle.textContent!==label)toggle.textContent=label;
    attr(toggle,'aria-pressed',reduced);toggle.disabled=!!media?.matches;
@@ -138,12 +166,13 @@ function mount(home){
   attr(home,'data-journey-mode',mode);attr(home,'data-journey-ready',usable);
   attr(home,'data-journey-scene',value.scene);
   attr(sky,'data-journey-chapter',chapter);
-  css(sky,'--journey-progress',(phase/5).toFixed(5));
+  css(sky,'--journey-progress',(phase/endPhase).toFixed(5));
   if(usable)css(home,'--journey-hero-alpha',reduced?'0':(1-smooth(phase,.01,.82)).toFixed(4));
   else css(home,'--journey-hero-alpha','1');
   for(const [i,layer] of layers.entries()){
    if(!layer)continue;
-   const cam=reduced?{zoom:1.07,x:0,y:0}:camera(i,phase);
+   const cam=reduced?{zoom:1.07,x:0,y:0}:camera(i,phase,scenes.length);
+   css(layer,'--journey-stack',String(i));
    css(layer,'--journey-opacity',(ready[i]?opacity[i]:0).toFixed(4));
    css(layer,'--journey-zoom',cam.zoom.toFixed(5));
    css(layer,'--journey-x',cam.x.toFixed(4)+'vw');
@@ -157,8 +186,12 @@ function mount(home){
   if(!layer)continue;
   const image=layer.matches('img')?layer:layer.querySelector('img');
   if(!image){states[i].ready=true;continue} // CSS poster or a root-authored native SVG.
-  if(image.complete&&image.naturalWidth>0){states[i].ready=true;continue}
-  listen(image,'load',()=>{states[i].ready=true;states[i].failed=false;states[i].since=now();schedule()});
+  if(image.complete&&image.naturalWidth>0)states[i].ready=true;
+  // A picture's selected portrait/landscape source can change even after the first load.
+  listen(image,'load',()=>{
+   states[i].since=states[i].ready?0:now();states[i].ready=true;states[i].failed=false;
+   layer.removeAttribute('data-journey-image-error');schedule();
+  });
   listen(image,'error',()=>{states[i].ready=false;states[i].failed=true;attr(layer,'data-journey-image-error','true');schedule()});
   if(image.complete&&image.getAttribute('src')&&!image.naturalWidth)states[i].failed=true;
  }

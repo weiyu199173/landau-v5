@@ -53,6 +53,6 @@ jobs:
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/spacetime-smoke.py
       - if: matrix.engine == 'chromium'
-        run: python3 tests/v5/home-observatory-smoke.py --width 390 --width 1440
+        run: python3 tests/v5/nine-home-smoke.py --width 390 --width 1440
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/home-journey-seams.py --width 390 --width 1440

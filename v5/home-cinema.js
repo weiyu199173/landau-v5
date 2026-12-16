@@ -3,11 +3,11 @@
   const home = document.getElementById('home');
   if (!home || !('IntersectionObserver' in window)) return;
   const frames = [...home.querySelectorAll(':scope > [data-frame]')];
-  const names = ['第一项观测','测量光的飞行','选对观察方式','换一个视角','全书星图','下一次测量'];
+  const names = ['封面','第一卷 · 月面','第二卷 · 彗星','第三卷 · 环行星','第四卷 · 双星','第五卷 · 中子星','第六卷 · 创生之柱','第七卷 · 引力透镜','第八卷 · 螺旋星系'];
   const rail = document.createElement('nav');
   rail.className = 'cineRail';
-  rail.setAttribute('aria-label','首页六幕导航');
-  if (!frames[5]?.id) frames[5].id = 'cine-end';
+  rail.setAttribute('aria-label','首页九幕导航');
+  if (!frames.length) return;
   const links = new Map();
   frames.forEach((el,i) => {
     const a = document.createElement('a');

@@ -110,7 +110,7 @@ def homepage(context, url):
         assert button.bounding_box()['y'] >= height, (width,height)
         expect(page.locator('#film h1')).to_be_visible()
         page.locator('#film .quiet').click()
-        page.wait_for_url('**/#waves')
+        page.wait_for_url('**/#lessons')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
         expect(page.locator('#resume')).to_be_visible()
         button.click()

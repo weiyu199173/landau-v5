@@ -4,7 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {createHash}=require('node:crypto');
 const volumes=['sample','vol2','vol3','vol4','vol5','vol6','vol7','vol8'];
 const indexes=volumes.map(dir=>dir+'/index.html');
-const homeSky=['horizon','neutron','pillars','rings','galaxy','afterglow'].flatMap(p=>[p+'.webp',p+'-mobile.webp']).concat(['charge.webp','globe.webp'],volumes.map((_,i)=>'volume-'+(i+1)+'.webp')).map(p=>'v5/sky/'+p);
+const homeSky=['horizon','neutron','pillars','rings','galaxy','afterglow','moon','comet','binary','lens'].flatMap(p=>[p+'.webp',p+'-mobile.webp']).concat(['charge.webp','globe.webp'],volumes.map((_,i)=>'volume-'+(i+1)+'.webp')).map(p=>'v5/sky/'+p);
 const utilities=['foundation.html','search.html','symbols.html','progress.html','spec.html','notes/manage.html'];
 const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
 const body=/<body\b[^>]*>/i;
