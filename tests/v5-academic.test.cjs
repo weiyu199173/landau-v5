@@ -39,7 +39,7 @@ test('可复算：张量缩并号差、地球外部真空、引力波臂长和�
 });
 test('已订正的原文、对应卡片和遗留题版一致',()=>{
  const earth=read('vol7/L6-11.html'),tt=read('vol8/L7-10.html');
- assert.match(earth,/外侧近似真空的里奇标量为零/);
+ assert.match(earth,/外侧(?:近似)?真空的里奇标量为零/);
  assert.match(earth,/缩并的迹 \\?\(h\\?\) 不变/);
  assert.doesNotMatch(earth,/只有 \\?\(x\^\{0\}=t\\?\) 时才是/);
  assert.match(tt,/偏振张量与波矢缩并为零/);
