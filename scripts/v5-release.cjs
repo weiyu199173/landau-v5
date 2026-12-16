@@ -6,10 +6,13 @@ const volumes=['sample','vol2','vol3','vol4','vol5','vol6','vol7','vol8'];
 const indexes=volumes.map(dir=>dir+'/index.html');
 const utilities=['foundation.html','search.html','symbols.html','progress.html','spec.html','notes/manage.html'];
 const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
+const body=/<body\b[^>]*>/i;
 const resource=/(<(?:script|link)\b[^<>]*?\b(?:src|href)=")([^"]+)(")/gi;
 const theme=/<script data-reader-theme="1" src="\.\.\/assets\/paper\.js(?:\?courses=[a-f0-9]+)?"><\/script>/;
 const sharedScene=/(<(?:script|link)\b[^<>]*?\b(?:src|href)="(?:\.\.\/)?v5\/(?:scene-system\.(?:js|css)|observatory\.css))(?:\?release=[a-f0-9]{12})?/gi;
 const sceneRefs=(html,release='')=>html.replace(sharedScene,(_all,base)=>base+(release?'?release='+release:''));
+const volumeBase=/(<link\b[^<>]*?\bhref="assets\/base\.css)(?:\?release=[a-f0-9]{12})?/gi;
+const baseRefs=(html,release='')=>html.replace(volumeBase,(_all,base)=>base+(release?'?release='+release:''));
 const symbols='<script src="../assets/symbols.js"></script>';
 function sitePath(url){
  const m=url.match(/^(\.?\/)?([a-z0-9._/-]+\.(?:js|css))(?:\?[^#]*)?$/i);
@@ -23,22 +26,22 @@ function generate(read){
   return prefix+(p??url)+suffix;
  };
  const normalized=home.replace(meta,'').replace(resource,visit);
- const hierarchy=indexes.map(p=>[p,sceneRefs(read(p).toString()).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
+ const hierarchy=indexes.map(p=>[p,baseRefs(sceneRefs(read(p).toString())).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
  const tools=utilities.map(p=>[p,sceneRefs(read(p).toString().replace(meta,''))]);
  const assets=Object.fromEntries([...paths].sort().map(p=>[p,hash(read(p))]));
  const release=hash(JSON.stringify([normalized,hierarchy,tools,assets])).slice(0,12);
  const updated=normalized.replace(resource,(all,prefix,url,suffix)=>{
   const p=sitePath(url);return p?prefix+p+'?release='+release+suffix:all;
  });
- assert.ok(updated.includes('</head>')||updated.includes('<body'),'根入口需要 head 或 body');
+ assert.ok(updated.includes('</head>')||body.test(updated),'根入口需要 head 或 body');
  const manifestTag='<meta name="landau-release" content="'+release+'">\n';
- const nextHome=updated.includes('</head>')?updated.replace('</head>',manifestTag+'</head>'):updated.replace('<body>',manifestTag+'<body>');
+ const nextHome=updated.includes('</head>')?updated.replace('</head>',manifestTag+'</head>'):updated.replace(body,tag=>manifestTag+tag);
  const themeTag='<script data-reader-theme="1" src="../assets/paper.js?courses='+release+'"></script>';
  const out={'index.html':nextHome};
  for(const p of indexes){
   const html=read(p).toString();
   assert.ok(html.includes(symbols),p+' 缺少教材目录脚本');
-  out[p]=sceneRefs(theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols),release);
+  out[p]=baseRefs(sceneRefs(theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols),release),release);
  }
  for(const [p,html] of tools){
   out[p]=sceneRefs(html,release).replace('</head>',manifestTag+'</head>');
