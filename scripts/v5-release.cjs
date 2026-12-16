@@ -20,7 +20,7 @@ function sitePath(url){
 }
 function hash(value){return createHash('sha256').update(value).digest('hex')}
 function generate(read){
- const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css','v5/observatory.css','v5/observatory-orbit.svg',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
+ const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css','v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
  const visit=(_all,prefix,url,suffix)=>{
   const p=sitePath(url);if(p)paths.add(p);
   return prefix+(p??url)+suffix;

@@ -102,3 +102,13 @@
  #home .cineShotWords h3{font-size:clamp(34px,9vw,55px)}
  #home .cineEnd{background-position:center,center,60% 47%}
 }
+/* The first physical 3D lesson is discoverable within the home scroll. */
+#home .cineSpacetimeJump{
+ display:grid;width:fit-content;max-width:100%;gap:.35rem;margin:1.25rem 0 .75rem;padding:12px 16px;
+ color:#e9f7ff;border:1px solid #6185a4;border-radius:3px 13px 3px 13px;background:linear-gradient(151deg,#1b334b,#102034);
+ text-decoration:none;box-shadow:0 12px 27px -22px #02060b;
+}
+#home .cineSpacetimeJump span{font-size:.73rem;letter-spacing:.09em;color:#abd3eb}
+#home .cineSpacetimeJump strong{font-size:.96rem;font-weight:650}
+#home .cineSpacetimeJump small{font-size:.72rem;color:#a6e3ed}
+#home .cineSpacetimeJump:hover,#home .cineSpacetimeJump:focus-visible{border-color:#c2eafe}
