@@ -85,7 +85,7 @@
 
 <p>把 \(n\) 个<span class="term" data-cat="C" data-term="t-vol03-0013" data-block="14" data-start="9" data-end="13" tabindex="0">广义坐标</span>各当一根轴，得到一个 \(n\) 维空间。系统的一个位形是这里面一个点，一段运动是里面一条<span class="term" data-cat="C" data-term="t-vol03-0037" data-block="14" data-start="58" data-end="60" tabindex="0">曲线</span>。这个空间叫<b><span class="term" data-cat="C" data-term="t-vol03-0034" data-block="14" data-start="66" data-end="70" tabindex="0">位形空间</span></b>，记作 \(\mathcal Q\)。</p>
 
-<p><span class="term" data-cat="C" data-term="t-vol03-0004" data-block="15" data-start="0" data-end="2" tabindex="0">双摆</span>是最好的例子。两根杆、两个角 \((\theta_1,\theta_2)\)，位形空间是一张<span class="term" data-cat="C" data-term="t-vol03-0043" data-block="15" data-start="48" data-end="50" tabindex="0">平面</span>。平面上一个点，唯一确定双摆的一个姿势；给定初始姿势，整套摆动就是平面上一条曲线。可回到真实空间去看：第二只摆球划出的<span class="term" data-cat="C" data-term="t-vol03-0052" data-block="15" data-start="109" data-end="111" tabindex="0">轨迹</span>是一团纠缠的线，既不周期，也很难一眼看出两个角各自在做什么。位形空间把“姿势”和“姿势画出来是什么样”拆开了。</p>
+<p><span class="term" data-cat="C" data-term="t-vol03-0004" data-block="15" data-start="0" data-end="2" tabindex="0">双摆</span>是最好的例子。两根杆、两个角 \((\theta_1,\theta_2)\)，位形空间是一张<span class="term" data-cat="C" data-term="t-vol03-0043" data-block="15" data-start="48" data-end="50" tabindex="0">平面</span>。平面上一个点，唯一确定双摆的一个姿势；还要给定初始角速度和动力学，才确定接下来在位形空间里走出的曲线。可回到真实空间去看：第二只摆球划出的<span class="term" data-cat="C" data-term="t-vol03-0052" data-block="15" data-start="109" data-end="111" tabindex="0">轨迹</span>是一团纠缠的线，可能很复杂，未必周期，也很难一眼看出两个角各自在做什么。位形空间把“姿势”和“姿势画出来是什么样”拆开了。</p>
 
 <p>严格说，\(\theta\) 与 \(\theta+2\pi\) 是同一个姿势，所以这张平面要把对边粘起来，粘成一个环面。局部计算用平面就够，这个细节留到讲环面那类系统时再碰。</p>
 
@@ -159,7 +159,7 @@
 
 <p>反例随手可造。<span class="term" data-cat="C" data-term="t-vol03-0001" data-block="32" data-start="7" data-end="9" tabindex="0">单摆</span>取 \(q^1=\theta\)、\(q^2=2\theta\)，两个参数满足 \(q^2-2q^1=0\)，雅可比两列成比例，<span class="term" data-cat="C" data-term="t-vol03-0061" data-block="32" data-start="73" data-end="74" tabindex="0">秩</span>只有 \(1\)。<span class="term" data-cat="C" data-term="t-vol03-0010" data-block="32" data-start="83" data-end="85" tabindex="0">方程</span>会凭空多出一个恒等式，<span class="term" data-cat="C" data-term="t-vol03-0062" data-block="32" data-start="96" data-end="98" tabindex="0">变分</span>的时候它被当成一条新约束，算出来的东西全错。</p>
 
-<p>能反解就<span class="term" data-cat="C" data-term="t-vol03-0063" data-block="33" data-start="4" data-end="6" tabindex="0">满秩</span>。写完 \(\mathbf r(q)\) 之后问一句：给我一组 \(\mathbf r\)，能不能唯一算出 \(q\)？能，就局部满秩。<span class="term" data-cat="C" data-term="t-vol03-0046" data-block="33" data-start="74" data-end="77" tabindex="0">球面摆</span>在 \(\theta=0\) 与 \(\theta=180^\circ\) 处做不到——所有经线在那里交于一点，方位角 \(\varphi\) 没有定义，雅可比退化。这是<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="33" data-start="162" data-end="164" tabindex="0">坐标</span>的毛病，不是球的毛病：换一组坐标，<span class="term" data-cat="C" data-term="t-vol03-0064" data-block="33" data-start="181" data-end="183" tabindex="0">奇点</span>只会搬到别处，L2-13 的<span class="term" data-cat="C" data-term="t-vol03-0065" data-block="33" data-start="197" data-end="200" tabindex="0">欧拉角</span>也有同样的坑。</p>
+<p>能光滑地局部反解，才可用来检验<span class="term" data-cat="C" data-term="t-vol03-0063" data-block="33" data-start="4" data-end="6" tabindex="0">满秩</span>。只知道反解唯一不够，例如 \(x=q^3\) 可唯一反解，但在 \(q=0\) 处导数为零，逆函数在那里不光滑。<span class="term" data-cat="C" data-term="t-vol03-0046" data-block="33" data-start="74" data-end="77" tabindex="0">球面摆</span>在 \(\theta=0\) 与 \(\theta=180^\circ\) 处做不到——所有经线在那里交于一点，方位角 \(\varphi\) 没有定义，雅可比退化。这是<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="33" data-start="162" data-end="164" tabindex="0">坐标</span>的毛病，不是球的毛病：在极点附近改用切平面的 \((x,y)\) 作局部参数，就能消除这张坐标图的<span class="term" data-cat="C" data-term="t-vol03-0064" data-block="33" data-start="181" data-end="183" tabindex="0">奇点</span>；整颗球仍需不止一张坐标图。L2-13 的<span class="term" data-cat="C" data-term="t-vol03-0065" data-block="33" data-start="197" data-end="200" tabindex="0">欧拉角</span>也有同样的坑。</p>
 
 <figure class="lab" id="fig-jac">
   <div class="lab-head"><span class="fig-no">图 1-06</span><h3>两列张成的平行四边形，面积就是秩</h3></div>
@@ -173,7 +173,7 @@
     <div class="ctrl"><label for="s-jth">球面摆的 \(\theta\) <output id="o-jth">40</output> °</label><input id="s-jth" type="range" min="0" max="180" step="1" value="40" data-dp="0"></div>
     <div class="readout" id="jac-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>\(\theta\) 从球的最低点量起。右边金线围出的平行四边形由雅可比的两列张成，面积正比于 \(\sin\theta\)。切到 \((\theta,2\theta)\)：红箭头与青箭头压在同一直线上，面积归零，秩掉到 1——两个参数其实只说了一件事。再把 \(\theta\) 拖到 \(0\) 或 \(180^\circ\)，任何一组参数的平行四边形都会塌掉，那是球坐标自己的极点，与参数选法无关。</p></figcaption>
+  <figcaption class="lab-foot"><p>\(\theta\) 从球的最低点量起。右边金线围出的平行四边形由雅可比的两列张成，面积正比于 \(\sin\theta\)。切到 \((\theta,2\theta)\)：红箭头与青箭头压在同一直线上，面积归零，秩掉到 1——两个参数其实只说了一件事。再把 \(\theta\) 拖到 \(0\) 或 \(180^\circ\)，这套球角坐标的平行四边形会塌掉，方位角在极点奇异；改用局部切平面坐标仍可满秩。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-02-05">算例：<span class="term" data-cat="C" data-term="t-vol03-0046" data-block="36" data-start="3" data-end="6" tabindex="0">球面摆</span>的<span class="term" data-cat="C" data-term="t-vol03-0002" data-block="36" data-start="7" data-end="9" tabindex="0">速度</span>与<span class="term" data-cat="C" data-term="t-vol03-0054" data-block="36" data-start="10" data-end="12" tabindex="0">动能</span></h2>
@@ -190,22 +190,22 @@
 
 <p>动能 \(T=\frac12mv^2=0.5\times0.8\times2.740=1.096\ \mathrm{J}\)。</p>
 
-<p><span class="term" data-cat="C" data-term="t-vol03-0042" data-block="41" data-start="0" data-end="2" tabindex="0">端点</span>检查。\(\theta=0\)（竖直向下）时 \(\sin\theta=0\)，\(v=l|\dot\theta|\)，方位角转得再快也不产生速度——球面摆退化成一维<span class="term" data-cat="C" data-term="t-vol03-0001" data-block="41" data-start="85" data-end="87" tabindex="0">单摆</span>；\(\theta=90^\circ\) 时 \(v^2=l^2(\dot\theta^2+\dot\varphi^2)\)，两个正交方向的切速度直接叠加。公式在两个端点都对，说明没有把因子放错。</p>
+<p><span class="term" data-cat="C" data-term="t-vol03-0042" data-block="41" data-start="0" data-end="2" tabindex="0">端点</span>检查。\(\theta=0\)（竖直向下）时 \(\sin\theta=0\)，\(v=l|\dot\theta|\)，改变方位角在这套坐标图下不会移动极点。球面的切平面仍有两个独立方向；这不是球面摆变成一维<span class="term" data-cat="C" data-term="t-vol03-0001" data-block="41" data-start="85" data-end="87" tabindex="0">单摆</span>；\(\theta=90^\circ\) 时 \(v^2=l^2(\dot\theta^2+\dot\varphi^2)\)，两个正交方向的切速度直接叠加。公式在两个端点都对，说明没有把因子放错。</p>
 
-<p><b><span class="term" data-cat="C" data-term="t-vol03-0050" data-block="42" data-start="0" data-end="2" tabindex="0">量纲</span>与适用条件。</b>\(l\dot\theta\) 是 m，\(l\sin\theta\,\dot\varphi\) 也是 m，平方和是 m²/s²，乘质量得 J。适用前提：绳长固定、忽略绳的<span class="term" data-cat="C" data-term="t-vol03-0066" data-block="42" data-start="94" data-end="98" tabindex="0">转动惯量</span>。绳若可伸长，\(l=l(t)\)，求导会多出 \(\dot l\) 的一项（练习 2）。</p>
+<p><b><span class="term" data-cat="C" data-term="t-vol03-0050" data-block="42" data-start="0" data-end="2" tabindex="0">量纲</span>与适用条件。</b>\(l\dot\theta\) 是 m/s，\(l\sin\theta\,\dot\varphi\) 也是 m/s，平方和是 m²/s²，乘质量得 J。适用前提：绳长固定、忽略绳的<span class="term" data-cat="C" data-term="t-vol03-0066" data-block="42" data-start="94" data-end="98" tabindex="0">转动惯量</span>。绳若可伸长，\(l=l(t)\)，求导会多出 \(\dot l\) 的一项（练习 2）。</p>
 
 <h2 id="s-L2-02-06">常见错误清单</h2>
 
 <div class="wrong">
   <span class="tag">含时约束把 \(\partial\mathbf r/\partial t\) 丢了</span>
-  <p>表现：丝在上升，仍写 \(T=\frac12m\dot x^2\)。取 \(m=0.5\ \mathrm{kg}\)、\(\dot x=1.0\ \mathrm{m/s}\)、\(v=2.0\ \mathrm{m/s}\)，正确值是 \(0.25\times(1+4)=1.25\ \mathrm{J}\)，漏项只剩 \(0.25\ \mathrm{J}\)，差五倍；少掉的 \(1.0\ \mathrm{J}\) 正是丝托着珠子做的功。</p>
+  <p>表现：丝在上升，仍写 \(T=\frac12m\dot x^2\)。取 \(m=0.5\ \mathrm{kg}\)、\(\dot x=1.0\ \mathrm{m/s}\)、\(v=2.0\ \mathrm{m/s}\)，正确值是 \(0.25\times(1+4)=1.25\ \mathrm{J}\)，漏项只剩 \(0.25\ \mathrm{J}\)，差五倍；少掉的 \(1.0\ \mathrm{J}\) 是这个瞬间实验室系中的竖直动能；要判断丝做了多少功，还要给出初态和过程。</p>
   <p>纠正：先写 \(\mathbf r(q,t)\)，老老实实求导，<span class="term" data-cat="C" data-term="t-vol03-0002" data-block="45" data-start="32" data-end="34" tabindex="0">速度</span>是 \((\dot x,v)\)，两项都<span class="term" data-cat="C" data-term="t-vol03-0067" data-block="45" data-start="54" data-end="56" tabindex="0">进动</span>能。</p>
 </div>
 
 <div class="wrong">
   <span class="tag">参数个数等于自由度，就以为独立</span>
   <p>表现：<span class="term" data-cat="C" data-term="t-vol03-0001" data-block="46" data-start="3" data-end="5" tabindex="0">单摆</span>取 \((\theta,2\theta)\) 当两个<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="46" data-start="31" data-end="33" tabindex="0">坐标</span>，或者<span class="term" data-cat="C" data-term="t-vol03-0046" data-block="46" data-start="36" data-end="39" tabindex="0">球面摆</span>取 \((\theta,\theta+\varphi)\) 而不检查。前者两列成比例，<span class="term" data-cat="C" data-term="t-vol03-0061" data-block="46" data-start="82" data-end="83" tabindex="0">秩</span> 1；后者一般秩 2，但在 \(\theta=0\) 处一起退化。</p>
-  <p>纠正：算<span class="term" data-cat="C" data-term="t-vol03-0059" data-block="47" data-start="4" data-end="7" tabindex="0">雅可比</span>秩，或者试着反解。“个数对”只是必要条件。</p>
+  <p>纠正：算<span class="term" data-cat="C" data-term="t-vol03-0059" data-block="47" data-start="4" data-end="7" tabindex="0">雅可比</span>秩，或者检验是否存在光滑的局部反解。“个数对”和“反解唯一”都不够。</p>
 </div>
 
 <div class="wrong">
@@ -242,7 +242,7 @@
     <p>自由度由系统本身决定，仍是 2；<span class="term" data-cat="C" data-term="t-vol03-0044" data-block="62" data-start="16" data-end="18" tabindex="0">参数</span>也仍是两个。要查的是这两列是否独立。由 \(\varphi=q^2-q^1\)，</p>
     <p>\(\dfrac{\partial\mathbf r}{\partial q^1}=\dfrac{\partial\mathbf r}{\partial\theta}-\dfrac{\partial\mathbf r}{\partial\varphi},\qquad \dfrac{\partial\mathbf r}{\partial q^2}=\dfrac{\partial\mathbf r}{\partial\varphi}\)。</p>
     <p>在 \(\theta\ne0\) 处 \(\partial\mathbf r/\partial\varphi\ne0\)，而它与 \(\partial\mathbf r/\partial\theta\) 垂直，组合后两列一般<span class="term" data-cat="C" data-term="t-vol03-0060" data-block="64" data-start="112" data-end="116" tabindex="0">线性无关</span>，秩为 2。</p>
-    <p><b>结论：</b>这是一组合法坐标。但它在 \(\theta=0\) 处与 \((\theta,\varphi)\) 一样退化。换一组坐标不能消除球坐标的极点，只能把<span class="term" data-cat="C" data-term="t-vol03-0064" data-block="65" data-start="77" data-end="79" tabindex="0">奇点</span>挪个地方——独立性是局部性质。</p>
+    <p><b>结论：</b>这是一组合法坐标。但它在 \(\theta=0\) 处与 \((\theta,\varphi)\) 一样退化。仍用球角作线性重组不能消除极点；改用局部切平面参数可以绕开这个<span class="term" data-cat="C" data-term="t-vol03-0064" data-block="65" data-start="77" data-end="79" tabindex="0">奇点</span>——独立性是局部性质。</p>
   </div></details>
 </div>
 

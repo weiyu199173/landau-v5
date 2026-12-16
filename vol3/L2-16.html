@@ -158,8 +158,8 @@
 
 <ul>
   <li>\(-1\lt E\lt1\)：摆球在某个最大角 \(\theta_{\max}\) 内来回摆，\(\theta_{\max}=\arccos(-E)\)。<span class="term" data-cat="C" data-term="t-vol03-0242" data-block="29" data-start="78" data-end="81" tabindex="0">相轨道</span>是闭合的圈。</li>
-  <li>\(E=1\)：刚好够爬到正上方。轨道是<b>分界线</b>：上半支从 \(\theta=-\pi\) 的无稳<span class="term" data-cat="C" data-term="t-vol03-0114" data-block="30" data-start="48" data-end="51" tabindex="0">平衡点</span>出发，走到 \(\theta=+\pi\)；下半支反过来走。两条合起来围成一个圈。在圆柱面上，两个<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="30" data-start="100" data-end="102" tabindex="0">端点</span>是同一个点。</li>
-  <li>\(E\gt1\)：能量足够越过顶点，摆一直朝一个方向转。相轨道是开口的波，\(p\) 始终同号。</li>
+  <li>\(E=1\)：正是到达正上方的能量阈值；非平衡解在无限时间内渐近最高点，不在有限时间里到达或越过它。轨道是<b>分界线</b>：上半支从 \(\theta=-\pi\) 的无稳<span class="term" data-cat="C" data-term="t-vol03-0114" data-block="30" data-start="48" data-end="51" tabindex="0">平衡点</span>出发，走到 \(\theta=+\pi\)；下半支反过来走。两条合起来围成一个圈。在圆柱面上，两个<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="30" data-start="100" data-end="102" tabindex="0">端点</span>是同一个点。</li>
+  <li>\(E\gt1\)：能量足够越过顶点，摆一直朝一个方向转。展开角度时相轨道像开口波；角度对 \(2\pi\) 取模的圆柱上，同一转动分支绕一周闭合，\(p\) 始终同号。</li>
 </ul>
 
 <p><span class="term" data-cat="C" data-term="t-vol03-0076" data-block="32" data-start="0" data-end="2" tabindex="0">周期</span>也能写成<span class="term" data-cat="C" data-term="t-vol03-0011" data-block="32" data-start="6" data-end="8" tabindex="0">积分</span>。束缚振动时，从 \(\theta=0\) 走到 \(\theta_{\max}\) 用四分之一周期：</p>
@@ -194,11 +194,11 @@
   \[ X_H(q,p)=\left(\frac{\partial H}{\partial p},-\frac{\partial H}{\partial q}\right). \]
 </div>
 
-<p>只要 \(H\) 二阶连续可微，\(X_H\) 就连续可微。给定一点 \((q_0,p_0)\)，<span class="term" data-cat="C" data-term="t-vol03-0195" data-block="39" data-start="49" data-end="51" tabindex="0">微分</span><span class="term" data-cat="C" data-term="t-vol03-0010" data-block="39" data-start="51" data-end="53" tabindex="0">方程</span>的解在局部存在且唯一。<span class="term" data-cat="C" data-term="t-vol03-0157" data-block="39" data-start="64" data-end="67" tabindex="0">唯一性</span>这句话翻成几何就是：<b>两条不同的轨道不能在同一点相交</b>。若相交，交点就有两个未来，而初值只给了一个。</p>
+<p>对自治系统，若 \(H\) 二阶连续可微，\(X_H\) 局部 Lipschitz。初始相点 \((q_0,p_0)\) 唯一确定局部解，所以不同轨道不能在同一相点碰头后走向不同方向。</p>
 
-<p>例外是<span class="term" data-cat="C" data-term="t-vol03-0248" data-block="40" data-start="3" data-end="6" tabindex="0">不动点</span>：\(X_H=0\)，即 \(\partial H/\partial q=\partial H/\partial p=0\)。轨道可以趋近它、绕它，但不能穿过它；不动点本身是一条退化的轨道，停在那里不动。<span class="term" data-cat="C" data-term="t-vol03-0001" data-block="40" data-start="108" data-end="110" tabindex="0">单摆</span>的 \((0,0)\) 是稳定不动点，\((\pm\pi,0)\) 是不稳不动点。</p>
+<p>不动点也符合唯一性：\(X_H=0\)，其解永远停在该点。其他轨道可以渐近它，但不能在有限时间到达并穿过它。理想单摆的最低点为稳定不动点，最高点为不稳定不动点。</p>
 
-<p><span class="term" data-cat="C" data-term="t-vol03-0247" data-block="41" data-start="0" data-end="3" tabindex="0">分界线</span>看起来在 \((\pm\pi,0)\) 处“交叉”，其实是圆柱面上的同一点：\(\theta=-\pi\) 与 \(\theta=\pi\) 描述同一个摆位。把区间画成一条带子、左右两边粘起来，交叉就消失了。<span class="term" data-cat="C" data-term="t-vol03-0230" data-block="41" data-start="107" data-end="110" tabindex="0">相空间</span>的拓扑有时比方程本身还重要。</p>
+<p><span class="term" data-cat="C" data-term="t-vol03-0247" data-block="41" data-start="0" data-end="3" tabindex="0">分界线</span>看起来在 \((\pm\pi,0)\) 处“交叉”，其实是圆柱面上的同一点：\(\theta=-\pi\) 与 \(\theta=\pi\) 描述同一个摆位。粘合左右边后，分界线各支的闭包都可包含同一个鞍点，但任何非平衡解都不能在有限时间穿过该点。<span class="term" data-cat="C" data-term="t-vol03-0230" data-block="41" data-start="107" data-end="110" tabindex="0">相空间</span>的拓扑有时比方程本身还重要。</p>
 
 <figure class="lab" id="fig-unique">
   <div class="lab-head"><span class="fig-no">图 4-06</span><h3>拖一个起点，只长出一条轨道</h3></div>
@@ -208,7 +208,7 @@
     <div class="ctrl"><label for="s-p06">初值 \(p_0\) <output id="o-p06">0.60</output></label><input id="s-p06" type="range" min="-2" max="2" step="0.02" value="0.6" data-dp="2"></div>
     <div class="readout" id="unique-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>青点是起点，可以直接用鼠标或手指在图上拖，也可以拖两个滑块。青色椭圆是唯一穿过它的轨道，金色箭头是这一点的<span class="term" data-cat="C" data-term="t-vol03-0245" data-block="43" data-start="53" data-end="55" tabindex="0">相流</span> \((\dot q,\dot p)\)，永远沿着椭圆切向。把点拖到中心，椭圆缩成一个点，那是 \(E=0\) 的不动点；拖到别处，椭圆跟着换，但不会<span class="term" data-cat="C" data-term="t-vol03-0130" data-block="43" data-start="130" data-end="132" tabindex="0">分叉</span>，也不会和旁边灰色椭圆相交。两条轨道若相交，交点就会有两个金色箭头——唯一性不允许这件事发生。</p></figcaption>
+  <figcaption class="lab-foot"><p>青点是起点，可以直接用鼠标或手指在图上拖，也可以拖两个滑块。青色椭圆是唯一穿过它的轨道，金色箭头是这一点的<span class="term" data-cat="C" data-term="t-vol03-0245" data-block="43" data-start="53" data-end="55" tabindex="0">相流</span> \((\dot q,\dot p)\)，永远沿着椭圆切向。把点拖到中心，椭圆缩成一个点，那是 \(E=0\) 的不动点；拖到别处，椭圆跟着换，但不会<span class="term" data-cat="C" data-term="t-vol03-0130" data-block="43" data-start="130" data-end="132" tabindex="0">分叉</span>，也不会和旁边灰色椭圆相交。同一相点的向量场只有一个箭头。对这里的自治光滑方程，初值解唯一：两条轨道若经过同一完整相点，就沿同一条轨道演化。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-16-06">算例 3.16：<span class="term" data-cat="C" data-term="t-vol03-0075" data-block="44" data-start="8" data-end="11" tabindex="0">谐振子</span><span class="term" data-cat="C" data-term="t-vol03-0242" data-block="44" data-start="11" data-end="14" tabindex="0">相轨道</span>上的两点</h2>
@@ -261,13 +261,13 @@
 
 <div class="wrong">
   <span class="tag">以为相轨道可以相交</span>
-  <p>画两条闭合<span class="term" data-cat="C" data-term="t-vol03-0037" data-block="56" data-start="5" data-end="7" tabindex="0">曲线</span>穿过同一点。<span class="term" data-cat="C" data-term="t-vol03-0157" data-block="56" data-start="13" data-end="16" tabindex="0">唯一性</span>禁止这种事，除非该点是<span class="term" data-cat="C" data-term="t-vol03-0248" data-block="56" data-start="27" data-end="30" tabindex="0">不动点</span>。不动点可以有多条轨道趋近，但轨道本身不能穿过它。</p>
+  <p>不同的光滑自治轨道不能穿过同一个相点。不动点也不例外；多条轨道可以在无限时间渐近它，不能在有限时间通过。</p>
   <p>另一个变体是把<span class="term" data-cat="C" data-term="t-vol03-0001" data-block="57" data-start="7" data-end="9" tabindex="0">单摆</span>相图在 \(\theta=\pm\pi\) 两端的碰头当成“交叉”。那是圆柱面上的同一个点，把左右边粘起来就没有交叉。</p>
 </div>
 
 <div class="wrong">
   <span class="tag">把时间当相空间的一维；把正则方程当“新物理”</span>
-  <p>说“相空间是 \(n+1\) 维”。相空间是 \(2n\) 维；<span class="term" data-cat="C" data-term="t-vol03-0026" data-block="58" data-start="32" data-end="34" tabindex="0">时间</span>是<span class="term" data-cat="C" data-term="t-vol03-0044" data-block="58" data-start="35" data-end="37" tabindex="0">参数</span>，不是<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="58" data-start="40" data-end="42" tabindex="0">坐标</span>。\(H\) 显含 \(t\) 时流非自治，<span class="term" data-cat="C" data-term="t-vol03-0020" data-block="58" data-start="64" data-end="66" tabindex="0">能量</span>不<span class="term" data-cat="C" data-term="t-vol03-0073" data-block="58" data-start="67" data-end="69" tabindex="0">守恒</span>，轨道一般不闭合，不能照样画成闭合椭圆。</p>
+  <p>普通相空间是 \(2n\) 维，时间不是其中一项。\(H\) 显含时间时，唯一性是在同一时刻比较；不同时刻的相图投影可能相交。沿正则运动 \(\dot H=\partial_t H\)，是否为零要实际检查，且 \(H\) 不一定是机械能。</p>
   <p><span class="term" data-cat="T" data-term="t-vol03-0231" data-block="59" data-start="0" data-end="4" tabindex="0">正则方程</span>也没有预言<span class="term" data-cat="T" data-term="t-vol03-0030" data-block="59" data-start="9" data-end="18" tabindex="0">欧拉–拉格朗日方程</span>之外的东西。在凸 \(L\) 的前提下两套等价；新东西是相空间几何、轨道不自交、以及后面要讲的<span class="term" data-cat="C" data-term="t-vol03-0077" data-block="59" data-start="65" data-end="68" tabindex="0">守恒量</span>结构。</p>
 </div>
 
@@ -277,7 +277,7 @@
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span><span class="term" data-cat="C" data-term="t-vol03-0057" data-block="61" data-start="3" data-end="7" tabindex="0">自由粒子</span> \(H=p^2/2m\)。写出<span class="term" data-cat="T" data-term="t-vol03-0231" data-block="61" data-start="23" data-end="27" tabindex="0">正则方程</span>，画出<span class="term" data-cat="C" data-term="t-vol03-0242" data-block="61" data-start="30" data-end="33" tabindex="0">相轨道</span>。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(\dot q=p/m\)、\(\dot p=0\)，故 \(p=\text{const}\)、\(q=q_0+(p/m)t\)。</p>
-    <p>相图是一族水平直线 \(p=\text{const}\)；\(p\gt0\) 向右，\(p\lt0\) 向左，\(p=0\) 为不动线（粒子静止）。<span class="term" data-cat="C" data-term="t-vol03-0020" data-block="63" data-start="74" data-end="76" tabindex="0">能量</span> \(E=p^2/2m\) 每条线不同，越靠上能量越大。</p>
+    <p>非零动量的轨道是水平直线 \(p=\mathrm{const}\)，正动量向右、负动量向左；\(p=0\) 是一整排不动点。能量 \(E=p^2/(2m)\) 随 \(|p|\) 增大，正负同大小的动量给相同能量。</p>
     <p>相轨道不闭合，因为自由粒子不返回原状态。这也说明“闭合”不是相轨道的默认性质，它需要回复力。</p>
   </div></details>
 </div>
@@ -286,7 +286,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span><span class="term" data-cat="C" data-term="t-vol03-0249" data-block="65" data-start="3" data-end="7" tabindex="0">倒立振子</span> \(H=p^2/2m-\frac12kq^2\)（\(k\gt0\)）。写出<span class="term" data-cat="C" data-term="t-vol03-0010" data-block="65" data-start="46" data-end="48" tabindex="0">方程</span>并说明相图的拓扑。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(\dot q=p/m\)、\(\dot p=+kq\)，故 \(\ddot q=(k/m)q\)，解为指数 \(\mathrm e^{\pm\sqrt{k/m}\,t}\)。</p>
-    <p>相图：原点是<span class="term" data-cat="C" data-term="t-vol03-0248" data-block="67" data-start="6" data-end="9" tabindex="0">不动点</span>，<span class="term" data-cat="C" data-term="t-vol03-0122" data-block="67" data-start="10" data-end="13" tabindex="0">线性化</span>矩阵的特征值一正一负，轨道是双<span class="term" data-cat="C" data-term="t-vol03-0037" data-block="67" data-start="28" data-end="30" tabindex="0">曲线</span>；稳定流形与不稳定流形穿过原点。\(E\) 可正可负，<span class="term" data-cat="C" data-term="t-vol03-0241" data-block="67" data-start="57" data-end="60" tabindex="0">等能线</span>分两支：\(E\lt0\) 时只有 \(|q|\ge\sqrt{-2E/k}\) 的两段，\(E\gt0\) 时整条双曲线。</p>
+    <p>倒立振子的原点是鞍点。\(E<0\) 的双曲线左右开口，\(|q|\ge\sqrt{-2E/k}\)；\(E>0\) 时上下开口，两支的动量符号相反；\(E=0\) 时为两条渐近方向及鞍点本身，轨道不能穿过鞍点。</p>
     <p>要点：\(H\) 不正定不妨碍它是合法的<span class="term" data-cat="C" data-term="t-vol03-0055" data-block="68" data-start="20" data-end="24" tabindex="0">哈密顿量</span>；但“能量”没有下界，系统不稳定，原点附近稍微一推就指数跑开。</p>
   </div></details>
 </div>

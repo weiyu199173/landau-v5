@@ -146,7 +146,7 @@
     <div class="ctrl"><label for="s-Ta">总时间 \(T\) <output id="o-Ta">2.0</output> s</label><input id="s-Ta" type="range" min="1.2" max="6.5" step="0.05" value="2" data-dp="2"></div>
     <div class="readout" id="actionT-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>取 \(A=0.10\ \mathrm{m}\)、\(\omega=1.0\ \mathrm{rad/s}\)。青线是 \(S_{\text{trial}}(T)\)，金虚线是零作用量，赭金竖线标出 \(T=\pi\)。把 \(T\) 从 2.0 拖到 4.0：读数从 \(+0.007337\) 变成 \(-0.003831\ \mathrm{J\cdot s}\)，点越过零线，真实路径从“极小”翻成“极大”。\(T=2.0\) 与 \(T=4.0\) 正是算例 3.7 的两个端点。</p></figcaption>
+  <figcaption class="lab-foot"><p>取 \(A=0.10\ \mathrm{m}\)、\(\omega=1.0\ \mathrm{rad/s}\)。青线是 \(S_{\text{trial}}(T)\)，金虚线是零作用量，赭金竖线标出 \(T=\pi\)。把 \(T\) 从 2.0 拖到 4.0：读数从 \(+0.007337\) 变成 \(-0.003831\ \mathrm{J\cdot s}\)，点越过零线，只说明这一条试探方向从正变负；此时还有正的高频方向，所以完整问题成为鞍点，而非极大。\(T=2.0\) 与 \(T=4.0\) 正是算例 3.7 的两个端点。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-07-04">算例 3.7：两个<span class="term" data-cat="C" data-term="t-vol03-0076" data-block="28" data-start="9" data-end="11" tabindex="0">周期</span>，两个符号</h2>
@@ -177,7 +177,7 @@
 
 <p>小于零，真实路径在这个方向上是<span class="term" data-cat="C" data-term="t-vol03-0152" data-block="33" data-start="15" data-end="17" tabindex="0">极大</span>。</p>
 
-<p><b>临界点：</b>\(T=\pi/\omega=3.1416\ \mathrm{s}\)，方括号为零，<span class="term" data-cat="C" data-term="t-vol03-0153" data-block="34" data-start="46" data-end="50" tabindex="0">二阶变分</span>为零。此时 \(q=A\sin(\omega t)\) 既满足两端为零，又满足<span class="term" data-cat="C" data-term="t-vol03-0009" data-block="34" data-start="89" data-end="93" tabindex="0">运动方程</span> \(\ddot q=-\omega^2q\)，边值问题的解不唯一。这就是<span class="term" data-cat="C" data-term="t-vol03-0156" data-block="34" data-start="130" data-end="133" tabindex="0">共轭点</span>：真实路径不再是一个孤立的点，也就无从按“极小/极大”分类。</p>
+<p><b>临界点：</b>\(T=\pi/\omega=3.1416\ \mathrm{s}\)，方括号为零，<span class="term" data-cat="C" data-term="t-vol03-0153" data-block="34" data-start="46" data-end="50" tabindex="0">二阶变分</span>为零。此时 \(q=A\sin(\omega t)\) 既满足两端为零，又满足<span class="term" data-cat="C" data-term="t-vol03-0009" data-block="34" data-start="89" data-end="93" tabindex="0">运动方程</span> \(\ddot q=-\omega^2q\)，边值问题的解不唯一。这就是<span class="term" data-cat="C" data-term="t-vol03-0156" data-block="34" data-start="130" data-end="133" tabindex="0">共轭点</span>：这一方向平坦，其他正弦方向为正，因此这里是非严格极小而不是孤立的严格极小。</p>
 
 <p><span class="term" data-cat="C" data-term="t-vol03-0050" data-block="35" data-start="0" data-end="2" tabindex="0">量纲</span>核对：\(A^2/T\) 的<span class="term" data-cat="C" data-term="t-vol03-0018" data-block="35" data-start="16" data-end="18" tabindex="0">单位</span>是 \(\mathrm{m^2/s}\)，乘<span class="term" data-cat="C" data-term="t-vol03-0016" data-block="35" data-start="40" data-end="42" tabindex="0">质量</span>得 \(\mathrm{kg\cdot m^2/s}=\mathrm{J\cdot s}\)；\(A^2\omega^2T\) 是 \(\mathrm{m^2/s^2\cdot s}=\mathrm{m^2/s}\)，乘质量同样得 \(\mathrm{J\cdot s}\)。两项同量纲，可以相减。</p>
 
@@ -235,7 +235,7 @@
     <div class="ctrl"><label for="s-Tc">总时间 \(T\) <output id="o-Tc">4.0</output> s</label><input id="s-Tc" type="range" min="2" max="6" step="0.05" value="4" data-dp="2"></div>
     <div class="readout" id="modes-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>三根柱子分别是 \(n=1,2,3\) 三个方向的<span class="term" data-cat="C" data-term="t-vol03-0153" data-block="49" data-start="25" data-end="29" tabindex="0">二阶变分</span>系数 \(n^2\pi^2/T-\omega^2T\)；青色为正，朱红为负，金线是零。把 \(T\) 拖过 \(3.14\)：\(n=1\) 那根最先翻到零线以下，而 \(n=2,3\) 仍是正的。一正一负同时存在，<span class="term" data-cat="C" data-term="t-vol03-0154" data-block="49" data-start="137" data-end="139" tabindex="0">驻点</span>是鞍点。\(T=2.0\) 时三根全为正，才是真正的极小。</p></figcaption>
+  <figcaption class="lab-foot"><p>三根柱子分别是 \(n=1,2,3\) 三个方向的<span class="term" data-cat="C" data-term="t-vol03-0153" data-block="49" data-start="25" data-end="29" tabindex="0">二阶变分</span>系数 \(n^2\pi^2/T-\omega^2T\)；青色为正，朱红为负，金线是零。把 \(T\) 拖过 \(3.14\)：\(n=1\) 那根最先翻到零线以下，而 \(n=2,3\) 仍是正的。一正一负同时存在，<span class="term" data-cat="C" data-term="t-vol03-0154" data-block="49" data-start="137" data-end="139" tabindex="0">驻点</span>是鞍点。\(T=2.0\) 时最低正弦模的系数为正，其余系数只会更大，因此所有非零固定端点扰动都得到严格正的二次差。</p></figcaption>
 </figure>
 
 <p>临界点 \(T=\pi/\omega\) 还要多说一句。那里二阶变分为零，但三阶、四阶<span class="term" data-cat="C" data-term="t-vol03-0062" data-block="50" data-start="43" data-end="45" tabindex="0">变分</span>也全为零：\(L\) 是二次型，展开到任何阶都只有二次项。判据不是“高阶看不出来”，而是解不唯一。\(\omega T=\pi\) 时，\(q=A\sin(\omega t)\) 与 \(q=0\) 都满足<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="50" data-start="148" data-end="150" tabindex="0">端点</span>与<span class="term" data-cat="C" data-term="t-vol03-0010" data-block="50" data-start="151" data-end="153" tabindex="0">方程</span>，边值问题失去<span class="term" data-cat="C" data-term="t-vol03-0157" data-block="50" data-start="160" data-end="163" tabindex="0">唯一性</span>。这个现象叫<span class="term" data-cat="C" data-term="t-vol03-0156" data-block="50" data-start="169" data-end="172" tabindex="0">共轭点</span>，第 5 卷的<span class="term" data-cat="C" data-term="t-vol03-0134" data-block="50" data-start="179" data-end="182" tabindex="0">变分法</span>还会遇到。</p>
@@ -1140,7 +1140,7 @@
       var neg=vals.filter(function(v){return v<-1e-9;}).length;
       var pos=vals.filter(function(v){return v>1e-9;}).length;
       var rd=document.getElementById('modes-read');
-      var verdict = neg>0 && pos>0 ? '一正一负：鞍点' : (neg===0 ? '三条方向全为正：极小' : '三条方向全为负：极大');
+      var verdict = neg>0 && pos>0 ? '一正一负：鞍点' : (neg===0 ? (T < Math.PI ? '第一模为正：严格极小' : '第一模临界：非严格极小') : '所绘低模非正；仍存在正的高频方向：鞍点');
       rd.innerHTML='T = '+num(T,2)+' s　c₁ = '+num(vals[0],2)+'　c₂ = '+num(vals[1],2)+'　c₃ = '+num(vals[2],2)+'　'+verdict;
     }
     L.bind('s-Tc', draw);

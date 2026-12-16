@@ -113,7 +113,7 @@
     <div class="ctrl"><label for="s-lift">右端点抬起 \(B\) <output id="o-lift">0.00</output></label><input id="s-lift" type="range" min="-0.3" max="0.3" step="0.01" value="0" data-dp="2"></div>
     <div class="readout" id="bt-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>取 \(L=\frac12(\dot q^2-q^2)\)，\(m=1\ \mathrm{kg}\)、\(\omega=1\ \mathrm{s^{-1}}\)，\(q\) 以米计；青线是真实路径 \(q=\sin t/\sin 1\)，金线是它加上 \(A\sin\pi t+B t^2\) 之后的路径。朱红小竖线的长度就是 \(\delta q(t_2)=B\)。先把 \(B\) 拖回 \(0\)：边界项立刻归零，而内部积分仍旧不为零；再把 \(A\) 拖回 \(0\)：内部积分才归零。两件事各管一头，\(\delta S=0\) 要它们同时成立。</p></figcaption>
+  <figcaption class="lab-foot"><p>取 \(L=\frac12(\dot q^2-q^2)\)，\(m=1\ \mathrm{kg}\)、\(\omega=1\ \mathrm{s^{-1}}\)，\(q\) 以米计；青线是真实路径 \(q=\sin t/\sin 1\)，金线是它加上 \(A\sin\pi t+B t^2\) 之后的路径。朱红小竖线的长度就是 \(\delta q(t_2)=B\)。图中把金线路径当作当前基线，沿显示的扰动方向求一阶变分。令 \(B=0\)，边界项消失；若 \(A\ne0\)，金线仍偏离真解，内部项可以非零。回到青色真解后，固定端点下一阶变分对一切允许方向都为零。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-08-03">一条路径的<span class="term" data-cat="C" data-term="t-vol03-0062" data-block="20" data-start="5" data-end="7" tabindex="0">变分</span>为零，什么也推不出来</h2>
@@ -1163,7 +1163,7 @@
       var rd = document.getElementById('bt-read');
       var s = '边界项 p(1)·δq(1) = ' + num(bterm,3) + ' J·s';
       s += '　内部积分 = ' + num(inter,3) + ' J·s';
-      s += '　δS = ' + num(dS,3) + ' J·s';
+      s += '　当前金线处的一阶方向导数 = ' + num(dS,3) + ' J·s';
       if(Math.abs(dS) < 0.002){
         s += (Math.abs(A) < 0.005 && Math.abs(B) < 0.005)
           ? '　<span class="bad">= 0，A、B 都已归零</span>'

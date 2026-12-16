@@ -119,7 +119,7 @@
     <div class="ctrl"><label for="s-h">绕行高度 \(h\) <output id="o-h">0.30</output> m</label><input id="s-h" type="range" min="0" max="0.70" step="0.01" value="0.30" data-dp="2"></div>
     <div class="readout" id="path-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>青色实线是直路，朱红虚线是绕行路，两条路的起点 \(A\)、终点 \(B\) 完全重合。拖动绕行高度：路程变长，自转角 \(\theta=s/R\) 跟着变大，而终点一步没动。把 \(h\) 拖回 \(0\)，两条路合拢，差值归零——这不是巧合，是“直滚时约束局部可积”的端点。</p></figcaption>
+  <figcaption class="lab-foot"><p>青色实线是直路，朱红虚线是绕行路，两条路的起点 \(A\)、终点 \(B\) 完全重合。拖动绕行高度：路程变长，自转角 \(\theta=s/R\) 跟着变大，而终点一步没动。把 \(h\) 拖回 \(0\)，两条路合拢，差值归零——差值为零是两条路线重合的结果；若额外固定朝向，只在直线子问题中可积分出位置与自转角关系。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-12-04"><span class="term" data-cat="T" data-term="t-vol03-0194" data-block="22" data-start="0" data-end="9" tabindex="0">Frobenius</span>：把“积不出来”变成一个算式</h2>
@@ -217,7 +217,7 @@
     <div class="ctrl"><label for="s-w2">自转角速度 \(\dot\theta\) <output id="o-w2">10.0</output> rad/s</label><input id="s-w2" type="range" min="0" max="20" step="0.5" value="10" data-dp="1"></div>
     <div class="readout" id="vak-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>青线标出真实方程的 \(Q_\varphi=0\)，朱红柱是 vakonomic 多出的 \(\lambda R\dot\theta\sin\varphi\)（作图取 \(\lambda=1.0\ \mathrm{N\cdot s}\)）。把朝向拖到 \(0^\circ\) 或 \(180^\circ\)，红柱缩到零，两套方程碰巧一致——这正是直滚时约束局部可积的<span class="term" data-cat="C" data-term="t-vol03-0021" data-block="43" data-start="183" data-end="185" tabindex="0">位置</span>；拖到 \(90^\circ\)，红柱最长，错误做法给圆盘的转向力矩最大。</p></figcaption>
+  <figcaption class="lab-foot"><p>青线标出达朗贝尔方程中约束的 \(Q_\varphi=0\)，朱红柱示出 vakonomic 形式多出的一个转向项 \(\lambda R\dot\theta\sin\varphi\)（作图取 \(\lambda=1.0\ \mathrm{N\cdot s}\)）。该项在 \(0^\circ\) 或 \(180^\circ\) 消失，不意味着两套完整方程一致，也不意味着约束在附近可积；到 \(90^\circ\) 时该项绝对值最大。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-12-06">算例 3.12 · 直滚、斜滚与转<span class="term" data-cat="C" data-term="t-vol03-0054" data-block="44" data-start="17" data-end="19" tabindex="0">动能</span></h2>
@@ -264,15 +264,15 @@
   \[ R\sin\varphi=0.10\times0.5=0.050\ \mathrm{m}, \]
 </div>
 
-<p>不为零。在 \(\varphi=0\) 处系数为零，约束局部可积，正是直滚情形。判据随<span class="term" data-cat="C" data-term="t-vol03-0120" data-block="54" data-start="43" data-end="45" tabindex="0">姿态</span>变化，不是全局性质。</p>
+<p>在 \(\varphi=0\) 这个姿态，单个三形式的系数恰好为零；它在任意小邻域并非恒零，不能推出局部可积。完整的两条滚动约束要看前面的李括号。只有额外固定朝向、限制为直线子问题，才能积分出位置与自转角的关系。</p>
 
-<p><b><span class="term" data-cat="C" data-term="t-vol03-0050" data-block="55" data-start="0" data-end="2" tabindex="0">量纲</span>检查。</b>\(R\dot\theta\) 是 m/s；\(I\dot\theta^2\) 是 \(\mathrm{kg\cdot m^2/s^2}=\mathrm J\)；\(\omega\wedge\mathrm d\omega\) 的系数 \(R\sin\varphi\) 是 m，乘三个<span class="term" data-cat="C" data-term="t-vol03-0195" data-block="55" data-start="146" data-end="148" tabindex="0">微分</span>后是 \(\mathrm m^4\)，判据只看它是否为零。<b><span class="term" data-cat="C" data-term="t-vol03-0108" data-block="55" data-start="177" data-end="179" tabindex="0">特例</span>。</b>\(R\to0\) 时约束退化，但转动能与平动能的比 \(I\dot\theta^2/(mv^2)=\frac12\) 不变，因为 \(I\propto R^2\) 与 \(v^2\propto R^2\) 同时消失。</p>
+<p><b>量纲与极限：</b>\(R\dot\theta\) 为 m/s，\(I\dot\theta^2\) 为 J；两个角的微分无量纲，三形式是否为零与单位选择无关。在 \(R\to0\) 且保持 \(\dot\theta\) 固定时两份动能都趋零；对任意 \(R>0\)，该算例的自转动能与平动动能之比为 \(1/2\)。</p>
 
 <div class="note">
   <p><b>“4 − 2 = 2”不等于“能写出两个全局<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="56" data-start="22" data-end="24" tabindex="0">坐标</span>”。</b><span class="term" data-cat="C" data-term="t-vol03-0031" data-block="56" data-start="26" data-end="29" tabindex="0">自由度</span>数是局部的：给定初始状态后，可以在附近用两个“<span class="term" data-cat="C" data-term="t-vol03-0204" data-block="56" data-start="52" data-end="55" tabindex="0">准坐标</span>”描述，比如沿当前朝向的位移与转角。换一条路径，准坐标的定义就变了，拼不成一个全局的 \(q=q(u,v)\)。非完整系统的<span class="term" data-cat="C" data-term="t-vol03-0034" data-block="56" data-start="117" data-end="121" tabindex="0">位形空间</span>仍是 4 维，约束只砍掉允许的速度方向。</p>
 </div>
 
-<p>见到 \(\dot q\) 就判非完整，会把 \(\dot x=v(t)\) 这类可积约束也划进去。先试着<span class="term" data-cat="C" data-term="t-vol03-0011" data-block="57" data-start="53" data-end="55" tabindex="0">积分</span>：能积成 \(F(q)=\text{<span class="term" data-cat="C" data-term="t-vol03-0091" data-block="57" data-start="73" data-end="75" tabindex="0">常数</span>}\)，就还是<span class="term" data-cat="C" data-term="t-vol03-0033" data-block="57" data-start="82" data-end="86" tabindex="0">完整约束</span>，可以照 L2-11 消坐标。判据是积分，不是有没有点。</p>
+<p>见到 \(\dot q\) 不要就判非完整。比如 \(\dot x=v(t)\) 可直接积分为 \(x-\int_{t_0}^t v(s)\,\mathrm ds=C\)，是允许显含 \(t\) 的完整约束。标准是能否积分成位形关系，而不是写没写速度。</p>
 
 <div class="wrong">
   <span class="tag">对 L + λf 全变分，还把它当正确答案</span>
@@ -298,7 +298,7 @@
     <p>运动学：轮心沿圆周，\(\dot\varphi=v/r\)；无滑动给 \(R\dot\theta=v\)，故 \(\dot\theta=v/R\)。</p>
     <p>验证约束：取 \(\varphi=\omega t\)，\(\dot x=v\cos\varphi\)、\(\dot y=v\sin\varphi\)；约束右端 \(R\dot\theta\cos\varphi=v\cos\varphi\)、\(R\dot\theta\sin\varphi=v\sin\varphi\)，逐项相等。</p>
     <p>数值：\(R=0.10\ \mathrm{m}\)、\(r=1.0\ \mathrm{m}\)、\(v=1.0\ \mathrm{m/s}\)，得 \(\dot\theta=10\ \mathrm{rad/s}\)、\(\dot\varphi=1.0\ \mathrm{rad/s}\)。转一圈用时 \(2\pi\ \mathrm{s}\)，圆盘<span class="term" data-cat="C" data-term="t-vol03-0191" data-block="69" data-start="173" data-end="175" tabindex="0">自转</span> \(10\times2\pi=20\pi\ \mathrm{rad}=10\) 圈。</p>
-    <p>要点：约束被满足不等于可积。这条圆周运动恰恰展示了“绕一圈回来 \(\theta\) 变了 \(20\pi\)”，正是不可积的几何证据。</p>
+    <p>要点：约束被满足不等于可积。这个数值例中 \(20\pi\) 是整整十圈，若自转角按 \(2\pi\) 取模，自转姿态也回到了原处；这不是可积的证据。换一个非整数 \(r/R\) 可见自转角模 \(2\pi\) 的净变化。完整约束的局部不可积由上面的李括号给出。</p>
   </div></details>
 </div>
 
@@ -307,8 +307,8 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>普法夫形式 \(\omega=\mathrm dx-x\,\mathrm dy\)，外微分 \(\mathrm d\omega=-\mathrm dx\wedge\mathrm dy\)，于是</p>
     <p>\(\omega\wedge\mathrm d\omega=(\mathrm dx-x\mathrm dy)\wedge(-\mathrm dx\wedge\mathrm dy)=0\)。</p>
-    <p>可积。<span class="term" data-cat="C" data-term="t-vol03-0011" data-block="74" data-start="3" data-end="5" tabindex="0">积分</span> \(\mathrm dx/x=\mathrm dy\) 给 \(\ln|x|=y+C\)，即 \(x=Ce^y\)，是<span class="term" data-cat="C" data-term="t-vol03-0033" data-block="74" data-start="65" data-end="69" tabindex="0">完整约束</span>。</p>
-    <p>“代进去”为什么危险：若先把 \(x=\sin t\) 代入，再解 \(\dot y=\dot x/x=\cot t\)，得到 \(y=\ln\sin t\)。这其实只对应 \(x=Ce^y\) 中 \(C=1\) 的那一条，\(C\neq1\) 的解被漏掉了。<span class="term" data-cat="C" data-term="t-vol03-0091" data-block="75" data-start="131" data-end="133" tabindex="0">常数</span> \(C\) 由初值定，不能先假定某个坐标的时间历程再反推。约束是状态空间里的关系，这一点在非完整情形尤其要守住。</p>
+    <p>可积：乘以积分因子 \(e^{-y}\)，得到 \(\mathrm d(xe^{-y})=0\)，因此 \(xe^{-y}=C\)，也包含 \(x=0\) 的情形，不必除以 \(x\)。</p>
+    <p>若指定 \(x=\sin t\)，只能在 \(\sin t\ne0\) 的区间得到 \(y=\ln|\sin t|+C_0\)。\(C_0\) 由初值决定，不能擅自设为零。选定 \(x(t)\) 只选了一种时间历程，不证明或否定原约束的可积性。</p>
   </div></details>
 </div>
 

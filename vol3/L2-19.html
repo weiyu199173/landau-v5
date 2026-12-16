@@ -59,7 +59,7 @@
   <span class="no">(3.4.19)</span>
 </div>
 
-<p>为什么允许差 \(\mathrm dF\)：<span class="term" data-cat="C" data-term="t-vol03-0062" data-block="6" data-start="22" data-end="24" tabindex="0">变分</span>时 \(\int\mathrm dF\) 只贡献<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="6" data-start="48" data-end="50" tabindex="0">端点</span>项，而<span class="term" data-cat="C" data-term="t-vol03-0089" data-block="6" data-start="53" data-end="57" tabindex="0">端点固定</span>（\(\delta q=0\) 于两端），端点项为零。驻值条件不变。<b>这就是“合法”的全部内容。</b></p>
+<p>为何允许 \(\mathrm dF\)？总微分积分只留下边界差。采用与生成函数相容的端点条件时，这个边界差的变分才为零。例如用 \(F_1(q,Q,t)\) 并固定两端的 \(q,Q,t\)，原方程与变换后方程的内部驻值条件一致，边界差本身不必为零。</p>
 
 <p>一维的判据可以直接算。换坐标时，<span class="term" data-cat="C" data-term="t-vol03-0270" data-block="7" data-start="16" data-end="20" tabindex="0">相面积元</span>乘一个<span class="term" data-cat="C" data-term="t-vol03-0059" data-block="7" data-start="23" data-end="26" tabindex="0">雅可比</span>行列式：</p>
 
@@ -166,9 +166,9 @@
   <span class="no">(3.4.20)</span>
 </div>
 
-<p>记忆法：<b>\(F_2\) 对旧坐标求偏导给旧动量，对新动量求偏导给新坐标。</b>剩下两类 \(F_3(p,Q,t)\)、\(F_4(p,P,t)\) 只是把 \(q\) 或 \(Q\) 换成 \(p\)，符号按 \(F=F_3+pq\)、\(F=F_4+pq-QP\) 调整；常用的是 \(F_1\) 和 \(F_2\)。</p>
+<p>记忆法：<b>\(F_2\) 对旧坐标求偏导给旧动量，对新动量求偏导给新坐标。</b>剩下两类 \(F_3(p,Q,t)\)、\(F_4(p,P,t)\) 只是把 \(q\) 或 \(Q\) 换成 \(p\)，符号按 \(F=F_3+pq\)、\(F=F_4+pq-QP\) 调整；常用的是 \(F_1\) 和 \(F_2\)。用 \(F_2\) 定义局部变量变换时，还要能由 \(p=\partial_q F_2\) 解出 \(P\)；混合偏导矩阵非奇异是常用的充分条件。</p>
 
-<p>关键一句：\(K=H+\partial F/\partial t\)。生成函数不显含 \(t\) 时，\(K\) 就是 \(H\) 换元后的表达式，数值不变；显含 \(t\) 时，多出来的 \(\partial F/\partial t\) 正是“换到运动<span class="term" data-cat="C" data-term="t-vol03-0078" data-block="26" data-start="128" data-end="131" tabindex="0">参考系</span>”带来的<span class="term" data-cat="C" data-term="t-vol03-0020" data-block="26" data-start="135" data-end="137" tabindex="0">能量</span>项，漏了就丢掉了离心势那类东西。</p>
+<p><b>关键一句：</b>\(K=H+\partial F/\partial t\)。若生成函数不显含时间，\(K\) 是 \(H\) 的换元表达式；若显含时间，附加项由具体生成函数给出，漏掉它一般会得到错误的正则方程。</p>
 
 <p>拿两个小例子试手。\(F_1(q,Q)=qQ\)：</p>
 
@@ -319,7 +319,7 @@
 
 <p>与 \(\theta\) 无关。这就是“换元把 \(H\) 变成常数”的具体样子。</p>
 
-<p>定义域要交代：\(|q|\le a\)，\(\arcsin\) 取主值 \([-\pi/2,\pi/2]\)。\(\theta\) 越过 \(\pm\pi/2\) 后，由 \(p\) 的符号决定象限；整条轨道上 \(\theta\) 从 \(0\) 走到 \(2\pi\)，\(q,p\) 回到原值。这也是为什么 \(J\) 必须是整条<span class="term" data-cat="C" data-term="t-vol03-0272" data-block="55" data-start="168" data-end="172" tabindex="0">闭合轨道</span>的积分，而不是单值分支上的积分。</p>
+<p>定义域要交代：此处的 \(F_2\) 局部分支取 \(J&gt;0,\ |q|&lt;a,\ p&gt;0\)，\(\arcsin\) 取主值。越过转向点须拼接负动量分支、连续延拓相位；也可直接用 \(q/a\) 和 \(p/(m\omega a)\) 作为相位的正弦和余弦确定角（模 \(2\pi\)）。\(J=0\) 的原点没有可定义的角。整条非退化轨道上 \(\theta\) 从 \(0\) 走到 \(2\pi\)，\(q,p\) 回到原值。这也是为什么 \(J\) 必须是整条<span class="term" data-cat="C" data-term="t-vol03-0272" data-block="55" data-start="168" data-end="172" tabindex="0">闭合轨道</span>的积分，而不是单值分支上的积分。</p>
 
 <h2 id="s-L2-19-05">为什么这组<span class="term" data-cat="C" data-term="t-vol03-0137" data-block="56" data-start="5" data-end="7" tabindex="0">变量</span>最省事</h2>
 
@@ -413,7 +413,7 @@
 
 <div class="wrong">
   <span class="tag">漏掉 \(K=H+\partial F/\partial t\) 里的时间偏导</span>
-  <p>含时<span class="term" data-cat="C" data-term="t-vol03-0271" data-block="80" data-start="2" data-end="6" tabindex="0">生成函数</span>下仍写 \(K=H\)。取 \(F_2=(q-ut)P\) 换到匀速运动<span class="term" data-cat="C" data-term="t-vol03-0078" data-block="80" data-start="42" data-end="45" tabindex="0">参考系</span>，正确的 \(K=P^2/2m-uP\)；写成 \(K=P^2/2m\) 会得到 \(\dot Q=P/m\)，而 \(Q=q-ut\) 求导给 \(\dot Q=\dot q-u\)，差一项 \(-u\)。这一项正是 \(-\partial F_2/\partial t=uP\)。</p>
+  <p>含时<span class="term" data-cat="C" data-term="t-vol03-0271" data-block="80" data-start="2" data-end="6" tabindex="0">生成函数</span>下仍写 \(K=H\)。取 \(F_2=(q-ut)P\) 换到匀速运动<span class="term" data-cat="C" data-term="t-vol03-0078" data-block="80" data-start="42" data-end="45" tabindex="0">参考系</span>，正确的 \(K=P^2/2m-uP\)；写成 \(K=P^2/2m\) 会得到 \(\dot Q=P/m\)，而 \(Q=q-ut\) 求导给 \(\dot Q=\dot q-u\)，差一项 \(-u\)。哈密顿量中漏掉的是 \(\partial F_2/\partial t=-uP\)，它对 \(P\) 求导给所需的 \(-u\)。</p>
 </div>
 
 <div class="wrong">
@@ -440,8 +440,8 @@
     <p>所以</p>
     <p>\(J=\frac{1}{2\pi}\times4L\sqrt{2mE}=\frac{2L\sqrt{2mE}}{\pi}\)，故 \(H(J)=\frac{\pi^2J^2}{8mL^2}\)。</p>
     <p>\(\omega=\frac{\mathrm dH}{\mathrm dJ}=\frac{\pi^2J}{4mL^2}=\frac{\pi\sqrt{2mE}}{2mL}=\frac{\pi v}{2L}\)。</p>
-    <p><b>与 \(v/(2L)\) 比较：差一个 \(\pi\)。</b>原因是两种“频率”定义不同：\(v/(2L)\) 是“每秒撞墙次数”（往复一次算两次穿越），而 \(\omega\) 是<span class="term" data-cat="C" data-term="t-vol03-0115" data-block="93" data-start="88" data-end="91" tabindex="0">角频率</span>（每周期 \(2\pi\)）。换成普通频率 \(\nu=\omega/2\pi=v/(2L)\)，完全一致。</p>
-    <p><b>要点：</b><span class="term" data-cat="C" data-term="t-vol03-0269" data-block="94" data-start="3" data-end="6" tabindex="0">角变量</span>走一圈是 \(2\pi\) 而不是 1，\(\pi\) 的差别不是错误。</p>
+    <p>一次往返要走 \(4L\)，所以 \(T=4L/v\)，普通频率 \(\nu=1/T=v/(4L)=\omega/(2\pi)\)。相邻两次撞墙只隔 \(2L/v\)，撞墙频率为 \(v/(2L)=2\nu\)。</p>
+    <p><b>要点：</b>分清角频率 \(2\pi\nu\)、完整往返的普通频率 \(\nu\) 与每周期两次的撞墙频率 \(2\nu\)。</p>
   </div></details>
 </div>
 
@@ -451,7 +451,7 @@
     <p>\(p=\partial F_2/\partial q=P\)，\(Q=\partial F_2/\partial P=q-ut\)。这是“换到以 \(u\) 匀速运动的<span class="term" data-cat="C" data-term="t-vol03-0078" data-block="96" data-start="85" data-end="88" tabindex="0">参考系</span>”，\(ut\) 与 \(q\) 同<span class="term" data-cat="C" data-term="t-vol03-0050" data-block="96" data-start="106" data-end="108" tabindex="0">量纲</span>（长度），变换本身合法。</p>
     <p>\(K=H+\partial F_2/\partial t=\frac{P^2}{2m}-uP\)。</p>
     <p><b>核对<span class="term" data-cat="T" data-term="t-vol03-0231" data-block="98" data-start="2" data-end="6" tabindex="0">正则方程</span>：</b>\(\dot Q=\partial K/\partial P=P/m-u\)，正是“实验室速度减参考系速度”；\(\dot P=-\partial K/\partial Q=0\)，动量<span class="term" data-cat="C" data-term="t-vol03-0073" data-block="98" data-start="100" data-end="102" tabindex="0">守恒</span>。</p>
-    <p><b>漏项的后果：</b>若取 \(K=H=P^2/2m\)，则 \(\dot Q=P/m\)，等于 \(\dot q\)，与 \(Q=q-ut\) 求导得到的 \(\dot Q=\dot q-u\) 差一项 \(-u\)。差别正是 \(-\partial F_2/\partial t=uP\)。</p>
+    <p><b>漏项的后果：</b>若取 \(K=H=P^2/2m\)，则 \(\dot Q=P/m\)，等于 \(\dot q\)，与 \(Q=q-ut\) 求导得到的 \(\dot Q=\dot q-u\) 差一项 \(-u\)。哈密顿量中漏掉的是 \(\partial F_2/\partial t=-uP\)，它对 \(P\) 的偏导为 \(-u\)。</p>
     <p><b>要点：</b>含时生成函数下 \(K\ne H\)。这里 \(K\) 与运动参考系中的<span class="term" data-cat="C" data-term="t-vol03-0054" data-block="100" data-start="39" data-end="41" tabindex="0">动能</span> \(\frac12m\dot Q^2\) 只差<span class="term" data-cat="C" data-term="t-vol03-0091" data-block="100" data-start="65" data-end="67" tabindex="0">常数</span> \(-\frac12mu^2\)，不影响<span class="term" data-cat="C" data-term="t-vol03-0009" data-block="100" data-start="88" data-end="92" tabindex="0">运动方程</span>（相当于<span class="term" data-cat="C" data-term="t-vol03-0087" data-block="100" data-start="96" data-end="99" tabindex="0">作用量</span>再加一个全<span class="term" data-cat="C" data-term="t-vol03-0195" data-block="100" data-start="104" data-end="106" tabindex="0">微分</span>）。</p>
   </div></details>
 </div>

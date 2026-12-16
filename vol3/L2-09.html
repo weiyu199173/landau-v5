@@ -90,7 +90,7 @@
 
 <p><span class="term" data-cat="C" data-term="t-vol03-0001" data-block="12" data-start="0" data-end="2" tabindex="0">单摆</span>的 \(L=\frac12ml^2\dot\theta^2+mgl\cos\theta\)。摆球往下走，\(\cos\theta\) 变大，\(L\) 跟着变大；它安静不下来。<span class="term" data-cat="C" data-term="t-vol03-0073" data-block="12" data-start="90" data-end="92" tabindex="0">守恒</span>的是把 \(L\) 对<span class="term" data-cat="C" data-term="t-vol03-0002" data-block="12" data-start="103" data-end="105" tabindex="0">速度</span>的依赖用 \(p_\theta\) 抵掉一次之后剩下的东西。</p>
 
-<p>拿<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="13" data-start="1" data-end="3" tabindex="0">端点</span>验一验就很直观。摆到最低点 \(\theta=0\)：<span class="term" data-cat="C" data-term="t-vol03-0054" data-block="13" data-start="30" data-end="32" tabindex="0">动能</span>最大、<span class="term" data-cat="C" data-term="t-vol03-0072" data-block="13" data-start="35" data-end="37" tabindex="0">势能</span>最小，\(L=T-V\) 取最大值；\(H=T+V\) 反而取最小值。两个量反着走，一个在动，一个不动。把摆提到最高点，情况反过来：\(L\) 最小，\(H\) 最大。</p>
+<p>拿<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="13" data-start="1" data-end="3" tabindex="0">端点</span>验一验就很直观。摆到最低点 \(\theta=0\)：<span class="term" data-cat="C" data-term="t-vol03-0054" data-block="13" data-start="30" data-end="32" tabindex="0">动能</span>最大、<span class="term" data-cat="C" data-term="t-vol03-0072" data-block="13" data-start="35" data-end="37" tabindex="0">势能</span>最小，\(L=T-V\) 取最大值；\(H=T+V\) 仍等于该轨道的常数能量。摆到转向点时 \(L\) 最小，\(H\) 依旧相同；动能与势能一增一减，守恒的是它们的和。</p>
 
 <p><span class="term" data-cat="C" data-term="t-vol03-0050" data-block="14" data-start="0" data-end="2" tabindex="0">量纲</span>上说得通：\(p\dot q\) 的<span class="term" data-cat="C" data-term="t-vol03-0018" data-block="14" data-start="20" data-end="22" tabindex="0">单位</span>是 \(\mathrm{(kg\cdot m/s)\cdot(m/s)=J}\)，与 \(L\) 同量纲，相减才有意义。\(p\dot q-L\) 也不是临时凑的系数，它把“\(L\) 怎样依赖速度”这件事整体翻了一个面。L2-15 会从<span class="term" data-cat="T" data-term="t-vol03-0074" data-block="14" data-start="141" data-end="146" tabindex="0">勒让德变换</span>的<span class="term" data-cat="C" data-term="t-vol03-0049" data-block="14" data-start="147" data-end="149" tabindex="0">角度</span>把这套手续讲清楚，那时它会有自己的名字和用途。</p>
 
@@ -162,10 +162,10 @@
   <span class="no">(3.2.18)</span>
 </div>
 
-<p>含义很直白：\(H\) 的变化率等于 \(L\) 对外显时间偏导的负值。外界随时间改<span class="term" data-cat="C" data-term="t-vol03-0044" data-block="33" data-start="42" data-end="44" tabindex="0">参数</span>——电机改变圆环转速、重力场随时间起伏、弹簧的劲度被慢慢拧动——\(H\) 就不<span class="term" data-cat="C" data-term="t-vol03-0073" data-block="33" data-start="84" data-end="86" tabindex="0">守恒</span>，外界在往系统里送<span class="term" data-cat="C" data-term="t-vol03-0020" data-block="33" data-start="95" data-end="97" tabindex="0">能量</span>或者抽能量。</p>
+<p>若沿解 \(\partial L/\partial t\neq0\)，\(H\) 就在变化。这里使用没有额外非保守广义力的欧拉–拉格朗日方程。若右边另有 \(Q_a^{\rm nc}\)，则 \(\mathrm dH/\mathrm dt=-\partial L/\partial t+Q_a^{\rm nc}\dot q^a\)。</p>
 
 <div class="note">
-  <p><b>\(H\) 不守恒，不等于能量不守恒。</b>总能量（系统加外界那套装置）仍然守恒，只是 \(H\) 这本账上没有记外界那部分。相当于只记自己的钱包，别人给你转账时余额变了，但总钱数没变。要把账做平，得把外界<span class="term" data-cat="C" data-term="t-vol03-0031" data-block="34" data-start="100" data-end="103" tabindex="0">自由度</span>也写进 \(L\)。</p>
+  <p>\(H\) 的变化不能直接当作机械能的改变，先要检查两者是否相等。若把驱动源纳入一个没有外界输入、具有时间平移对称性的完整模型，可给完整系统写相应的守恒量。</p>
 </div>
 
 <h2 id="s-L2-09-05"><span class="term" data-cat="T" data-term="t-vol03-0140" data-block="35" data-start="0" data-end="2" tabindex="0">诺特</span>：<span class="term" data-cat="C" data-term="t-vol03-0088" data-block="35" data-start="3" data-end="6" tabindex="0">边界项</span>没有消失，它变成了<span class="term" data-cat="C" data-term="t-vol03-0077" data-block="35" data-start="15" data-end="18" tabindex="0">守恒量</span></h2>
@@ -187,17 +187,17 @@
 <p>整条路径积一遍，<span class="term" data-cat="C" data-term="t-vol03-0087" data-block="39" data-start="8" data-end="11" tabindex="0">作用量</span>的变化是</p>
 
 <div class="eq" id="eq-3-2-9-13">
-  \[ S'-S=-\epsilon\int_{t_1}^{t_2}\frac{\mathrm dL}{\mathrm dt}\,\mathrm dt=-\epsilon\big[L\big]_{t_1}^{t_2}. \]
+  \[ S'-S=-\epsilon\int_{t_1}^{t_2}\frac{\mathrm dL}{\mathrm dt}\,\mathrm dt+O(\epsilon^2)=-\epsilon\big[L\big]_{t_1}^{t_2}+O(\epsilon^2). \]
   <span class="no">(3.2.16)</span>
 </div>
 
 <p>这是第一种算法：直接搬动整条曲线，用<span class="term" data-cat="C" data-term="t-vol03-0081" data-block="40" data-start="18" data-end="21" tabindex="0">全导数</span><span class="term" data-cat="C" data-term="t-vol03-0011" data-block="40" data-start="21" data-end="23" tabindex="0">积分</span>。还有第二种算法：把 \(q'\) 当成一条变分路径，变分 \(\Delta q=-\epsilon\dot q\)。在真实路径上 E-L 成立，所以<span class="term" data-cat="C" data-term="t-vol03-0135" data-block="40" data-start="98" data-end="102" tabindex="0">一阶变分</span>的体积分项为零，只剩边界项：</p>
 
 <div class="eq" id="eq-3-2-9-14">
-  \[ S'-S=\left[\frac{\partial L}{\partial\dot q^a}\Delta q^a\right]_{t_1}^{t_2}=-\epsilon\big[p_a\dot q^a\big]_{t_1}^{t_2}. \]
+  \[ S'-S=\left[\frac{\partial L}{\partial\dot q^a}\Delta q^a\right]_{t_1}^{t_2}+O(\epsilon^2)=-\epsilon\big[p_a\dot q^a\big]_{t_1}^{t_2}+O(\epsilon^2). \]
 </div>
 
-<p>两种算法算的是同一个 \(S'-S\)，令它们相等：</p>
+<p>两种算法算的是同一个 \(S'-S\)。除以 \(\epsilon\) 后令 \(\epsilon\to0\)，比较一阶系数：</p>
 
 <div class="eq" id="eq-3-2-9-15">
   \[ -\epsilon\big[L\big]_{t_1}^{t_2}=-\epsilon\big[p_a\dot q^a\big]_{t_1}^{t_2}\quad\Longrightarrow\quad\big[p_a\dot q^a-L\big]_{t_1}^{t_2}=0. \]
@@ -205,7 +205,7 @@
 
 <p>这个等式对任意区间都成立。区间右端可以随便挑，所以括号里的量沿路径是<span class="term" data-cat="C" data-term="t-vol03-0091" data-block="42" data-start="34" data-end="36" tabindex="0">常数</span>。这就是 \(H\) <span class="term" data-cat="C" data-term="t-vol03-0073" data-block="42" data-start="47" data-end="49" tabindex="0">守恒</span>的第二种证明。</p>
 
-<p>注意它和上一课的区别。L2-08 里<span class="term" data-cat="C" data-term="t-vol03-0089" data-block="43" data-start="18" data-end="22" tabindex="0">端点固定</span>，\(\delta q(t_1)=\delta q(t_2)=0\)，边界项被按死；这里 \(\Delta q(t_1)=-\epsilon\dot q(t_1)\ne0\)，<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="43" data-start="110" data-end="112" tabindex="0">端点</span>跟着整条路径一起挪，边界项活着，而且它恰好就是守恒量。同一个边界项，在两个问题里扮演两个角色：端点固定时它是障碍，<span class="term" data-cat="C" data-term="t-vol03-0170" data-block="43" data-start="169" data-end="173" tabindex="0">端点自由</span>时它是答案。</p>
+<p>L2-08 固定端点时刻和位置，\(\delta q(t_i)=0\)，所以边界项消失。这里也固定积分上下限，但平移后的曲线在这两个时刻的位置一般不同，\(\Delta q(t_i)=-\epsilon\dot q(t_i)\) 一般非零，必须保留边界项。</p>
 
 <figure class="lab" id="fig-shift">
   <div class="lab-head"><span class="fig-no">图 2-11</span><h3>整条路径沿时间轴挪一下，端点那笔账就是 H</h3></div>

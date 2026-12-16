@@ -104,7 +104,7 @@
     <div class="ctrl"><label for="s-x17">珠子相对丝的速度 \(\dot x\) <output id="o-x17">1.0</output> m/s</label><input id="s-x17" type="range" min="0" max="2" step="0.05" value="1" data-dp="2"></div>
     <div class="readout" id="t17-read" style="display:block;flex:1 1 100%"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边是速度的分解：青箭头是珠子相对丝的速度 \(\dot x\)，金箭头是丝的速度 \(v\)，朱红虚线是两者的合速度。右边三根横条是 \(T_2\)、\(T_1\)、\(T_0\)。拖 \(\dot x\)，看 \(T_2\) 怎样按平方长；拖 \(v\)，看 \(T_0\) 怎样按平方长、\(T_1\) 跟着变；拖 \(\alpha\)，看 \(T_1\) 什么时候过零。把 \(\alpha\) 停在 \(90^\circ\)，丝的速度与丝垂直，\(T_1=0\)，但 \(T_0\) 不为零，\(E-H\) 仍然等于 \(mv^2\)。读数里的 \(E-H\) 应始终等于 \(-T_1-2T_0\)。这里先取 \(V=0\)，只看动能三项；重力的情形留给图 4-08。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边是速度的分解：青箭头是珠子相对丝的速度 \(\dot x\)，金箭头是丝的速度 \(v\)，朱红虚线是两者的合速度。右边三根横条是 \(T_2\)、\(T_1\)、\(T_0\)。拖 \(\dot x\)，看 \(T_2\) 怎样按平方长；拖 \(v\)，看 \(T_0\) 怎样按平方长、\(T_1\) 跟着变；拖 \(\alpha\)，看 \(T_1\) 什么时候过零。把 \(\alpha\) 停在 \(90^\circ\)，丝的速度与丝垂直，\(T_1=0\)，但 \(T_0\) 不为零，\(E-H\) 仍然等于 \(mv^2\)。读数里的 \(E-H\) 应始终等于 \(T_1+2T_0\)。这里先取 \(V=0\)，只看动能三项；重力的情形留给图 4-08。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-17-02"><span class="term" data-cat="T" data-term="t-vol03-0074" data-block="15" data-start="0" data-end="5" tabindex="0">勒让德变换</span>把 \(T_0\) 的符号翻过来</h2>
@@ -314,7 +314,7 @@
     <p><span class="term" data-cat="C" data-term="t-vol03-0163" data-block="66" data-start="0" data-end="2" tabindex="0">动量</span> \(p=m\dot x+mv\)，故</p>
     <p>\(H=p\dot x-L=\frac12m\dot x^2-\frac12mv^2\)；</p>
     <p>而 \(E=T=\frac12m\dot x^2+mv\dot x+\frac12mv^2\)。</p>
-    <p>差 \(E-H=mv\dot x+mv^2\ne0\)（只要 \(v\ne0\)）。这里 \(T_1\ne0\)，正是“动约束”的一次项。若丝静止，\(v=0\)，两项都消失，\(H=E\)。</p>
+    <p>差 \(E-H=mv\dot x+mv^2\) 一般非零，即使 \(v\ne0\)，当 \(\dot x=-v\) 时也可恰好相抵。这里的一次项 \(T_1=mv\dot x\) 来自动约束。若丝静止，\(v=0\)，两项都消失，\(H=E\)。</p>
   </div></details>
 </div>
 

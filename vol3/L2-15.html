@@ -80,7 +80,7 @@
 
 <p>先离开力学，看一条<span class="term" data-cat="C" data-term="t-vol03-0233" data-block="14" data-start="9" data-end="12" tabindex="0">严格凸</span>的曲线 \(y=f(x)\)。“严格凸”在这里只用一个性质：斜率 \(f'(x)\) 随 \(x\) 严格增大。曲线像一只向上的碗，每一点的切线都贴在曲线下方，不会穿过曲线。</p>
 
-<p>斜率严格增大，意味着每一个斜率值 \(p\) 只对应一个切点 \(x\)。于是可以反过来，用 \(p\) 当自<span class="term" data-cat="C" data-term="t-vol03-0137" data-block="15" data-start="55" data-end="57" tabindex="0">变量</span>。定义</p>
+<p>斜率严格增大，意味着斜率 \(p\) 若在 \(f'\) 的值域内，只对应一个切点 \(x\)。于是可以反过来，用 \(p\) 当自<span class="term" data-cat="C" data-term="t-vol03-0137" data-block="15" data-start="55" data-end="57" tabindex="0">变量</span>。定义</p>
 
 <div class="eq" id="eq-3-4-15-04">
   \[ p=f'(x),\qquad g(p)=px-f(x). \]
@@ -95,7 +95,7 @@
 
 <p>所以 \(g(p)\) 是切线在 \(Y\) 轴截距的相反数：截距是 \(-g(p)\)。知道曲线，就能画出所有切线；反过来，知道所有切线，把它们的包络描出来，也能还原曲线。信息没有丢，只是换了一种记法。</p>
 
-<p>对 \(g(p)\) 求导，把 \(x\) 也看成 \(p\) 的<span class="term" data-cat="C" data-term="t-vol03-0047" data-block="18" data-start="33" data-end="35" tabindex="0">函数</span>。用<span class="term" data-cat="T" data-term="t-vol03-0053" data-block="18" data-start="37" data-end="41" tabindex="0">链式法则</span>：</p>
+<p>对 \(g(p)\) 求导时，把 \(x\) 看成 \(p\) 的函数。在 \(f^{\prime\prime}(x)>0\) 的光滑分支上，用链式法则：</p>
 
 <div class="eq" id="eq-3-4-15-06">
   \[ \frac{\mathrm dg}{\mathrm dp}
@@ -130,7 +130,7 @@
     <div class="ctrl"><label for="s-x01">切点 \(x_0\) <output id="o-x01">1.20</output></label><input id="s-x01" type="range" min="-2" max="2" step="0.05" value="1.2" data-dp="2"></div>
     <div class="readout" id="legendre-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边青色曲线是 \(f(x)=\frac12ax^2\)，金色直线是 \(x_0\) 处的切线。拖 \(x_0\)，切线沿曲线滚动，它在竖轴上的截距跟着变；朱红点标出截距 \(-g\)。右边朱红曲线是翻过来的 \(g(p)=p^2/(2a)\)，青色点标出当前的 \(p\) 与 \(g\)。把 \(x_0\) 拖到 \(0\)，切线变水平，\(p=0\)、\(g=0\)；把 \(a\) 调大，两只碗一起变陡。读数里 \(g'(p)=x_0\) 始终成立。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边青色曲线是 \(f(x)=\frac12ax^2\)，金色直线是 \(x_0\) 处的切线。拖 \(x_0\)，切线沿曲线滚动，它在竖轴上的截距跟着变；朱红点标出截距 \(-g\)。右边朱红曲线是翻过来的 \(g(p)=p^2/(2a)\)，青色点标出当前的 \(p\) 与 \(g\)。把 \(x_0\) 拖到 \(0\)，切线变水平，\(p=0\)、\(g=0\)；固定图轴尺度时，把 \(a\) 调大，原函数变陡而对偶函数变平。读数里 \(g'(p)=x_0\) 始终成立。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-15-03">搬进力学：\(H=p\dot q-L\)</h2>
@@ -151,7 +151,7 @@
   \[ M_{bc}=\frac{\partial^2L}{\partial\dot q^b\partial\dot q^c}. \]
 </div>
 
-<p>普通粒子的<span class="term" data-cat="C" data-term="t-vol03-0054" data-block="30" data-start="5" data-end="7" tabindex="0">动能</span>是 \(\frac12M_{bc}\dot q^b\dot q^c\)，\(M_{bc}\) 就是<span class="term" data-cat="C" data-term="t-vol03-0167" data-block="30" data-start="56" data-end="60" tabindex="0">质量矩阵</span>，正定。正定意味着 \(p_b=M_{bc}\dot q^c\) 这把线性映射可逆，\(\dot q=M^{-1}p\)。更一般地，只要 \(M_{bc}\) 在关心的点附近正定，<span class="term" data-cat="T" data-term="t-vol03-0235" data-block="30" data-start="150" data-end="155" tabindex="0">反函数定理</span>保证局部能解出 \(\dot q\)，信息不丢。</p>
+<p>普通粒子的二次动能给出正定质量矩阵，且 \(p=M\dot q\) 可逆。更一般地，固定 \(q,t\)，如果速度 Hessian \(M\) 在该点非奇异且 \(L\) 足够光滑，反函数定理保证局部存在光滑反解。正定只是充分条件。</p>
 
 <p>把 \(H\) 的<span class="term" data-cat="C" data-term="t-vol03-0195" data-block="31" data-start="9" data-end="11" tabindex="0">微分</span>算出来。先对定义式求微分，记住 \(p_b=\partial L/\partial\dot q^b\)：</p>
 
@@ -264,7 +264,7 @@
     <div class="ctrl"><label for="s-v02">速度 \(v/c\) <output id="o-v02">0.50</output></label><input id="s-v02" type="range" min="0" max="0.9" step="0.01" value="0.5" data-dp="2"></div>
     <div class="readout" id="ham-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边是 \(L(v)\)，金色直线是当前速度处的切线；切线的斜率就是 \(p\)，它在竖轴上的截距是 \(-H\)。右边是由此翻出来的 \(H(p)\)，青点标出当前状态。切到“相对论”，把 \(v/c\) 拖到 \(0.9\)：\(L\) <span class="term" data-cat="C" data-term="t-vol03-0037" data-block="49" data-start="121" data-end="123" tabindex="0">曲线</span>贴着 \(0\) 变平，切线越来越陡，\(p\) 与 \(H\) 一起往上冲；切回“非相对论”，同样的速度下 \(p\) 只是 \(0.9\)。这里是 \(m=c=1\)、\(V=0\) 的<span class="term" data-cat="C" data-term="t-vol03-0018" data-block="49" data-start="218" data-end="220" tabindex="0">单位</span>制，所以读数没有单位。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边为 \(L(v)\)，金色切线的斜率是 \(p\)，截距为 \(-H\)；右边青点是相应的 \(H(p)\)。相对论模式下提高 \(v/c\)（例如到 \(0.9\)），\(L\) 向 \(0\) 靠近，但斜率越来越陡，而非变平。此处采用 \(m=c=1,\ V=0\) 的归一化单位。</p></figcaption>
 </figure>
 
 <h2 id="s-L2-15-05">变换失败的样子</h2>
@@ -299,9 +299,9 @@
   \[ \frac{\mathrm d^2H}{\mathrm dp^2}\propto p^{-2/3} \]
 </div>
 
-<p>在 \(p=0\) 发散。于是 \(\dot q=\partial H/\partial p\propto p^{1/3}\) 在原点附近的变化率无限大，不满足解<span class="term" data-cat="C" data-term="t-vol03-0157" data-block="57" data-start="81" data-end="84" tabindex="0">唯一性</span>所需的那条“变化率有界”的条件。初值稍稍一偏，解可能立刻<span class="term" data-cat="C" data-term="t-vol03-0130" data-block="57" data-start="112" data-end="114" tabindex="0">分叉</span>，或者根本接不下去。说“\(H\) 在 \(0\) 不可微”会把失败机制讲错：它可微，只是不够光滑。</p>
+<p>\(H^{\prime\prime}\) 在 \(p=0\) 发散，因此不能直接套局部 Lipschitz 唯一性定理。充分条件不成立，并不意味着真的出现分叉：这个例子有 \(\dot p=0\)，给定初动量后速度恒定，解仍唯一。</p>
 
-<p><b>判据。</b>先算 \(\partial^2L/\partial\dot q^2\) 是否处处为正。为零或为负的点要单独处理：为零可能只是这一点的<span class="term" data-cat="C" data-term="t-vol03-0167" data-block="58" data-start="69" data-end="73" tabindex="0">质量矩阵</span>退化，为负则说明 \(L\) 不是凸的，变换会多值。更一般的情形叫<span class="term" data-cat="C" data-term="t-vol03-0238" data-block="58" data-start="106" data-end="113" tabindex="0">奇异拉格朗日量</span>，规范理论里到处都是，需要另一套办法（约束算法），不能硬代公式。</p>
+<p><b>判据。</b>先算 \(\partial^2L/\partial\dot q^2\) 是否处处为正。为零或为负的点要单独处理：为零可能只是这一点的<span class="term" data-cat="C" data-term="t-vol03-0167" data-block="58" data-start="69" data-end="73" tabindex="0">质量矩阵</span>退化，为负说明局部不是凸的，但行列式仍可能非零，例如 \(L=-\dot q^2/2\) 时 \(p=-\dot q\) 可唯一反解；只有映射失去单值反解时才需要分支或另作处理。更一般的情形叫<span class="term" data-cat="C" data-term="t-vol03-0238" data-block="58" data-start="106" data-end="113" tabindex="0">奇异拉格朗日量</span>，规范理论里到处都是，需要另一套办法（约束算法），不能硬代公式。</p>
 
 <figure class="lab" id="fig-fail">
   <div class="lab-head"><span class="fig-no">图 4-03</span><h3><span class="term" data-cat="C" data-term="t-vol03-0037" data-block="59" data-start="0" data-end="2" tabindex="0">曲线</span>没断，曲率却炸了</h3></div>
