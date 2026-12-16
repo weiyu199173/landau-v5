@@ -1,7 +1,7 @@
 {
   "format": "landau-v5-release",
   "version": 1,
-  "release": "8990525fca34",
+  "release": "74a3356003ea",
   "volumes": [
     "sample/index.html",
     "vol2/index.html",
@@ -30,12 +30,14 @@
     "v4/reading.js": "95b0cce250dae1b6ace9d479daa356761ccc47bc8038725880bbb6ee7f697202",
     "v4/space.css": "50b5a9c185e2697193437d1b148af4471214d6fac88bd713fc32c5562676cf4e",
     "v4/studio.css": "9d76931f6a105eb2edc7ad5fa409051d90993eff9e4f515a2c35203365269f22",
-    "v4/studio.js": "90e99424f69f86f4d0a56151b16d60a15bfc66e5f43cfc3dd440bb7ee7c8d4c4",
-    "v5/experience.css": "52a57f4a8ae1d1c1bf3d9d19a8e9dad2e59123cc1b9e31bf7fbce7ce2847a155",
-    "v5/experience.js": "97446c874756ce2d413938f6d704215b2d4867143ba4a2616bfd62f5bd0261a5",
+    "v4/studio.js": "0077e9856c6e2d011fcebe84292f05a52043d73f9e2fe86a327ace7b1eb72a12",
+    "v5/experience.css": "26f4d8f7d86abfde7d2be1bc0c1b48f4da654fe8ec27bcb8554f58c8ee3f68b0",
+    "v5/experience.js": "0b173494f01a1abfe43757f835d2cb30198f96c73a63dec3f2c3e4dbe1339fe6",
     "v5/lesson-map.generated.js": "320a6e4488f8e228174c24cf919591f539f2fa20e44138959a19dd2c2a76e745",
     "v5/reading-map.css": "989d85d1c3ca604024c9d6de25a9e6b37509baa3713d16c22e1f4ed1d687427e",
     "v5/reading-map.js": "aca6e52e04322e0883b680e03c0ce2f27bf0b4cd3c468e5c9be9239436bddc50",
+    "v5/review-preview.css": "de56930f9e0f090620c21e09e76f7297bef995a2de45a9a5231b236255b4eca9",
+    "v5/review-preview.js": "6761b5ea76c690c9c09d2705d2c0214f4460e1f7af2973cf40020b1a9f16bec2",
     "v5/worksheets.generated.js": "63fb4cfcf789a693b9c20e6d1a90c4b466a42439e24571e05154b0e266a67286"
   }
 }
