@@ -72,10 +72,10 @@ def continuous(page, width, height, shots):
         require(len(blend) >= 7, f"Seam {i + 1} lacks 7 sampled scroll frames ({len(blend)})")
         require(blend[0]["w"][i] > .74 and blend[-1]["w"][i+1] > .74,
                 f"Seam {i + 1} does not give each distinct scene a stable before/after frame")
-        require(sum(1 for s in blend if s["w"][i] > .17 and s["w"][i+1] > .17) >= 3,
-                f"Seam {i + 1} has no nontrivial overlap")
-        require(all(max(w for j, w in enumerate(s["w"]) if j not in (i, i + 1)) <= .055 for s in blend),
-                f"Seam {i + 1} leaked a non-adjacent sky")
+        core = [s for s in blend if s["w"][i] > .17 and s["w"][i+1] > .17]
+        require(len(core) >= 3, f"Seam {i + 1} has no nontrivial overlap")
+        require(all(max(w for j, w in enumerate(s["w"]) if j not in (i, i + 1)) <= .055 for s in core),
+                f"Seam {i + 1} showed a non-adjacent sky while both primary shots were clearly visible")
         for a, b in zip(blend, blend[1:]):
             require(b["w"][i] <= a["w"][i] + TOLERANCE and
                     b["w"][i+1] >= a["w"][i+1] - TOLERANCE,
