@@ -1,7 +1,8 @@
 // Keep the actual textbook alive while switching views. No copy of its HTML or state.
 window.LandauReading = function(c){
  const desk=document.getElementById('desk'), host=document.getElementById('original');
- const url=c.url+'/'+c.key+'.html', target=url+'?iv=embed#'+c.anchor;
+ const url=c.url+'/'+c.key+'.html', fullText=document.getElementById('fullText');
+ let anchor=c.anchor;
  const controls=[...desk.querySelectorAll('[data-read]')];
  if(!c.ready)desk.querySelector("[data-read=guide]").textContent="互动导学";
  let frame, loaded=false, position=null, revision=0;
@@ -16,17 +17,22 @@ window.LandauReading = function(c){
    const doc=frame.contentDocument;
    if(!doc)return;
    const node=doc.elementFromPoint(doc.documentElement.clientWidth/2,20)?.closest('p,h2,h3,li,figure,blockquote,pre');
-   const anchor=node||doc.getElementById(c.anchor);
-   if(anchor)position={node:anchor,top:anchor.getBoundingClientRect().top};
+   const target=node||doc.getElementById(anchor);
+   if(target)position={node:target,top:target.getBoundingClientRect().top};
   }catch{} // Cross-origin file preview still uses native fragment navigation.
  }
  function align(){
   const token=++revision;
   if(!loaded||desk.dataset.view==='guide'||!frame.isConnected)return;
-  const doc=frame.contentDocument;
+  let doc;
+  try{doc=frame.contentDocument}catch{return}
   if(!doc)return;
-  const node=position?.node||doc.getElementById(c.anchor);
-  if(!node)return;
+  const node=position?.node||doc.getElementById(anchor);
+  if(!node){
+   status.textContent='未找到原文段落，可用上方「独立阅读」打开教材。';
+   host.append(status);return;
+  }
+  status.remove();
   const top=position?.top??16;
   const place=()=>{
    if(token!==revision||!frame.isConnected||!frame.clientHeight||!node.isConnected)return;
@@ -41,7 +47,8 @@ window.LandauReading = function(c){
   });
  }
  host.replaceChildren();
- function view(mode,locate=false){
+ function view(mode,locate=false,nextAnchor){
+  if(nextAnchor){anchor=nextAnchor;fullText.href=url+'#'+anchor;}
   if(desk.dataset.view!=='guide')remember();
   if(locate)position=null;
   ++revision;
@@ -51,16 +58,13 @@ window.LandauReading = function(c){
   if(!frame){
    frame=document.createElement('iframe');
    frame.title=c.title+' · 教材原文';
-   frame.src=target;
+   frame.src=url+'?iv=embed#'+anchor;
    frame.onload=()=>{
     if(!frame.isConnected)return;
-    const doc=frame.contentDocument;
+    let doc;
+    try{doc=frame.contentDocument}catch{}
     if(doc?.URL==='about:blank')return;
     frame.removeAttribute('aria-busy');
-    if(doc&&!doc.getElementById(c.anchor)){
-     status.textContent='未找到原文段落，可用上方「独立阅读」打开教材。';
-     return;
-    }
     loaded=true;
     status.remove();
     if(doc){
@@ -76,13 +80,20 @@ window.LandauReading = function(c){
   }else align();
  }
  controls.forEach(b=>b.onclick=()=>view(b.dataset.read));
- document.getElementById('fullText').href=url+'#'+c.anchor;
+ fullText.href=url+'#'+anchor;
  document.getElementById('pinText').onclick=()=>view(desk.dataset.view==='text'?'text':'pair',true);
  desk.onclick=e=>{
   const link=e.target.closest('a');
-  if(link?.getAttribute('href')===url+'#'+c.anchor){
+  if(!e.defaultPrevented&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&
+     link&&link!==fullText&&link.id!=='fullText'&&link.target!=='_blank'&&link.getAttribute('href')===url+'#'+anchor){
    e.preventDefault();view('pair',true);
   }else if(e.target.closest('#term,#derive,#notes'))view('guide');
+ };
+ // Current-course anchor navigation without rewriting the shareable course route.
+ window.LandauReaderNavigate=(id,nextAnchor)=>{
+  if(id!==c.key||desk.hidden||typeof nextAnchor!=='string'||!/^s-L[0-7]-\d{2}-\d{2}$/.test(nextAnchor)||!nextAnchor.startsWith('s-'+c.key+'-'))return false;
+  view(desk.dataset.view==='text'?'text':'pair',true,nextAnchor);
+  return true;
  };
  view(c.ready?'pair':'guide');
 };
@@ -122,10 +133,8 @@ window.LandauOutline=function([key,i,title,tags,path],book){
    button.textContent=String(j+1).padStart(2,'0')+'　'+copy.textContent.trim();
    button.setAttribute('aria-pressed',String(!j));
    button.onclick=()=>{
-    lesson.anchor=el.id;
     list.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
-    document.getElementById('fullText').href=path+'#'+el.id;
-    view('pair',true);
+    view('pair',true,el.id);
    };
    list.append(button);
   });

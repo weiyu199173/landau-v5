@@ -49,7 +49,7 @@
 <script>
 (function(){
   'use strict';
-  var STORE='landau.status.v1';
+  var STORE='landau.v5.textbook-status.v1';
   var STATUS={unread:'未读',reading:'在读',mastered:'已掌握'};
   var ORDER={unread:'reading',reading:'mastered',mastered:'unread'};
   var manifest=window.__LANDAU_MANIFEST||null;
@@ -61,7 +61,7 @@
   function cycle(id){ var s=ORDER[statusOf(id)]; if(s==='unread') delete status[id]; else status[id]=s; saveStatus(); return s; }
 
   function quizOk(id){
-    try{ var r=JSON.parse(localStorage.getItem('landau.quiz.'+id)||'null'); return !!(r&&r.ok); }catch(e){ return false; }
+    try{ var r=JSON.parse(localStorage.getItem('landau.v5.textbook-quiz.'+id)||'null'); return !!(r&&r.ok); }catch(e){ return false; }
   }
 
   function counts(){

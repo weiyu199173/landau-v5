@@ -51,7 +51,7 @@ test('深色主题样本色值对比度及关键控件边界达到阈值',()=>{
  }
 });
 function reader(url,mode,disabled=false){
- const storage=new Map([['ld-mode',mode]]);
+ const storage=new Map([['landau.v5.reader.mode',mode]]);
  const node=()=>({attrs:{},children:[],setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]},addEventListener(k,f){this[k]=f},appendChild(c){this.children.push(c)},querySelector(){return null}});
  const root=node(),bar=node(),head={parentNode:{insertBefore(n){this.nav=n}}};
  const ctx={window:{dispatchEvent(){}},URL,location:new URL(url),CustomEvent:class {},localStorage:{
@@ -67,7 +67,7 @@ test('原文主题在无偏好、已选日读与禁用存储时均可切换',()=
   const {root,button,storage}=reader('https://example.org/landau-v4/vol4/L3-01.html',mode,disabled);
   assert.equal(root.attrs['data-mode'],want);button.click();
   assert.notEqual(root.attrs['data-mode'],want);
-  if(!disabled)assert.equal(storage.get('ld-mode'),root.attrs['data-mode']);
+  if(!disabled)assert.equal(storage.get('landau.v5.reader.mode'),root.attrs['data-mode']);
  }
 });
 test('每一节试样原文可回到同一短课，其他原文没有虚构入口',()=>{

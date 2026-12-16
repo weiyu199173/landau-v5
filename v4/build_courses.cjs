@@ -58,17 +58,7 @@ const paper=fs.readFileSync(paperPath,'utf8');
 const marker=/^  var SHORT_COURSES = .*;$/m;
 assert.ok(marker.test(paper),'原文入口映射标记缺失');
 const nextPaper=paper.replace(marker,'  var SHORT_COURSES = '+JSON.stringify([...lessons.keys()].sort())+';');
-// Keep the volume's lightweight map and classroom entry on one cache key.
-const version=require('node:crypto').createHash('sha256').update(output).update(nextPaper).digest('hex').slice(0,12);
-const volumeScript=/paper[.]js[?]courses=[a-f0-9]+/;
-for(const dir of ['vol5','vol6','vol7','vol8']){
- const volumePath=at('..',dir,'index.html');
- const volume=fs.readFileSync(volumePath,'utf8');
- assert.ok(volumeScript.test(volume),dir+' 缺少版本化入口');
- const updatedVolume=volume.replace(volumeScript,'paper.js?courses='+version);
- if(process.argv.includes('--check'))assert.ok(volume===updatedVolume,dir+' 目录版本未同步');
- else if(volume!==updatedVolume)fs.writeFileSync(volumePath,updatedVolume);
-}
+// Run node scripts/v5-release.cjs after generating courses to refresh delivery fingerprints.
 if(process.argv.includes('--check')){
  assert.equal(fs.readFileSync(at('courses.js'),'utf8'),output,'请重建 courses.js');
  assert.ok(paper===nextPaper,'请重建原文短课入口');

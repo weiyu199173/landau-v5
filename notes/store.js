@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var DB_NAME = 'landau-notes-v3', STORE = 'entries', LS_KEY = 'landau-notes-v3';
+  var DB_NAME = 'landau.v5.textbook-notes.v1', STORE = 'entries', LS_KEY = 'landau.v5.textbook-notes.v1';
   var base = '../notes/';
   var dbPromise = null;
 

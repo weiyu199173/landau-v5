@@ -67,5 +67,6 @@
     "condition": "本例在非负区间换元。",
     "pitfall": "积分上限增大不一定让有向面积增大。",
     "related": "L1-12"
-  }
+  },
+  "reviewContext": "考虑从 x=0 到 x=b 的积分，被积函数是 2x cos(x²)。"
 }

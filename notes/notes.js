@@ -385,7 +385,7 @@
     });
   }
 
-  var OK = 'landau.quiz.';
+  var OK = 'landau.v5.textbook-quiz.';
   function readResult(id) {
     try {
       var raw = localStorage.getItem(OK + id);

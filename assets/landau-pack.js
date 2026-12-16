@@ -17,8 +17,8 @@
   if (html.getAttribute('data-landau-pack')) return;
   html.setAttribute('data-landau-pack', '1');
 
-  var KEY_MODE = 'ld-mode';
-  var KEY_PAL = 'ld-palette';
+  var KEY_MODE = 'landau.v5.reader.mode';
+  var KEY_PAL = 'landau.v5.reader.palette';
 
   function read(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function write(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }

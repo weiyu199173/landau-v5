@@ -37,12 +37,14 @@ function render({courses,learning,route,reportSave}){
  const data=learning.data(),stats=summary(courses,data),rows=stats.rows;
  const recent=rows[0];
  const id=recent?.c.key||courses[0].key;
+ const nextQuestion=recent?(recent.r.pre==null?recent.c.ask:!recent.passed?recent.c.quiz:recent.c.objective):'';
+ const sameRun=recent&&Number.isInteger(recent.r.n)?'上次参数：'+recent.c.label+' '+recent.r.n/recent.c.scale+recent.c.unit:'';
  const when=at=>at?new Date(at).toLocaleDateString('zh-CN',{month:'short',day:'numeric'}):'旧版记录';
  const badges={review:stats.due,notes:rows.filter(x=>x.r.note?.trim()).length,formulas:rows.filter(x=>x.r.favorite).length};
  const actions=Object.entries(sections).map(([key,title])=>'<a '+(key===tab?'aria-current="page"':'')+' href="#me/'+key+'">'+title+(badges[key]?' · '+badges[key]:'')+'</a>').join('');
  const days=Array.from('一二三四五六日',(d,i)=>'<span class="'+(stats.days.has(i)?'lit':'')+'">'+d+'<b>'+(stats.days.has(i)?'✓':'·')+'</b></span>').join('');
- el('me').innerHTML='<div class="eyebrow">个人学习中心　 /　LANDAU IV</div><div class="line"><h1>我的学习</h1><a href="#lessons">浏览互动课程 ↗</a></div>'+
- '<div class="meHero"><div class="nextUp"><img class="orbitImage" alt="" src="v4/scenes/'+(Number(id[1])+1)+'.svg"><small>'+(recent?recent.c.book+'　/　'+id+'　·　'+steps[recent.r.step||0]:'第一卷　/　L0-01')+'</small><h2>'+(recent?recent.c.title:courses[0].title)+'</h2><p>'+(recent?recent.c.q:'从第一节互动短课开始。进度会保存在这台设备上。')+'</p><a class="cta" href="#'+id+'">'+(recent?'继续学习':'开始第一课')+'　↗</a></div>'+
+ el('me').innerHTML='<div class="eyebrow">个人学习中心　 /　LANDAU V</div><div class="line"><h1>我的学习</h1><a href="#lessons">浏览互动课程 ↗</a></div>'+
+ '<div class="meHero"><div class="nextUp"><img class="orbitImage" alt="" src="v4/scenes/'+(Number(id[1])+1)+'.svg"><small>'+(recent?recent.c.book+'　/　'+id+'　·　'+steps[recent.r.step||0]:'第一卷　/　L0-01')+'</small><h2>'+(recent?recent.c.title:courses[0].title)+'</h2><p>'+(recent?nextQuestion:'从第一节互动短课开始。进度会保存在这台设备上。')+'</p>'+(sameRun?'<p>'+sameRun+'</p>':'')+'<a class="cta" href="#'+id+'">'+(recent?'继续学习':'开始第一课')+'　↗</a></div>'+
  '<div class="week"><div class="line"><b>本周答题　'+stats.days.size+' / '+data.goal+' 天</b><label>目标 <select id="goal" aria-label="每周答题目标">'+Array.from({length:7},(_,i)=>'<option value="'+(i+1)+'" '+(data.goal===i+1?'selected':'')+'>'+(i+1)+' 天</option>').join('')+'</select></label></div>'+
  '<div class="days">'+days+'</div><div class="line"><span>独立练习　'+(stats.attempts?stats.correct+' / '+stats.attempts+' 次正确':'暂无作答')+'</span><span>重练　'+stats.retries+' 次</span></div>'+
  '<small>周一开始，按本机日期统计。预测计入天数，不计入练习正确率。</small></div></div>'+
@@ -65,23 +67,27 @@ function render({courses,learning,route,reportSave}){
   const task=todo?['#me/review','复习《'+todo.c.title+'》']:pick?['#'+pick.c.key,'完成《'+pick.c.title+'》的独立练习']:fresh?['#'+fresh.key,'探索《'+fresh.title+'》']:['#books','浏览下一卷原文'];
   body.innerHTML='<div class="daily">今日建议　<a href="'+task[0]+'">'+task[1]+' →</a></div>';
 
-  const journey=document.createElement('section');journey.className='journey';
-  journey.innerHTML='<h3>学习星图　·　'+rows.filter(x=>x.passed).length+' / '+courses.length+' 节练习答对</h3><div class="trail">'+courses.map(c=>{
+  const journey=document.createElement('details');journey.className='journey';
+  journey.innerHTML='<summary>学习星图　·　'+rows.filter(x=>x.passed).length+' / '+courses.length+' 节练习答对</summary><div class="trail">'+courses.map(c=>{
    const x=rows.find(row=>row.c.key===c.key);
    const [state,icon,title]=!x?['new','○','未开始']:x.due?['review','◇','待复习']:x.passed?['passed','✦','已答对']:['visited','◐','学习中'];
    const current=data.last===c.key;
    return '<a data-state="'+state+'" '+(current?'aria-current="step" ':'')+'aria-label="'+c.key+' '+c.title+' '+title+(current?' 上次位置':'')+'" href="#'+c.key+'"><b aria-hidden="true">'+icon+'</b>'+c.key+'<small>'+title+'</small></a>';
   }).join('')+'</div>';
-  body.append(journey);
+  const allRecent=document.createElement('details');allRecent.className='v5Journey';
+  const moreRecent=document.createElement('summary');moreRecent.textContent='更早的学习记录';allRecent.append(moreRecent);
   if(!rows.length)empty('完成一次短课体验后，这里会显示你的学习记录。');
-  for(const x of rows){
+  for(const [i,x] of rows.entries()){
    const row=block(),{c,r}=x;
+   if(i>=3)allRecent.append(row);
    row.innerHTML='<div class="line"><a href="#'+c.key+'">'+label(x)+'</a><a href="#'+c.key+'">'+steps[r.step||0]+' →</a></div>'+
     '<div class="line"><span>'+(r.pre==null?'未预测':'已预测')+'　·　'+(x.passed?'练习已通过':x.wrong?'建议重练':'未完成独立练习')+'　·　'+(x.delayed?'曾通过间隔复测':'未通过间隔复测')+'</span>'+
     '<label>自评 <select aria-label="'+c.title+'自评"><option value="">未自评</option>'+['初识','理解','能独立应用'].map(t=>'<option '+(r.self===t?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div>';
    const select=row.querySelector('select');select.options[0].disabled=true;
    select.onchange=()=>{learning.update(c.key,{self:select.value});status()};
   }
+  if(rows.length>3)body.append(allRecent);
+  body.append(journey);
  }
  if(tab==='review'){
   const items=rows.filter(x=>x.mistakes||x.last||x.passed).sort((x,y)=>Number(y.due)-Number(x.due));
@@ -91,6 +97,10 @@ function render({courses,learning,route,reportSave}){
    const row=block(),{c}=x;
    row.innerHTML='<div class="line"><div>'+label(x)+'</div><span>'+(x.wrong?'待订正':x.due?'今天复习':x.delayed?'已通过复测':'已答对')+' · 历史错误 '+x.mistakes+' 次</span></div><p>'+c.quiz+'</p>'+
     '<button class="retry">独立重练</button>　<a href="#'+c.key+'">回到原课 ↗</a><div class="retryArea"></div>';
+   if(typeof c.reviewContext==='string'&&c.reviewContext.trim()){
+    const context=document.createElement('p');context.className='v5ReviewContext';context.textContent=c.reviewContext;
+    row.querySelector('.line').after(context);
+   }
    const area=row.querySelector('.retryArea'),trigger=row.querySelector('.retry');
    trigger.onclick=()=>{
     trigger.hidden=true;
@@ -147,26 +157,42 @@ function render({courses,learning,route,reportSave}){
  }
  if(tab==='backup'){
   const box=block();
-  box.innerHTML='<h3>备份与恢复</h3><p>备份包含本机互动课的答案、笔记、收藏与进度。文件仅在此设备处理，请妥善保管。原版教材和旧演示页记录不在其中。</p>'+
-   '<button id="downloadData">导出 JSON</button> <button id="chooseData">选择备份文件</button> <button id="restoreLast">撤销上次替换</button>'+
+  box.innerHTML='<h3>备份与恢复</h3><p>备份包含本机互动课的答案、笔记、收藏与进度。文件仅在此设备处理，请妥善保管。V4 的原件不会改动；导入前会先预览并确认。</p>'+
+   '<button id="downloadData">导出 JSON</button> <button id="chooseData">选择备份文件</button> <button id="readLegacy">读取本机 V4 记录</button> <button id="downloadRaw" hidden>下载未识别的原始记录</button> <button id="restoreLast">撤销上次替换</button>'+
    '<input id="loadData" hidden type="file" accept=".json,application/json"><p id="backupResult" role="status"></p><div id="backupActions" hidden><button id="acceptData">确认替换本机记录</button> <button id="rejectData">取消</button></div>';
   const msg=el('backupResult'),actions=el('backupActions'),file=el('loadData');
   let candidate=null;
   el('restoreLast').disabled=!learning.canUndo();
-  el('downloadData').onclick=()=>{
-   const a=document.createElement('a'),url=URL.createObjectURL(new Blob([learning.exportText()],{type:'application/json'}));
-   a.download='landau-iv-'+Date.now()+'.json';a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),15000);
+  function download(text,name){
+   const link=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+   link.download=name+'-'+Date.now()+'.json';link.href=url;link.click();
+   setTimeout(()=>URL.revokeObjectURL(url),15000);
    if(actions.hidden)msg.textContent='已生成备份，请确认文件已保存。';
-  };
+  }
+  const original=learning.unreadableText?.();
+  if(original!==null&&original!==undefined){
+   el('downloadRaw').hidden=false;
+   el('downloadRaw').onclick=()=>download(original,'landau-v5-original');
+  }
+  el('downloadData').onclick=()=>download(learning.exportText(),'landau-v5');
   function cancel(){candidate=null;actions.hidden=true;file.value='';msg.textContent='已取消，本机记录未改变。'}
+  function preview(text,source='备份文件'){
+   if(!text){msg.textContent='没有可读取的本机 V4 记录，也可从文件导入。';return}
+   const info=learning.preview(text);candidate=text;
+   msg.textContent=source+'：导入 '+info.count+' 节，覆盖 '+info.conflicts+' 节，移除 '+info.removed+' 节。将替换全部 V5 互动课记录和目标，并保留一次恢复点。V4 原件不会改动。';
+   actions.hidden=false;
+  }
   el('chooseData').onclick=()=>{cancel();file.click()};
+  el('readLegacy').onclick=()=>{
+   cancel();
+   try{preview(learning.legacyText(),'本机 V4 记录')}
+   catch{msg.textContent='无法读取本机 V4 记录。可尝试从 V4 导出的文件导入。'}
+  };
   file.onchange=async()=>{
    const selected=file.files[0];if(!selected)return;
    try{
     const text=await selected.text();if(selected!==file.files[0])return;
-    const info=learning.preview(text);candidate=text;
-    msg.textContent='导入 '+info.count+' 节，覆盖 '+info.conflicts+' 节，移除 '+info.removed+' 节。将替换全部互动课记录和目标，并保留一次恢复点。';
-    actions.hidden=false;
+    preview(text);
    }catch{cancel();msg.textContent='备份格式、版本或课号无效。本机记录未改变。'}
   };
   el('rejectData').onclick=cancel;
@@ -174,7 +200,7 @@ function render({courses,learning,route,reportSave}){
   el('acceptData').onclick=()=>{
    try{
     if(candidate==='undo')learning.undo();else learning.replace(candidate);
-    render({courses,learning,route,reportSave});el('backupResult').textContent='替换完成。可在这里撤销上一次替换。';
+    status();render({courses,learning,route,reportSave});el('backupResult').textContent='替换完成。可在这里撤销上一次替换。';
    }catch{msg.textContent='未能替换。请检查可用空间、存储权限和其他页面的更新。'}
   }
  }

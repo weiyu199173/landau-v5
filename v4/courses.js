@@ -67,7 +67,8 @@ globalThis.LandauCourses = [
       "condition": "直线制动，减速度大小恒定且为正，算到刚好静止。",
       "pitfall": "若先走 4 m 再原路返回，位移为零，路程仍有 8 m。平方得到的路程不携带方向。",
       "related": "L0-20"
-    }
+    },
+    "reviewContext": "汽车做匀减速直线运动，减速度大小为 5 m/s²，方向轴向右为正；只计算到刚好停下。"
   },
   {
     "key": "L1-03",
@@ -139,7 +140,8 @@ globalThis.LandauCourses = [
       "condition": "使用位置数值 s(t) = t²，在 t = 1 处求差商。h 必须非零。",
       "pitfall": "尖点可能没有切线斜率。例如 绝对值函数 f(t) = abs(t) 在 0 处的左右差商分别为 −1 和 1。",
       "related": "L1-01"
-    }
+    },
+    "reviewContext": "物体从静止开始以 2 m/s² 匀加速，时间 t 以秒计，位置 s 从起点量起、以米计，s(t)=t²。"
   },
   {
     "key": "L4-01",
@@ -500,7 +502,8 @@ globalThis.LandauCourses = [
       "condition": "支点固定，绳长不变且始终绷紧，摆动限于同一平面。",
       "pitfall": "绳子松弛时只能要求距离不超过绳长，摆球未必在固定圆弧上。",
       "related": "L0-24"
-    }
+    },
+    "reviewContext": "摆球由固定支点下的不可伸长绳约束，只计算位置自由度。"
   },
   {
     "key": "L3-02",
@@ -572,7 +575,8 @@ globalThis.LandauCourses = [
       "condition": "此处 f(z) = z̄。滑块按度显示，计算时先转为弧度。",
       "pitfall": "仅有两条路径给出相同极限不足以保证复可导。共轭映射沿实轴和虚轴已经给出不同答案。",
       "related": "L3-01"
-    }
+    },
+    "reviewContext": "在原点检查共轭函数 f(z)=z̄ 的复差商，方向角从实轴正向读。"
   },
   {
     "key": "L5-01",
@@ -715,7 +719,8 @@ globalThis.LandauCourses = [
       "condition": "边取球面上的大圆短弧，三角形为非退化的凸球面三角形。",
       "pitfall": "除赤道外，纬线不是大圆。把一段普通纬线当成测地边，会改变问题。",
       "related": "L0-13"
-    }
+    },
+    "reviewContext": "球面三角形由赤道的一段短弧和两条到北极的经线围成。"
   },
   {
     "key": "L6-11",
@@ -786,7 +791,8 @@ globalThis.LandauCourses = [
       "condition": "弱场、近静态、压强可忽略。实验的平方反比还要求球对称且在球体外。",
       "pitfall": "均匀实心球内部，包围的质量随半径三次方增长，加速度大小与半径成正比。",
       "related": "L6-10"
-    }
+    },
+    "reviewContext": "静态弱场中，粒子在半径为 R 的球对称天体外沿径向换位置；取非相对论极限。"
   },
   {
     "key": "L7-01",
@@ -859,7 +865,8 @@ globalThis.LandauCourses = [
       "condition": "本实验中弦均匀，按参考长度等分，取横向小振动近似。",
       "pitfall": "若一端较粗，等长两段的质量可能不同，需沿每段积分线密度。",
       "related": "L3-14"
-    }
+    },
+    "reviewContext": "整根均匀弦总质量 1 kg，小横振动近似，沿参考长度积分。"
   },
   {
     "key": "L0-02",
@@ -930,7 +937,8 @@ globalThis.LandauCourses = [
       "condition": "适用于本题的初速度和重力加速度。时间取 0 到 4 s，含抛出和落地。",
       "pitfall": "开平方时漏掉负的一支，会漏算上升阶段。负的是相对顶点的时间差。",
       "related": "L0-03"
-    }
+    },
+    "reviewContext": "小球从地面以 20 m/s 竖直上抛，取重力加速度大小为 10 m/s²，忽略空气阻力。"
   },
   {
     "key": "L0-03",
@@ -1073,7 +1081,8 @@ globalThis.LandauCourses = [
       "condition": "实验只显示整数轮，每轮都翻倍，初值固定为 100。实数指数用于比较两个整数轮之间的门槛。",
       "pitfall": "图的纵轴采用对数刻度。相邻刻度对应相同的倍数，增加的个数却越来越多。",
       "related": "L0-03"
-    }
+    },
+    "reviewContext": "每按一次开关，现存光点数翻倍。起始数量对应按 0 次。"
   },
   {
     "key": "L0-05",
@@ -1216,7 +1225,8 @@ globalThis.LandauCourses = [
       "condition": "两条直线都可以写成纵坐标关于横坐标的函数。",
       "pitfall": "画面里找不到交点，也可能是交点太远。",
       "related": "L0-02"
-    }
+    },
+    "reviewContext": "青线斜率为 1、纵截距为 0；金线的纵截距保持为 1。"
   },
   {
     "key": "L0-08",
@@ -1287,7 +1297,8 @@ globalThis.LandauCourses = [
       "condition": "教材模型忽略等候、跳表和附加费用，零公里表示已起步。",
       "pitfall": "超出部分的单价不能当成全程平均单价。",
       "related": "L0-07"
-    }
+    },
+    "reviewContext": "该简化价目表规定：起步价 10 元包含前 3 公里；超过 3 公里后，超出部分按实际里程连续计价，每公里 2.4 元。"
   },
   {
     "key": "L0-09",
@@ -1358,7 +1369,8 @@ globalThis.LandauCourses = [
       "condition": "只看从抛出到落地的闭区间。",
       "pitfall": "整条抛物线的顶点未必落在观察窗口里。",
       "related": "L0-02"
-    }
+    },
+    "reviewContext": "球在时刻 t 的高度为 20t−5t²，t 用秒、高度用米。"
   },
   {
     "key": "L0-10",
@@ -1429,7 +1441,8 @@ globalThis.LandauCourses = [
       "condition": "理想各向同性点光源，无背景光和吸收，探头正对光源。",
       "pitfall": "接近大面积灯板时不能把整个灯板看作一个点。",
       "related": "L0-08"
-    }
+    },
+    "reviewContext": "点光源距离 1 米处的照度为 400 lx。照度计持续正对光源，忽略其他光源。"
   },
   {
     "key": "L0-11",
@@ -1500,7 +1513,8 @@ globalThis.LandauCourses = [
       "condition": "这里仅比较正整数输入。",
       "pitfall": "对数图上一格对应固定倍率，不能直接读成固定差值。",
       "related": "L0-04"
-    }
+    },
+    "reviewContext": "比较函数 y=x² 和 y=2ˣ 在相同输入区间的增量。"
   },
   {
     "key": "L0-12",
@@ -2069,7 +2083,8 @@ globalThis.LandauCourses = [
       "condition": "固定非负半径，坐标系正交。",
       "pitfall": "若仪器从北顺时针报角，应先换算方向约定。",
       "related": "L0-13"
-    }
+    },
+    "reviewContext": "目标离原点 6 千米。角度从正东起逆时针读，东、北分别为横、纵坐标正向。"
   },
   {
     "key": "L0-20",
@@ -2282,7 +2297,8 @@ globalThis.LandauCourses = [
       "condition": "恒力和给定的直线位移。",
       "pitfall": "支持力对箱子做功为零，不代表人的身体没有消耗能量。",
       "related": "L0-20"
-    }
+    },
+    "reviewContext": "箱子水平向右移动 20 米，讨论大小为 50 牛的恒力与位移之间的夹角。"
   },
   {
     "key": "L0-23",
@@ -2353,7 +2369,8 @@ globalThis.LandauCourses = [
       "condition": "把折返理想化为瞬间改变方向，不求折返点的瞬时速度。",
       "pitfall": "位置随时间下降，累计路程仍然上升。",
       "related": "L0-17"
-    }
+    },
+    "reviewContext": "先以 2 m/s 向右走 4 秒，然后立即以同一速率原路返回。向右取正。"
   },
   {
     "key": "L0-24",
@@ -2425,7 +2442,8 @@ globalThis.LandauCourses = [
       "condition": "乘客随秤运动且始终保持接触。",
       "pitfall": "重力和支持力都作用在乘客上，并非作用力与反作用力。",
       "related": "L0-20"
-    }
+    },
+    "reviewContext": "电梯内乘客质量 60 kg，秤显示支持力，向上为正，重力加速度大小取 10 m/s²。"
   },
   {
     "key": "L0-25",
@@ -2497,7 +2515,8 @@ globalThis.LandauCourses = [
       "condition": "无摩擦，无空气阻力，滑块不滚动且轨道固定。",
       "pitfall": "沿轨道走过的长度不能代替落差。",
       "related": "L0-22"
-    }
+    },
+    "reviewContext": "在同一光滑轨道上从静止下滑，比较到同一高度时的末速。"
   },
   {
     "key": "L0-26",
@@ -2569,7 +2588,8 @@ globalThis.LandauCourses = [
       "condition": "一维正碰，初始位置保证两车接近。等速时仅比较共同运动状态。",
       "pitfall": "损失的是宏观动能，总能量并未消失。",
       "related": "L0-23"
-    }
+    },
+    "reviewContext": "甲车质量 2 kg、向右 2 m/s，乙车质量 1 kg。两车碰后粘合，外力冲量忽略。"
   },
   {
     "key": "L0-27",
@@ -2713,7 +2733,8 @@ globalThis.LandauCourses = [
       "condition": "理想匀速圆周运动的正交投影，无阻尼。",
       "pitfall": "圆上的速率不变，水平投影的速度会变。",
       "related": "L0-13"
-    }
+    },
+    "reviewContext": "匀速圆周运动从圆的最右端出发，逆时针每 4 秒一周；这里的影子指在水平直径上的投影。"
   },
   {
     "key": "L0-29",
@@ -2784,7 +2805,8 @@ globalThis.LandauCourses = [
       "condition": "小振幅、均匀无色散绳，忽略反射。",
       "pitfall": "波峰前进时，绳上的质点只在平衡位置附近横向振动。",
       "related": "L0-28"
-    }
+    },
+    "reviewContext": "同一根理想绳的张力和线密度不变；改变驱动频率前测得横波波速 12 m/s。"
   },
   {
     "key": "L0-30",
@@ -2998,7 +3020,8 @@ globalThis.LandauCourses = [
       "condition": "两条边长都是可导的时间函数。",
       "pitfall": "两因子的导数相乘连单位也不对。",
       "related": "L1-03"
-    }
+    },
+    "reviewContext": "矩形起初长 2 米、宽 1 米；长每秒增加 1 米，宽每秒增加 2 米。"
   },
   {
     "key": "L1-05",
@@ -3353,7 +3376,8 @@ globalThis.LandauCourses = [
       "condition": "每次取走剩余量的一半。",
       "pitfall": "通项趋于零并不足以证明任意级数收敛。",
       "related": "L1-01"
-    }
+    },
+    "reviewContext": "初始总长度为 1，每步取走当时剩余的一半。第一次取走记作第 1 步。"
   },
   {
     "key": "L1-10",
@@ -3495,7 +3519,8 @@ globalThis.LandauCourses = [
       "condition": "实验取 0 到 3 秒，同一个时间区间内比较。",
       "pitfall": "若定义域断成几段，每段可以选择不同的常数。",
       "related": "L1-04"
-    }
+    },
+    "reviewContext": "小车沿直线运动，速度 v(t)=2t，t 用秒、v 用 m/s。位置在同一直角坐标轴上读数。"
   },
   {
     "key": "L1-12",
@@ -3566,7 +3591,8 @@ globalThis.LandauCourses = [
       "condition": "此处曲线连续、递增且非负。",
       "pitfall": "曲线递减时右端点和的偏差方向相反。",
       "related": "L1-11"
-    }
+    },
+    "reviewContext": "估算 y=x² 在区间 [0,1] 下方与横轴围成的面积。"
   },
   {
     "key": "L1-13",
@@ -3637,7 +3663,8 @@ globalThis.LandauCourses = [
       "condition": "本例在非负区间换元。",
       "pitfall": "积分上限增大不一定让有向面积增大。",
       "related": "L1-12"
-    }
+    },
+    "reviewContext": "考虑从 x=0 到 x=b 的积分，被积函数是 2x cos(x²)。"
   },
   {
     "key": "L1-14",
@@ -3708,7 +3735,8 @@ globalThis.LandauCourses = [
       "condition": "本例只在有限区间对光滑函数积分。",
       "pitfall": "边界项中的下限为零，不代表余下积分也能省略下限。",
       "related": "L1-13"
-    }
+    },
+    "reviewContext": "被积函数是 x eˣ，积分下限为 0。"
   },
   {
     "key": "L1-15",
@@ -3994,7 +4022,8 @@ globalThis.LandauCourses = [
       "condition": "乘积函数可微，两条参数路径可导。",
       "pitfall": "偏导时固定其余变量，沿路径求导时要放开它们。",
       "related": "L1-17"
-    }
+    },
+    "reviewContext": "输出 z=xy，第一个变量 x=t；在该题改为让第二个变量 y 保持常数。"
   },
   {
     "key": "L1-19",
@@ -4281,7 +4310,8 @@ globalThis.LandauCourses = [
       "condition": "本例被积函数和参数偏导连续，端点可导。",
       "pitfall": "若下限也移动，其边界贡献要带减号。",
       "related": "L1-13"
-    }
+    },
+    "reviewContext": "函数高度为 a+x。这里把右端点固定为 2，只求区间 [0,2] 下方面积对参数 a 的变化率。"
   },
   {
     "key": "L1-23",
@@ -4424,7 +4454,8 @@ globalThis.LandauCourses = [
       "condition": "补入恒定，流失与储量成正比。",
       "pitfall": "积分因子要同时乘右端，否则会改变原方程。",
       "related": "L1-23"
-    }
+    },
+    "reviewContext": "每单位时间补入一个固定量，流失速率等于当前储量。"
   },
   {
     "key": "L1-25",
@@ -4566,7 +4597,8 @@ globalThis.LandauCourses = [
       "condition": "只画瞬态衰减后的响应，零频对应静态位移。",
       "pitfall": "曲线横轴是频率，每一点对应一次独立驱动实验。",
       "related": "L1-25"
-    }
+    },
+    "reviewContext": "稳态振子用单位振幅的余弦力驱动，单位质量、固有角频率为 1。题中的阻尼系数直接乘速度项。"
   },
   {
     "key": "L1-27",
@@ -5561,7 +5593,8 @@ globalThis.LandauCourses = [
       "condition": "章动率为零，取两轴方向的夹角，端点按极限解释。",
       "pitfall": "轴重合时欧拉角的表示可能不唯一。",
       "related": "L2-12"
-    }
+    },
+    "reviewContext": "这里把大小均为 1 的两根角速度矢量相加。"
   },
   {
     "key": "L2-14",
@@ -5845,7 +5878,8 @@ globalThis.LandauCourses = [
       "condition": "各次实验中丝匀速平移，取原文的动能减势能形式。",
       "pitfall": "横轴比较不同实验，不能用图线斜率判断时间守恒。",
       "related": "L2-16"
-    }
+    },
+    "reviewContext": "同一随平面竖直移动的约束中，比较同一状态按两种定义算出的机械能与哈密顿量。"
   },
   {
     "key": "L2-18",
@@ -6129,7 +6163,8 @@ globalThis.LandauCourses = [
       "condition": "只比较以原点为中心的两种展开。",
       "pitfall": "圆上部分点函数有定义，不代表级数也收敛。",
       "related": "L3-03"
-    }
+    },
+    "reviewContext": "原函数为 f(z)=1/(1−z)，不是指定收敛域中的展开式。金点是 z=i。"
   },
   {
     "key": "L3-05",
@@ -6200,7 +6235,8 @@ globalThis.LandauCourses = [
       "condition": "刻度避开极点所在半径，两点以外没有奇点。",
       "pitfall": "极点正落在围道上时不能直接用此公式。",
       "related": "L3-04"
-    }
+    },
+    "reviewContext": "围道是以原点为圆心的圆，圆上没有奇点。两个极点的留数分别为 2 和 −1；读数定义为围道积分除以 2πi。"
   },
   {
     "key": "L3-06",
@@ -6271,7 +6307,8 @@ globalThis.LandauCourses = [
       "condition": "取正虚轴，分母不为零。",
       "pitfall": "图只扫描虚轴，整个上半平面的像覆盖圆内。",
       "related": "L3-05"
-    }
+    },
+    "reviewContext": "变换为 w=(z−i)/(z+i)，两个输入在正虚轴上；比较输入高度 2 与 0.5 的像。"
   },
   {
     "key": "L3-07",
@@ -6413,7 +6450,8 @@ globalThis.LandauCourses = [
       "condition": "使用负指数且正变换不带系数的约定。",
       "pitfall": "有旁瓣意味着频谱并未在首零点截止。",
       "related": "L3-07"
-    }
+    },
+    "reviewContext": "时域信号是以 t=0 为中心、高度为 1 的矩形脉冲；题目问未归一化傅里叶变换值。"
   },
   {
     "key": "L3-09",
@@ -6484,7 +6522,8 @@ globalThis.LandauCourses = [
       "condition": "两矩形等宽且偶对称。",
       "pitfall": "非对称函数不能省掉翻转。",
       "related": "L3-08"
-    }
+    },
+    "reviewContext": "两矩形脉冲原来宽都为 2、高都为 1；讨论卷积峰值。"
   },
   {
     "key": "L3-10",
@@ -6697,7 +6736,8 @@ globalThis.LandauCourses = [
       "condition": "零初相的单一余弦，图中包括下一秒的首点。",
       "pitfall": "画出平滑插值无法找回采样前丢失的频率信息。",
       "related": "L3-11"
-    }
+    },
+    "reviewContext": "采样频率固定为 8 Hz；比较从同一初相开始采样的余弦信号别名。"
   },
   {
     "key": "L3-13",
@@ -6839,7 +6879,8 @@ globalThis.LandauCourses = [
       "condition": "无限长均匀弦，三角形折点按分段行波理解。",
       "pitfall": "有初速度时还要计入初速度的积分项。",
       "related": "L3-13"
-    }
+    },
+    "reviewContext": "无限长弦上初始只有一个凸起、初速度为零；波速以 1 为单位，两个峰均从原点向两侧传播。"
   },
   {
     "key": "L3-15",
@@ -6910,7 +6951,8 @@ globalThis.LandauCourses = [
       "condition": "热扩散系数为 1，棒内无热源。",
       "pitfall": "单个模式都衰减，不代表每一点都单调下降。",
       "related": "L3-14"
-    }
+    },
+    "reviewContext": "一维热传导棒长取 π，两端温度为零，初始轮廓由第一与第三正弦模态叠加而成。"
   },
   {
     "key": "L3-16",
@@ -7194,7 +7236,8 @@ globalThis.LandauCourses = [
       "condition": "只讨论轴对称的整数阶勒让德多项式。",
       "pitfall": "偶对称不代表赤道是零点。",
       "related": "L3-18"
-    }
+    },
+    "reviewContext": "这里只看与经度无关的勒让德多项式 P₃；所说镜像指关于赤道对称。"
   },
   {
     "key": "L3-20",
@@ -7620,7 +7663,8 @@ globalThis.LandauCourses = [
       "condition": "理想匀速光钟，镜距与运动方向垂直。",
       "pitfall": "单程发射和接收发生在不同镜面，用往返周期定义固有时。",
       "related": "L4-02"
-    }
+    },
+    "reviewContext": "光钟在自身参考系中两镜相距 1 光秒；完整往返包含去、回两段。"
   },
   {
     "key": "L4-04",
@@ -7691,7 +7735,8 @@ globalThis.LandauCourses = [
       "condition": "直杆在各次实验中均作匀速平移。",
       "pitfall": "拍照受光传播时间影响，不能直接代替同时测量。",
       "related": "L4-03"
-    }
+    },
+    "reviewContext": "杆的静止长度为 10 米。实验室用同一时刻的两端位置确定长度。"
   },
   {
     "key": "L4-05",
@@ -8401,7 +8446,8 @@ globalThis.LandauCourses = [
       "condition": "沿 x 轴标准变换，使用国际单位制。",
       "pitfall": "两种场的原始量纲不同，需要先统一尺度。",
       "related": "L4-13"
-    }
+    },
+    "reviewContext": "原系只有正 z 方向均匀磁场，无电场；考虑沿磁场方向的惯性系变换。"
   },
   {
     "key": "L4-15",
@@ -8543,7 +8589,8 @@ globalThis.LandauCourses = [
       "condition": "规范函数光滑，使用国际单位制的变换符号。",
       "pitfall": "规范变换和更换惯性系是两种操作。",
       "related": "L4-15"
-    }
+    },
+    "reviewContext": "以 φ=−x、Aₓ=0 开始，规范函数为 axt。沿用 φ′=φ−∂ₜχ、A′ₓ=Aₓ+∂ₓχ 的约定。"
   },
   {
     "key": "L4-17",
@@ -8614,7 +8661,8 @@ globalThis.LandauCourses = [
       "condition": "同一事件处考察，初始磁场非零，场相互垂直。",
       "pitfall": "两个不变量为零并不要求场本身为零。",
       "related": "L4-16"
-    }
+    },
+    "reviewContext": "非零电场与磁场相互垂直。题中的比值定义为 E/(cB)。"
   },
   {
     "key": "L4-18",
@@ -8685,7 +8733,8 @@ globalThis.LandauCourses = [
       "condition": "导线侧面无泄漏，读数只表示瞬时收支。",
       "pitfall": "负电流说明方向与正向相反，不代表电荷消失。",
       "related": "L4-17"
-    }
+    },
+    "reviewContext": "固定导线段两端的电流一律以向右为正，左端电流为 +1 安；用净流入衡量导线段内电荷变化。"
   },
   {
     "key": "L4-19",
@@ -8756,7 +8805,8 @@ globalThis.LandauCourses = [
       "condition": "自由有质量粒子，低速近似只在速度比远小于 1 时可靠。",
       "pitfall": "青线并非精确相对论动能，改变常数也会改变能量零点。",
       "related": "L4-18"
-    }
+    },
+    "reviewContext": "青线为 1−√(1−β²)，金线为其经典二次近似 β²/2；两者均用静能归一化。"
   },
   {
     "key": "L4-20",
@@ -8827,7 +8877,8 @@ globalThis.LandauCourses = [
       "condition": "理想流体在自身系各向同性，无热流和黏性。",
       "pitfall": "能量密度的变化并不表示凭空产生能量。",
       "related": "L4-19"
-    }
+    },
+    "reviewContext": "共动系能量密度取 1、压强取 1/3；读数与能量密度使用同一归一化单位。"
   },
   {
     "key": "L4-21",
@@ -9182,7 +9233,8 @@ globalThis.LandauCourses = [
       "condition": "仅考察中点，源电荷位置固定。",
       "pitfall": "电场为零不能推出电势为零。",
       "related": "L5-02"
-    }
+    },
+    "reviewContext": "左、右电荷分别位于横坐标 −1 和 +1，左电荷为正一。比较中点处负试探电荷的受力。"
   },
   {
     "key": "L5-04",
@@ -9608,7 +9660,8 @@ globalThis.LandauCourses = [
       "condition": "真空中单列线偏振平面波，高斯制。",
       "pitfall": "驻波或多束波叠加后不能直接套用此关系。",
       "related": "L5-08"
-    }
+    },
+    "reviewContext": "真空中的单一正弦平面波，电磁场同相；相位以电场达到最大值时为零。"
   },
   {
     "key": "L5-10",
@@ -9750,7 +9803,8 @@ globalThis.LandauCourses = [
       "condition": "光滑一维示例，完整公式保留高斯制光速因子。",
       "pitfall": "切换单位制时矢势项的系数可能不同。",
       "related": "L5-10"
-    }
+    },
+    "reviewContext": "取 c=1。初始电场为 +1、矢势为零，使用规范函数 χ=a t x²/2 的标势变换 φ′=φ−∂ₜχ。"
   },
   {
     "key": "L5-12",
@@ -10318,7 +10372,8 @@ globalThis.LandauCourses = [
       "condition": "原系纯电场，沿垂直于电场的方向换系。",
       "pitfall": "磁场分量可为负，磁场大小始终非负。",
       "related": "L5-18"
-    }
+    },
+    "reviewContext": "原系只有沿 y 的非零电场，无磁场；考虑真空中惯性参考系变换。"
   },
   {
     "key": "L5-20",
@@ -10389,7 +10444,8 @@ globalThis.LandauCourses = [
       "condition": "采用原文高斯制，只比较某一点的场项。",
       "pitfall": "两场等大这一条信息不足以判定它们构成平面波。",
       "related": "L5-19"
-    }
+    },
+    "reviewContext": "用高斯单位；分别比较自由电磁场的拉格朗日密度和能量密度，以同样电场、没有磁场时的能量密度为单位。"
   },
   {
     "key": "L5-21",
@@ -10602,7 +10658,8 @@ globalThis.LandauCourses = [
       "condition": "高能带电粒子沿弯曲轨道运动，图示为角尺度估算。",
       "pitfall": "金线之外仍有辐射，实际角分布还与频率有关。",
       "related": "L5-22"
-    }
+    },
+    "reviewContext": "金线位于瞬时速度轴的两侧；超相对论近似下每侧特征半角约为 1/γ 弧度。"
   },
   {
     "key": "L6-02",
@@ -10624,8 +10681,8 @@ globalThis.LandauCourses = [
       "弧长正比于半径。",
       "这是弧长平方的倍数。"
     ],
-    "label": "半径（米）",
-    "unit": "",
+    "label": "半径",
+    "unit": " m",
     "min": 1,
     "max": 50,
     "init": 20,
@@ -10744,7 +10801,8 @@ globalThis.LandauCourses = [
       "condition": "一维空间，基矢按正数缩放。",
       "pitfall": "分量的改变不等于几何对象改变。",
       "related": "L6-02"
-    }
+    },
+    "reviewContext": "同一个矢量和同一个线性函数保持不变，初始一维矢量与对偶分量分别为 6 和 1。"
   },
   {
     "key": "L6-04",
@@ -10815,7 +10873,8 @@ globalThis.LandauCourses = [
       "condition": "平面极坐标，排除坐标原点。",
       "pitfall": "单个联络系数不能判定空间有无曲率。",
       "related": "L6-03"
-    }
+    },
+    "reviewContext": "在欧氏平面极坐标中考察 Γᶿᵣθ，也就是径向改变导致角方向基矢缩放的联络系数。"
   },
   {
     "key": "L6-05",
@@ -10837,8 +10896,8 @@ globalThis.LandauCourses = [
       "路径必须留在球面上。",
       "只有两点重合时差才为零。"
     ],
-    "label": "圆心角（度）",
-    "unit": "",
+    "label": "圆心角",
+    "unit": "°",
     "min": 0,
     "max": 90,
     "init": 60,
@@ -11028,7 +11087,8 @@ globalThis.LandauCourses = [
       "condition": "无挠度规联络，在一点计数，不计微分约束。",
       "pitfall": "独立分量数不等于某个具体度规下非零分量数。",
       "related": "L6-06"
-    }
+    },
+    "reviewContext": "这里数的是 d 维满足通常对称性和第一比安基恒等式的黎曼曲率张量的独立分量。"
   },
   {
     "key": "L6-08",
@@ -11525,7 +11585,8 @@ globalThis.LandauCourses = [
       "condition": "史瓦西黑洞外的光线，固定非零角动量。",
       "pitfall": "光子球位于事件视界之外，两者半径不同。",
       "related": "L6-14"
-    }
+    },
+    "reviewContext": "这里的峰顶是史瓦西时空零质量粒子的径向有效势峰值。"
   },
   {
     "key": "L6-16",
@@ -11596,7 +11657,8 @@ globalThis.LandauCourses = [
       "condition": "几何单位制，质量固定，横轴表示面积半径。",
       "pitfall": "视界内部的横坐标变化不能解释成一排静止观察者。",
       "related": "L6-15"
-    }
+    },
+    "reviewContext": "讨论固定质量、非旋转球对称外部时空；纵轴是 Kretschmann 曲率平方与视界处的比。"
   },
   {
     "key": "L6-17",
@@ -11809,7 +11871,8 @@ globalThis.LandauCourses = [
       "condition": "两组分各自守恒，忽略相互转化和粒子种类变化。",
       "pitfall": "比较两组分的大小还不能排除第三种组分占主导。",
       "related": "L6-18"
-    }
+    },
+    "reviewContext": "比较无额外能量交换时的辐射与非相对论物质密度；两者在尺度因子 a_eq 相等。"
   },
   {
     "key": "L6-20",
@@ -12022,7 +12085,8 @@ globalThis.LandauCourses = [
       "condition": "球面八分区，角度代入公式前换为弧度。",
       "pitfall": "比较相似区域时，固定角度并没有固定物理面积。",
       "related": "L6-21"
-    }
+    },
+    "reviewContext": "沿赤道短弧及相差九十度的两条经线，在球面构成的闭合三角形上平行移动。保持边界的角度坐标不变。"
   },
   {
     "key": "L7-02",
@@ -12093,7 +12157,8 @@ globalThis.LandauCourses = [
       "condition": "平直时空，惯性坐标，两事件不同。",
       "pitfall": "不同观察者对时间差的读数可以不同，因果分类仍相同。",
       "related": "L7-01"
-    }
+    },
+    "reviewContext": "只沿一个空间方向分离，时间差固定为 2，取光速为 1。"
   },
   {
     "key": "L7-03",
@@ -12235,7 +12300,8 @@ globalThis.LandauCourses = [
       "condition": "一维局部示例，势与规范函数二阶连续可微。",
       "pitfall": "图中仅显示标势贡献，读数并非总电场。",
       "related": "L7-03"
-    }
+    },
+    "reviewContext": "取光速为 1。改变规范前，电场的标势贡献为 3、矢势贡献为 1，题设改变的是规范参数。"
   },
   {
     "key": "L7-05",
@@ -12306,7 +12372,8 @@ globalThis.LandauCourses = [
       "condition": "固定空间区域，采用外向法线，功率均按瞬时值计算。",
       "pitfall": "场能变化率为负并不意味着场能本身为负。",
       "related": "L7-04"
-    }
+    },
+    "reviewContext": "场对物质做功的功率为 1，边界能流和做功功率用同一单位。"
   },
   {
     "key": "L7-06",
@@ -12377,7 +12444,8 @@ globalThis.LandauCourses = [
       "condition": "静止点电荷对，观测点在轴线上且位于电荷之外。",
       "pitfall": "这个误差系数来自特定电荷分布和方向，不能直接用于所有多极展开。",
       "related": "L7-05"
-    }
+    },
+    "reviewContext": "两个等量异号点电荷在轴上 ±a 处，题中距离在正轴上从中点起量；以精确电势为误差基准。"
   },
   {
     "key": "L7-07",
@@ -12448,7 +12516,8 @@ globalThis.LandauCourses = [
       "condition": "各向同性平滑介质，远离焦散、尖锐边缘和转折点。",
       "pitfall": "波长尺度比是近似判据，不能直接当作实际误差百分比。",
       "related": "L7-06"
-    }
+    },
+    "reviewContext": "纵轴是局部波长与介质变化尺度的比。"
   },
   {
     "key": "L7-08",
@@ -12590,7 +12659,8 @@ globalThis.LandauCourses = [
       "condition": "史瓦西外部，两端静止，不计多普勒效应。",
       "pitfall": "有限距离接收者的时间因子不能直接设为一。",
       "related": "L7-08"
-    }
+    },
+    "reviewContext": "发射端、接收端都为史瓦西外部时空中的静止观测者，所说频率比为接收频率除以发射频率。"
   },
   {
     "key": "L7-10",

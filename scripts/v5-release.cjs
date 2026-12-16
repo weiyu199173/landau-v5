@@ -1,0 +1,52 @@
+/* Landau V5: rebuild only after content bundles and app code are final. */
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {createHash}=require('node:crypto');
+const volumes=['sample','vol2','vol3','vol4','vol5','vol6','vol7','vol8'];
+const indexes=volumes.map(dir=>dir+'/index.html');
+const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
+const resource=/(<(?:script|link)\b[^<>]*?\b(?:src|href)=")([^"]+)(")/gi;
+const theme=/<script data-reader-theme="1" src="\.\.\/assets\/paper\.js(?:\?courses=[a-f0-9]+)?"><\/script>/;
+const symbols='<script src="../assets/symbols.js"></script>';
+function sitePath(url){
+ const m=url.match(/^(\.?\/)?([a-z0-9._/-]+\.(?:js|css))(?:\?[^#]*)?$/i);
+ return m&&!m[2].split('/').includes('..')?m[2]:null;
+}
+function hash(value){return createHash('sha256').update(value).digest('hex')}
+function generate(read){
+ const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js']);
+ const visit=(_all,prefix,url,suffix)=>{
+  const p=sitePath(url);if(p)paths.add(p);
+  return prefix+(p??url)+suffix;
+ };
+ const normalized=home.replace(meta,'').replace(resource,visit);
+ const hierarchy=indexes.map(p=>[p,read(p).toString().replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
+ const assets=Object.fromEntries([...paths].sort().map(p=>[p,hash(read(p))]));
+ const release=hash(JSON.stringify([normalized,hierarchy,assets])).slice(0,12);
+ const updated=normalized.replace(resource,(all,prefix,url,suffix)=>{
+  const p=sitePath(url);return p?prefix+p+'?release='+release+suffix:all;
+ });
+ assert.ok(updated.includes('</head>')||updated.includes('<body'),'根入口需要 head 或 body');
+ const manifestTag='<meta name="landau-release" content="'+release+'">\n';
+ const nextHome=updated.includes('</head>')?updated.replace('</head>',manifestTag+'</head>'):updated.replace('<body>',manifestTag+'<body>');
+ const themeTag='<script data-reader-theme="1" src="../assets/paper.js?courses='+release+'"></script>';
+ const out={'index.html':nextHome};
+ for(const p of indexes){
+  const html=read(p).toString();
+  assert.ok(html.includes(symbols),p+' 缺少教材目录脚本');
+  out[p]=theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols);
+ }
+ out['v5/release.json']=JSON.stringify({format:'landau-v5-release',version:1,release,volumes:indexes,assets},null,2)+'\n';
+ return {release,out};
+}
+function main(){
+ const root=path.join(__dirname,'..'),at=p=>path.join(root,p),read=p=>fs.readFileSync(at(p));
+ const {release,out}=generate(read),check=process.argv.includes('--check');
+ for(const [p,value] of Object.entries(out)){
+  if(check)assert.equal(read(p).toString(),value,p+' 版本指纹已过时，请运行 node scripts/v5-release.cjs');
+  else {fs.mkdirSync(path.dirname(at(p)),{recursive:true});fs.writeFileSync(at(p),value)}
+ }
+ console.log('Landau V5 release '+release+' · 八卷目录及根入口一致');
+}
+if(require.main===module)main();
+module.exports={generate};

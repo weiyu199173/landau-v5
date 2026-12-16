@@ -5,7 +5,7 @@
   var SELF = (document.currentScript && document.currentScript.src) || '';
   /* 站点根：统一去掉卷目录与 assets/paper.js，避免生成 /volN/search.html 这类死链 */
   // A versioned volume must open the matching classroom, not a cached batch.
-  const courseQuery=SELF.match(/[?]courses=[a-f0-9]+$/)?.[0]||'';
+  const courseQuery=SELF.match(/[?]courses=[a-f0-9]{12}$/)?.[0]||'';
   var SITE = (function () {
     try {
       var u = new URL(SELF, location.href);
@@ -24,8 +24,8 @@
   })();
   // Rebuilt by v4/build_courses.cjs. Keep original lessons lightweight.
   var SHORT_COURSES = ["L0-01","L0-02","L0-03","L0-04","L0-05","L0-06","L0-07","L0-08","L0-09","L0-10","L0-11","L0-12","L0-13","L0-14","L0-15","L0-16","L0-17","L0-18","L0-19","L0-20","L0-21","L0-22","L0-23","L0-24","L0-25","L0-26","L0-27","L0-28","L0-29","L0-30","L1-01","L1-02","L1-03","L1-04","L1-05","L1-06","L1-07","L1-08","L1-09","L1-10","L1-11","L1-12","L1-13","L1-14","L1-15","L1-16","L1-17","L1-18","L1-19","L1-20","L1-21","L1-22","L1-23","L1-24","L1-25","L1-26","L1-27","L1-28","L2-01","L2-02","L2-03","L2-04","L2-05","L2-06","L2-07","L2-08","L2-09","L2-10","L2-11","L2-12","L2-13","L2-14","L2-15","L2-16","L2-17","L2-18","L2-19","L3-01","L3-02","L3-03","L3-04","L3-05","L3-06","L3-07","L3-08","L3-09","L3-10","L3-11","L3-12","L3-13","L3-14","L3-15","L3-16","L3-17","L3-18","L3-19","L3-20","L3-21","L3-22","L3-23","L4-01","L4-02","L4-03","L4-04","L4-05","L4-06","L4-07","L4-08","L4-09","L4-10","L4-11","L4-12","L4-13","L4-14","L4-15","L4-16","L4-17","L4-18","L4-19","L4-20","L4-21","L4-22","L4-23","L5-01","L5-02","L5-03","L5-04","L5-05","L5-06","L5-07","L5-08","L5-09","L5-10","L5-11","L5-12","L5-13","L5-14","L5-15","L5-16","L5-17","L5-18","L5-19","L5-20","L5-21","L5-22","L5-23","L6-01","L6-02","L6-03","L6-04","L6-05","L6-06","L6-07","L6-08","L6-09","L6-10","L6-11","L6-12","L6-13","L6-14","L6-15","L6-16","L6-17","L6-18","L6-19","L6-20","L6-21","L6-22","L7-01","L7-02","L7-03","L7-04","L7-05","L7-06","L7-07","L7-08","L7-09","L7-10"];
-  var KEY_MODE = 'ld-mode';
-  var KEY_PAL = 'ld-palette';
+  var KEY_MODE = 'landau.v5.reader.mode';
+  var KEY_PAL = 'landau.v5.reader.palette';
 
   function read(k) {
     try { return localStorage.getItem(k); } catch (e) { return null; }
@@ -58,7 +58,7 @@
     var path=location.pathname,entry=null;
     var current=path.match(/\/(sample|vol[2-8])\/(L[0-7]-\d{2})\.html$/);
     var sitePath=new URL(SITE).pathname;
-    var key='landau.iv.reader.entry';
+    var key='landau.v5.reader.entry';
     var targets={'#home':'首页','#books':'选卷','#finder':'检索','#volumes':'卷目录','#lessons':'课程','#waves':'实验室','#me':'我的学习'};
     try{
       var saved=JSON.parse(sessionStorage.getItem(key));
@@ -79,7 +79,7 @@
     if(entry && (Object.prototype.hasOwnProperty.call(targets,from)||course)){
       fallback=from;name=course?'课堂':targets[from];
     }
-    back.href=SITE+'index.html'+fallback;
+    back.href=SITE+'index.html'+courseQuery+fallback;
     if(entry && entry.reader && /^(?:(?:sample|vol[2-8])\/(?:index|L[0-7]-\d{2})|search|symbols|spec)\.html$/.test(entry.reader)){
       back.href=SITE+entry.reader;
       name=entry.reader==='search.html'?'搜索':entry.reader==='symbols.html'?'符号表':entry.reader.endsWith('/index.html')?'本卷目录':'原文';
@@ -91,11 +91,11 @@
       if(!entry)return;
       try{
         if(entry.reader){
-          sessionStorage.setItem('landau.iv.reader.resume',JSON.stringify(entry));
+          sessionStorage.setItem('landau.v5.reader.resume',JSON.stringify(entry));
           if(entry.parent)sessionStorage.setItem(key,JSON.stringify(entry.parent));
           else sessionStorage.removeItem(key);
         }else if(entry.hash===fallback){
-          sessionStorage.setItem('landau.iv.reader.return',JSON.stringify(entry));
+          sessionStorage.setItem('landau.v5.reader.return',JSON.stringify(entry));
           sessionStorage.removeItem(key);
         }
       }catch(e){}
@@ -103,9 +103,9 @@
     bar.insertBefore(back,bar.firstChild);
     function resume(){
       try{
-        var data=JSON.parse(sessionStorage.getItem('landau.iv.reader.resume'));
+        var data=JSON.parse(sessionStorage.getItem('landau.v5.reader.resume'));
         if(!data||sitePath+data.reader!==path)return;
-        sessionStorage.removeItem('landau.iv.reader.resume');
+        sessionStorage.removeItem('landau.v5.reader.resume');
         var q=document.getElementById('q')||document.getElementById('sym-search');
         if(q&&data.q){q.value=data.q;q.dispatchEvent(new Event('input'))}
         if(Number.isFinite(data.y))window.setTimeout(function(){window.scrollTo(0,data.y)},q?180:0);
@@ -236,7 +236,7 @@
         entries.unshift(['#'+id[1],'返回互动短课']);
       }
       entries.forEach(function(entry){
-        var a=document.createElement('a');a.href=SITE+'index.html'+entry[0];a.textContent=entry[1];back.appendChild(a);
+        var a=document.createElement('a');a.href=SITE+'index.html'+courseQuery+entry[0];a.textContent=entry[1];back.appendChild(a);
       });
       head.parentNode.insertBefore(back,head);
     }

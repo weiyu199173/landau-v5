@@ -151,7 +151,7 @@ for(const c of ctx.LandauCourses){
  els.post.children[(c.right+1)%3].onclick();assert.ok(els.finish.hidden);
  els.post.children[c.right].onclick();assert.equal(els.finish.hidden,false);
  visit('#me');
- const map=els.meBody.children.find(x=>x.className==='journey');
+ const map=els.meBody.children.find(x=>String(x.className).split(/\s+/).includes('journey'));
  assert.ok(map.innerHTML.includes('aria-current="step" aria-label="'+c.key));
  visit('#'+c.key);
  assert.equal(+els.slider.value,c.max);assert.equal(els.finish.hidden,false);
@@ -161,7 +161,7 @@ for(const c of ctx.LandauCourses){
 test('原文顶部返回 · 直达、跨卷、从搜索和课堂进入、禁用存储',()=>{
  const site='https://example.org/landau-v4/';
  function open(rel,entry,disabled=false){
-  const disk=new Map([['landau.iv.reader.entry',JSON.stringify(entry)]]);
+  const disk=new Map([['landau.v5.reader.entry',JSON.stringify(entry)]]);
   const node=()=>({children:[],attrs:{},setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]},addEventListener(k,f){this[k]=f},insertBefore(c){this.children.unshift(c)},appendChild(c){this.children.push(c)},querySelector(){return null}});
   const root=node(),bar=node(),document={documentElement:root,currentScript:{src:site+'assets/paper.js'},readyState:'complete',getElementById(){return null},createElement:node,querySelector(k){return k==='.topbar'?bar:null},addEventListener(k,f){this[k]=f}};
   const ctx={window:{},URL,document,location:new URL(site+rel),sessionStorage:{
@@ -174,7 +174,7 @@ test('原文顶部返回 · 直达、跨卷、从搜索和课堂进入、禁用�
  const rel='vol4/L3-01.html',entry={path:'/landau-v4/'+rel,hash:'#L3-01',source:{hash:'#me/notes'}};
  const {link,disk}=open(rel,entry);
  assert.equal(link.href,site+'index.html#L3-01');link.click();
- assert.deepEqual(JSON.parse(disk.get('landau.iv.reader.return')),entry);
+ assert.deepEqual(JSON.parse(disk.get('landau.v5.reader.return')),entry);
  assert.equal(open(rel,{...entry,hash:'#finder'}).link.href,site+'index.html#finder');
  assert.equal(open(rel,{...entry,reader:'search.html'}).link.href,site+'search.html');
  assert.equal(open(rel,{...entry,reader:'vol4/index.html'}).link.href,site+'vol4/index.html');
