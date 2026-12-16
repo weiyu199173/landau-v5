@@ -21,7 +21,17 @@
     return url.href;
   }
   const home = document.getElementById('v5PreviewFeedback');
-  if (home) home.href = issue(null);
+  if (home) {
+    home.href = issue(null);
+    const box = home.closest('.v5-previewNote');
+    const paragraph = box?.querySelector('p');
+    const bank = globalThis.LandauV5Authored;
+    if (paragraph && bank) {
+      const schools = Object.values(bank);
+      const tasks = schools.reduce((sum, row) => sum + row.targets.length, 0);
+      paragraph.textContent = '八卷教材可浏览；'+schools.length+'/178 节已配逐小节互动题（'+tasks+' 道）。整课制作与独立复核未完成。';
+    }
+  }
   const paper = document.getElementById('paper');
   if (!paper) return;
   function mount() {

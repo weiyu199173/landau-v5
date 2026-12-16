@@ -25,6 +25,7 @@ jobs:
       - run: node v4/build_scenes.cjs --check
       - run: node scripts/v5-release.cjs --check
       - run: node v5/build_curriculum.cjs --check
+      - run: node v5/build-authoring.cjs --check
       - run: python3 tools/v5-lesson-map.py --check
       - run: node --test tests/*.test.cjs tests/v5/*.test.cjs
   browser:
@@ -44,3 +45,5 @@ jobs:
       - run: python3 scripts/v5-browser.py ${{ matrix.engine }}
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/integration-smoke.py
+      - if: matrix.engine == 'chromium'
+        run: python3 tests/v5/production-smoke.py

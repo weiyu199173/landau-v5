@@ -2,21 +2,23 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LANDAU V · 数理炼气篇</title>
 <meta name="description" content="从一个负号，到弯曲的时空。朱纯的交互数理课程。">
-<link rel="stylesheet" href="v4/studio.css?release=74a3356003ea">
-<link rel="stylesheet" href="v4/center.css?release=74a3356003ea">
-<link rel="stylesheet" href="v4/space.css?release=74a3356003ea">
-<link rel="stylesheet" href="sample/assets/katex.css?release=74a3356003ea"><link rel="stylesheet" href="v4/reading.css?release=74a3356003ea">
-<link rel="stylesheet" href="v4/cinema.css?release=74a3356003ea">
-<link rel="stylesheet" href="v5/experience.css?release=74a3356003ea">
-<link rel="stylesheet" href="v5/reading-map.css?release=74a3356003ea">
-<link rel="stylesheet" href="v5/review-preview.css?release=74a3356003ea">
-<meta name="landau-release" content="74a3356003ea">
+<link rel="stylesheet" href="v4/studio.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v4/center.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v4/space.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="sample/assets/katex.css?release=3f9bfff7a92b"><link rel="stylesheet" href="v4/reading.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v4/cinema.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v5/experience.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v5/reading-map.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v5/home-cinema.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v5/review-preview.css?release=3f9bfff7a92b">
+<link rel="stylesheet" href="v5/section-checks.css?release=3f9bfff7a92b">
+<meta name="landau-release" content="3f9bfff7a92b">
 <body>
 <a class="v5Skip" href="#waves">跳到波形实验</a><header class="v5Header"><a class="brand" href="index.html#home"><i>◎</i> LANDAU <em>V</em></a><nav aria-label="主要页面"><a href="#lessons">互动课程</a><a href="#waves">实验室</a><a href="#books">全书</a><a href="#me">我的学习</a></nav><details class="v5Nav"><summary>菜单</summary><nav aria-label="站点菜单"><a href="#home">首页</a><a href="#waves">波形实验</a><a href="#lessons">互动课程</a><a href="#books">全书目录</a><a href="#me">我的学习</a></nav></details><a id="courseBack" href="#lessons">← 返回课程</a><a class="go" id="resume" href="sample/L0-01.html">开始学习 ↗</a></header>
 <div id="saveAlert" role="alert" hidden></div>
 <main id="me" class="wrap" hidden></main>
 <main id="home">
-<div id="film" class="v5Cinema" aria-label="引力与光：深空开场">
+<div id="film" class="v5Cinema" data-frame="01" aria-label="引力与光：深空开场">
 <div class="frame"><canvas id="sky" aria-hidden="true"></canvas><div class="veil" aria-hidden="true"></div>
 <div class="hero wrap"><div class="eyebrow">数理炼气篇　 /　朱纯 著</div>
 <h1>从一个负号，<br>到弯曲的时空<span>。</span></h1>
@@ -24,9 +26,17 @@
 <a class="cta" href="#lessons">选择一节课　 ↗</a> <a class="quiet" href="#waves">体验波的叠加 ↓</a></div>
 <div class="caption wrap"><a href="#waves">↓　滚动探索</a><small>01　/　引力与光　·　概念影像</small><button id="filmMotion" type="button">暂停开场动效</button></div>
 </div></div>
-<section id="waves" class="wrap v5Wave v5LabScene" aria-label="波的叠加实验"><div id="waveStage">
-<div class="v5StageTop"><span>01　/　可操作预告</span><span>同频 · 同向</span></div>
-<h2>两列波，能叠成一条直线吗？</h2>
+<section id="waves" class="cinemaChapter cinemaSignal" data-frame="02" aria-labelledby="signalTitle">
+<div class="cineTake wrap">
+<div class="cineWords">
+<div class="cineIndex">ACT 02 <span></span> 波形观测</div>
+<h2 id="signalTitle">宇宙不会<br>替你调参<span>。</span></h2>
+<p>两列同频、同向的波从同一点经过。先让白线消失，再改变其中一列的振幅，看同一个解释能不能站住。</p>
+<div class="cineFieldStamp" aria-hidden="true"><b>φ</b><small>相位与干涉<br>SUPERPOSITION</small></div>
+</div>
+<div class="v5Wave cinemaInstrument"><div id="waveStage">
+<div class="v5StageTop"><span><i aria-hidden="true"></i> 实时观测</span><span>同频 · 同向</span></div>
+<h3>两列波的叠加</h3>
 <p class="v5StageHint">先试等幅时的 180°，再把第二列振幅减半。</p>
 <div class="v5Plot"><svg id="wave" viewBox="0 0 900 186" aria-hidden="true"><path class="v5Zero" d="M0 93H900"/><path class="v5First" data-wave="1" d="M0.0 93.00 L8.0 86.94 L16.1 81.07 L24.1 75.56 L32.1 70.57 L40.2 66.26 L48.2 62.75 L56.3 60.16 L64.3 58.56 L72.3 58.00 L80.4 58.49 L88.4 60.03 L96.4 62.56 L104.5 66.01 L112.5 70.27 L120.5 75.22 L128.6 80.70 L136.6 86.56 L144.6 92.61 L152.7 98.67 L160.7 104.56 L168.8 110.10 L176.8 115.13 L184.8 119.49 L192.9 123.05 L200.9 125.70 L208.9 127.37 L217.0 128.00 L225.0 127.57 L233.0 126.10 L241.1 123.63 L249.1 120.24 L257.1 116.03 L265.2 111.12 L273.2 105.66 L281.3 99.83 L289.3 93.79 L297.3 87.72 L305.4 81.81 L313.4 76.24 L321.4 71.18 L329.5 66.77 L337.5 63.16 L345.5 60.44 L353.6 58.71 L361.6 58.01 L369.6 58.37 L377.7 59.77 L385.7 62.18 L393.8 65.51 L401.8 69.68 L409.8 74.55 L417.9 79.97 L425.9 85.79 L433.9 91.82 L442.0 97.89 L450.0 103.82 L458.0 109.41 L466.1 114.51 L474.1 118.97 L482.1 122.64 L490.2 125.41 L498.2 127.21 L506.3 127.97 L514.3 127.68 L522.3 126.35 L530.4 124.00 L538.4 120.73 L546.4 116.61 L554.5 111.79 L562.5 106.39 L570.5 100.60 L578.6 94.57 L586.6 88.50 L594.6 82.56 L602.7 76.94 L610.7 71.80 L618.8 67.30 L626.8 63.58 L634.8 60.74 L642.9 58.88 L650.9 58.04 L658.9 58.27 L667.0 59.54 L675.0 61.81 L683.0 65.03 L691.1 69.10 L699.1 73.88 L707.1 79.24 L715.2 85.02 L723.2 91.04 L731.3 97.11 L739.3 103.07 L747.3 108.71 L755.4 113.89 L763.4 118.43 L771.4 122.21 L779.5 125.11 L787.5 127.03 L795.5 127.93 L803.6 127.78 L811.6 126.58 L819.6 124.36 L827.7 121.20 L835.7 117.19 L843.8 112.44 L851.8 107.12 L859.8 101.36 L867.9 95.35 L875.9 89.28 L883.9 83.31 L892.0 77.64 L900.0 72.43"/><path class="v5Second" data-wave="2" d="M0.0 58.00 L8.0 58.53 L16.1 60.10 L24.1 62.66 L32.1 66.13 L40.2 70.42 L48.2 75.39 L56.3 80.89 L64.3 86.75 L72.3 92.80 L80.4 98.86 L88.4 104.74 L96.4 110.27 L104.5 115.28 L112.5 119.61 L120.5 123.15 L128.6 125.77 L136.6 127.40 L144.6 128.00 L152.7 127.54 L160.7 126.04 L168.8 123.54 L176.8 120.12 L184.8 115.88 L192.9 110.95 L200.9 105.48 L208.9 99.64 L217.0 93.59 L225.0 87.52 L233.0 81.63 L241.1 76.07 L249.1 71.02 L257.1 66.64 L265.2 63.06 L273.2 60.37 L281.3 58.67 L289.3 58.01 L297.3 58.40 L305.4 59.84 L313.4 62.27 L321.4 65.64 L329.5 69.82 L337.5 74.71 L345.5 80.15 L353.6 85.98 L361.6 92.02 L369.6 98.09 L377.7 104.00 L385.7 109.59 L393.8 114.67 L401.8 119.10 L409.8 122.74 L417.9 125.48 L425.9 127.25 L433.9 127.98 L442.0 127.66 L450.0 126.29 L458.0 123.91 L466.1 120.61 L474.1 116.47 L482.1 111.62 L490.2 106.21 L498.2 100.40 L506.3 94.37 L514.3 88.30 L522.3 82.37 L530.4 76.76 L538.4 71.64 L546.4 67.17 L554.5 63.47 L562.5 60.66 L570.5 58.83 L578.6 58.04 L586.6 58.29 L594.6 59.59 L602.7 61.90 L610.7 65.15 L618.8 69.24 L626.8 74.05 L634.8 79.42 L642.9 85.21 L650.9 91.23 L658.9 97.31 L667.0 103.25 L675.0 108.89 L683.0 114.05 L691.1 118.57 L699.1 122.32 L707.1 125.18 L715.2 127.08 L723.2 127.94 L731.3 127.76 L739.3 126.52 L747.3 124.27 L755.4 121.08 L763.4 117.04 L771.4 112.28 L779.5 106.94 L787.5 101.17 L795.5 95.16 L803.6 89.08 L811.6 83.12 L819.6 77.46 L827.7 72.27 L835.7 67.70 L843.8 63.90 L851.8 60.97 L859.8 59.01 L867.9 58.08 L875.9 58.20 L883.9 59.37 L892.0 61.55 L900.0 64.68"/><path class="v5Sum" data-wave="sum" d="M0.0 58.00 L8.0 52.47 L16.1 48.17 L24.1 45.21 L32.1 43.70 L40.2 43.68 L48.2 45.14 L56.3 48.05 L64.3 52.31 L72.3 57.80 L80.4 64.36 L88.4 71.77 L96.4 79.83 L104.5 88.29 L112.5 96.88 L120.5 105.36 L128.6 113.47 L136.6 120.96 L144.6 127.61 L152.7 133.21 L160.7 137.60 L168.8 140.64 L176.8 142.25 L184.8 142.37 L192.9 141.00 L200.9 138.18 L208.9 134.00 L217.0 128.58 L225.0 122.09 L233.0 114.73 L241.1 106.70 L249.1 98.27 L257.1 89.67 L265.2 81.18 L273.2 73.04 L281.3 65.50 L289.3 58.79 L297.3 53.12 L305.4 48.65 L313.4 45.51 L321.4 43.81 L329.5 43.60 L337.5 44.87 L345.5 47.60 L353.6 51.69 L361.6 57.03 L369.6 63.46 L377.7 70.78 L385.7 78.76 L393.8 87.18 L401.8 95.78 L409.8 104.28 L417.9 112.45 L425.9 120.04 L433.9 126.80 L442.0 132.55 L450.0 137.10 L458.0 140.33 L466.1 142.12 L474.1 142.43 L482.1 141.26 L490.2 138.62 L498.2 134.61 L506.3 129.35 L514.3 122.99 L522.3 115.72 L530.4 107.77 L538.4 99.37 L546.4 90.78 L554.5 82.26 L562.5 74.06 L570.5 66.43 L578.6 59.61 L586.6 53.79 L594.6 49.15 L602.7 45.84 L610.7 43.95 L618.8 43.54 L626.8 44.62 L634.8 47.16 L642.9 51.09 L650.9 56.28 L658.9 62.57 L667.0 69.79 L675.0 77.70 L683.0 86.08 L691.1 94.67 L699.1 103.20 L707.1 111.43 L715.2 119.10 L723.2 125.98 L731.3 131.87 L739.3 136.59 L747.3 139.99 L755.4 141.97 L763.4 142.48 L771.4 141.49 L779.5 139.04 L787.5 135.20 L795.5 130.09 L803.6 123.86 L811.6 116.70 L819.6 108.82 L827.7 100.47 L835.7 91.89 L843.8 83.34 L851.8 75.09 L859.8 67.37 L867.9 60.43 L875.9 54.48 L883.9 49.68 L892.0 46.19 L900.0 44.11"/></svg></div>
 <div class="v5Legend"><span class="v5K1">第一列</span><span class="v5K2">第二列（虚线）</span><b class="v5KA">合成振幅 <output id="amp" aria-live="off">1.41 A</output></b></div>
@@ -37,20 +47,33 @@
 <noscript><p>这是 90° 的静态对照。若等幅且反相，每点的位移相反，合成振幅为零；若第二列减半，剩下 0.50 A。</p></noscript>
 <div class="v5StageActions"><a id="waveEnter" href="sample/L0-15.html">进《一列波，四个字母》 ↗</a><button type="button" id="motion" data-v5-icon="play" disabled>播放波形</button><button type="button" id="stepWave" data-v5-icon="step" disabled>前进一步</button><button type="button" id="resetWave" data-v5-icon="reset" disabled>复位</button></div>
 <div id="waveShare" hidden><details id="waveSharePanel"><summary>分享这个实验状态</summary><p>只分享已显示的相位差和相对振幅，不包含笔记、答案或学习记录。</p><label for="waveShareValue">可复现链接</label><div class="v5ShareInput"><input id="waveShareValue" type="url" readonly><button type="button" id="waveCopy" data-v5-icon="link">复制</button></div><p role="status" id="waveShareStatus"></p></details></div>
-</div></section>
-<aside class="wrap v5-previewNote" aria-label="审核预览"><div><strong>V5 审核预览</strong><p>全书教材可浏览。互动课堂改造、逐课独立复核仍在进行，不代表正式版验收。</p></div><a id="v5PreviewFeedback" href="https://github.com/weiyu199173/landau-v5/issues/new" target="_blank" rel="noopener noreferrer">反馈问题 ↗</a></aside>
-<section id="v5Cross" class="wrap"><div class="eyebrow">02　/　跨卷入口</div><h2>下一镜，换一种看法。</h2>
-<div class="v5Cuts"><div class="v5Cut v5CutDerive"><small>第二卷　/　推导</small><h3>一条割线，怎么变成切线？</h3><p>从两点之间的平均变化率，逼近一点的瞬时变化率。</p><a data-v5-class="L1-03" href="vol2/L1-03.html">进入导学 ↗</a></div><div class="v5Cut v5CutRelativity"><small>第五卷　/　参考系</small><h3>换一个观察者，什么不变？</h3><p>比较电荷密度、体积和同一团电荷的总量。</p><a data-v5-class="L4-15" href="vol5/L4-15.html">进入导学 ↗</a></div></div>
+</div></div></div></section>
+<section id="v5Cross" class="cinemaChapter cinemaCuts" data-frame="03" aria-labelledby="cutTitle">
+<div class="wrap cineCutLead"><div class="cineIndex">ACT 03 <span></span> 镜头转换</div><h2 id="cutTitle">同一个世界，<br>两种看法<span>。</span></h2><p>把问题拉近到一个点，再换个参考系远看。视角变了，规律未必变。</p></div>
+<article class="cineShot shotTangent">
+<figure aria-hidden="true" class="cineArt tangentArt">
+<svg viewBox="0 0 720 360"><defs><pattern id="cineGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#8adcd7" stroke-opacity=".2"/></pattern><linearGradient id="cineTrace"><stop stop-color="#b1ebe6"/><stop offset="1" stop-color="#4af6d9"/></linearGradient></defs>
+<path fill="url(#cineGrid)" d="M42 25h630v312H42z"/><path class="diagramAxis" d="M52 301H670M113 36v294"/><path class="mainTrace" stroke="url(#cineTrace)" d="M73 289Q301 313 630 74"/><path class="secant" d="M152 324 649 79"/><path class="tangent" d="M164 282 637 117"/><circle class="tracePoint" cx="418" cy="196" r="5"/><circle class="samplePoint" cx="548" cy="129" r="5"/><text x="440" y="220">P · 瞬时</text><text x="559" y="155">Q · 邻点</text><text x="560" y="305">Δx → 0</text></svg>
+</figure>
+<div class="cineShotWords"><div class="cineIndex">03.A <span></span> 第二卷 · 极限</div><h3>把一段时间，<br>缩成瞬间。</h3><p>两点算平均变化率。让第二点滑向第一点，看割线怎样逼近切线。哪里能约分，哪里还不能把增量写成零？</p><a data-v5-class="L1-03" class="cineLink" href="vol2/L1-03.html">进入《切线从哪儿来》 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="cineShot shotCharge">
+<figure aria-hidden="true" class="cineArt chargeArt">
+<svg viewBox="0 0 720 360"><defs><linearGradient id="cineWorldline" x2="0" y2="1"><stop stop-color="#ffddab"/><stop offset="1" stop-color="#e786bd"/></linearGradient><pattern id="cineSpace" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#be9dd7" stroke-opacity=".25"/></pattern></defs>
+<path fill="url(#cineSpace)" d="M87 18h553v324H87z"/><path class="diagramAxis" d="M95 302H631M148 37v287"/><path class="frameBox" d="M298 65H476V278H298z"/><path class="worldline" stroke="url(#cineWorldline)" d="M198 317 389 40M234 317 425 40M270 317 461 40M306 317 497 40M342 317 533 40M378 317 569 40"/><path class="timeSlice" d="M105 195H620"/><circle class="tracePoint" cx="318" cy="195" r="5"/><circle class="tracePoint" cx="390" cy="195" r="5"/><circle class="tracePoint" cx="462" cy="195" r="5"/><text x="487" y="89">固定边界</text><text x="502" y="217">同一时刻</text><text x="205" y="309">电荷的世界线</text></svg>
+</figure>
+<div class="cineShotWords"><div class="cineIndex">03.B <span></span> 第五卷 · 参考系</div><h3>换个观察者，<br>什么没变？</h3><p>追着同一团电荷看，再把边界固定在实验室。密度、体积和穿过边界的电流，不能用一句「总量不变」混在一起。</p><a data-v5-class="L4-15" class="cineLink" href="vol5/L4-15.html">进入《四维电流与电荷守恒》 <span aria-hidden="true">↗</span></a></div>
+</article>
 </section>
-<section id="lessons" class="wrap"><div class="backdrop" aria-hidden="true" data-film="2"></div><div class="eyebrow">03　/　互动课程</div><h2>从你最想弄懂的问题开始。</h2><div id="cards"></div><button id="moreLessons" style="margin-top:24px" aria-controls="cards" hidden>查看全部互动短课</button></section>
-<section id="books" class="wrap"><div class="backdrop" aria-hidden="true" data-film="6"></div><div class="eyebrow">04　/　全书课堂</div><h2>八卷，从数轴到场论。</h2><div id="atlas" hidden></div><div id="finder" hidden>
+<section id="lessons" class="wrap cinemaEntry" data-frame="04"><div class="backdrop" aria-hidden="true" data-film="2"></div><div class="cineIndex">ACT 04 <span></span> 进入课堂</div><h2>不用等片尾，<br>现在选一个问题<span>。</span></h2><div id="cards"></div><button id="moreLessons" style="margin-top:24px" aria-controls="cards" hidden>查看全部互动短课</button></section>
+<section id="books" class="wrap cinemaAtlas" data-frame="05"><div class="backdrop" aria-hidden="true" data-film="6"></div><div class="cineIndex">ACT 05 <span></span> 全书星图</div><h2>八卷，从数轴到场论<span>。</span></h2><p class="cineAtlasIntro">从左到右是教材顺序。也可以直接选一卷，从你关心的问题进入。</p><div id="atlas" hidden></div><div id="finder" hidden>
 <div class="filters"><input id="query" type="search" aria-label="检索全书" placeholder="输入标题、知识点或课号，如 光速、L1-03">
 <select id="volume" aria-label="按卷筛选"><option value="">全部八卷</option></select>
 <button id="only" aria-pressed="false" hidden>只看互动课</button><button id="clear">清空</button></div>
 <div class="line"><p role="status" id="matches"></p><a href="#volumes">按卷探索 ↓</a></div>
 <div id="results"></div><button id="more">加载更多 ↓</button></div>
 <div class="readerLinks"><a href="search.html">检索教材正文 ↗</a><a href="symbols.html">查看符号表 ↗</a><a href="spec.html">阅读与操作说明 ↗</a></div><div id="volumes" aria-label="八卷教材目录"><a class="reel" data-film="0" href="sample/index.html"><em>01</em>　从数轴到波　↗</a><a class="reel" data-film="1" href="vol2/index.html"><em>02</em>　从极限到方程　↗</a><a class="reel" data-film="2" href="vol3/index.html"><em>03</em>　从约束到相空间　↗</a><a class="reel" data-film="3" href="vol4/index.html"><em>04</em>　从复平面到特殊函数　↗</a><a class="reel" data-film="4" href="vol5/index.html"><em>05</em>　从光速到四维时空　↗</a><a class="reel" data-film="5" href="vol6/index.html"><em>06</em>　从场到电磁波　↗</a><a class="reel" data-film="6" href="vol7/index.html"><em>07</em>　从等效原理到弯曲时空　↗</a><a class="reel" data-film="7" href="vol8/index.html"><em>08</em>　从作用量到场方程　↗</a></div></section>
-<footer class="wrap">LANDAU V　·　数理炼气篇　 /　朱纯 著　　<a href="#home">返回顶部 ↑</a></footer></main>
+<footer class="cineEnd" data-frame="06"><div class="wrap cineEndContent"><div class="cineIndex">ACT 06 <span></span> 下一步</div><h2>下一个问题，<br>由你提出<span>。</span></h2><div class="cineEndActions"><a class="cineLink" href="#me">继续我的学习 <span aria-hidden="true">↗</span></a><a href="#home">回到开场 ↑</a></div><div class="v5-previewNote" role="region" aria-label="审核预览"><div><strong>V5 审核预览</strong><p>八卷教材可浏览，课堂与逐课复核仍在进行。</p></div><a id="v5PreviewFeedback" href="https://github.com/weiyu199173/landau-v5/issues/new" target="_blank" rel="noopener noreferrer">反馈问题 ↗</a></div><div class="cineCredits"><span>LANDAU V · 数理炼气篇</span><span>朱纯 著</span></div></div></footer></main>
 <main id="desk" hidden>
 <div class="bar"><button id="toc" data-v5-icon="outline" aria-controls="left" aria-expanded="false">目录</button><b id="crumb"></b><button id="focusMode" data-v5-icon="focus">专注</button><button id="tools" data-v5-icon="tools" aria-controls="right" aria-expanded="false">工具栏</button></div>
 <div class="readingModes" role="group" aria-label="阅读方式">
@@ -58,15 +81,18 @@
 <button id="pinText">定位原文段落</button><a id="fullText">独立阅读 ↗</a></div>
 <div class="columns"><aside id="left" aria-label="本课步骤与目录"></aside><article id="paper" tabindex="-1"></article><div id="original"></div><aside id="right" aria-label="课堂工具"></aside></div></main>
 <noscript>互动实验需要 JavaScript。<a href="sample/index.html">阅读第一卷</a></noscript>
-<script src="v5/experience.js?release=74a3356003ea"></script>
-<script src="v4/catalog.js?release=74a3356003ea"></script>
-<script src="v4/learning.js?release=74a3356003ea"></script>
-<script src="v4/center.js?release=74a3356003ea"></script>
-<script src="v4/courses.js?release=74a3356003ea"></script>
-<script src="v4/experiments.js?release=74a3356003ea"></script>
-<script src="sample/assets/katex.min.js?release=74a3356003ea"></script><script src="v4/math.js?release=74a3356003ea"></script><script src="v4/reading.js?release=74a3356003ea"></script>
-<script src="v4/cinema.js?release=74a3356003ea"></script><script src="v4/studio.js?release=74a3356003ea"></script>
-<script src="v5/worksheets.generated.js?release=74a3356003ea"></script>
-<script src="v5/lesson-map.generated.js?release=74a3356003ea"></script>
-<script src="v5/reading-map.js?release=74a3356003ea"></script>
-<script src="v5/review-preview.js?release=74a3356003ea"></script></body></html>
+<script src="v5/experience.js?release=3f9bfff7a92b"></script>
+<script src="v4/catalog.js?release=3f9bfff7a92b"></script>
+<script src="v4/learning.js?release=3f9bfff7a92b"></script>
+<script src="v4/center.js?release=3f9bfff7a92b"></script>
+<script src="v4/courses.js?release=3f9bfff7a92b"></script>
+<script src="v4/experiments.js?release=3f9bfff7a92b"></script>
+<script src="sample/assets/katex.min.js?release=3f9bfff7a92b"></script><script src="v4/math.js?release=3f9bfff7a92b"></script><script src="v4/reading.js?release=3f9bfff7a92b"></script>
+<script src="v4/cinema.js?release=3f9bfff7a92b"></script><script src="v4/studio.js?release=3f9bfff7a92b"></script>
+<script src="v5/worksheets.generated.js?release=3f9bfff7a92b"></script>
+<script src="v5/lesson-map.generated.js?release=3f9bfff7a92b"></script>
+<script src="v5/authored.generated.js?release=3f9bfff7a92b"></script>
+<script src="v5/section-checks.js?release=3f9bfff7a92b"></script>
+<script src="v5/reading-map.js?release=3f9bfff7a92b"></script>
+<script src="v5/review-preview.js?release=3f9bfff7a92b"></script>
+<script src="v5/home-cinema.js?release=3f9bfff7a92b"></script></body></html>

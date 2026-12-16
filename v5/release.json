@@ -1,7 +1,7 @@
 {
   "format": "landau-v5-release",
   "version": 1,
-  "release": "74a3356003ea",
+  "release": "3f9bfff7a92b",
   "volumes": [
     "sample/index.html",
     "vol2/index.html",
@@ -22,7 +22,7 @@
     "v4/center.js": "cbea4169d6526a0049f8bbc60f0f560eaf627d4c562b4e0a4adb122bebff3eb6",
     "v4/cinema.css": "2b386a1a600ed0d2508fc8de2ffa3443d3bc7f8e4370a2f6991b8c3412fd6476",
     "v4/cinema.js": "17e44b6e33cae3a7492135f540d149c0ed4881d56b601f5a841dac67741710b1",
-    "v4/courses.js": "5416f751132d72c7170d97650c5109f710fdb83ee5a159bd6f2790ee3d0fdeaa",
+    "v4/courses.js": "cef66cf8101e54e014a6c92b502471e0e26712eb8c8f89b4d9e2d120ca2b2aa4",
     "v4/experiments.js": "aeacc7b405307a014ddf54c2e96f09105dc94ea9ba613cde46f78390beba0a91",
     "v4/learning.js": "e68c9ad3fa016814f821bdd9ab1abd9daee73286683795322f755536099d7a67",
     "v4/math.js": "1b9bb4531df32db3d14eda058134e28ba63cbc1b2514d5b5236ef7a69598e159",
@@ -31,13 +31,18 @@
     "v4/space.css": "50b5a9c185e2697193437d1b148af4471214d6fac88bd713fc32c5562676cf4e",
     "v4/studio.css": "9d76931f6a105eb2edc7ad5fa409051d90993eff9e4f515a2c35203365269f22",
     "v4/studio.js": "0077e9856c6e2d011fcebe84292f05a52043d73f9e2fe86a327ace7b1eb72a12",
+    "v5/authored.generated.js": "98cff0d2d18c81605c64af374428622ada8ecb7340a528db9bfc55e09109b714",
     "v5/experience.css": "26f4d8f7d86abfde7d2be1bc0c1b48f4da654fe8ec27bcb8554f58c8ee3f68b0",
     "v5/experience.js": "0b173494f01a1abfe43757f835d2cb30198f96c73a63dec3f2c3e4dbe1339fe6",
+    "v5/home-cinema.css": "cbbdc6209470fad2ebb32a2e0c61e5910a0a9ca4c72a31102b90be25538c02c6",
+    "v5/home-cinema.js": "33ff5347b3ab8245f6bbda237b9e80038ec6a11e356be45d9af6444d539f3da9",
     "v5/lesson-map.generated.js": "320a6e4488f8e228174c24cf919591f539f2fa20e44138959a19dd2c2a76e745",
     "v5/reading-map.css": "989d85d1c3ca604024c9d6de25a9e6b37509baa3713d16c22e1f4ed1d687427e",
-    "v5/reading-map.js": "aca6e52e04322e0883b680e03c0ce2f27bf0b4cd3c468e5c9be9239436bddc50",
+    "v5/reading-map.js": "d7db2610def2775abf88f5edfa83be0927e613cdb10dc30cad6a91ea6212c32c",
     "v5/review-preview.css": "de56930f9e0f090620c21e09e76f7297bef995a2de45a9a5231b236255b4eca9",
-    "v5/review-preview.js": "6761b5ea76c690c9c09d2705d2c0214f4460e1f7af2973cf40020b1a9f16bec2",
+    "v5/review-preview.js": "a87a6766820a6b851b1be1fe1630dacc1415187eed93402828181cca75666afa",
+    "v5/section-checks.css": "519262f7c0b6e0f02d20581a0d6aa80929455dcbd64bd0e601b664a8c5af5afc",
+    "v5/section-checks.js": "4b57365230129bb5fd82ce5eb06101a5ea1036688ed8f10c193c0642a13a2926",
     "v5/worksheets.generated.js": "63fb4cfcf789a693b9c20e6d1a90c4b466a42439e24571e05154b0e266a67286"
   }
 }
