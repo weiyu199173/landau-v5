@@ -98,13 +98,13 @@
 
 <h2 id="s-L4-15-03"><span class="term" data-cat="C" data-term="t-vol05-0180" data-block="19" data-start="0" data-end="5" tabindex="0">连续性方程</span>：守恒律最短的写法</h2>
 
-<p>三维的写法你见过：\(\partial_t\rho+\nabla\cdot\mathbf j=0\)。它的意思是，一个小盒子里电荷变多，一定是外面有电流流进来，流进来的量正好等于变多的量。把 \(\rho=j^0/c\)、\(\mathbf j=(j^1,j^2,j^3)\) 代进去，两边乘 \(c\)：</p>
+<p>三维的写法你见过：\(\partial_t\rho+\nabla\cdot\mathbf j=0\)。它的意思是，固定小盒子中电荷的变化率等于流入电流减去流出电流。取 \(x^0=ct\)，所以 \(\partial_0=(1/c)\partial_t\) 且 \(j^0=\rho c\)。直接展开四维散度：</p>
 
 <div class="eq" id="eq-5-3-15-04">
-  \[ \partial_0(cj^0)+\partial_1j^1+\partial_2j^2+\partial_3j^3=0\quad\Longleftrightarrow\quad \partial_\mu j^\mu=0, \]
+  \[ \partial_0j^0+\partial_1j^1+\partial_2j^2+\partial_3j^3=0\quad\Longleftrightarrow\quad \partial_\mu j^\mu=0, \]
 </div>
 
-<p>其中 \(\partial_\mu=(\partial_0,\nabla)\)、\(\partial_0=\frac1c\partial_t\)。注意 \(\partial_\mu\) 是<span class="term" data-cat="C" data-term="t-vol05-0108" data-block="21" data-start="94" data-end="98" tabindex="0">协变分量</span>（<span class="term" data-cat="C" data-term="t-vol05-0105" data-block="21" data-start="99" data-end="101" tabindex="0">下标</span>），\(j^\mu\) 是逆变分量（<span class="term" data-cat="C" data-term="t-vol05-0103" data-block="21" data-start="119" data-end="121" tabindex="0">上标</span>）。<span class="term" data-cat="C" data-term="t-vol05-0002" data-block="21" data-start="123" data-end="125" tabindex="0">度规</span>取 \((+,-,-,-)\)，<span class="term" data-cat="C" data-term="t-vol05-0109" data-block="21" data-start="141" data-end="143" tabindex="0">缩并</span>写成 \(\partial_\mu j^\mu=\partial^0j^0+\nabla\cdot\mathbf j\)：空间部分与三维式子同号。两个 \(c\) 一约，回到 \(\partial_t\rho+\nabla\cdot\mathbf j=0\)。这里没有任何近似，\(c\) 只是记账时临时借来的单位换算。</p>
+<p>其中 \(\partial_\mu=(\partial_0,\nabla)\)、\(\partial_0=\frac1c\partial_t\)。注意 \(\partial_\mu\) 是<span class="term" data-cat="C" data-term="t-vol05-0108" data-block="21" data-start="94" data-end="98" tabindex="0">协变分量</span>（<span class="term" data-cat="C" data-term="t-vol05-0105" data-block="21" data-start="99" data-end="101" tabindex="0">下标</span>），\(j^\mu\) 是逆变分量（<span class="term" data-cat="C" data-term="t-vol05-0103" data-block="21" data-start="119" data-end="121" tabindex="0">上标</span>）。<span class="term" data-cat="C" data-term="t-vol05-0002" data-block="21" data-start="123" data-end="125" tabindex="0">度规</span>取 \((+,-,-,-)\)，<span class="term" data-cat="C" data-term="t-vol05-0109" data-block="21" data-start="141" data-end="143" tabindex="0">缩并</span>写成 \(\partial_\mu j^\mu=\partial_0j^0+\nabla\cdot\mathbf j\)：空间部分与三维式子同号。两个 \(c\) 一约，回到 \(\partial_t\rho+\nabla\cdot\mathbf j=0\)。这里没有任何近似，\(c\) 只是记账时临时借来的单位换算。</p>
 
 <p>为什么这个方程"自动"在所有系成立？因为左边是一个<span class="term" data-cat="C" data-term="t-vol05-0106" data-block="22" data-start="25" data-end="27" tabindex="0">标量</span>：一个<span class="term" data-cat="C" data-term="t-vol05-0117" data-block="22" data-start="30" data-end="32" tabindex="0">协变</span>矢量与一个逆变矢量的缩并。标量在各系数值相同，所以在 \(S\) 中为零，就在 \(S'\) 中也为零。这就是相对论性守恒律的标准形态：<b>守恒律不需要逐系重新验证，只要写成标量方程。</b>你写下的不是一个"在某系里碰巧成立"的等式，而是一个几何事实。</p>
 
@@ -149,7 +149,7 @@
 <p>常有人问："电流在电荷静止系里为零，那磁场也应为零，导线怎么还能吸引电荷？"这正是上一节的答案：在电荷系里磁场确实为零，但导线带了<span class="term" data-cat="C" data-term="t-vol05-0165" data-block="35" data-start="65" data-end="68" tabindex="0">净电荷</span>，电场接手。场的"消失"从来是"转成另一种场"，不是"凭空没了"。这一节补上了源的那一半：源的"消失"同样是转成另一种源，电流转成了密度。</p>
 
 <div class="note">
-  <p><b>两个 c 要当面约掉。</b>写<span class="term" data-cat="C" data-term="t-vol05-0180" data-block="36" data-start="12" data-end="17" tabindex="0">连续性方程</span>时容易在三个地方各丢一个 \(c\)：把 \(j^0\) 写成 \(\rho\)，把 \(\partial_0\) 写成 \(\partial_t\)，或者把 \(\partial_\mu j^\mu\) 展开成 \(\partial_t\rho+\nabla\cdot\mathbf j\) 却忘了前面乘过 \(c\)。自检办法只有一个：从 \(x^0=ct\) 出发逐项写，让 \(c\) 在纸上出现，再约掉。约不掉的 \(c\) 意味着量纲错了。</p>
+  <p><b>两个 c 要当面约掉。</b>写<span class="term" data-cat="C" data-term="t-vol05-0180" data-block="36" data-start="12" data-end="17" tabindex="0">连续性方程</span>时容易在三个地方各丢一个 \(c\)：把 \(j^0\) 写成 \(\rho\)，把 \(\partial_0\) 写成 \(\partial_t\)，或者在 \(\partial_0j^0\) 上额外乘 \(c\)。自检办法只有一个：从 \(x^0=ct\) 出发逐项写，让 \(c\) 在纸上出现，再约掉。约不掉的 \(c\) 意味着量纲错了。</p>
 </div>
 
 <h2 id="s-L4-15-06">数值算例</h2>

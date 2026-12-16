@@ -44,19 +44,19 @@
 
 <p class="sym-line">先认四个符号：<button type="button" class="sym-hit" data-sym="lim" data-vol="2">lim</button> <span class="term" data-cat="C" data-term="t-vol02-0005" data-block="2" data-start="11" data-end="13" tabindex="0">极限</span>、<button type="button" class="sym-hit" data-sym="to" data-vol="2">→</button> 趋于、<button type="button" class="sym-hit" data-sym="infty" data-vol="2">∞</button> 无穷、<button type="button" class="sym-hit" data-sym="Delta" data-vol="2">Δ</button> 有限增量。点一下看卡片。</p>
 
-<p class="lede">自由落体，位移 \(s(t)=t^{2}\ \mathrm{m}\)，\(t\) 以秒计。问 \(t=1\ \mathrm{s}\) 时的<span class="term" data-cat="C" data-term="t-vol02-0006" data-block="3" data-start="69" data-end="71" tabindex="0">速度</span>。从 \(1\) 到 \(1+\Delta t\)，平均速度是</p>
+<p class="lede">匀加速段，位移 \(s(t)=t^{2}\ \mathrm{m}\)，\(t\) 以秒计。问 \(t=1\ \mathrm{s}\) 时的<span class="term" data-cat="C" data-term="t-vol02-0006" data-block="3" data-start="69" data-end="71" tabindex="0">速度</span>。从 \(1\) 到 \(1+\Delta t\)，平均速度是</p>
 
 <div class="eq" id="eq-2-1-1-01">
   \[ \bar v=\frac{(1+\Delta t)^{2}-1}{\Delta t}=\frac{2\Delta t+\Delta t^{2}}{\Delta t}=2+\Delta t\ \mathrm{m/s}. \]
 </div>
 
-<p>代三个数：\(\Delta t=1\) 得 \(3\)；\(0.1\) 得 \(2.1\)；\(0.001\) 得 \(2.001\)。趋势很扎眼，谁都能说“趋向 2”。可“趋向”是日常词，它没有门槛：前三个数支持 2，前三十个数也支持 2；换一列数，前一百项都乖乖靠近 2，第一百零一项突然跳到别处，你凭什么排除这种可能？</p>
+<p>这里物体从静止出发，加速度为 \(2\ \mathrm{m/s^2}\)，位移从零起算；不假定它在地表自由落体。代三个数：\(\Delta t=1\) 得 \(3\)；\(0.1\) 得 \(2.1\)；\(0.001\) 得 \(2.001\)。趋势很扎眼，谁都能说“趋向 2”。可“趋向”是日常词，它没有门槛：前三个数支持 2，前三十个数也支持 2；换一列数，前一百项都乖乖靠近 2，第一百零一项突然跳到别处，你凭什么排除这种可能？</p>
 
 <p>数学要的不是趋势，是保证。保证得写成一句谁都能逐字核对的话，这句话就是本节的主角。先看一眼它要管住的东西：<span class="term" data-cat="C" data-term="t-vol02-0007" data-block="5" data-start="53" data-end="55" tabindex="0">割线</span>离<span class="term" data-cat="C" data-term="t-vol02-0008" data-block="5" data-start="56" data-end="58" tabindex="0">切线</span>越来越近，差在缩小，可差在缩小不等于差是零。</p>
 
 <figure class="lab" id="fig-secant">
   <div class="lab-head"><span class="fig-no">图 1-01</span><h3>割线往切线靠，靠的不是“看着像”</h3></div>
-  <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="自由落体曲线上从同一点出发的三条割线，随着时间间隔缩小依次贴近切线">
+  <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="匀加速位移图上从同一点出发的三条割线，随着时间间隔缩小依次贴近切线">
     <title>三条割线逼近切线</title>
     <desc>青线是 s 等于 t 平方，四条线都过点 (1,1)。朱红实线对应 Δt 等于 1，斜率 3；朱红点线对应 Δt 等于 0.1，斜率 2.1；朱红细虚线对应 Δt 等于 0.01，斜率 2.001；金色虚线是切线，斜率 2。间隔越小，割线越贴近切线，但三条割线都不与切线重合。</desc>
   </svg></div>
