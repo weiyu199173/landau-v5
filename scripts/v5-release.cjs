@@ -5,6 +5,7 @@ const {createHash}=require('node:crypto');
 const volumes=['sample','vol2','vol3','vol4','vol5','vol6','vol7','vol8'];
 const indexes=volumes.map(dir=>dir+'/index.html');
 const homeSky=['horizon','neutron','pillars','rings','galaxy','afterglow','moon','comet','binary','lens'].flatMap(p=>[p+'.webp',p+'-mobile.webp']).concat(['charge.webp','globe.webp'],volumes.map((_,i)=>'volume-'+(i+1)+'.webp')).map(p=>'v5/sky/'+p);
+const classrooms=['vol1-a','vol1-b','vol1-c'].map(name=>'v5/classrooms/'+name+'.json');
 const utilities=['foundation.html','search.html','symbols.html','progress.html','spec.html','notes/manage.html'];
 const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
 const body=/<body\b[^>]*>/i;
@@ -21,7 +22,7 @@ function sitePath(url){
 }
 function hash(value){return createHash('sha256').update(value).digest('hex')}
 function generate(read){
- const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css',...homeSky,'v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
+ const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css',...homeSky,...classrooms,'v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
  const visit=(_all,prefix,url,suffix)=>{
   const p=sitePath(url);if(p)paths.add(p);
   return prefix+(p??url)+suffix;

@@ -129,34 +129,38 @@ function mount(){
  schedule();render();restore();
 }
 function mountContinuation(key,part,applyPhase){
- // Read the preview state into an isolated learning aid; never write it into the saved lesson.
- const raw='#'+key+'/'+part,state=decode(raw,'course'),doc=root.document;
+ // Imported/edited preview parameters remain separate from the saved course's 3:4 phasor model.
+ const raw='#'+key+'/'+part,initial=decode(raw,'course'),doc=root.document;
  if(key!==COURSE||!part?.startsWith('wave-')||!doc)return false;
- const paper=doc.getElementById('paper'),section=doc.createElement('div');
- section.className='waveBridge';section.setAttribute('role','region');section.setAttribute('aria-label','从首页带来的实验状态');
- const h=doc.createElement('h3'),text=doc.createElement('p'),line=doc.createElement('p'),a=doc.createElement('a');
- h.textContent=state?'用同一组参数继续思考':'这个预告状态暂时不可用';
- text.textContent=state?'你带来的条件：相位差 '+state.phase+'°，第二列振幅是第一列的 '+state.ratio+'%。在预告的单位里，合成振幅为 '+read(state)+'。':'可能来自旧版或参数越界。你仍可照常阅读教材和完成导学。';
- line.textContent='下方导学改用 3 格和 4 格两支相量。先用相同的相位差作对照，再比较等幅和不等幅时能否完全抵消。这个预告状态不会覆盖原来的学习记录。';
- a.href=state?encode(state,'share'):'#waves';a.textContent='复现预告的两个参数 ↗';
+ const make=(tag,text)=>{const e=doc.createElement(tag);if(text)e.textContent=text;return e};
+ const paper=doc.getElementById('paper'),section=make('section');
+ section.className='waveBridge';section.setAttribute('aria-label','从首页带来的实验状态');
+ const h=make('h3',initial?'继续刚才的波形实验':'这个预告状态暂时不可用');
+ const text=make('p',initial?'你带来的条件：相位差 '+initial.phase+'°，第二列振幅是第一列的 '+initial.ratio+'%。':'可能来自旧版或参数越界。你仍可照常阅读教材和完成导学。');
  section.append(h,text);
- if(state){
-  const ns='http://www.w3.org/2000/svg',svg=doc.createElementNS(ns,'svg');
-  svg.setAttribute('viewBox','0 0 900 186');svg.setAttribute('class','v5BridgePlot');
-  svg.setAttribute('aria-hidden','true');
+ if(initial){
+  const state={...initial},svg=doc.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 900 186');svg.setAttribute('class','v5BridgePlot');svg.setAttribute('aria-hidden','true');
   for(const [i,className] of ['v5First','v5Second','v5Sum'].entries()){
-   const path=doc.createElementNS(ns,'path');path.setAttribute('data-wave',String(i));path.setAttribute('class',className);svg.append(path);
+   const path=doc.createElementNS(svg.namespaceURI,'path');path.setAttribute('data-wave',String(i));path.setAttribute('class',className);svg.append(path);
   }
-  draw(svg,state);section.append(svg);
- }
- section.append(line,a);
- if(state&&typeof applyPhase==='function'){
-  const b=doc.createElement('button'),p=Math.min(state.phase,360-state.phase);
-  b.type='button';b.textContent='将等效相位 '+p+'° 用于下方导学';b.onclick=()=>{applyPhase(p);b.textContent='已将 '+p+'° 用于下方导学';};
-  section.append(b);
+  const question=make('p','相位差保持 180° 时，为什么一列波减半以后，合振幅反而不为零？先预测，再用两个条件对照。');
+  const controls=make('div');controls.className='v5BridgeControls';
+  const reading=make('output');reading.id='waveClassReadout';reading.setAttribute('aria-live','polite');
+  const line=make('p','下面的主实验用固定 3 格与 4 格，是另一组条件。这里调整的相位和振幅不会写入主实验或学习记录。');
+  const apply=()=>{draw(svg,state);reading.textContent='相位差 '+state.phase+'° · 第二列 '+state.ratio+'% · 合振幅 '+read(state)+'。'+result(state)};
+  for(const [name,assign] of [['等幅反相',()=>Object.assign(state,{phase:180,ratio:100})],['第二列减半',()=>Object.assign(state,{phase:180,ratio:50})],['恢复从首页带来的设置',()=>Object.assign(state,initial)]]){
+   const b=make('button',name);b.type='button';b.addEventListener('click',()=>{assign();apply()});controls.append(b);
+  }
+  const a=make('a','回首页复现带来的两个参数 ↗');a.href=encode(initial,'share');section.append(question,svg,controls,reading,line,a);
+  if(typeof applyPhase==='function'){
+   const b=make('button','将等效相位用于下方 3:4 导学'),p=Math.min(initial.phase,360-initial.phase);
+   b.type='button';b.onclick=()=>{applyPhase(p);b.textContent='已将 '+p+'° 用于下方 3:4 导学'};section.append(b);
+  }
+  apply();
  }
  paper.firstElementChild?.prepend(section);
- return !!state;
+ return !!initial;
 }
 root.LandauExperience=Object.freeze({MODEL,COURSE,VERSION,encode,decode,amplitude,draw,mountContinuation});
 if(root.document)mount();

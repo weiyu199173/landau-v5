@@ -4,6 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 require('../../lesson-map.generated.js');
 const map=globalThis.LandauV5LessonMap;
 const selections=require('./designs.json');
+const releases=require('../../classrooms/releases.json');
 const names={plot:'二维拖动/作图',film:'原创短片',spatial:'可测量三维',slice:'切片/投影',measure:'读数/比较',reason:'推导/选择'};
 const rows=Object.entries(map);
 for(const [id,d] of Object.entries(selections)){
@@ -17,11 +18,12 @@ assert.equal(rows.length,178);
 const top=['# Landau V5｜178 节课堂设计台账','',
  '逐节决定用二维、短片、三维、读数、推导或其他方式；不以素材数、特效数量或打开链接计作通过。',
  '「已拟」是核心链已写，仍不代表全课小节、学科、无障碍或线上签发。其余留空，不自动猜媒介。',
- '',`当前核心链已拟：**${Object.keys(selections).length} / 178**。完整试玩和独立复核另记。`,
+ '',`历史核心链初拟：**${Object.keys(selections).length} / 178**。整卷交付按以下记录单独统计。`,
+ ...Object.values(releases).map(v=>`- [${v.title}交付与复核](${v.review})：${v.lessons} 节、${v.sections} 小节。`),
  '','| 课号 | 原文 | 核心媒体 / 暂未选 | 总小节 | 证据 |','| --- | --- | --- | ---: | --- |'];
 for(const [id,[url,title,sections]] of rows){
- const rec=selections[id];
- top.push(`| ${id} | [${title.replaceAll('|','\\|')}](../../${url}) | ${rec?rec.media.map(m=>names[m]).join(' · '):'待逐课设计'} | ${sections.length} | ${rec?'[已拟](#'+id.toLowerCase()+')':'待写'} |`);
+ const rec=selections[id],published=releases[id[1]];
+ top.push(`| ${id} | [${title.replaceAll('|','\\|')}](../../${url}) | ${published?'见分卷媒介与验收':rec?rec.media.map(m=>names[m]).join(' · '):'待逐课设计'} | ${sections.length} | ${published?'[整卷记录]('+published.review+')':rec?'[已拟](#'+id.toLowerCase()+')':'待写'} |`);
 }
 top.push('','## 已拟核心链','');
 for(const [id,d] of Object.entries(selections)){

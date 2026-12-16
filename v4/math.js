@@ -215,7 +215,7 @@
   while(walker.nextNode())nodes.push(walker.currentNode);
   for(const node of nodes){
    const p=node.parentElement;
-   if(!p||p.closest('.mathRun,svg,textarea,select,input,small,[lang=en],a,code'))continue;
+   if(!p||p.closest('.mathRun,svg,textarea,select,input,small,[data-plain-math],[lang=en],a,code'))continue;
    const s=node.data,parts=runs(s);
    if(!parts.length)continue;
    const line=p.closest('[data-readable]');
@@ -235,7 +235,7 @@
  const scope='#paper h2,#paper p,#paper summary,#paper .eq,#paper .choices button,#right .insight p,#right .insight details,#me .formulaText,#me .retryArea,#me .meRow:has(.retry)>p';
  const update=()=>document.querySelectorAll(scope).forEach(render);
  const observer=new MutationObserver(records=>{
-  if(records.every(r=>r.target.closest?.('svg,#number,#reading,textarea,#saved')))return;
+  if(records.every(r=>r.target.closest?.('svg,#number,#reading,textarea,#saved,[data-plain-math]')))return;
   observer.disconnect();update();watch();
  });
  function watch(){for(const id of ['paper','right','me'])observer.observe(document.getElementById(id),{childList:true,subtree:true})}

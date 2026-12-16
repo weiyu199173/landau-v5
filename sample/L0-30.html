@@ -99,11 +99,11 @@
 
 <p>误差的态度要摆正：估算不追求 \(10\%\) 的精度，只求量级对。如果结果和常识差十倍以上，多半是漏了一个主导项，而不是系数算错了。这时候该做的是把漏掉的那一项加回来，不是给公式硬找理由。</p>
 
-<h2 id="s-L0-30-04">一个数不够，就给两个上界</h2>
+<h2 id="s-L0-30-04">三个估计，分别查适用条件</h2>
 
-<p>好的估算不只给一个孤零零的数，还会说清它偏大还是偏小。雨滴这个例子可以给出两个上界，方向必须交代明白。</p>
+<p>估算不仅给数，还要检查所用假设。有依据时可给上界；模型超出适用范围时，先不判它偏大还是偏小。</p>
 
-<p>第一个是绝对上界：完全没有阻力时 \(v\approx200\ \mathrm{m/s}\)。同一高度落下来的东西，谁也不会比这更快，因为阻力只会让它更慢。</p>
+<p>第一项是给定高度、静止释放且无外界额外供能条件下的无阻力上界： \(v\approx200\ \mathrm{m/s}\)。同样的初始条件下，空气若只耗散能量，不会使物体超过这个值。</p>
 
 <p>第二个来自阻力主导的极端。取半径 \(r=0.1\ \mathrm{mm}=10^{-4}\ \mathrm{m}\) 的微滴，假设阻力严格按<span class="term" data-cat="T" data-term="t-vol01-0251" data-block="25" data-start="71" data-end="76" tabindex="0">斯托克斯律</span> \(6\pi\eta rv\) 走，平衡时<span class="term" data-cat="C" data-term="t-vol01-0068" data-block="25" data-start="98" data-end="100" tabindex="0">重力</span>与阻力相等，解出</p>
 
@@ -119,16 +119,16 @@
   \[ \mathrm{Re}=\frac{\rho_{\text{air}}v(2r)}{\eta}\approx\frac{1.2\times1.2\times2\times10^{-4}}{1.8\times10^{-5}}\approx16, \]
 </div>
 
-<p>已经超出斯托克斯区（\(\mathrm{Re}\lesssim1\)）。雷诺数偏大意味着实际阻力比线性式更大，阻力更大则平衡速度更低。所以 \(1.2\ \mathrm{m/s}\) 是个偏大的估计，只能当上界用：这颗微滴的真实落速还要低于它。</p>
+<p>这个数已不在 \(\mathrm{Re}\ll1\) 的斯托克斯适用区。\(1.2\ \mathrm{m/s}\) 是低雷诺数模型在前提未满足处的外推，不能仅凭这个代回检查就把它当作严格上界或下界；量级或界值应由合适的阻力模型或实验判断。</p>
 
-<p>两个数都是上界，各自对应一种假想极端。注意它们不能拼成一个“雨滴落速<span class="term" data-cat="C" data-term="t-vol01-0029" data-block="29" data-start="34" data-end="36" tabindex="0">区间</span>”：\(1.2\ \mathrm{m/s}\) 只对 \(0.1\ \mathrm{mm}\) 的微滴成立，毫米级的真实雨滴落速约数 \(\mathrm{m/s}\)，反而高于它。把不同尺寸的结论混在一起，是估算最常见的滥用。</p>
+<p>这些数对应不同条件，不能拼成一个“雨滴落速<span class="term" data-cat="C" data-term="t-vol01-0029" data-block="29" data-start="34" data-end="36" tabindex="0">区间</span>”：\(1.2\ \mathrm{m/s}\) 来自对 \(0.1\ \mathrm{mm}\) 微滴的超域外推，毫米级的真实雨滴落速约数 \(\mathrm{m/s}\)，反而高于它。把不同尺寸的结论混在一起，是估算最常见的滥用。</p>
 
 <figure class="lab" id="fig-scale">
   <div class="lab-head"><span class="fig-no">图 5-11</span><h3>三个数，三种身份</h3></div>
   <div class="lab-stage">
-    <svg viewBox="0 0 720 230" role="img" aria-label="对数刻度上标出雨滴速度的两个上界与一个实测值：1.2、9、200 米每秒">
+    <svg viewBox="0 0 720 230" role="img" aria-label="对数刻度上标出雨滴速度的一个超域估计、一个实测量级和一个有条件上界：1.2、9、200 米每秒">
       <title>对数刻度上的三个速度</title>
-      <desc>横轴是对数刻度，从 0.1 到 1000 米每秒，每格十倍。朱红点标出 1.2 米每秒的斯托克斯上界，青色点标出 9 米每秒的毫米级雨滴实测值，金色点标出 200 米每秒的无阻力上界。</desc>
+      <desc>横轴是对数刻度，从 0.1 到 1000 米每秒，每格十倍。朱红点标出 1.2 米每秒的斯托克斯外推，青色点标出 9 米每秒的毫米级雨滴实测值，金色点标出 200 米每秒的无阻力上界。</desc>
       <g id="fig-scale-axis">
         <line x1="90" y1="150" x2="650" y2="150" stroke="var(--muted)" stroke-width="1"/>
         <g stroke="var(--muted)">
@@ -148,9 +148,9 @@
         <line x1="241" y1="150" x2="241" y2="84" stroke="var(--red)" stroke-width="1.4" stroke-dasharray="5 4"/>
         <circle cx="241" cy="150" r="5" fill="var(--red)"/>
         <text x="241" y="66" text-anchor="middle" class="mathlabel" fill="var(--red)">1.2</text>
-        <text x="241" y="80" text-anchor="middle" class="lbl">斯托克斯上界</text>
+        <text x="241" y="80" text-anchor="middle" class="lbl">斯托克斯外推</text>
         <text x="241" y="194" text-anchor="middle" class="lbl">0.1 mm 微滴</text>
-        <text x="241" y="212" text-anchor="middle" class="lbl">真实值更低</text>
+        <text x="241" y="212" text-anchor="middle" class="lbl">非严格界</text>
 
         <line x1="364" y1="150" x2="364" y2="84" stroke="var(--accent)" stroke-width="1.4"/>
         <circle cx="364" cy="150" r="5" fill="var(--accent)"/>
@@ -161,12 +161,12 @@
         <circle cx="552" cy="150" r="5" fill="var(--warm)"/>
         <text x="552" y="66" text-anchor="middle" class="mathlabel" fill="var(--warm)">200</text>
         <text x="552" y="80" text-anchor="middle" class="lbl">无阻力上界</text>
-        <text x="552" y="194" text-anchor="middle" class="lbl">任何雨滴都低</text>
-        <text x="552" y="212" text-anchor="middle" class="lbl">于这条线</text>
+        <text x="552" y="194" text-anchor="middle" class="lbl">同起点静止</text>
+        <text x="552" y="212" text-anchor="middle" class="lbl">且无额外供能</text>
       </g>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>横轴是<span class="term" data-cat="C" data-term="t-vol01-0045" data-block="31" data-start="3" data-end="7" tabindex="0">对数刻度</span>，每一格十倍，所以 1.2 和 9 才分得开。朱红那个 \(1.2\ \mathrm{m/s}\) 是 \(0.1\ \mathrm{mm}\) 微滴在斯托克斯律下的上界，真实值只会更低；金色那个 \(200\ \mathrm{m/s}\) 是无阻力下落的上界，任何雨滴都不会越过；青色那个 \(9\ \mathrm{m/s}\) 才是毫米级雨滴的实测<span class="term" data-cat="C" data-term="t-vol01-0249" data-block="31" data-start="183" data-end="187" tabindex="0">终端速度</span>。三个数各有各的适用范围，不能连成一条“范围”。</p></figcaption>
+  <figcaption class="lab-foot"><p>横轴是<span class="term" data-cat="C" data-term="t-vol01-0045" data-block="31" data-start="3" data-end="7" tabindex="0">对数刻度</span>，每一格十倍，所以 1.2 和 9 才分得开。朱红那个 \(1.2\ \mathrm{m/s}\) 是 \(0.1\ \mathrm{mm}\) 微滴在斯托克斯律下的超域估计，不作上界；金色那个 \(200\ \mathrm{m/s}\) 是同高静止下落且无额外供能的无阻力上界；青色那个 \(9\ \mathrm{m/s}\) 才是毫米级雨滴的实测<span class="term" data-cat="C" data-term="t-vol01-0249" data-block="31" data-start="183" data-end="187" tabindex="0">终端速度</span>。三个数各有各的适用范围，不能连成一条“范围”。</p></figcaption>
 </figure>
 
 <p>为什么用<span class="term" data-cat="C" data-term="t-vol01-0037" data-block="32" data-start="4" data-end="6" tabindex="0">对数</span>轴？因为这三个数跨了两个多<span class="term" data-cat="C" data-term="t-vol01-0038" data-block="32" data-start="19" data-end="22" tabindex="0">数量级</span>，线性轴上 \(1.2\) 和 \(9\) 会挤成一团，看不出差别。估算的结论本来就只到量级，画图也该按量级画。</p>
@@ -339,7 +339,7 @@
 <li class="gloss-occ" data-block="14" data-start="19" data-end="21" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="14" data-start="19" data-end="21" data-snippet="量纲">单位能猜出公式的形状 · 量纲</button></li>
 <li class="gloss-occ" data-block="15" data-start="74" data-end="76" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="15" data-start="74" data-end="76" data-snippet="量纲">单位能猜出公式的形状 · 量纲</button></li>
 <li class="gloss-occ" data-block="20" data-start="37" data-end="39" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="20" data-start="37" data-end="39" data-snippet="量纲">估算：先扔掉次要的 · 量纲</button></li>
-<li class="gloss-occ" data-block="26" data-start="220" data-end="222" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="26" data-start="220" data-end="222" data-snippet="量纲">一个数不够，就给两个上界 · 量纲</button></li>
+<li class="gloss-occ" data-block="26" data-start="220" data-end="222" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="26" data-start="220" data-end="222" data-snippet="量纲">三个估计，分别查适用条件 · 量纲</button></li>
 <li class="gloss-occ" data-block="36" data-start="108" data-end="110" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="36" data-start="108" data-end="110" data-snippet="量纲">三次验纲，一个估算 · 量纲</button></li>
 <li class="gloss-occ" data-block="43" data-start="3" data-end="5" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="43" data-start="3" data-end="5" data-snippet="量纲">边界：量纲不认系数 · 量纲</button></li>
 <li class="gloss-occ" data-block="44" data-start="0" data-end="2" data-snippet="量纲"><button type="button" class="gloss-jump" data-block="44" data-start="0" data-end="2" data-snippet="量纲">边界：量纲不认系数 · 量纲</button></li>
@@ -459,7 +459,7 @@
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="8" data-start="48" data-end="50" data-snippet="对数"><button type="button" class="gloss-jump" data-block="8" data-start="48" data-end="50" data-snippet="对数">三个字母搭起整本力学 · 对数</button></li>
-<li class="gloss-occ" data-block="32" data-start="4" data-end="6" data-snippet="对数"><button type="button" class="gloss-jump" data-block="32" data-start="4" data-end="6" data-snippet="对数">一个数不够，就给两个上界 · 对数</button></li>
+<li class="gloss-occ" data-block="32" data-start="4" data-end="6" data-snippet="对数"><button type="button" class="gloss-jump" data-block="32" data-start="4" data-end="6" data-snippet="对数">三个估计，分别查适用条件 · 对数</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol01-0099" data-cat="C" data-name="弧度" data-status="pending">
@@ -524,7 +524,7 @@
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="11" data-start="58" data-end="60" data-snippet="重力"><button type="button" class="gloss-jump" data-block="11" data-start="58" data-end="60" data-snippet="重力">单位能猜出公式的形状 · 重力</button></li>
 <li class="gloss-occ" data-block="20" data-start="23" data-end="25" data-snippet="重力"><button type="button" class="gloss-jump" data-block="20" data-start="23" data-end="25" data-snippet="重力">估算：先扔掉次要的 · 重力</button></li>
-<li class="gloss-occ" data-block="25" data-start="98" data-end="100" data-snippet="重力"><button type="button" class="gloss-jump" data-block="25" data-start="98" data-end="100" data-snippet="重力">一个数不够，就给两个上界 · 重力</button></li>
+<li class="gloss-occ" data-block="25" data-start="98" data-end="100" data-snippet="重力"><button type="button" class="gloss-jump" data-block="25" data-start="98" data-end="100" data-snippet="重力">三个估计，分别查适用条件 · 重力</button></li>
 <li class="gloss-occ" data-block="56" data-start="7" data-end="9" data-snippet="重力"><button type="button" class="gloss-jump" data-block="56" data-start="7" data-end="9" data-snippet="重力">练习 · 重力</button></li>
 </ul>
 </div></details>
@@ -639,7 +639,7 @@
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="19" data-start="55" data-end="59" data-snippet="终端速度"><button type="button" class="gloss-jump" data-block="19" data-start="55" data-end="59" data-snippet="终端速度">估算：先扔掉次要的 · 终端速度</button></li>
-<li class="gloss-occ" data-block="31" data-start="183" data-end="187" data-snippet="终端速度"><button type="button" class="gloss-jump" data-block="31" data-start="183" data-end="187" data-snippet="终端速度">一个数不够，就给两个上界 · 终端速度</button></li>
+<li class="gloss-occ" data-block="31" data-start="183" data-end="187" data-snippet="终端速度"><button type="button" class="gloss-jump" data-block="31" data-start="183" data-end="187" data-snippet="终端速度">三个估计，分别查适用条件 · 终端速度</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol01-0250" data-cat="C" data-name="有效数字" data-status="pending">
@@ -667,8 +667,8 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="25" data-start="71" data-end="76" data-snippet="斯托克斯律"><button type="button" class="gloss-jump" data-block="25" data-start="71" data-end="76" data-snippet="斯托克斯律">一个数不够，就给两个上界 · 斯托克斯律</button></li>
-<li class="gloss-occ" data-block="31" data-start="83" data-end="88" data-snippet="斯托克斯律"><button type="button" class="gloss-jump" data-block="31" data-start="83" data-end="88" data-snippet="斯托克斯律">一个数不够，就给两个上界 · 斯托克斯律</button></li>
+<li class="gloss-occ" data-block="25" data-start="71" data-end="76" data-snippet="斯托克斯律"><button type="button" class="gloss-jump" data-block="25" data-start="71" data-end="76" data-snippet="斯托克斯律">三个估计，分别查适用条件 · 斯托克斯律</button></li>
+<li class="gloss-occ" data-block="31" data-start="83" data-end="88" data-snippet="斯托克斯律"><button type="button" class="gloss-jump" data-block="31" data-start="83" data-end="88" data-snippet="斯托克斯律">三个估计，分别查适用条件 · 斯托克斯律</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol01-0252" data-cat="C" data-name="雷诺数" data-status="pending">
@@ -682,8 +682,8 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="27" data-start="20" data-end="23" data-snippet="雷诺数"><button type="button" class="gloss-jump" data-block="27" data-start="20" data-end="23" data-snippet="雷诺数">一个数不够，就给两个上界 · 雷诺数</button></li>
-<li class="gloss-occ" data-block="28" data-start="36" data-end="39" data-snippet="雷诺数"><button type="button" class="gloss-jump" data-block="28" data-start="36" data-end="39" data-snippet="雷诺数">一个数不够，就给两个上界 · 雷诺数</button></li>
+<li class="gloss-occ" data-block="27" data-start="20" data-end="23" data-snippet="雷诺数"><button type="button" class="gloss-jump" data-block="27" data-start="20" data-end="23" data-snippet="雷诺数">三个估计，分别查适用条件 · 雷诺数</button></li>
+<li class="gloss-occ" data-block="28" data-start="36" data-end="39" data-snippet="雷诺数"><button type="button" class="gloss-jump" data-block="28" data-start="36" data-end="39" data-snippet="雷诺数">三个估计，分别查适用条件 · 雷诺数</button></li>
 <li class="gloss-occ" data-block="45" data-start="22" data-end="25" data-snippet="雷诺数"><button type="button" class="gloss-jump" data-block="45" data-start="22" data-end="25" data-snippet="雷诺数">边界：量纲不认系数 · 雷诺数</button></li>
 <li class="gloss-occ" data-block="62" data-start="34" data-end="37" data-snippet="雷诺数"><button type="button" class="gloss-jump" data-block="62" data-start="34" data-end="37" data-snippet="雷诺数">练习 · 雷诺数</button></li>
 </ul>
@@ -699,7 +699,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="27" data-start="25" data-end="27" data-snippet="惯性"><button type="button" class="gloss-jump" data-block="27" data-start="25" data-end="27" data-snippet="惯性">一个数不够，就给两个上界 · 惯性</button></li>
+<li class="gloss-occ" data-block="27" data-start="25" data-end="27" data-snippet="惯性"><button type="button" class="gloss-jump" data-block="27" data-start="25" data-end="27" data-snippet="惯性">三个估计，分别查适用条件 · 惯性</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol01-0029" data-cat="C" data-name="区间" data-status="pending">
@@ -713,7 +713,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="29" data-start="34" data-end="36" data-snippet="区间"><button type="button" class="gloss-jump" data-block="29" data-start="34" data-end="36" data-snippet="区间">一个数不够，就给两个上界 · 区间</button></li>
+<li class="gloss-occ" data-block="29" data-start="34" data-end="36" data-snippet="区间"><button type="button" class="gloss-jump" data-block="29" data-start="34" data-end="36" data-snippet="区间">三个估计，分别查适用条件 · 区间</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol01-0045" data-cat="C" data-name="对数坐标" data-status="pending">
@@ -727,7 +727,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="31" data-start="3" data-end="7" data-snippet="对数刻度"><button type="button" class="gloss-jump" data-block="31" data-start="3" data-end="7" data-snippet="对数刻度">一个数不够，就给两个上界 · 对数刻度</button></li>
+<li class="gloss-occ" data-block="31" data-start="3" data-end="7" data-snippet="对数刻度"><button type="button" class="gloss-jump" data-block="31" data-start="3" data-end="7" data-snippet="对数刻度">三个估计，分别查适用条件 · 对数刻度</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol01-0038" data-cat="C" data-name="数量级" data-status="pending">
@@ -741,7 +741,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="32" data-start="19" data-end="22" data-snippet="数量级"><button type="button" class="gloss-jump" data-block="32" data-start="19" data-end="22" data-snippet="数量级">一个数不够，就给两个上界 · 数量级</button></li>
+<li class="gloss-occ" data-block="32" data-start="19" data-end="22" data-snippet="数量级"><button type="button" class="gloss-jump" data-block="32" data-start="19" data-end="22" data-snippet="数量级">三个估计，分别查适用条件 · 数量级</button></li>
 <li class="gloss-occ" data-block="42" data-start="38" data-end="41" data-snippet="数量级"><button type="button" class="gloss-jump" data-block="42" data-start="38" data-end="41" data-snippet="数量级">三次验纲，一个估算 · 数量级</button></li>
 </ul>
 </div></details>

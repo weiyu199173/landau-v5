@@ -315,6 +315,9 @@ function lesson(i){
  on('term',()=>showTool('解释','term'));on('notes',()=>showTool('笔记','notes'));on('derive',()=>showTool('推导','derive'));on('reset',()=>{s.n=c.init;chart()});
  $('slider').oninput=e=>{s.n=+e.target.value;chart()};
  const paper=$('paper');
+ window.LandauClassroomJourney?.mount({paper,course:c,apply:value=>{
+  if(Number.isInteger(value)&&value>=c.min&&value<=c.max){s.n=value;chart()}
+ },getReading:()=>$('reading')?.textContent??''});
  function highlight(){all('[data-step]').forEach((b,j)=>{const active=s.step===j;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'step':'false')})}
  function jump(j){paper.scrollTop=j?$('s'+j).getBoundingClientRect().top-paper.getBoundingClientRect().top+paper.scrollTop-22:0;if(compact.matches){panel('L',true);$('s'+j).tabIndex=-1;$('s'+j).focus({preventScroll:true})}}
  all('[data-step]').forEach((b,j)=>b.onclick=()=>jump(j));paper.onscroll=null;paper.scrollTop=s.scroll||0;highlight();
