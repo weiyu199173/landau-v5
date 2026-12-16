@@ -129,10 +129,13 @@ function cards(){
 }
 let c,s,tool='解释',compact=matchMedia('(max-width:1050px)');
 const panelHidden={L:true,R:true};
+let toolOrigin='tools';
 const panel=(side,hide)=>{
  panelHidden[side]=hide;$('desk').classList.toggle('hide'+side,hide);
  $(side==='L'?'toc':'tools').setAttribute('aria-expanded',String(!hide));
+ if(side==='R')for(const id of ['term','derive','notes'])$(id)?.setAttribute('aria-expanded',String(!hide&&id===toolOrigin));
 };
+const closeTool=()=>{panel('R',true);($(toolOrigin)||$('tools')).focus({preventScroll:true})};
 let scrollTimer;
 function save(){
  clearTimeout(scrollTimer);scrollTimer=null;
@@ -222,10 +225,10 @@ function side(name){
  all('[data-tab]').forEach(b=>b.onclick=()=>{
   side(b.dataset.tab);
   $('right').querySelector('.active').focus({preventScroll:true});
- });on('close',()=>{panel('R',true);$('tools').focus()});save()
+ });on('close',closeTool);save()
 }
-function showTool(name){
- panel('R',false);if(compact.matches)panel('L',true);
+function showTool(name,origin='tools'){
+ toolOrigin=origin;panel('R',false);if(compact.matches)panel('L',true);
  side(name);$('right').scrollTop=0;
  if(compact.matches)$('right').querySelector('.active').focus({preventScroll:true});
 }
@@ -294,13 +297,13 @@ function lesson(i){
  $('paper').innerHTML='<div><div class="coursePlate" data-film="'+volumeIndex+'" data-take="'+c.key.slice(-2)+'" aria-hidden="true">'+sceneImage(volumeIndex)+'<small>'+places[volumeIndex]+'　/　概念影像</small></div><div class="eyebrow">'+c.book+'　/　'+c.key+'　·　互动短课</div><h2>'+c.q+'</h2><p data-readable>'+c.intro+'</p><details class="objective"><summary>学习目标与前置知识</summary><p>'+c.objective+'</p><p>建议先掌握：'+c.skill+'</p>'+c.requires.map(key=>'<a href="'+(key.startsWith('L0-')?'sample':'vol'+(+key[1]+1))+'/'+key+'.html">'+key+' ↗</a>　').join('')+'<a href="'+c.url+'/'+c.key+'.html#'+c.anchor+'">同屏对照原文</a></details><div class="line"><button id="term" aria-controls="right">'+c.term+'　＋</button><a href="'+c.url+'/'+c.key+'.html">阅读原版全文 ↗</a></div>'+
  '<h3 id="s0">01　先做预测</h3><p data-readable>'+c.ask+'</p><div id="pre" class="choices"></div><p role="status" class="reply" id="preMsg"></p>'+
  '<h3 id="s1">02　动手验证</h3><p data-readable>'+c.task+'</p><div class="lab"><div class="line"><label for="slider">'+c.label+'　<b id="number"></b></label><button id="reset">恢复初值</button></div><svg id="plot" role="img" class="graph" viewBox="0 0 600 250"></svg><input id="slider" aria-describedby="reading" type="range" min="'+c.min+'" max="'+c.max+'"><div class="fineTune"><button id="stepLess" aria-label="减小一格">−</button><input id="exactValue" type="number" inputmode="decimal"><span>'+c.unit+'</span><button id="stepMore" aria-label="增加一格">＋</button><button id="holdValue">固定读数</button></div><div id="labNotice" role="status"></div><div id="compareReadout" role="status" hidden></div><button id="clearValue" hidden>移除对照</button><b id="reading" aria-live="polite"></b>'+(cues[c.model]?'<p class="cue">'+cues[c.model]+'</p>':'')+'</div>'+
- '<h3 id="s2">03　逐步推导</h3><div class="eq">'+c.eq+'</div>'+c.steps.map((v,j)=>'<details '+(j===0?'open':'')+'><summary>第 '+(j+1)+' 步　'+c.stepsTitle[j]+'</summary><p data-readable>'+v+'</p></details>').join('')+'<button id="derive" aria-controls="right">对照全部推导</button> <button id="notes">写笔记</button>'+
+ '<h3 id="s2">03　逐步推导</h3><div class="eq">'+c.eq+'</div>'+c.steps.map((v,j)=>'<details '+(j===0?'open':'')+'><summary>第 '+(j+1)+' 步　'+c.stepsTitle[j]+'</summary><p data-readable>'+v+'</p></details>').join('')+'<button id="derive" aria-controls="right">对照全部推导</button> <button id="notes" aria-controls="right">写笔记</button>'+
  '<h3 id="s3">04　独立练习</h3><p data-readable>'+c.quiz+'</p><div id="post" class="choices"></div><p role="status" class="reply" id="postMsg"></p><div id="finish" hidden><h3>本节练习已通过</h3><p>'+c.summary+'</p><div class="continueLinks">'+(i?'<a href="#'+courses[i-1].key+'">← 上节短课 · '+courses[i-1].title+'</a>':'')+'<a href="#'+(courses[i+1]?.key||'me')+'">'+(i+1<courses.length?'下节短课 · '+courses[i+1].title:'回到学习星图')+' →</a></div></div></div>';
  panel('L',compact.matches);panel('R',compact.matches);side('解释');choices('pre');choices('post');controls();chart();
- on('term',()=>showTool('解释'));on('notes',()=>showTool('笔记'));on('derive',()=>showTool('推导'));on('reset',()=>{s.n=c.init;chart()});
+ on('term',()=>showTool('解释','term'));on('notes',()=>showTool('笔记','notes'));on('derive',()=>showTool('推导','derive'));on('reset',()=>{s.n=c.init;chart()});
  $('slider').oninput=e=>{s.n=+e.target.value;chart()};
  const paper=$('paper');
- function highlight(){all('[data-step]').forEach((b,j)=>b.classList.toggle('active',s.step===j))}
+ function highlight(){all('[data-step]').forEach((b,j)=>{const active=s.step===j;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'step':'false')})}
  function jump(j){paper.scrollTop=j?$('s'+j).getBoundingClientRect().top-paper.getBoundingClientRect().top+paper.scrollTop-22:0;if(compact.matches){panel('L',true);$('s'+j).tabIndex=-1;$('s'+j).focus({preventScroll:true})}}
  all('[data-step]').forEach((b,j)=>b.onclick=()=>jump(j));paper.onscroll=null;paper.scrollTop=s.scroll||0;highlight();
  paper.onscroll=()=>{if(active<0||!paper.clientHeight)return;s.scroll=Math.max(0,paper.scrollTop);s.step=steps.reduce((k,_,j)=>$('s'+j).getBoundingClientRect().top<paper.getBoundingClientRect().top+90?j:k,0);if(paper.scrollTop+paper.clientHeight>=paper.scrollHeight-2)s.step=3;highlight();clearTimeout(scrollTimer);scrollTimer=setTimeout(save,180)};
@@ -310,7 +313,7 @@ function lesson(i){
 }
 let lastPane='R';
 function togglePane(side){
- const open=panelHidden[side];panel(side,!open);lastPane=side;
+ const open=panelHidden[side];if(side==='R')toolOrigin='tools';panel(side,!open);lastPane=side;
  if(open&&compact.matches){panel(side==='L'?'R':'L',true);$(side==='L'?'left':'right').querySelector('button, a[href], summary')?.focus({preventScroll:true})}
 }
 on('toc',()=>togglePane('L'));
@@ -326,14 +329,14 @@ on('focusMode',()=>{
  if(top>0)paper.scrollTop=Math.max(0,top+$('s0').getBoundingClientRect().top-before);
 });
 document.addEventListener('keydown',e=>{
- if(e.key!=='Escape')return;
+ if(e.defaultPrevented||e.key!=='Escape')return;
  const nav=document.querySelector?.('.v5Nav[open]');
  if(nav){nav.open=false;nav.querySelector('summary')?.focus();return}
  if(active<0)return;
  const inLeft=e.target?.closest?.('#left,#toc'),inRight=e.target?.closest?.('#right,#tools');
  const leftOpen=!panelHidden.L,rightOpen=!panelHidden.R;
  const side=inLeft&&leftOpen?'L':inRight&&rightOpen?'R':lastPane==='L'&&leftOpen?'L':rightOpen?'R':leftOpen?'L':null;
- if(side){panel(side,true);$(side==='L'?'toc':'tools').focus()}
+ if(side==='R')closeTool();else if(side==='L'){panel('L',true);$('toc').focus()}
 });
 // Keep the entry point through side-panel course changes. Never leave the site
 // on a direct course link, even when session storage is disabled.
@@ -429,7 +432,7 @@ function route(){
   LandauCenter.render({courses,learning,route:part,reportSave:()=>{reportSave();cards()}});
   window.scrollTo(0,0);
  }else if(active>=0){
-  lesson(active);
+  toolOrigin='tools';lesson(active);
   if(experience?.mountContinuation(key,part,value=>{s.n=Math.round(value*c.scale);chart()})&& !get(c.key)?.scroll){$('paper').scrollTop=0}
   if(part==='note'||part==='formula'){
    const step=part==='formula'?2:get(c.key)?.noteStep??s.step;

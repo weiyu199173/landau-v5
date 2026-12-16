@@ -34,11 +34,13 @@ function result(state){
  if(state.phase%360===0)return '同相：相加后的振幅是 '+read(state)+'。';
  return '合成振幅是 '+read(state)+'；试着把相位差调到 180°。';
 }
+function docMenu(){return document.querySelector('.v5Nav')}
 function mount(){
  const id=s=>document.getElementById(s),stage=id('waveStage');
  if(!stage)return;
  const svg=id('wave'),phase=id('phase'),amp=id('secondAmplitude'),link=id('waveEnter'),origin=link.getAttribute('href');
  const initial={phase:90,ratio:100};
+ const presets=Array.from(stage.querySelectorAll('[data-p]')),half=id('halfWave'),waveAnnouncement=id('waveResultAnnouncement');
  let state={...initial},t=0,playing=false,visible=true,frame=0,stamp=0;
  const motion=root.matchMedia('(prefers-reduced-motion: reduce)');
  const motionButton=id('motion'),report=id('why'),shareValue=id('waveShareValue'),shareStatus=id('waveShareStatus');
@@ -55,7 +57,11 @@ function mount(){
   phase.setAttribute('aria-valuetext',state.phase+' 度');
   amp.setAttribute('aria-valuetext',state.ratio+'% 的第一列波振幅');
   carry();
-  if(announce)report.textContent=result(state);
+  const message=result(state);
+  if(report.textContent!==message)report.textContent=message;
+  presets.forEach(button=>button.setAttribute('aria-pressed',String(state.phase===+button.dataset.p)));
+  half.setAttribute('aria-pressed',String(state.ratio===50));
+  if(announce&&waveAnnouncement)waveAnnouncement.textContent=message;
   if(disclose.open)updateShare();
  }
  function updateShare(){
@@ -96,8 +102,8 @@ function mount(){
  id('waveShare').hidden=false;
  phase.addEventListener('input',()=>{state.phase=+phase.value;render(false)});
  amp.addEventListener('input',()=>{state.ratio=+amp.value;render(false)});
- [phase,amp].forEach(el=>el.addEventListener('change',()=>{report.textContent=result(state)}));
- stage.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>set({...state,phase:+b.dataset.p})));
+ [phase,amp].forEach(el=>el.addEventListener('change',()=>render()));
+ presets.forEach(b=>b.addEventListener('click',()=>set({...state,phase:+b.dataset.p})));
  id('halfWave').addEventListener('click',()=>set({...state,ratio:50}));
  id('resetWave').addEventListener('click',()=>{t=0;playing=false;schedule();set({...initial});
   if(root.location.hash.startsWith('#waves/'))root.history.replaceState(root.history.state,'','#waves');
@@ -110,6 +116,10 @@ function mount(){
   updateShare();
   try{await navigator.clipboard.writeText(shareValue.value);shareStatus.textContent='实验链接已复制。'}
   catch{shareValue.focus();shareValue.select();shareStatus.textContent='请复制已选中的链接。'}
+ });
+ const menu=docMenu();
+ if(menu)menu.addEventListener('click',event=>{
+  if(event.target.closest('a[href]')&&menu.open){menu.open=false;menu.querySelector('summary')?.focus({preventScroll:true})}
  });
  root.addEventListener('hashchange',restore);
  root.addEventListener('landau-course-ready',carry);

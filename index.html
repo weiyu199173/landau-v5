@@ -2,14 +2,14 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LANDAU V · 数理炼气篇</title>
 <meta name="description" content="从一个负号，到弯曲的时空。朱纯的交互数理课程。">
-<link rel="stylesheet" href="v4/studio.css?release=8990525fca34">
-<link rel="stylesheet" href="v4/center.css?release=8990525fca34">
-<link rel="stylesheet" href="v4/space.css?release=8990525fca34">
-<link rel="stylesheet" href="sample/assets/katex.css?release=8990525fca34"><link rel="stylesheet" href="v4/reading.css?release=8990525fca34">
-<link rel="stylesheet" href="v4/cinema.css?release=8990525fca34">
-<link rel="stylesheet" href="v5/experience.css?release=8990525fca34">
-<link rel="stylesheet" href="v5/reading-map.css?release=8990525fca34">
-<meta name="landau-release" content="8990525fca34">
+<link rel="stylesheet" href="v4/studio.css?release=53b57b39ed94">
+<link rel="stylesheet" href="v4/center.css?release=53b57b39ed94">
+<link rel="stylesheet" href="v4/space.css?release=53b57b39ed94">
+<link rel="stylesheet" href="sample/assets/katex.css?release=53b57b39ed94"><link rel="stylesheet" href="v4/reading.css?release=53b57b39ed94">
+<link rel="stylesheet" href="v4/cinema.css?release=53b57b39ed94">
+<link rel="stylesheet" href="v5/experience.css?release=53b57b39ed94">
+<link rel="stylesheet" href="v5/reading-map.css?release=53b57b39ed94">
+<meta name="landau-release" content="53b57b39ed94">
 <body>
 <a class="v5Skip" href="#waves">跳到波形实验</a><header class="v5Header"><a class="brand" href="index.html#home"><i>◎</i> LANDAU <em>V</em></a><nav aria-label="主要页面"><a href="#lessons">互动课程</a><a href="#waves">实验室</a><a href="#books">全书</a><a href="#me">我的学习</a></nav><details class="v5Nav"><summary>菜单</summary><nav aria-label="站点菜单"><a href="#home">首页</a><a href="#waves">波形实验</a><a href="#lessons">互动课程</a><a href="#books">全书目录</a><a href="#me">我的学习</a></nav></details><a id="courseBack" href="#lessons">← 返回课程</a><a class="go" id="resume" href="sample/L0-01.html">开始学习 ↗</a></header>
 <div id="saveAlert" role="alert" hidden></div>
@@ -29,10 +29,10 @@
 <div class="v5Inputs"><label for="phase">相位差 <output id="angle" aria-live="off">90°</output></label><input id="phase" type="range" min="0" max="360" value="90" disabled>
 <label for="secondAmplitude">第二列振幅 <output id="ratio" aria-live="off">1.00 A</output></label><input id="secondAmplitude" type="range" min="0" max="100" value="100" disabled></div>
 <div class="v5Presets" role="group" aria-label="波形快捷操作"><button type="button" data-p="0" disabled>0°</button><button type="button" data-p="180" disabled>180°</button><button type="button" data-p="360" disabled>360°</button><button type="button" id="halfWave" disabled>振幅减半</button></div>
-<p id="why" class="v5Evidence" role="status">A 为第一列振幅。此刻合成振幅约为第一列的 1.41 倍。</p><p id="waveReplayNotice" class="v5Replay" role="status"></p>
+<p id="why" class="v5Evidence">A 为第一列振幅。此刻合成振幅约为第一列的 1.41 倍。</p><span class="v5SrOnly" id="waveResultAnnouncement" role="status"></span><p id="waveReplayNotice" class="v5Replay" role="status"></p>
 <noscript><p>这是 90° 的静态对照。若等幅且反相，每点的位移相反，合成振幅为零；若第二列减半，剩下 0.50 A。</p></noscript>
-<div class="v5StageActions"><a id="waveEnter" href="sample/L0-15.html">进《一列波，四个字母》 ↗</a><button type="button" id="motion" disabled>播放波形</button><button type="button" id="stepWave" disabled>前进一步</button><button type="button" id="resetWave" disabled>复位</button></div>
-<div id="waveShare" hidden><details id="waveSharePanel"><summary>分享这个实验状态</summary><p>只分享已显示的相位差和相对振幅，不包含笔记、答案或学习记录。</p><label for="waveShareValue">可复现链接</label><div class="v5ShareInput"><input id="waveShareValue" type="url" readonly><button type="button" id="waveCopy">复制</button></div><p role="status" id="waveShareStatus"></p></details></div>
+<div class="v5StageActions"><a id="waveEnter" href="sample/L0-15.html">进《一列波，四个字母》 ↗</a><button type="button" id="motion" data-v5-icon="play" disabled>播放波形</button><button type="button" id="stepWave" data-v5-icon="step" disabled>前进一步</button><button type="button" id="resetWave" data-v5-icon="reset" disabled>复位</button></div>
+<div id="waveShare" hidden><details id="waveSharePanel"><summary>分享这个实验状态</summary><p>只分享已显示的相位差和相对振幅，不包含笔记、答案或学习记录。</p><label for="waveShareValue">可复现链接</label><div class="v5ShareInput"><input id="waveShareValue" type="url" readonly><button type="button" id="waveCopy" data-v5-icon="link">复制</button></div><p role="status" id="waveShareStatus"></p></details></div>
 </div></div>
 </div></div></div>
 <section id="v5Cross" class="wrap"><div class="eyebrow">02　/　跨卷入口</div><h2>下一镜，换一种看法。</h2>
@@ -48,20 +48,20 @@
 <div class="readerLinks"><a href="search.html">检索教材正文 ↗</a><a href="symbols.html">查看符号表 ↗</a><a href="spec.html">阅读与操作说明 ↗</a></div><div id="volumes" aria-label="八卷教材目录"><a class="reel" data-film="0" href="sample/index.html"><em>01</em>　从数轴到波　↗</a><a class="reel" data-film="1" href="vol2/index.html"><em>02</em>　从极限到方程　↗</a><a class="reel" data-film="2" href="vol3/index.html"><em>03</em>　从约束到相空间　↗</a><a class="reel" data-film="3" href="vol4/index.html"><em>04</em>　从复平面到特殊函数　↗</a><a class="reel" data-film="4" href="vol5/index.html"><em>05</em>　从光速到四维时空　↗</a><a class="reel" data-film="5" href="vol6/index.html"><em>06</em>　从场到电磁波　↗</a><a class="reel" data-film="6" href="vol7/index.html"><em>07</em>　从等效原理到弯曲时空　↗</a><a class="reel" data-film="7" href="vol8/index.html"><em>08</em>　从作用量到场方程　↗</a></div></section>
 <footer class="wrap">LANDAU V　·　数理炼气篇　 /　朱纯 著　　<a href="#home">返回顶部 ↑</a></footer></main>
 <main id="desk" hidden>
-<div class="bar"><button id="toc" aria-controls="left" aria-expanded="false">☰ 目录</button><b id="crumb"></b><button id="focusMode">专注</button><button id="tools" aria-controls="right" aria-expanded="false">工具栏</button></div>
+<div class="bar"><button id="toc" data-v5-icon="outline" aria-controls="left" aria-expanded="false">目录</button><b id="crumb"></b><button id="focusMode" data-v5-icon="focus">专注</button><button id="tools" data-v5-icon="tools" aria-controls="right" aria-expanded="false">工具栏</button></div>
 <div class="readingModes" role="group" aria-label="阅读方式">
 <button data-read="guide">互动导学</button><button data-read="text">教材原文</button><button data-read="pair">对照阅读</button>
 <button id="pinText">定位原文段落</button><a id="fullText">独立阅读 ↗</a></div>
 <div class="columns"><aside id="left" aria-label="本课步骤与目录"></aside><article id="paper" tabindex="-1"></article><div id="original"></div><aside id="right" aria-label="课堂工具"></aside></div></main>
 <noscript>互动实验需要 JavaScript。<a href="sample/index.html">阅读第一卷</a></noscript>
-<script src="v5/experience.js?release=8990525fca34"></script>
-<script src="v4/catalog.js?release=8990525fca34"></script>
-<script src="v4/learning.js?release=8990525fca34"></script>
-<script src="v4/center.js?release=8990525fca34"></script>
-<script src="v4/courses.js?release=8990525fca34"></script>
-<script src="v4/experiments.js?release=8990525fca34"></script>
-<script src="sample/assets/katex.min.js?release=8990525fca34"></script><script src="v4/math.js?release=8990525fca34"></script><script src="v4/reading.js?release=8990525fca34"></script>
-<script src="v4/cinema.js?release=8990525fca34"></script><script src="v4/studio.js?release=8990525fca34"></script>
-<script src="v5/worksheets.generated.js?release=8990525fca34"></script>
-<script src="v5/lesson-map.generated.js?release=8990525fca34"></script>
-<script src="v5/reading-map.js?release=8990525fca34"></script></body></html>
+<script src="v5/experience.js?release=53b57b39ed94"></script>
+<script src="v4/catalog.js?release=53b57b39ed94"></script>
+<script src="v4/learning.js?release=53b57b39ed94"></script>
+<script src="v4/center.js?release=53b57b39ed94"></script>
+<script src="v4/courses.js?release=53b57b39ed94"></script>
+<script src="v4/experiments.js?release=53b57b39ed94"></script>
+<script src="sample/assets/katex.min.js?release=53b57b39ed94"></script><script src="v4/math.js?release=53b57b39ed94"></script><script src="v4/reading.js?release=53b57b39ed94"></script>
+<script src="v4/cinema.js?release=53b57b39ed94"></script><script src="v4/studio.js?release=53b57b39ed94"></script>
+<script src="v5/worksheets.generated.js?release=53b57b39ed94"></script>
+<script src="v5/lesson-map.generated.js?release=53b57b39ed94"></script>
+<script src="v5/reading-map.js?release=53b57b39ed94"></script></body></html>
