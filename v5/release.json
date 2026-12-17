@@ -1,7 +1,7 @@
 {
   "format": "landau-v5-release",
   "version": 1,
-  "release": "41af3b2ea527",
+  "release": "27630950dfd3",
   "volumes": [
     "sample/index.html",
     "vol2/index.html",
@@ -24,7 +24,7 @@
     "data/search-index.js": "ee5399ca9cebc882a54420277ae73f5398b7b78c91a4a526af0ddf846da6e795",
     "notes/notes.css": "f9a6d184b64090a6df1e2203b8e07bf41920529ece84ea2c5120dc4870695ccb",
     "notes/store.js": "dfe81f458c22a33b3e7d178ead07c54edc6481c195afad8a646609fa1e70f26d",
-    "sample/assets/base.css": "700d8000e6ca10d89e5460df0839370db3a1313c415227905d8fd801e6a4db03",
+    "sample/assets/base.css": "f5ea38d183af837840149f189aa4120d2be3b60ac4fdef1fd6049b1a2c6c4b9d",
     "sample/assets/katex.css": "3dc63c3f2b93f3a8e1f492640a5fea96553119fb790e1f5cfecb409fbaa8237c",
     "sample/assets/katex.min.js": "2ec26e326d3b141856db1c4d46c07ac3618923c7032d4fcf65f66718ea5cda00",
     "v4/catalog.js": "8197ab9d8e5a6ade462a1027c4df3ec67d4b4442e156b59c3753a98eb09b8a4d",
@@ -161,12 +161,12 @@
     "v5/vol7-labs.js": "ee19c4026c39222f92cf0b83758dbb373cac5b2ff6f5a6382209b2395e0af613",
     "v5/vol8-labs.js": "20c7ca3b169ad4898b2e9a0af07594f2705ba3184b983f8f4dda903a7114164d",
     "v5/worksheets.generated.js": "63fb4cfcf789a693b9c20e6d1a90c4b466a42439e24571e05154b0e266a67286",
-    "vol2/assets/base.css": "4e922c9a2979bffba678ebfabb5ba5b09b550cf1cba72a1b9554217df5749916",
-    "vol3/assets/base.css": "591fe310c9049b00e64416488a57630a2b3b2fddc15c36bf37c15d198e965e06",
-    "vol4/assets/base.css": "0e69a7961d8115e5b541e6846d70c07413666656d6ada62173c0fe5bfdb907fc",
-    "vol5/assets/base.css": "5de8815fd844e64be6883f41e5158e227bd2ef9b9960fccaa5ec551890749d5d",
-    "vol6/assets/base.css": "01cdb5b0f1d62e93b972679201b1c1e2ee11bd1577a2772638b46abc0e1bd6e5",
-    "vol7/assets/base.css": "c90bdc74bc66c5f14ecc016d534e0df90b7e31dbfb2e737d6a257bccf3048e8f",
-    "vol8/assets/base.css": "119fba79ba655c48b8630999dfba815420aac3a8a0be523e9d4feecfe72cfcc0"
+    "vol2/assets/base.css": "a6f1ccdff96961437e27bd040ec3549de9c16d32b005dfccdd19675b6c1b83f9",
+    "vol3/assets/base.css": "955a8416809aaaa2696d2cd6bd1357153205fc636df71c8aea36f06f1be3c3c0",
+    "vol4/assets/base.css": "a63ba28f9b61ac9b0c236451ae136d55f29b19e4c90836842e2c457b8e681e5c",
+    "vol5/assets/base.css": "590df0bed532ed7896a176ee224f1d5e50199f444708b2575b784e2d6df05d7e",
+    "vol6/assets/base.css": "cf61b498a08fcd502e7665841b7808cac74745304cef2c418e920735a2dcca5b",
+    "vol7/assets/base.css": "a3619f09327686cc4a0f9db8309a0e8d6c66dbf84df67900b1de7b855dcf79b1",
+    "vol8/assets/base.css": "30038710a3db2da59968c2a6509244acce6a5d51cb0d49b9003ae8a571d6804e"
   }
 }

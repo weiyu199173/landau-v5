@@ -429,7 +429,10 @@ details.sol .a p{margin-bottom:.55em}
 .checklist li::before{content:"□"; position:absolute; left:0; color:var(--teal); font-family:var(--mono)}
 
 @media (prefers-reduced-motion: reduce){
-  *{animation-duration:.001ms !important; transition-duration:.001ms !important}
+  /* Leave the article static without starting sub-millisecond transitions
+     on every node: older WebKit can crash during narrow reader layout. */
+  .btn,.wbtn,.lesson-nav a,.term{transition:none}
+  input[type="range"]::-webkit-slider-thumb{transition:none}
   html{scroll-behavior:auto}
 }
 
