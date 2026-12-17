@@ -87,7 +87,7 @@
 
 <p>先沿 \(\mu\) 搬一小步再沿 \(\nu\) 搬，与反过来搬，结果不一样。这个“不一样”可以精确算出来：连续作用两次<span class="term" data-cat="C" data-term="t-vol07-0089" data-block="17" data-start="61" data-end="65" tabindex="0">协变导数</span>，相减。</p>
 
-<p>第一次：\(\nabla_{\nu}V^{\rho}=\partial_{\nu}V^{\rho}+\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}\)。再作用一次 \(\nabla_{\mu}\)，注意它对 \(V\) 的部分加 \(\Gamma^{\rho}{}_{\mu\lambda}\)，对 \(\Gamma\) 这个“<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="18" data-start="178" data-end="180" tabindex="0">标量</span>系数”只加普通偏导：</p>
+<p>第一次：\(\nabla_{\nu}V^{\rho}=\partial_{\nu}V^{\rho}+\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}\)。把它视作沿坐标方向求出的向量，再作用一次 \(\nabla_{\mu}\)，注意它对 \(V\) 的部分加 \(\Gamma^{\rho}{}_{\mu\lambda}\)，对 \(\Gamma\) 这个“<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="18" data-start="178" data-end="180" tabindex="0">标量</span>系数”只加普通偏导：</p>
 
 <div class="eq wide" id="eq-7-1-6-03">
   \[
@@ -134,7 +134,7 @@
 
 <h2 id="s-L6-06-04"><span class="term" data-cat="C" data-term="t-vol07-0012" data-block="26" data-start="0" data-end="2" tabindex="0">球面</span>上算到底</h2>
 
-<p>单位球面的<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="27" data-start="5" data-end="7" tabindex="0">度规</span> \(\mathrm ds^{2}=\mathrm d\theta^{2}+\sin^{2}\theta\,\mathrm d\phi^{2}\)，非零的<span class="term" data-cat="C" data-term="t-vol07-0091" data-block="27" data-start="84" data-end="86" tabindex="0">联络</span>只有两个：</p>
+<p>单位球面的<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="27" data-start="5" data-end="7" tabindex="0">度规</span> \(\mathrm ds^{2}=\mathrm d\theta^{2}+\sin^{2}\theta\,\mathrm d\phi^{2}\)，非零的<span class="term" data-cat="C" data-term="t-vol07-0091" data-block="27" data-start="84" data-end="86" tabindex="0">联络</span>有两类：</p>
 
 <div class="eq" id="eq-7-1-6-06">
   \[ \Gamma^{\theta}{}_{\phi\phi}=-\sin\theta\cos\theta,\qquad
@@ -189,12 +189,12 @@
   <div class="lab-stage">
     <svg viewBox="0 0 720 380" role="img" aria-label="球面上某一纬度处的小坐标网格，以及黎曼分量和曲率随纬度与半径的读数"><title>球面上某一纬度处的小坐标网格，以及黎曼分量和曲率随纬度与半径的读数</title><desc>球面上某一纬度处的小坐标网格，以及黎曼分量和曲率随纬度与半径的读数</desc><g><circle cx="300" cy="195" r="148" fill="none" stroke="var(--muted)" stroke-width="1.1"></circle><ellipse cx="300" cy="195" rx="148" ry="44.4" fill="none" stroke="var(--rule-soft)" stroke-width="1"></ellipse><line x1="300" y1="39" x2="300" y2="351" stroke="var(--rule-soft)" stroke-width="1"></line><text x="296" y="33" font-size="11" fill="var(--muted)">N</text></g><g><path d="M 275.1 90.3 L 268.3 131.2 L 329.1 131.2 L 322.8 90.3 Z" fill="rgba(31,92,95,.16)" stroke="var(--accent)" stroke-width="1.6"></path><circle cx="275.12399142023304" cy="90.34819638439097" r="3" fill="var(--red)"></circle></g></svg>
   </div>
-  <figcaption class="lab-foot"><p>青色小块是一个 \(\mathrm d\theta\times\mathrm d\phi\) 的坐标网格，它的形状随纬度变：赤道附近接近正方形，靠近两极被挤扁。分量 \(R_{\theta\phi\theta\phi}=a^{2}\sin^{2}\theta\) 也跟着变，\(\theta=90^\circ\) 时最大，两极处为零。但 \(R^{\phi}{}_{\theta\phi\theta}=1\) 始终是 \(1\)，<span class="term" data-cat="C" data-term="t-vol07-0118" data-block="36" data-start="215" data-end="219" tabindex="0">标量曲率</span> \(R=2/a^{2}\) 也处处相同——球面每一处的弯曲程度一样，变的只是“用角度当尺子”这件事。把 \(a\) 拉大，分量按 \(a^{2}\) 涨，曲率按 \(1/a^{2}\) 落：同一个形状，放大之后曲率变小。</p></figcaption>
+  <figcaption class="lab-foot"><p>青色小块是一个 \(\mathrm d\theta\times\mathrm d\phi\) 的坐标网格，它的形状随纬度变：赤道附近接近正方形，靠近两极被挤扁。分量 \(R_{\theta\phi\theta\phi}=a^{2}\sin^{2}\theta\) 也跟着变，\(\theta=90^\circ\) 时最大，两极处为零。但在经纬坐标有效的区域 \(R^{\phi}{}_{\theta\phi\theta}=1\)，<span class="term" data-cat="C" data-term="t-vol07-0118" data-block="36" data-start="215" data-end="219" tabindex="0">标量曲率</span> \(R=2/a^{2}\) 也处处相同——球面每一处的弯曲程度一样，变的只是“用角度当尺子”这件事。把 \(a\) 拉大，分量按 \(a^{2}\) 涨，曲率按 \(1/a^{2}\) 落：同一个形状，放大之后曲率变小。</p></figcaption>
 </figure>
 
 <h2 id="s-L6-06-05"><span class="term" data-cat="P" data-term="t-vol07-0117" data-block="37" data-start="0" data-end="2" tabindex="0">黎曼</span>为零，才是真的平</h2>
 
-<p><span class="term" data-cat="C" data-term="t-vol07-0067" data-block="38" data-start="0" data-end="4" tabindex="0">黎曼张量</span>全部分量为零，当且仅当空间平直。这句话两头都要证：若存在<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="38" data-start="32" data-end="34" tabindex="0">坐标</span>使<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="38" data-start="35" data-end="37" tabindex="0">度规</span>为 \(\eta_{\mu\nu}\)，那里 \(\Gamma=0\)、黎曼为零，而<span class="term" data-cat="C" data-term="t-vol07-0021" data-block="38" data-start="79" data-end="81" tabindex="0">张量</span>在一个坐标里为零就在所有坐标里为零；反过来，若黎曼处处为零，可以沿<span class="term" data-cat="C" data-term="t-vol07-0022" data-block="38" data-start="114" data-end="117" tabindex="0">测地线</span><span class="term" data-cat="C" data-term="t-vol07-0095" data-block="38" data-start="117" data-end="121" tabindex="0">平行移动</span>一组正交标架，构造出全局的笛卡尔坐标。判据是坐标无关的，这一点 \(\Gamma\) 做不到。</p>
+<p><span class="term" data-cat="C" data-term="t-vol07-0067" data-block="38" data-start="0" data-end="4" tabindex="0">黎曼张量</span>全部分量为零，当且仅当空间平直。这句话两头都要证：若存在<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="38" data-start="32" data-end="34" tabindex="0">坐标</span>使<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="38" data-start="35" data-end="37" tabindex="0">度规</span>为 \(\eta_{\mu\nu}\)，那里 \(\Gamma=0\)、黎曼为零，而<span class="term" data-cat="C" data-term="t-vol07-0021" data-block="38" data-start="79" data-end="81" tabindex="0">张量</span>在一个坐标里为零就在所有坐标里为零；反过来，若黎曼处处为零，可以沿<span class="term" data-cat="C" data-term="t-vol07-0022" data-block="38" data-start="114" data-end="117" tabindex="0">测地线</span><span class="term" data-cat="C" data-term="t-vol07-0095" data-block="38" data-start="117" data-end="121" tabindex="0">平行移动</span>一组正交标架，在足够小的单连通邻域构造平直坐标；全局还可能有非平凡拓扑与和乐。判据是坐标无关的，这一点 \(\Gamma\) 做不到。</p>
 
 <p>反过来不成立的是另一句话：<span class="term" data-cat="C" data-term="t-vol07-0036" data-block="39" data-start="13" data-end="17" tabindex="0">里奇张量</span>为零，不代表黎曼为零。<span class="term" data-cat="P" data-term="t-vol07-0119" data-block="39" data-start="28" data-end="30" tabindex="0">里奇</span>是黎曼的一个<span class="term" data-cat="C" data-term="t-vol07-0063" data-block="39" data-start="36" data-end="38" tabindex="0">缩并</span>（下一章细讲），它只取走一部分信息；剩下的“<span class="term" data-cat="C" data-term="t-vol07-0120" data-block="39" data-start="60" data-end="62" tabindex="0">无迹</span>部分”是<span class="term" data-cat="C" data-term="t-vol07-0121" data-block="39" data-start="66" data-end="70" tabindex="0">外尔张量</span>。<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="39" data-start="71" data-end="73" tabindex="0">真空</span>中 \(R_{\mu\nu}=0\)，外尔张量仍可非零，<span class="term" data-cat="C" data-term="t-vol07-0049" data-block="39" data-start="101" data-end="104" tabindex="0">引力波</span>就是它在传播。把“里奇为零”当成“时空平直”，会漏掉整个引力波章节。</p>
 
@@ -213,13 +213,13 @@
 <figure class="lab" id="fig-deviation">
   <div class="lab-head"><span class="fig-no">图 1-19</span><h3>两条测地线的间距：汇聚、平行、发散</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 360" role="img" aria-label="两条相邻测地线的间距随弧长变化，球面上汇聚、平面上平行、双曲面上发散"><title>两条相邻测地线的间距随弧长变化，球面上汇聚、平面上平行、双曲面上发散</title><desc>两条相邻测地线的间距随弧长变化，球面上汇聚、平面上平行、双曲面上发散</desc></svg></div><div class="lab-controls">
-    <div class="ctrl"><label for="s-sarc">沿测地线走过的弧长 s/a <output id="o-sarc">0.6</output></label><input id="s-sarc" type="range" min="0" max="1.5" step="0.01" value="0.6" data-dp="2"></div>
+    <div class="ctrl"><label for="s-sarc">沿测地线走过的弧长 s/a <output id="o-sarc">0.6</output></label><input id="s-sarc" type="range" min="0" max="1.5707963267948966" step="any" value="0.6" data-dp="3"></div>
     <div class="ctrl" style="flex:1 1 250px"><label>曲面的符号</label>
       <div class="seg"><button type="button" style="white-space:nowrap" id="b-sph" aria-pressed="true">球面 K&gt;0</button><button type="button" style="white-space:nowrap" id="b-flat" aria-pressed="false">平面 K=0</button><button type="button" style="white-space:nowrap" id="b-hyp" aria-pressed="false">马鞍 K&lt;0</button></div>
     </div>
     <div class="readout" id="deviation-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>初始间距归一为 \(1\)。球面上 \(\xi/\xi_{0}=\cos(s/a)\)，走到 \(s/a=\pi/2\) 时两条线相交；平面上恒为 \(1\)；马鞍面上 \(\xi/\xi_{0}=\cosh(s/a)\)，越走越开。三种曲面对应的不是三种力，而是三种“平行线会不会一直平行”。读数里的相对加速度 \(-\xi/a^{2}\) 就是测地偏离方程在二维的写法，负号表示指向对方。</p></figcaption>
+  <figcaption class="lab-foot"><p>初始间距归一为 \(1\)。球面上 \(\xi/\xi_{0}=\cos(s/a)\)，走到 \(s/a=\pi/2\) 时两条线相交；平面上恒为 \(1\)；马鞍面上 \(\xi/\xi_{0}=\cosh(s/a)\)，越走越开。三种曲面对应的不是三种力，而是三种“平行线会不会一直平行”。滑块按 End 可到达 \(s/a=\pi/2\)。以空间弧长为参数，读数里的二阶变化率 \(-K\xi\) 就是二维测地偏离方程的右端，只有 \(K>0\) 时与正间隔反向；这里不是时间加速度。</p></figcaption>
 </figure>
 
 <p><span class="term" data-cat="P" data-term="t-vol07-0018" data-block="46" data-start="0" data-end="2" tabindex="0">牛顿</span>那边也有对应的东西。两个自由下落的质点，间隔 \(\xi^{j}\)，相对加速度是 \(-\partial_{i}\partial_{j}\Phi\,\xi^{j}\)。<span class="term" data-cat="C" data-term="t-vol07-0008" data-block="46" data-start="87" data-end="89" tabindex="0">潮汐</span>为零当且仅当 \(\partial_{i}\partial_{j}\Phi=0\)；黎曼为零当且仅当时空平直。两者在<span class="term" data-cat="C" data-term="t-vol07-0110" data-block="46" data-start="147" data-end="149" tabindex="0">弱场</span>下逐项对应，这件事在 L6-11 会算清楚。现在只需要记住结论：潮汐就是黎曼，黎曼就是潮汐。</p>
@@ -1066,7 +1066,8 @@
       }
       el('path', {d:d1, fill:'none', stroke:'var(--accent)', 'stroke-width':'2'}, gDyn);
       el('path', {d:d2, fill:'none', stroke:'var(--red)', 'stroke-width':'2'}, gDyn);
-      var rr = ratio(q);
+      var isEnd = Math.abs(q-Math.PI/2)<1e-12;
+      var rr = isEnd && mode === 'sph' ? 0 : ratio(q);
       var yend = Y0 + (Y1 - Y0);
       var sepEnd = 56 * rr;
       el('line', {x1:X0 - sepEnd / 2, y1:yend, x2:X0 + sepEnd / 2, y2:yend, stroke:'var(--warm)', 'stroke-width':'1', 'stroke-dasharray':'3 3'}, gDyn);
@@ -1074,9 +1075,10 @@
 
       var word = rr > 1.02 ? '发散' : (rr < 0.98 ? '汇聚' : '保持平行');
       var acc = mode === 'flat' ? 0 : (mode === 'hyp' ? rr : -rr);
+      if (isEnd) document.getElementById('o-sarc').textContent = 'π/2';
       document.getElementById('deviation-read').innerHTML =
-        's/a = ' + num(q, 2) + '　ξ/ξ₀ = <b>' + num(rr, 3) + '</b>　' + word +
-        '　相对加速度 ≈ ' + num(acc, 3) + ' × (ξ₀/a²)';
+        's/a = ' + (isEnd ? 'π/2' : num(q, 3)) + '　ξ/ξ₀ = <b>' + num(rr, 3) + '</b>　' + word +
+        '　对弧长的二阶变化率 ≈ ' + num(acc, 3) + ' × (ξ₀/a²)';
     }
 
     function setMode(m, id){

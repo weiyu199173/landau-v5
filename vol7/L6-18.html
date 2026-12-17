@@ -52,7 +52,7 @@
 
 <p>“大尺度上处处一样”不是哲学表态，是观测归纳。星系巡天在几亿<span class="term" data-cat="C" data-term="t-vol07-0237" data-block="5" data-start="30" data-end="32" tabindex="0">光年</span>的尺度上计数，<span class="term" data-cat="C" data-term="t-vol07-0126" data-block="5" data-start="39" data-end="41" tabindex="0">密度</span>起伏降到百分之几；微波背景的<span class="term" data-cat="C" data-term="t-vol07-0213" data-block="5" data-start="55" data-end="57" tabindex="0">温度</span>各向异性只有十万分之一。把这两件事推到极致，就得到<span class="term" data-cat="C" data-term="t-vol07-0236" data-block="5" data-start="82" data-end="87" tabindex="0">宇宙学原理</span>：存在一族观者，他们看到的宇宙各向同性；再假设我们不在特殊位置，各向同性对每个这样的观者都成立，于是处处均匀。</p>
 
-<p>数学上，满足“处处均匀、各向同性”的三维空间只有三种，它们共用一个形式：</p>
+<p>数学上，“处处均匀、各向同性”给三种常曲率局部几何。下文的有限与无限体积说法指通常采用的单连通空间，它们共用一个局部形式：</p>
 
 <div class="eq" id="eq-7-4-18-01">
   \[ \mathrm ds^{2}=c^{2}\mathrm dt^{2}
@@ -64,14 +64,14 @@
 
 <p>三种 \(k\) 对应三种几何。<b>\(k=0\)：</b>平直的欧氏空间，三角形内角和 \(180^\circ\)，体积无限。<b>\(k=+1\)：</b>三维<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="8" data-start="69" data-end="71" tabindex="0">球面</span>，三角形内角和大于 \(180^\circ\)，体积有限，沿一个方向一直走会回到出发点——二维球面上一只蚂蚁沿着<span class="term" data-cat="C" data-term="t-vol07-0097" data-block="8" data-start="127" data-end="129" tabindex="0">大圆</span>走，就是这个情形升一维。<b>\(k=-1\)：</b>三维双曲空间，内角和小于 \(180^\circ\)，体积无限，平行线会发散。空间的<span class="term" data-cat="C" data-term="t-vol07-0238" data-block="8" data-start="192" data-end="196" tabindex="0">曲率半径</span>是 \(a/\sqrt{|k|}\)，曲率<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="8" data-start="217" data-end="219" tabindex="0">标量</span>正比于 \(k/a^{2}\)。</p>
 
-<p>那个 \(k/a^{2}\) 值得多看一秒。它随 \(a\) 增大而变小：膨胀会把曲率“稀释”掉。反过来说，越往回走，\(a\) 越小，曲率项越重要。这就是为什么早期宇宙对 \(k\) 极其敏感，而今天测出来 \(k\) 与 0 在误差内不可分——平坦像是一个被膨胀放大出来的结果，至于为什么初始就这么平，是下一课之后的话题。</p>
+<p>\(k/a^2\) 是空间曲率的绝对标度。往过去看它可以变大，但在弗里德曼方程中相对于物质 \(a^{-3}\) 或辐射 \(a^{-4}\) 的贡献反而变小；几何曲率的绝对值和它在膨胀收支中的份额要分开。</p>
 
 <h2 id="s-L6-18-02"><span class="term" data-cat="T" data-term="t-vol07-0239" data-block="10" data-start="0" data-end="4" tabindex="0">哈勃定律</span>：给 d = a r 求一次导</h2>
 
-<p>把物理距离写成 \(d=a(t)\,r\)：\(r\) 是钉在星系上的<span class="term" data-cat="C" data-term="t-vol07-0232" data-block="11" data-start="35" data-end="39" tabindex="0">共动坐标</span>，膨胀不改变它；\(a\) 是<span class="term" data-cat="C" data-term="t-vol07-0145" data-block="11" data-start="54" data-end="58" tabindex="0">尺度因子</span>。\(r\) 是常数，对时间求导只剩 \(a\) 在变，于是</p>
+<p>对同一宇宙时刻的共动星系，取径向距离 \(d=a(t)\chi\)，其中 \(\chi=\int_0^r\mathrm dr^\prime/\sqrt{1-k(r^\prime)^2}\) 是共动径向距离；仅在平坦情形才有 \(\chi=r\)。对时间求导时固定 \(\chi\)，只剩 \(a\) 在变：</p>
 
 <div class="eq" id="eq-7-4-18-02">
-  \[ \dot d=\dot a\,r=\frac{\dot a}{a}\,d\equiv H d,
+  \[ \dot d=\dot a\,\chi=\frac{\dot a}{a}\,d\equiv H d,
      \qquad H\equiv\frac{\dot a}{a}. \]
 </div>
 
@@ -125,9 +125,9 @@
 
 <p><span class="term" data-cat="C" data-term="t-vol07-0001" data-block="26" data-start="0" data-end="2" tabindex="0">度规</span>里的 \(t\) 是什么时间？取一个随宇宙一起膨胀的观者，他的空间<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="26" data-start="35" data-end="37" tabindex="0">坐标</span> \(r,\theta,\phi\) 不变，于是 \(\mathrm dr=\mathrm d\theta=\mathrm d\phi=0\)，线元只剩 \(\mathrm ds^{2}=c^{2}\mathrm dt^{2}\)。也就是说，\(t\) 就是这个观者的<span class="term" data-cat="C" data-term="t-vol07-0054" data-block="26" data-start="171" data-end="174" tabindex="0">固有时</span>。因为处处<span class="term" data-cat="C" data-term="t-vol07-0020" data-block="26" data-start="179" data-end="181" tabindex="0">均匀</span>，所有这样的观者的钟可以同步，全宇宙共用一个 \(t\)，叫宇宙时。这不是“上帝的时间”，而是“每个星系自己的钟”，只是它们读数一致。</p>
 
-<p>星系在共动坐标里基本不动：把它们的 \(r\) 当作常数，误差只有几百 \(\mathrm{km/s}\) 的本动速度，相对于<span class="term" data-cat="C" data-term="t-vol07-0019" data-block="27" data-start="63" data-end="65" tabindex="0">光速</span>是小量。可它们之间的物理距离 \(d=a(t)\,r\) 在变。r 不变、a 变，距离就变——这句话是整个宇宙学的支点。用共动坐标算，星系的坐标速度是零；用<span class="term" data-cat="C" data-term="t-vol07-0196" data-block="27" data-start="143" data-end="147" tabindex="0">固有距离</span>算，\(\mathrm dd/\mathrm dt=H d\)。两个描述不矛盾，问的是不同的量。</p>
+<p>理想共动星系的 \(r\) 和 \(\chi\) 都不变，固有径向距离 \(d=a(t)\chi\) 却能改变。\(Hd\) 是同宇宙时切片上的距离变化率，不是同一事件处的狭义相对论速度；真实星系还有本动速度，近距离时不能一概忽略。</p>
 
-<p>对 \(k\ne0\)，严格说来径向固有距离要在 \(a\int \mathrm dr/\sqrt{1-kr^{2}}\) 里积分，横向距离才是 \(a r\)。小范围里两者的差别是高阶小量；本课统一用 \(d=a r\)，把 \(r\) 理解为“已经积好的<span class="term" data-cat="C" data-term="t-vol07-0245" data-block="28" data-start="129" data-end="133" tabindex="0">共动距离</span>”，这样公式最干净。</p>
+<p>曲率不为零时，径向距离是 \(a\chi\)，而角方向的度规系数给出面积半径 \(ar\)。即使小 \(r\) 时数值近似相同，也不把这两个符号混用。下面平坦网格恰有 \(\chi=r\)。</p>
 
 <figure class="lab" id="fig-comove">
   <div class="lab-head"><span class="fig-no">图 4-06</span><h3>共动网格不动，固有距离随 a 张开</h3></div>
@@ -225,7 +225,7 @@
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="1" data-start="12" data-end="14" data-snippet="哈勃"><button type="button" class="gloss-jump" data-block="1" data-start="12" data-end="14" data-snippet="哈勃">本节开头 · 哈勃</button></li>
-<li class="gloss-occ" data-block="15" data-start="177" data-end="179" data-snippet="哈勃"><button type="button" class="gloss-jump" data-block="15" data-start="177" data-end="179" data-snippet="哈勃">哈勃定律：给 d = a r 求一次导 · 哈勃</button></li>
+<li class="gloss-occ" data-block="15" data-start="177" data-end="179" data-snippet="哈勃"><button type="button" class="gloss-jump" data-block="15" data-start="177" data-end="179" data-snippet="哈勃">哈勃定律：给 d = aχ 求一次导 · 哈勃</button></li>
 <li class="gloss-occ" data-block="47" data-start="103" data-end="105" data-snippet="哈勃"><button type="button" class="gloss-jump" data-block="47" data-start="103" data-end="105" data-snippet="哈勃">练习 · 哈勃</button></li>
 </ul>
 </div></details>

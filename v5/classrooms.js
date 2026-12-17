@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const tables=new Map();
-const editions=Object.freeze({0:['vol1-a','vol1-b','vol1-c'],1:['vol2-a','vol2-b','vol2-c'],2:['vol3-a','vol3-b','vol3-c'],3:['vol4-a','vol4-b','vol4-c'],4:['vol5-a','vol5-b','vol5-c'],5:['vol6-a','vol6-b','vol6-c']});
+const editions=Object.freeze({0:['vol1-a','vol1-b','vol1-c'],1:['vol2-a','vol2-b','vol2-c'],2:['vol3-a','vol3-b','vol3-c'],3:['vol4-a','vol4-b','vol4-c'],4:['vol5-a','vol5-b','vol5-c'],5:['vol6-a','vol6-b','vol6-c'],6:['vol7-a','vol7-b','vol7-c']});
 const make=(doc,tag,text)=>{const el=doc.createElement(tag);if(text)el.textContent=text;return el};
 const add=(parent,tag,text)=>{const el=make(parent.ownerDocument,tag,text);parent.append(el);return el};
 function getTable(volume,doc){
@@ -83,6 +83,7 @@ function mount({paper,course,apply,getReading}){
   root.LandauVol4Lab?.mount(course.key,lab);
   root.LandauVol5Lab?.mount(course.key,lab);
   root.LandauVol6Lab?.mount(course.key,lab);
+  root.LandauVol7Lab?.mount(course.key,lab);
   const route=make(doc,'section');route.className='v5ClassJourney';route.setAttribute('aria-label','教材小节导学');
   add(route,'h3','逐小节做一遍');add(route,'p','先做每节指定的事，再打开证据核对。可随时读对应原文。');
   const sections=add(route,'div');sections.className='v5ClassChapters';
@@ -94,7 +95,13 @@ function mount({paper,course,apply,getReading}){
    const answer=add(item,'details');add(answer,'summary','核对证据');add(answer,'p',s.evidence);
    if(s.check)assessment(item,s.check,'本小节检验');
    const link=add(item,'a','读本小节原文 ↗');link.href=course.url+'/'+course.key+'.html#'+s.anchor;
-   if(/^fig-[a-z0-9-]+$/i.test(s.media??'')){const figure=add(item,'a','打开教材交互图 ↗');figure.href=course.url+'/'+course.key+'.html#'+s.media;}
+   if(/^fig-[a-z0-9-]+$/i.test(s.media??'')){
+    const key=course.key;
+    const controlled=key[1]!=='6'||key==='L6-02'||(
+     {'L6-06':['fig-deviation'],'L6-12':['fig-rs'],'L6-15':['fig-vmass','fig-photon'],'L6-19':['fig-age'],'L6-20':['fig-wacc']}[key]??[]).includes(s.media);
+    const figure=add(item,'a',controlled?'打开教材交互图 ↗':'打开教材参考图 ↗');
+    figure.href=course.url+'/'+key+'.html#'+s.media;
+   }
   }
   const transfer=add(route,'div');transfer.className='v5ClassTransfer';add(transfer,'h4','换个情境再验证');
   assessment(transfer,d.transfer,'迁移检验');

@@ -54,7 +54,7 @@
 
 <p><span class="term" data-cat="C" data-term="t-vol07-0012" data-block="6" data-start="0" data-end="2" tabindex="0">球面</span>是最老实的例子。站在你家附近，地面看起来就是平面，铺一张方格纸就能标<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="6" data-start="36" data-end="38" tabindex="0">坐标</span>，误差随距离平方增长。可没有一张平面地图能保距地盖住整个球面：任何世界地图都把某处拉长或压扁。要覆盖球面，至少两张卡。从北极作球极投影，得到一张缺北极点的卡；从南极再投一次，得到一张缺南极点的卡。两张卡在除去南北两极的整个球面上重叠，重叠区里用一套换标签的规则对接。</p>
 
-<p>这样的对象叫流形：每一点都有一个邻域，同胚于 \(\mathbb R^{n}\) 的开集；这些邻域（坐标卡）光滑地拼接，覆盖整个空间。定义只要求“每点附近像 \(\mathbb R^{n}\)”，不要求“整体像 \(\mathbb R^{n}\)”。四维时空正是如此，不存在一张全局卡同时光滑地盖住黑洞内外——L6-16 会看到<span class="term" data-cat="P" data-term="t-vol07-0040" data-block="7" data-start="164" data-end="167" tabindex="0">史瓦西</span>坐标在<span class="term" data-cat="C" data-term="t-vol07-0041" data-block="7" data-start="170" data-end="172" tabindex="0">视界</span>处失效。</p>
+<p>这样的对象叫流形：每一点都有一个邻域，同胚于 \(\mathbb R^{n}\) 的开集；这些邻域（坐标卡）光滑地拼接，覆盖整个空间。定义只要求“每点附近像 \(\mathbb R^{n}\)”，不要求“整体像 \(\mathbb R^{n}\)”。四维时空也是流形。一张特定坐标卡可能失效，但可换成跨视界的坐标：L6-16 会看到<span class="term" data-cat="P" data-term="t-vol07-0040" data-block="7" data-start="164" data-end="167" tabindex="0">史瓦西</span>坐标在<span class="term" data-cat="C" data-term="t-vol07-0041" data-block="7" data-start="170" data-end="172" tabindex="0">视界</span>处失效。</p>
 
 <p>两张卡之间的换算叫<span class="term" data-cat="C" data-term="t-vol07-0042" data-block="8" data-start="9" data-end="13" tabindex="0">微分同胚</span>：\(x'^{\mu}=f^{\mu}(x)\)，\(f\) 光滑、一一，逆也光滑。局部信息全在<span class="term" data-cat="C" data-term="t-vol07-0043" data-block="8" data-start="61" data-end="66" tabindex="0">雅可比矩阵</span>里：</p>
 
@@ -121,7 +121,7 @@
   \[ \mathrm ds^{2}=g_{\mu\nu}(x)\,\mathrm dx^{\mu}\mathrm dx^{\nu}. \]
 </div>
 
-<p>为什么必然是<span class="term" data-cat="C" data-term="t-vol07-0034" data-block="21" data-start="6" data-end="9" tabindex="0">二次型</span>？间隔要对每一小步线性——走两步的间隔是两步之和，不能在一步内部掺入 \(\mathrm dx^{2}\) 之外的高次项；又要对整段可加，才能积分出有限长度。满足这两条的最一般形式就是二次型。\(g_{\mu\nu}\) 的<span class="term" data-cat="C" data-term="t-vol07-0045" data-block="21" data-start="121" data-end="124" tabindex="0">对称性</span>来自 \(\mathrm dx^{\mu}\mathrm dx^{\nu}=\mathrm dx^{\nu}\mathrm dx^{\mu}\)：<span class="term" data-cat="C" data-term="t-vol07-0046" data-block="21" data-start="197" data-end="200" tabindex="0">反对称</span>部分乘上去自动为零，只有对称部分有物理意义，所以不必区分 \(g_{\mu\nu}\) 与 \(g_{\nu\mu}\)。</p>
+<p>度规在每一点作用于一对切矢量，是对称双线性型。把同一个无穷小切位移填进两个输入，得到<span class="term" data-cat="C" data-term="t-vol07-0034" data-block="21" data-start="6" data-end="9" tabindex="0">二次型</span> \(\mathrm ds^2=g_{\mu\nu}\mathrm dx^{\mu}\mathrm dx^{\nu}\)。有限路长要沿路径积分局部范数；类时固有时也沿世界线积分。不是把相邻几步的 \(\mathrm ds^2\) 加起来变成长路的长度。</p>
 
 <p>四维中，\(4\times4\) 矩阵有 16 个元素，对称减掉 6 个，剩 10 个<span class="term" data-cat="C" data-term="t-vol07-0025" data-block="22" data-start="43" data-end="47" tabindex="0">独立分量</span>。这个 10 不是巧合：<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="22" data-start="59" data-end="62" tabindex="0">场方程</span>正好 10 条。10 条里有 4 条是<span class="term" data-cat="T" data-term="t-vol07-0048" data-block="22" data-start="81" data-end="87" tabindex="0">比安基恒等式</span>，独立方程降到 6 条；再扣掉 4 个<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="22" data-start="106" data-end="108" tabindex="0">坐标</span>自由度，真正能传播的只剩 2 个——<span class="term" data-cat="C" data-term="t-vol07-0049" data-block="22" data-start="126" data-end="129" tabindex="0">引力波</span>的两种<span class="term" data-cat="C" data-term="t-vol07-0050" data-block="22" data-start="132" data-end="134" tabindex="0">偏振</span>。这个计数后面还会用到，先记在这里。</p>
 
@@ -304,7 +304,7 @@
 
 <p>另一类叫几何奇点：曲率<span class="term" data-cat="C" data-term="t-vol07-0073" data-block="76" data-start="11" data-end="14" tabindex="0">不变量</span>真的发散，换任何卡都救不了。<span class="term" data-cat="C" data-term="t-vol07-0074" data-block="76" data-start="28" data-end="32" tabindex="0">史瓦西解</span>的 \(r=2M\) 是坐标奇点（<span class="term" data-cat="C" data-term="t-vol07-0041" data-block="76" data-start="49" data-end="51" tabindex="0">视界</span>），\(r=0\) 是几何奇点，L6-16 会用曲率<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="76" data-start="77" data-end="79" tabindex="0">标量</span>把两者分开。看到某个<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="76" data-start="89" data-end="91" tabindex="0">度规</span>分量发散，先别喊“时空坏了”，先问一句：这是哪张卡？</p>
 
-<p>一张卡不够用，是常态而非例外。球面至少两张卡；黑洞外部与内部也需要不同的卡——爱丁顿–芬<span class="term" data-cat="P" data-term="t-vol07-0075" data-block="77" data-start="44" data-end="46" tabindex="0">克尔</span>斯坦、克鲁斯卡尔–塞凯赖什，都是为这件事发明的。<span class="term" data-cat="C" data-term="t-vol07-0038" data-block="77" data-start="70" data-end="72" tabindex="0">流形</span>定义里的“局部卡加拼接”，到了这里成了具体的施工方案。</p>
+<p>一张卡不一定够用。球面至少两张卡；史瓦西坐标在视界处失效，但入射爱丁顿–芬<span class="term" data-cat="P" data-term="t-vol07-0075" data-block="77" data-start="44" data-end="46" tabindex="0">克尔</span>斯坦坐标可同时描述未来事件视界及其两侧，克鲁斯卡尔坐标覆盖最大解析延拓的更大区域。坐标表的边界不一定是物理边界。</p>
 
 <h2 id="s-L6-02-11">边界与常见误解</h2>
 

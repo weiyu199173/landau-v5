@@ -56,7 +56,7 @@
   \[ \mathrm ds^{2}=\mathrm dt^{2}-a^{2}(t)\left[\frac{\mathrm dr^{2}}{1-kr^{2}}+r^{2}\mathrm d\Omega^{2}\right], \]
 </div>
 
-<p>其中 \(a(t)\) 是无量纲的<span class="term" data-cat="C" data-term="t-vol07-0145" data-block="6" data-start="17" data-end="21" tabindex="0">标度因子</span>，\(k=+1,0,-1\) 分别对应<span class="term" data-cat="C" data-term="t-vol07-0287" data-block="6" data-start="40" data-end="42" tabindex="0">闭合</span>、平坦、<span class="term" data-cat="C" data-term="t-vol07-0288" data-block="6" data-start="46" data-end="48" tabindex="0">开放</span>的空间。把这条度规代进<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="6" data-start="59" data-end="65" tabindex="0">爱因斯坦方程</span>，未知函数只剩 \(a(t)\)，偏微分方程塌缩成两个常微分方程：</p>
+<p>其中 \(a(t)\) 是在以曲率半径归一化空间坐标时具有长度量纲的<span class="term" data-cat="C" data-term="t-vol07-0145" data-block="6" data-start="17" data-end="21" tabindex="0">标度因子</span>，\(k=+1,0,-1\) 分别对应<span class="term" data-cat="C" data-term="t-vol07-0287" data-block="6" data-start="40" data-end="42" tabindex="0">闭合</span>、平坦、<span class="term" data-cat="C" data-term="t-vol07-0288" data-block="6" data-start="46" data-end="48" tabindex="0">开放</span>的空间。把这条度规代进<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="6" data-start="59" data-end="65" tabindex="0">爱因斯坦方程</span>，未知函数只剩 \(a(t)\)，偏微分方程塌缩成两个常微分方程：</p>
 
 <div class="eq" id="eq-7-4-19-02">
   \[ H^{2}=\frac{8\pi G}{3}\rho-\frac{k}{a^{2}}+\frac{\Lambda}{3},\qquad
@@ -218,7 +218,7 @@
      =13.3\ \mathrm{Gyr}, \]
 </div>
 
-<p>与恒星年龄对上了。这里必须把三个数分清楚：<span class="term" data-cat="C" data-term="t-vol07-0234" data-block="49" data-start="21" data-end="25" tabindex="0">哈勃时间</span> \(1/H_{0}=14.0\ \mathrm{Gyr}\)，ΛCDM 年龄 \(13.3\ \mathrm{Gyr}\)，纯物质年龄 \(9.3\ \mathrm{Gyr}\)。13.3 与 14.0 只差 4.7%，数值上很接近，但 13.3 不是 \(1/H_{0}\)。\(1/H_{0}\) 是“按今天的膨胀率一直膨胀下去”的线性外推，真实宇宙早年膨胀更快，所以年龄比外推值小。</p>
+<p>与恒星年龄对上了。这里必须把三个数分清楚：<span class="term" data-cat="C" data-term="t-vol07-0234" data-block="49" data-start="21" data-end="25" tabindex="0">哈勃时间</span> \(1/H_{0}=14.0\ \mathrm{Gyr}\)，ΛCDM 年龄 \(13.3\ \mathrm{Gyr}\)，纯物质年龄 \(9.3\ \mathrm{Gyr}\)。13.3 与 14.0 只相差约 5%，数值上很接近，但 13.3 不是 \(1/H_{0}\)。\(1/H_{0}\) 是“按今天的膨胀率一直膨胀下去”的线性外推，真实宇宙早年膨胀更快，所以年龄比外推值小。</p>
 
 <figure class="lab" id="fig-age">
   <div class="lab-head"><span class="fig-no">图 4-09</span><h3>年龄积分随 Ωm：0.31 处落在 13.3 Gyr</h3></div>
@@ -226,10 +226,10 @@
     <div class="ctrl"><label for="s-om">Ωm（今天，取 ΩΛ = 1 − Ωm） <output id="o-om">0.31</output></label><input id="s-om" type="range" min="0.1" max="1" step="0.01" value="0.31" data-dp="2"></div>
     <div class="readout" id="age-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>横轴 \(\Omega_{m}\)，纵轴年龄（Gyr），曲线由 \(t_{0}H_{0}=2\int_{0}^{1}u^{2}\mathrm du/\sqrt{\Omega_{m}+\Omega_{\Lambda}u^{6}}\) 数值积分得到。金色虚线是 \(1/H_{0}=14.0\ \mathrm{Gyr}\)，朱红点是 \(\Omega_{m}=0.31\) 对应的 \(13.3\ \mathrm{Gyr}\)。拖滑块：\(\Omega_{m}\to1\) 时曲线落到 \(2/(3H_{0})=9.3\ \mathrm{Gyr}\)；\(\Omega_{m}\) 变小，年龄上升，并逐渐逼近但不超过 \(1/H_{0}\) 所代表的那条量级线。两者接近是巧合式的接近，不是恒等。</p></figcaption>
+<figcaption class="lab-foot"><p>横轴为今天的 \(\Omega_m\)，纵轴为平坦物质与 Λ 模型年龄。金色虚线是哈勃时间 \(1/H_0\approx14.0\,\mathrm{Gyr}\)，不是上限。拖动到 \(\Omega_m=0.10\)，可读到约 \(17.9\,\mathrm{Gyr}\)，超过虚线；\(\Omega_m=1\) 则是 \(2/(3H_0)\approx9.3\,\mathrm{Gyr}\)。</p></figcaption>
 </figure>
 
-<p>图 4-09 的横轴只走平坦情形 \(\Omega_{k}=0\)，所以 \(\Omega_{\Lambda}=1-\Omega_{m}\) 被滑块绑死。真实宇宙的 \(\Omega_{k}\) 在误差内为零，这条曲线足够用。曲线的形状也值得看一眼：\(\Omega_{m}\) 从 1 降到 0.3，年龄从 9.3 涨到 13.3，涨了约 \(43\%\)；再往 0.1 降，年龄继续升，但升得越来越慢。暗能量越多，早期物质主导的时间越长，年龄越大；可 \(\Omega_{m}\) 太小时，今天的 \(H_{0}\) 又会被暗能量抬高，两种效应部分抵消。</p>
+<p>本图固定 \(H_0\) 且忽略辐射，平坦条件把 \(\Omega_\Lambda\) 设为 \(1-\Omega_m\)。固定 \(0&lt;a&lt;1\)，减小 \(\Omega_m\) 会降低 \(E(a)\)，令年龄积分变大。当 \(\Omega_m\to0^+\) 时，年龄无界增长；纯 Λ 的平直指数模型没有有限的 \(a=0\) 起点。该极限不是实际宇宙的完整膨胀史。</p>
 
 <p>两个<span class="term" data-cat="T" data-term="t-vol07-0249" data-block="53" data-start="2" data-end="8" tabindex="0">弗里德曼方程</span>的前提是严格<span class="term" data-cat="C" data-term="t-vol07-0020" data-block="53" data-start="14" data-end="16" tabindex="0">均匀</span><span class="term" data-cat="C" data-term="t-vol07-0170" data-block="53" data-start="16" data-end="20" tabindex="0">各向同性</span>。真实宇宙在小尺度上成团，星系、空洞、纤维束都不满足；把它们平均掉会碰到“背向平均”问题：平均后的膨胀率与平均<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="53" data-start="75" data-end="77" tabindex="0">度规</span>的膨胀率并不完全相等，差别在非线性尺度上可以到百分之几。要算星系形成，得在 FRW 背景上做微扰，不能把方程直接用在局部。</p>
 
@@ -249,7 +249,7 @@
 
 <p>ΛCDM：把 \(E(z)=\sqrt{0.31(1+z)^{3}+0.69}\) 代入年龄积分。做变量替换 \(a=u^{2}\)，积分变成 \(t_{0}H_{0}=2\int_{0}^{1}u^{2}\mathrm du/\sqrt{0.31+0.69u^{6}}\)，被积函数在 \(u=0\) 处光滑。数值积分（辛普森，400 段）得 \(t_{0}H_{0}=0.955\)，于是 \(t_{0}=0.955\times13.97=13.3\ \mathrm{Gyr}\)。</p>
 
-<p><b>对照：</b>\(1/H_{0}=14.0\ \mathrm{Gyr}\)，比 13.3 大 \(4.7\%\)。这个百分比不是“误差”，而是两种不同定义之间的系统差：一个是线性外推的时间尺度，一个是真实膨胀史积分出来的年龄。<b>要点：</b>说“<span class="term" data-cat="C" data-term="t-vol07-0235" data-block="62" data-start="114" data-end="118" tabindex="0">宇宙年龄</span> 14.0 Gyr”是把量级当成了精确值；精确到两位有效数字应是 13.3 Gyr。</p>
+<p><b>对照：</b>\(1/H_{0}=14.0\ \mathrm{Gyr}\)，约比 13.3 大 5%。这个百分比不是“误差”，而是两种不同定义之间的系统差：一个是线性外推的时间尺度，一个是真实膨胀史积分出来的年龄。<b>要点：</b>说“<span class="term" data-cat="C" data-term="t-vol07-0235" data-block="62" data-start="114" data-end="118" tabindex="0">宇宙年龄</span> 14.0 Gyr”是把量级当成了精确值；本模型按一位小数报告 13.3 Gyr。</p>
 
 <div class="wrong">
   <span class="tag">把 1/H₀ 直接当成宇宙年龄</span>

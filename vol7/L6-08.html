@@ -48,7 +48,7 @@
 
 <p class="lede">办公室的地板上摊着一张世界地图。格陵兰比非洲还大，南极洲被拉成一条横贯底边的白带。这不是制图员偷懒，是<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="3" data-start="51" data-end="53" tabindex="0">球面</span>放不进平面。可如果你只允许自己在球面上量——量三角形的内角和，量一个圆的周长——你照样能发现脚下是弯的，而且量出来的那个“弯的程度”，换任何一张地图都不变。里奇张量想干的事，比这更细一层：它不问“整块曲面有多弯”，它问“在这一点上，一个小球的体积比平直空间里同样半径的球少了多少”。少掉的那一点，恰好可以由十个分量记账。</p>
 
-<h2 id="s-L6-08-01">四种<span class="term" data-cat="C" data-term="t-vol07-0063" data-block="4" data-start="2" data-end="4" tabindex="0">缩并</span>，一种为零</h2>
+<h2 id="s-L6-08-01">三种<span class="term" data-cat="C" data-term="t-vol07-0063" data-block="4" data-start="2" data-end="4" tabindex="0">缩并</span>，一种为零</h2>
 
 <p><span class="term" data-cat="C" data-term="t-vol07-0067" data-block="5" data-start="0" data-end="4" tabindex="0">黎曼张量</span> \(R^{\rho}{}_{\sigma\mu\nu}\) 上上下下四个<span class="term" data-cat="C" data-term="t-vol07-0030" data-block="5" data-start="41" data-end="43" tabindex="0">指标</span>。要把它降成二阶，就得挑一个上指标和一个下指标，令它们同名求和。四个指标里上指标只有 \(\rho\) 一个，所以可挑的只有三对：\((\rho,\sigma)\)、\((\rho,\mu)\)、\((\rho,\nu)\)。三种缩法，结果分别是什么？</p>
 
@@ -99,7 +99,7 @@
   \[ \mathrm ds^{2}=\mathrm d\theta^{2}+\sin^{2}\theta\,\mathrm d\phi^{2}. \]
 </div>
 
-<p>L6-07 已经算过它的非零<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="17" data-start="14" data-end="16" tabindex="0">黎曼</span>分量：\(R^{\theta}{}_{\phi\theta\phi}=\sin^{2}\theta\)、\(R^{\phi}{}_{\theta\phi\theta}=1\)，以及它们的<span class="term" data-cat="C" data-term="t-vol07-0046" data-block="17" data-start="109" data-end="112" tabindex="0">反对称</span>伙伴。这里只做一件事：按定义把 \(\mu\nu\) 取遍 \(\theta\theta\)、\(\phi\phi\)、\(\theta\phi\) 三种，逐项代进去。</p>
+<p>L6-06 已经算过它的非零<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="17" data-start="14" data-end="16" tabindex="0">黎曼</span>分量：\(R^{\theta}{}_{\phi\theta\phi}=\sin^{2}\theta\)、\(R^{\phi}{}_{\theta\phi\theta}=1\)，以及它们的<span class="term" data-cat="C" data-term="t-vol07-0046" data-block="17" data-start="109" data-end="112" tabindex="0">反对称</span>伙伴。这里只做一件事：按定义把 \(\mu\nu\) 取遍 \(\theta\theta\)、\(\phi\phi\)、\(\theta\phi\) 三种，逐项代进去。</p>
 
 <p><b>先算 \(R_{\theta\theta}\)。</b>按定义要让 \(\rho\) 跑遍 \(\theta,\phi\)：</p>
 
@@ -185,17 +185,17 @@
 
 <h2 id="s-L6-08-04">体积账：小球为什么装得少一点</h2>
 
-<p>到这里，\(R=2/a^{2}\) 还只是一个算出来的数。它凭什么值得占据<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="35" data-start="37" data-end="40" tabindex="0">场方程</span>左边的核心位置？答案要回到“测量”上：\(R\) 是某个可以直接用卷尺量出来的东西的一阶系数。</p>
+<p>标量曲率可通过测量正定黎曼空间的小测地球来读取。它出现在体积比的首个修正里，该项与半径平方成正比。</p>
 
-<p>选<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="36" data-start="1" data-end="3" tabindex="0">黎曼</span>正规<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="36" data-start="5" data-end="7" tabindex="0">坐标</span>，在待测点把<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="36" data-start="13" data-end="15" tabindex="0">度规</span>摆成<span class="term" data-cat="P" data-term="t-vol07-0006" data-block="36" data-start="17" data-end="22" tabindex="0">闵可夫斯基</span>形式，一阶导数全为零。度规行列式在这里展开：</p>
+<p>现在取正定<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="36" data-start="1" data-end="3" tabindex="0">黎曼</span>度量。在测量点选正规<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="36" data-start="5" data-end="7" tabindex="0">坐标</span>，使<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="36" data-start="13" data-end="15" tabindex="0">度规</span>在原点为欧氏单位阵，一阶导数全零。令 \(g\) 为度规行列式，有</p>
 
 <div class="eq" id="eq-7-2-8-16">
-  \[ \sqrt{-g}=1-\frac{1}{6}R_{\mu\nu}x^{\mu}x^{\nu}+O(x^{3}). \]
+  \[ \sqrt{g}=1-\frac{1}{6}R_{ij}x^{i}x^{j}+O(|x|^{3}). \]
 </div>
 
-<p>为什么是<span class="term" data-cat="P" data-term="t-vol07-0119" data-block="37" data-start="4" data-end="6" tabindex="0">里奇</span>而不是整个黎曼？因为 \(\sqrt{-g}\) 只对<span class="term" data-cat="C" data-term="t-vol07-0030" data-block="37" data-start="33" data-end="35" tabindex="0">指标</span>对称的部分敏感，而 \(x^{\mu}x^{\nu}\) 本身对称，黎曼里<span class="term" data-cat="C" data-term="t-vol07-0046" data-block="37" data-start="72" data-end="75" tabindex="0">反对称</span>的那些部分一乘就抵消。二十个分量里，只有<span class="term" data-cat="C" data-term="t-vol07-0063" data-block="37" data-start="95" data-end="97" tabindex="0">缩并</span>过的十个能在这里露面。这不是谁选的，是体积这个东西本身只认对称的部分。</p>
+<p>行列式的首项变化是度规扰动的迹，因此正规坐标的二阶曲率项在这里<span class="term" data-cat="C" data-term="t-vol07-0063" data-block="37" data-start="95" data-end="97" tabindex="0">缩并</span>成 Ricci 张量。洛伦兹时空可用 \(\sqrt{|g|}\) 定义局部四体积密度，但不能把洛伦兹不变间隔当成一个紧致欧氏测地球的半径。</p>
 
-<p>在一个半径 \(r\) 的小测地球上积分 \(\sqrt{-g}\)，得到</p>
+<p>在正定黎曼空间半径 \(r\) 的小测地球上积分 \(\sqrt{g}\)，得到</p>
 
 <div class="eq" id="eq-7-2-8-17">
   \[ V(r)=V_{0}\left(1-\frac{R}{6(n+2)}r^{2}+\cdots\right), \]
@@ -214,13 +214,13 @@
      \qquad A=\pi r^{2}\left(1-\frac{r^{2}}{12a^{2}}+\cdots\right). \]
 </div>
 
-<p>而公式给的是 \(1-Rr^{2}/24=1-(2/a^{2})r^{2}/24=1-r^{2}/(12a^{2})\)。两边一模一样。<span class="term" data-cat="C" data-term="t-vol07-0135" data-block="41" data-start="68" data-end="72" tabindex="0">体积亏损</span>公式不是凑出来的近似，它就是球面几何在原点附近的第一阶展开。</p>
+<p>而公式给的是 \(1-Rr^{2}/24=1-(2/a^{2})r^{2}/24=1-r^{2}/(12a^{2})\)。两边一模一样。<span class="term" data-cat="C" data-term="t-vol07-0135" data-block="41" data-start="68" data-end="72" tabindex="0">体积亏损</span>公式不是凑出来的近似，它给出了半径平方项，省略了更高阶修正。</p>
 
-<p>符号读法很直白。\(R\gt0\)，球面型，体积比欧几里得小，因为经线在极点汇聚，半径往外走一点，圆周就比 \(2\pi r\) 短，围出的面积自然少；\(R\lt0\)，马鞍型，体积偏大；\(R=0\)，一阶没有亏损。但 \(R=0\) 不等于平直——一阶账本是平的，二阶可能还有<span class="term" data-cat="C" data-term="t-vol07-0008" data-block="42" data-start="141" data-end="143" tabindex="0">潮汐</span>，<span class="term" data-cat="P" data-term="t-vol07-0040" data-block="42" data-start="144" data-end="147" tabindex="0">史瓦西</span>外部就是这样。</p>
+<p>在正定黎曼空间里，正标量曲率使足够小的测地球体积比欧氏球少，负标量曲率使之更多。若标量曲率为零，只能说这个体积比的平方项没有修正，不能推出黎曼张量为零。</p>
 
 <div class="wrong">
   <span class="tag">把 \(R=0\) 当成“没有引力”</span>
-  <p>史瓦西外部 \(R_{\mu\nu}=0\)，于是宣布那儿是平直时空。错。<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="43" data-start="37" data-end="39" tabindex="0">真空</span>里里奇的十个分量全为零，但黎曼的另外十个分量（<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="43" data-start="62" data-end="64" tabindex="0">外尔</span>部分）可以非零，潮汐力、<span class="term" data-cat="C" data-term="t-vol07-0024" data-block="43" data-start="76" data-end="80" tabindex="0">光线偏折</span>、行星<span class="term" data-cat="C" data-term="t-vol07-0111" data-block="43" data-start="83" data-end="85" tabindex="0">进动</span>全靠它。\(R_{\mu\nu}=0\) 说的是“体积不变形”，不是“时空不弯”。</p>
+  <p>史瓦西外部 \(R_{\mu\nu}=0\)，于是宣布那儿是平直时空。错。<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="43" data-start="37" data-end="39" tabindex="0">真空</span>里里奇的十个分量全为零，但黎曼的另外十个分量（<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="43" data-start="62" data-end="64" tabindex="0">外尔</span>部分）可以非零，潮汐力、<span class="term" data-cat="C" data-term="t-vol07-0024" data-block="43" data-start="76" data-end="80" tabindex="0">光线偏折</span>、行星<span class="term" data-cat="C" data-term="t-vol07-0111" data-block="43" data-start="83" data-end="85" tabindex="0">进动</span>全靠它。\(R_{\mu\nu}=0\) 不排除测地线束的剪切，也不能断言任意有限粒子束在演化中体积永不变。</p>
 </div>
 
 <div class="note">
@@ -228,11 +228,11 @@
 </div>
 <h2 id="s-L6-08-05"><span class="term" data-cat="P" data-term="t-vol07-0119" data-block="45" data-start="0" data-end="2" tabindex="0">里奇</span>管体积，<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="45" data-start="6" data-end="8" tabindex="0">外尔</span>管形状</h2>
 
-<p>把<span class="term" data-cat="C" data-term="t-vol07-0067" data-block="46" data-start="1" data-end="5" tabindex="0">黎曼张量</span>按“有<span class="term" data-cat="C" data-term="t-vol07-0086" data-block="46" data-start="8" data-end="9" tabindex="0">迹</span>部分 + <span class="term" data-cat="C" data-term="t-vol07-0120" data-block="46" data-start="14" data-end="16" tabindex="0">无迹</span>部分”拆开，会得到两块性质完全不同的东西。有迹的那块就是里奇：它决定一个小球在体积上是被压还是被胀。无迹的那块叫<span class="term" data-cat="C" data-term="t-vol07-0121" data-block="46" data-start="72" data-end="76" tabindex="0">外尔张量</span> \(C_{\mu\nu\rho\sigma}\)，它决定小球被拉成什么样——沿一个方向伸长、沿另一个方向压扁，但总体积不变。一个球被捏成椭球，体积可以一点没变，形状却全变了。里奇看不见这种变形。</p>
+<p>Ricci 缩并保留一部分平均聚焦信息；Weyl 张量是<span class="term" data-cat="C" data-term="t-vol07-0067" data-block="46" data-start="1" data-end="5" tabindex="0">黎曼张量</span>去掉所有<span class="term" data-cat="C" data-term="t-vol07-0086" data-block="46" data-start="8" data-end="9" tabindex="0">迹</span>之后的<span class="term" data-cat="C" data-term="t-vol07-0120" data-block="46" data-start="14" data-end="16" tabindex="0">无迹</span>部分。线性、无迹的潮汐变形可一方向伸长、另一方向缩短，而不改变体积的一阶项。有限随时间演化或高阶体积效应不能据此一概排除。</p>
 
-<p>这个分工解决了一个长期的困惑：<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="47" data-start="15" data-end="17" tabindex="0">真空</span>中 \(R_{\mu\nu}=0\)，太阳外面就是（近似）。按“里奇等于曲率”的朴素想法，那儿该是平的。可地球明明在绕太阳转，光线明明被太阳偏折。原因就在这里：真空里体积不亏损，但形状仍然被剪切，剪切由外尔张量携带。</p>
+<p>在无宇宙学常数的<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="47" data-start="15" data-end="17" tabindex="0">真空</span>外部，像太阳外区，Ricci 可以为零，黎曼仍可有非零的 Weyl 部分。沿不同方向释放自由落体可以测到潮汐，但这不能用单个标量曲率重建。</p>
 
-<p><span class="term" data-cat="C" data-term="t-vol07-0049" data-block="48" data-start="0" data-end="3" tabindex="0">引力波</span>为什么能在真空中传播，也在这句话里。引力波是外尔张量的振荡：一列引力波扫过，一排静止的粒子先被横向拉长、纵向压短，半个周期后反过来。每个小球的体积一阶不变——这正是 \(R_{\mu\nu}=0\) 允许的——但形状在周期性地扭。想让里奇不为零，就必须有<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="48" data-start="130" data-end="132" tabindex="0">物质</span>在场；想让形状扭起来，真空就够了。</p>
+<p>在线性<span class="term" data-cat="C" data-term="t-vol07-0049" data-block="48" data-start="0" data-end="3" tabindex="0">引力波</span>的横截面，两个互相垂直的横向方向可一伸一缩，半个周期后反向（纵向不是这一偏振的波轴伸缩）。无迹意味着横截面面积的一阶变化为零，不是有限体积的普遍守恒律。</p>
 
 <figure class="lab" id="fig-deficit">
   <div class="lab-head"><span class="fig-no">图 2-07</span><h3><span class="term" data-cat="C" data-term="t-vol07-0015" data-block="49" data-start="0" data-end="3" tabindex="0">测地圆</span>里的粒子束：正曲率让它们收拢</h3></div>
@@ -251,7 +251,7 @@
 
 <h2 id="s-L6-08-06">数值算例</h2>
 
-<p><b>算例 8.1 · 地球表面的<span class="term" data-cat="C" data-term="t-vol07-0118" data-block="54" data-start="14" data-end="18" tabindex="0">里奇标量</span>与<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="54" data-start="19" data-end="23" tabindex="0">曲率标尺</span>。</b>把地球表面当半径 \(a=6371\ \mathrm{km}\) 的<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="54" data-start="58" data-end="60" tabindex="0">球面</span>。求 \(R\)、\(K\) 与曲率标尺 \(1/\sqrt{R}\)，并与 L6-07 的<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="54" data-start="106" data-end="108" tabindex="0">黎曼</span>分量对照。</p>
+<p><b>算例 8.1 · 地球表面的<span class="term" data-cat="C" data-term="t-vol07-0118" data-block="54" data-start="14" data-end="18" tabindex="0">里奇标量</span>与<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="54" data-start="19" data-end="23" tabindex="0">曲率标尺</span>。</b>把地球表面当半径 \(a=6371\ \mathrm{km}\) 的<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="54" data-start="58" data-end="60" tabindex="0">球面</span>。求 \(R\)、\(K\) 与曲率标尺 \(1/\sqrt{R}\)，并与 L6-06 的<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="54" data-start="106" data-end="108" tabindex="0">黎曼</span>分量对照。</p>
 
 <p><b>标量曲率：</b>\(R=2/a^{2}=2/(6371\ \mathrm{km})^{2}=4.928\times10^{-8}\ \mathrm{km^{-2}}=4.928\times10^{-14}\ \mathrm{m^{-2}}\)。</p>
 

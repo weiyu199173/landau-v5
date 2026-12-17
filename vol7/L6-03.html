@@ -154,14 +154,14 @@
 
 <p><span class="term" data-cat="C" data-term="t-vol07-0078" data-block="29" data-start="0" data-end="2" tabindex="0">上标</span>用“新对旧”，<span class="term" data-cat="C" data-term="t-vol07-0077" data-block="29" data-start="9" data-end="11" tabindex="0">下标</span>用“旧对新”，方向正好相反。记反了，所有公式的符号都会跟着错。</p>
 
-<p><b>（iv）二阶张量。</b>以 \(T=T^{\mu\nu}e_{\mu}\otimes e_{\nu}\) 为例。把 (i) 反过来，\(e_{\mu}=(\partial x^{\alpha}/\partial x'^{\mu})e'_{\alpha}\)，代入：</p>
+<p><b>（iv）二阶张量。</b>以 \(T=T^{\mu\nu}e_{\mu}\otimes e_{\nu}\) 为例。把 (i) 反过来，\(e_{\mu}=(\partial x'^{\alpha}/\partial x^{\mu})e'_{\alpha}\)，代入：</p>
 
 <div class="eq" id="eq-7-1-3-11">
-  \[ T=T^{\mu\nu}\frac{\partial x^{\alpha}}{\partial x'^{\mu}}\frac{\partial x^{\beta}}{\partial x'^{\nu}}
+  \[ T=T^{\mu\nu}\frac{\partial x'^{\alpha}}{\partial x^{\mu}}\frac{\partial x'^{\beta}}{\partial x^{\nu}}
      e'_{\alpha}\otimes e'_{\beta}\equiv T'^{\alpha\beta}e'_{\alpha}\otimes e'_{\beta}. \]
 </div>
 
-<p>比较系数，再两边乘雅可比把 \(T^{\mu\nu}\) 解出来：</p>
+<p>比较新基下的系数，并重命名自由指标与求和指标，得到 \(T^{\prime}=JTJ^{\mathsf T}\)：</p>
 
 <div class="eq" id="eq-7-1-3-12">
   \[ T'^{\mu\nu}=\frac{\partial x'^{\mu}}{\partial x^{\alpha}}\frac{\partial x'^{\nu}}{\partial x^{\beta}}T^{\alpha\beta}. \]
@@ -212,7 +212,7 @@
 
 <h2 id="s-L6-03-06"><span class="term" data-cat="C" data-term="t-vol07-0087" data-block="43" data-start="0" data-end="4" tabindex="0">张量方程</span>为什么一劳永逸</h2>
 
-<p>若 \(A^{\mu}=B^{\mu}\) 在某套<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="44" data-start="25" data-end="27" tabindex="0">坐标</span>成立，换坐标后两边都乘同一个 \(\partial x'^{\mu}/\partial x^{\nu}\)，等式仍然成立。所以张量方程一旦成立，处处成立；推广到任意<span class="term" data-cat="C" data-term="t-vol07-0021" data-block="44" data-start="109" data-end="111" tabindex="0">张量</span>，只要两边同型，结论一样。物理定律写成张量方程，不是为了好看，是为了换坐标不用重证。</p>
+<p>同一点的两个同型<span class="term" data-cat="C" data-term="t-vol07-0021" data-block="44" data-start="109" data-end="111" tabindex="0">张量</span>若在一套<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="44" data-start="25" data-end="27" tabindex="0">坐标</span>下所有分量相等，换任何坐标后仍相等，因为两边变换律相同。如果只在某个点核对过，不能由此推出其他点也成立。物理定律写成张量方程，含义不依赖该点用哪张卡。</p>
 
 <p>反过来说，只写一个分量的方程不是张量方程。<span class="term" data-cat="P" data-term="t-vol07-0018" data-block="45" data-start="21" data-end="23" tabindex="0">牛顿</span>第二定律在直角坐标里是 \(m\ddot x=F_{x}\)、\(m\ddot y=F_{y}\)；换到<span class="term" data-cat="C" data-term="t-vol07-0032" data-block="45" data-start="75" data-end="78" tabindex="0">极坐标</span>，若直接把 \(\ddot r\) 当径向加速度、\(\ddot\theta\) 当角加速度，就错了。正确的径向方程多出一项：</p>
 

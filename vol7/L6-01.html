@@ -52,7 +52,7 @@
 
 <p><span class="term" data-cat="P" data-term="t-vol07-0011" data-block="5" data-start="0" data-end="4" tabindex="0">欧几里得</span>把五条公设摆在《几何原本》最前面。前四条都很轻：两点连一条线、线段可以延长、以任意点为心作圆、直角都相等。第五条却很长：过直线外一点，只能作一条与它不相交的直线。两千年里，上百次“证明”都失败了。</p>
 
-<p>失败的原因不是技巧不够，而是每一个“证明”都暗中用了与第五条等价的假设。<span class="term" data-cat="P" data-term="t-vol07-0007" data-block="6" data-start="36" data-end="38" tabindex="0">高斯</span>反过来做：假设第五条不成立，看会不会出矛盾。把“恰有一条平行线”换成“至少有两条”，得到的几何里三角形内角和小于 \(180^\circ\)；换成“一条也没有”，内角和大于 \(180^\circ\)。两种都与前四条相容，都能在三维空间里找到曲面模型——伪<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="6" data-start="166" data-end="168" tabindex="0">球面</span>与球面。所以第五条是独立的：它不能被证明，只能被选择。</p>
+<p>平行公设不能从欧氏几何其余公理推出：双曲几何提供了保留适当其他公理、但不满足欧氏平行公设的模型。若改用<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="6" data-start="166" data-end="168" tabindex="0">球面</span>大圆，则任意两条不同大圆相交；这也改变了一些全局公理（例如两个对跖点之间的大圆不唯一），不是只换第五条便原样保留其余公理。</p>
 
 <p>关键转折在这里：“三角形内角和等于 \(180^\circ\)”从此不是无条件的逻辑真理，而是一个可以被测量检验的经验命题。测出它偏离 \(180^\circ\)，就等于测出了空间的弯曲。</p>
 
@@ -64,14 +64,14 @@
   \[ K=\lim_{A\to0}\frac{\alpha+\beta+\gamma-\pi}{A}. \]
 </div>
 
-<p>在待测区域画一个尽量小的三角形，量三个内角，求超出 \(\pi\) 的部分，再除以面积。\(K\gt0\) 是<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="10" data-start="55" data-end="57" tabindex="0">球面</span>型，\(K\lt0\) 是马鞍型，\(K=0\) 是平坦。为什么“除以面积”能得到一个与三角形大小无关的数：球面上角度盈余严格正比于面积，比例系数就是 \(1/a^2\)；平面上盈余恒为零。</p>
+<p>在待测区域用三条测地短弧画一个尽量小的三角形，量三个内角，求超出 \(\pi\) 的部分，再除以面积。\(K\gt0\) 是<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="10" data-start="55" data-end="57" tabindex="0">球面</span>型，\(K\lt0\) 是马鞍型，\(K=0\) 是平坦。为什么“除以面积”能得到一个与三角形大小无关的数：球面上角度盈余严格正比于面积，比例系数就是 \(1/a^2\)；平面上盈余恒为零。</p>
 
 <figure class="lab" id="fig-excess">
   <div class="lab-head"><span class="fig-no">图 1-01</span><h3>球面三角形：三个角加起来超过 \(180^\circ\)</h3></div>
   <div class="lab-stage">
     <svg viewBox="0 0 720 360" role="img" aria-label="球面上的三角形，随经度差增大角度盈余增大"><title>球面上的三角形，随经度差增大角度盈余增大</title><desc>球面上的三角形，随经度差增大角度盈余增大</desc><g><circle cx="360" cy="180" r="112" fill="none" stroke="var(--muted)" stroke-width="1.1"></circle><ellipse cx="360" cy="180" rx="112" ry="33.6" fill="none" stroke="var(--rule-soft)" stroke-width="1"></ellipse><text x="356" y="60" font-size="11" fill="var(--muted)">N</text></g><g><path d="M 360 68 Q 316.4422222789087 146.4 280.8040405071067 204.26733331632738" fill="none" stroke="var(--accent)" stroke-width="1.8"></path><path d="M 360 68 Q 403.5577777210913 146.4 439.1959594928933 204.26733331632738" fill="none" stroke="var(--accent)" stroke-width="1.8"></path><path d="M 280.8040405071067 204.26733331632738 Q 360 222.1873333163274 439.1959594928933 204.26733331632738" fill="none" stroke="var(--accent)" stroke-width="1.8"></path><circle cx="360" cy="68" r="4" fill="var(--red)"></circle><circle cx="280.8040405071067" cy="204.26733331632738" r="4" fill="var(--red)"></circle><circle cx="439.1959594928933" cy="204.26733331632738" r="4" fill="var(--red)"></circle><text x="342" y="86" font-size="11" fill="var(--red)">Δφ</text></g></svg>
   </div>
-  <figcaption class="lab-foot"><p>顶点在北极，另外两点在赤道上，图中取经度差 \(\Delta\phi=90^\circ\)。两个赤道角都是 \(90^\circ\)，北极角等于 \(\Delta\phi\)，所以内角和 \(180^\circ+\Delta\phi=270^\circ\)，盈余 \(90^\circ\)。把 \(\Delta\phi\) 缩到接近零，三角形退化成一点，盈余趋于零，回到平面；单位球面上 \(K=1\)，盈余的弧度数正好等于面积（球面度）。</p></figcaption>
+  <figcaption class="lab-foot"><p>顶点在北极，另外两点在赤道上，图中取经度差 \(\Delta\phi=90^\circ\)。两个赤道角都是 \(90^\circ\)，北极角等于 \(\Delta\phi\)，所以内角和 \(180^\circ+\Delta\phi=270^\circ\)，盈余 \(90^\circ\)。把 \(\Delta\phi\) 缩到接近零，两条子午弧重合，面积和盈余都趋于零，并不表示球面局部曲率已经消失；单位球面上 \(K=1\)，盈余的弧度数正好等于面积（球面度）。</p></figcaption>
 </figure>
 
 <p>第二个判据用圆周。以一点为心、以面内测地距离 \(r\) 为半径画圆，量周长 \(C(r)\)。弯曲面上 \(C\) 不再精确等于 \(2\pi r\)：</p>
@@ -132,7 +132,7 @@
 
 <p><b>曲率：</b>\(K=1.571/(6.376\times10^{7})=2.464\times10^{-8}\ \mathrm{km^{-2}}\)；而 \(1/a^{2}=1/(4.059\times10^{7})=2.464\times10^{-8}\ \mathrm{km^{-2}}\)，一致。</p>
 
-<p><b>量纲：</b>角度盈余无量纲，面积量纲 \([L^{2}]\)，故 \(K\) 的量纲是 \([L^{-2}]\)。<b>换单位：</b>\(2.464\times10^{-8}\ \mathrm{km^{-2}}=2.464\times10^{-14}\ \mathrm{m^{-2}}\)。<b>特例检查：</b>\(a\to\infty\) 时 \(K\to0\)、盈余趋于零，回到平面。<b>适用条件：</b>球面近似；三角形边长与 \(a\) 同量级时不能用小三角形极限公式，但球面上盈余与面积严格成正比，所以这个结果精确。</p>
+<p><b>量纲：</b>角度盈余无量纲，面积量纲 \([L^{2}]\)，故 \(K\) 的量纲是 \([L^{-2}]\)。<b>换单位：</b>\(2.464\times10^{-8}\ \mathrm{km^{-2}}=2.464\times10^{-14}\ \mathrm{m^{-2}}\)。<b>特例检查：</b>\(a\to\infty\) 时 \(K\to0\)；若固定测地三角形的物理面积，其盈余也趋于零。固定经纬角则面积也增大、盈余不变。两种极限不同。<b>适用条件：</b>球面近似；三角形边长与 \(a\) 同量级时不能用小三角形极限公式，但球面上盈余与面积严格成正比，所以这个结果精确。</p>
 
 <p><b>算例 1.2 · <span class="term" data-cat="C" data-term="t-vol07-0008" data-block="36" data-start="9" data-end="11" tabindex="0">潮汐</span>：<span class="term" data-cat="C" data-term="t-vol07-0023" data-block="36" data-start="12" data-end="16" tabindex="0">自由落体</span>实验室里也能测到曲率。</b>在地球表面，一个自由下落的实验室里，两个小球从静止释放，彼此相距 \(L=1.0\ \mathrm{km}\)（沿竖直方向上下排列）。求 \(t=1.0\ \mathrm{s}\) 后它们间距的变化。取 \(g=9.8\ \mathrm{m/s^{2}}\)、\(R=6.371\times10^{6}\ \mathrm{m}\)。</p>
 
@@ -169,8 +169,8 @@
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>在半径 \(a=2.0\ \mathrm{m}\) 的<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="45" data-start="30" data-end="32" tabindex="0">球面</span>上取一个很小的等边三角形，量得每个内角为 \(61.0^\circ\)，面积为 \(0.010\ \mathrm{m^{2}}\)。求 \(K\)，并与 \(1/a^{2}\) 比较。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b><span class="term" data-cat="C" data-term="t-vol07-0013" data-block="46" data-start="0" data-end="4" tabindex="0">角度盈余</span>：</b>\(3\times61.0^\circ-180^\circ=3.0^\circ=0.05236\ \mathrm{rad}\)。</p>
-    <p><b>曲率：</b>\(K=0.05236/0.010=5.24\ \mathrm{m^{-2}}\)；而 \(1/a^{2}=0.25\ \mathrm{m^{-2}}\)。两者不等，说明这个三角形不够小，或角度读数有误差。方法本身是对的，但要在 \(A\ll a^{2}\) 时才有 \(K\approx\) 常数。</p>
-    <p><b>教训：</b>角度盈余公式是 \(A\to0\) 的极限；面积不够小，测得的是平均曲率，不是点曲率。</p>
+    <p><b>曲率：</b>\(K=0.05236/0.010=5.24\ \mathrm{m^{-2}}\)；而 \(1/a^{2}=0.25\ \mathrm{m^{-2}}\)。球面 \(K\) 处处相同，即使三角形不够小也不能解释这个差异。面积 0.010 m² 对应的正确盈余是 0.0025 rad（约 0.143°）；应查角度或面积读数，或三条边是否确为测地弧。</p>
+    <p><b>教训：</b>曲率随位置变化时，测地三角形的盈余除以面积是区域平均曲率；缩小到一点才趋于点值。球面的平均曲率和点曲率本就相同。</p>
   </div></details>
 </div>
 
@@ -179,7 +179,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>圆周比：</b>\(2\pi r=6283.2\ \mathrm{km}\)，\(C/(2\pi r)=0.99583\)，\(1-C/(2\pi r)=4.17\times10^{-3}\)。</p>
     <p><b>反解：</b>\(K\approx\frac{6}{r^{2}}(4.17\times10^{-3})=\frac{6\times4.17\times10^{-3}}{1.0\times10^{6}}=2.50\times10^{-8}\ \mathrm{km^{-2}}\)。</p>
-    <p><b>比较：</b>与 \(1/a^{2}=2.46\times10^{-8}\ \mathrm{km^{-2}}\) 相差约 \(2\%\)。剩余差异来自 \(r/a=0.157\) 不够小、展开截断在 \(r^{3}\) 项；若用精确球面公式 \(C=2\pi a\sin(r/a)\)，可得 \(K=1/a^{2}\) 精确。</p>
+    <p><b>比较：</b>与 \(1/a^{2}=2.46\times10^{-8}\ \mathrm{km^{-2}}\) 相差约 \(2\%\)。由给定半径 6371 km 的精确球面式得到 \(C\approx6257.4\ \mathrm{km}\)；题目将周长取整，再将已有差值反解，取整误差大于小圆展开的截断误差。用未取整的周长与精确式才可恢复球面模型的 \(K=1/a^{2}\)。</p>
   </div></details>
 </div>
 

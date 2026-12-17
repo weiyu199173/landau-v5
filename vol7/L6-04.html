@@ -145,7 +145,7 @@
       -\partial_{\sigma}g_{\mu\nu}\right). \]
 </div>
 
-<p>公式里每一项都是度规的一阶导，没有任何自由选择的余地。唯一性也能补一句：若有两个联络都满足“无挠加度规相容”，它们的差 \(S^{\lambda}{}_{\mu\nu}\) 对前两个<span class="term" data-cat="C" data-term="t-vol07-0030" data-block="24" data-start="91" data-end="93" tabindex="0">指标</span>对称；把同样的代数用在差上，得到 \(S=0\)。所以这不是“一种约定”，是被两条要求唯一钉死的对象。<span class="term" data-cat="C" data-term="t-vol07-0094" data-block="24" data-start="144" data-end="148" tabindex="0">变分原理</span>那条路，L6-05 会独立走一遍，终点是同一个公式。</p>
+<p>公式里每一项都是度规的一阶导，没有任何自由选择的余地。唯一性也能补一句：若有两个联络都满足“无挠加度规相容”，它们的差 \(S^{\lambda}{}_{\mu\nu}\) 对两个下方<span class="term" data-cat="C" data-term="t-vol07-0030" data-block="24" data-start="91" data-end="93" tabindex="0">指标</span>对称；把同样的代数用在差上，得到 \(S=0\)。所以这不是“一种约定”，是被两条要求唯一钉死的对象。<span class="term" data-cat="C" data-term="t-vol07-0094" data-block="24" data-start="144" data-end="148" tabindex="0">变分原理</span>那条路，L6-05 会独立走一遍，终点是同一个公式。</p>
 
 <h2 id="s-L6-04-05">二维<span class="term" data-cat="C" data-term="t-vol07-0032" data-block="25" data-start="2" data-end="5" tabindex="0">极坐标</span>：八个分量一个不漏</h2>
 
@@ -269,7 +269,7 @@
 
 <p><b>用它判断<span class="term" data-cat="C" data-term="t-vol07-0069" data-block="62" data-start="4" data-end="6" tabindex="0">纬线</span>是不是测地线：</b>取 \(\theta=\theta_{0}\) 固定、\(\phi=\omega t\)。测地线方程的 \(\theta\) 分量给出 \(\ddot\theta+\Gamma^{\theta}{}_{\phi\phi}\dot\phi^{2}=0\)，即 \(\ddot\theta=\sin\theta_{0}\cos\theta_{0}\,\omega^{2}\)。在 \(\theta_{0}=45^\circ\)、\(\omega=1.0\ \mathrm{s^{-1}}\) 时 \(\ddot\theta=0.500\ \mathrm{s^{-2}}\)，不为零，所以纬线不是测地线；只有赤道 \(\cos\theta=0\) 例外。</p>
 
-<p><b>量纲：</b>\(a=1\) 时 \(\Gamma^{\theta}{}_{\phi\phi}\) 无量纲，乘 \(\dot\phi^{2}\)（\(\mathrm{s^{-2}}\)）得 \(\mathrm{s^{-2}}\)，与 \(\ddot\theta\) 一致。<b>特例检查：</b>\(\theta=\pi/2\) 时 \(\Gamma^{\theta}{}_{\phi\phi}=0\)，赤道是测地线；\(\theta\to0\) 时 \(\Gamma\to0\)，但那里 \(\phi\) 坐标失效。<b>要点：</b>球半径 \(a\ne1\) 时，\(g^{\theta\theta}=1/a^{2}\) 与 \(\partial_{\theta}g_{\phi\phi}=2a^{2}\sin\theta\cos\theta\) 里的 \(a^{2}\) 相消，\(\Gamma\) 与 \(a\) 无关——曲率的“形状”不依赖整体尺度。</p>
+<p><b>量纲：</b>\(a=1\) 时 \(\Gamma^{\theta}{}_{\phi\phi}\) 无量纲，乘 \(\dot\phi^{2}\)（\(\mathrm{s^{-2}}\)）得 \(\mathrm{s^{-2}}\)，与 \(\ddot\theta\) 一致。<b>特例检查：</b>\(\theta=\pi/2\) 时 \(\Gamma^{\theta}{}_{\phi\phi}=0\)，赤道是测地线；\(\theta\to0\) 时 \(\Gamma^{\theta}{}_{\phi\phi}\to0\)，但 \(\Gamma^{\phi}{}_{\theta\phi}=\cot\theta\) 在这套坐标中发散，\(\phi\) 在极点失效。<b>要点：</b>球半径 \(a\ne1\) 时，\(g^{\theta\theta}=1/a^{2}\) 与 \(\partial_{\theta}g_{\phi\phi}=2a^{2}\sin\theta\cos\theta\) 里的 \(a^{2}\) 相消，\(\Gamma\) 与 \(a\) 无关——常倍缩放不改变这些联络系数，但高斯曲率 \(K=1/a^2\) 明确依赖尺度。</p>
 
 <h2 id="s-L6-04-09"><span class="term" data-cat="C" data-term="t-vol07-0095" data-block="64" data-start="0" data-end="4" tabindex="0">平行移动</span>依赖路径，哪些量不受影响</h2>
 
@@ -280,7 +280,7 @@
 
 <div class="wrong">
   <span class="tag">把联络当张量</span>
-  <p>“直角坐标里 \(\Gamma=0\)，所以任何坐标里都为零。”\(\Gamma\) 的<span class="term" data-cat="C" data-term="t-vol07-0084" data-block="66" data-start="44" data-end="47" tabindex="0">变换律</span>有非齐次项；平直空间的<span class="term" data-cat="C" data-term="t-vol07-0032" data-block="66" data-start="58" data-end="61" tabindex="0">极坐标</span>就是反例。\(\Gamma=0\) 只说明这张卡里的<span class="term" data-cat="C" data-term="t-vol07-0083" data-block="66" data-start="87" data-end="89" tabindex="0">基矢</span>不转，不说明空间平。</p>
+  <p>“直角坐标里 \(\Gamma=0\)，所以任何坐标里都为零。”\(\Gamma\) 的<span class="term" data-cat="C" data-term="t-vol07-0084" data-block="66" data-start="44" data-end="47" tabindex="0">变换律</span>有非齐次项；平直空间的<span class="term" data-cat="C" data-term="t-vol07-0032" data-block="66" data-start="58" data-end="61" tabindex="0">极坐标</span>就是反例。\(\Gamma=0\) 若在一点为零，只说明这张卡里的<span class="term" data-cat="C" data-term="t-vol07-0083" data-block="66" data-start="87" data-end="89" tabindex="0">基矢</span>不转，不说明空间平。</p>
 </div>
 
 <div class="wrong">

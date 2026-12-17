@@ -34,5 +34,11 @@
     "lessons": 23,
     "sections": 182,
     "review": "VOL6-CLASSROOM-QA.md"
+  },
+  "6": {
+    "title": "第七卷",
+    "lessons": 22,
+    "sections": 184,
+    "review": "VOL7-CLASSROOM-QA.md"
   }
 }

@@ -57,8 +57,9 @@
 
 <p>先走第一条。候选只有 \(R_{\mu\nu}\) 与 \(Rg_{\mu\nu}\)，最一般地写成 \(G_{\mu\nu}=R_{\mu\nu}+\alpha Rg_{\mu\nu}\)。由 L6-09 的<span class="term" data-cat="C" data-term="t-vol07-0063" data-block="8" data-start="105" data-end="107" tabindex="0">缩并</span><span class="term" data-cat="P" data-term="t-vol07-0137" data-block="8" data-start="107" data-end="110" tabindex="0">比安基</span>，<span class="term" data-cat="C" data-term="t-vol07-0136" data-block="8" data-start="111" data-end="113" tabindex="0">散度</span>是 \((\tfrac12+\alpha)\nabla_{\nu}R\)；要求自动为零，\(\alpha=-\tfrac12\)。再把可加的常数倍度规算进去，最一般的形式是</p>
 
+<p>本卷使用 \(+---\) 与已定义的 Riemann 号。在此号约定下，把驱动宇宙加速的常数记作正 \(\Lambda\)，左端写 \(G_{\mu\nu}-\Lambda g_{\mu\nu}\)；对应的薄尘宇宙 Friedmann 式含正的 \(\Lambda/3\)。采用相反号的资料须同时换其约定。</p>
 <div class="eq" id="eq-7-2-10-01">
-  \[ G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}. \]
+  \[ G_{\mu\nu}-\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}. \]
 </div>
 
 <p>结构定完了，只剩下一个数 \(\kappa\)。唯一还能用来定它的是<span class="term" data-cat="C" data-term="t-vol07-0109" data-block="9" data-start="34" data-end="38" tabindex="0">牛顿极限</span>——那是我们手上唯一有精确实验的引力数据。这条路走到这里就停住了，因为“为什么左边是曲率”没回答。换第二条路。</p>
@@ -160,20 +161,20 @@
 </figure>
 <h2 id="s-L6-10-03"><span class="term" data-cat="C" data-term="t-vol07-0037" data-block="28" data-start="0" data-end="5" tabindex="0">宇宙学常数</span>：<span class="term" data-cat="C" data-term="t-vol07-0104" data-block="28" data-start="6" data-end="9" tabindex="0">作用量</span>里多一个常数</h2>
 
-<p>曲率<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="29" data-start="2" data-end="4" tabindex="0">标量</span> \(R\) 不是唯一能写进作用量的标量。常数 \(1\) 也是标量，乘上 \(\sqrt{-g}\) 积分仍是<span class="term" data-cat="C" data-term="t-vol07-0073" data-block="29" data-start="60" data-end="63" tabindex="0">不变量</span>。于是最一般的作用量允许再加一项 \(-2\Lambda\)：</p>
+<p>曲率<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="29" data-start="2" data-end="4" tabindex="0">标量</span> \(R\) 不是唯一能写进作用量的标量。常数 \(1\) 也是标量，乘上 \(\sqrt{-g}\) 积分仍是<span class="term" data-cat="C" data-term="t-vol07-0073" data-block="29" data-start="60" data-end="63" tabindex="0">不变量</span>。于是最一般的作用量允许再加一项 \(+2\Lambda\)：</p>
 
 <div class="eq" id="eq-7-2-10-11">
-  \[ S=\frac{1}{16\pi G}\int(R-2\Lambda)\sqrt{-g}\,\mathrm d^{4}x+S_{\rm m}. \]
+  \[ S=\frac{1}{16\pi G}\int(R+2\Lambda)\sqrt{-g}\,\mathrm d^{4}x+S_{\rm m}. \]
 </div>
 
-<p>为什么写成 \(-2\Lambda\) 而不是 \(+\Lambda\)？纯粹为了让最后那项的系数干净——系数怎么定，\(\Lambda\) 的值就跟着怎么定义，物理内容不变。</p>
+<p>为什么写成 \(+2\Lambda\) 而不是 \(+\Lambda\)？纯粹为了让最后那项的系数干净——系数怎么定，\(\Lambda\) 的值就跟着怎么定义，物理内容不变。</p>
 
 <p>变分这一项。用 (a) 的结果 \(\delta\sqrt{-g}=-\tfrac12\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}\)：</p>
 
 <div class="eq" id="eq-7-2-10-12">
   \[
-  \delta(-2\Lambda\sqrt{-g})=(-2\Lambda)\left(-\tfrac12\right)\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}
-  =+\Lambda\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}.
+  \delta(2\Lambda\sqrt{-g})=(2\Lambda)\left(-\tfrac12\right)\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}
+  =-\Lambda\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}.
   \]
 </div>
 
@@ -181,7 +182,7 @@
 
 <div class="eq" id="eq-7-2-10-13">
   \[
-  \frac{1}{16\pi G}\left(R_{\mu\nu}-\tfrac12Rg_{\mu\nu}+\Lambda g_{\mu\nu}\right)
+  \frac{1}{16\pi G}\left(R_{\mu\nu}-\tfrac12Rg_{\mu\nu}-\Lambda g_{\mu\nu}\right)
   -\tfrac12T_{\mu\nu}=0,
   \]
 </div>
@@ -189,18 +190,18 @@
 <p>即</p>
 
 <div class="eq" id="eq-7-2-10-14">
-  \[ G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi GT_{\mu\nu}. \]
+  \[ G_{\mu\nu}-\Lambda g_{\mu\nu}=8\pi GT_{\mu\nu}. \]
   <span class="no">7.2.12</span>
 </div>
 
-<p>换个角度看，\(\Lambda\) 可以当作“积分常数”。<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="34" data-start="29" data-end="32" tabindex="0">场方程</span>左边最一般的形式是 \(G_{\mu\nu}+Cg_{\mu\nu}\)，\(C\) 是常数；因为 \(\nabla^{\mu}(Cg_{\mu\nu})=C\nabla^{\mu}g_{\mu\nu}=0\)，它不破坏守恒，所以 L6-09 那把筛子筛不掉它。把 \(C\) 记作 \(\Lambda\)，它就是“求导之后消失、积分时留下”的那种常数。它不是<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="34" data-start="212" data-end="214" tabindex="0">物质</span>，但等效于<span class="term" data-cat="C" data-term="t-vol07-0151" data-block="34" data-start="219" data-end="222" tabindex="0">真空能</span>：\(\rho_{\Lambda}=\Lambda/(8\pi G)\)、\(p_{\Lambda}=-\rho_{\Lambda}\)（\(c=1\)）。</p>
+<p>换个角度看，\(\Lambda\) 可以当作“积分常数”。<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="34" data-start="29" data-end="32" tabindex="0">场方程</span>左边最一般的形式是 \(G_{\mu\nu}+Cg_{\mu\nu}\)，\(C\) 是常数；因为 \(\nabla^{\mu}(Cg_{\mu\nu})=C\nabla^{\mu}g_{\mu\nu}=0\)，它不破坏守恒，所以 L6-09 那把筛子筛不掉它。把 \(C\) 记作 \(-\Lambda\)（在本书 \(+---\) 与既定 Riemann 定义下，正 \(\Lambda\) 代表加速膨胀），它就是“求导之后消失、积分时留下”的那种常数。它不是<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="34" data-start="212" data-end="214" tabindex="0">物质</span>，但等效于<span class="term" data-cat="C" data-term="t-vol07-0151" data-block="34" data-start="219" data-end="222" tabindex="0">真空能</span>：\(\rho_{\Lambda}=\Lambda/(8\pi G)\)、\(p_{\Lambda}=-\rho_{\Lambda}\)（\(c=1\)）。</p>
 
 <figure class="lab" id="fig-lambda">
   <div class="lab-head"><span class="fig-no">图 2-12</span><h3>Λ 项：<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="35" data-start="4" data-end="6" tabindex="0">真空</span>里也有一股“负<span class="term" data-cat="C" data-term="t-vol07-0138" data-block="35" data-start="13" data-end="15" tabindex="0">压强</span>”</h3></div>
   <div class="lab-stage">
-    <svg viewBox="0 0 720 380" role="img" aria-label="宇宙学常数取不同值时的等效密度、曲率标尺与状态方程"><title>宇宙学常数取不同值时的等效密度、曲率标尺与状态方程</title><desc>宇宙学常数取不同值时的等效密度、曲率标尺与状态方程</desc><g><text x="60" y="70" font-size="12" fill="var(--muted)">真空场方程</text><text x="60" y="106" font-size="17" fill="var(--ink)">Gμν = −Λ gμν</text><text x="60" y="140" font-size="11.5" fill="var(--muted)">几何自己撑起常数曲率</text><text x="60" y="176" font-size="11.5" fill="var(--muted)">R = 4Λ，Rμν = Λ gμν</text><text x="60" y="212" font-size="11.5" fill="var(--muted)">p = −ρ：负压强</text></g><g><rect x="400" y="80" width="46.66060743964377" height="16" fill="var(--accent)" opacity="0.8"></rect><text x="400" y="74" font-size="11" fill="var(--muted)">等效密度 ρΛ</text><text x="456.66060743964374" y="93" font-size="11" fill="var(--ink)">5.89×10⁻²⁷ kg/m³</text><text x="400" y="134" font-size="11" fill="var(--muted)">状态方程 w = p/ρ</text><line x1="560" y1="136" x2="560" y2="162" stroke="var(--ink-2)" stroke-width="1"></line><rect x="476" y="142" width="84" height="16" fill="var(--red)" opacity="0.8"></rect><text x="570" y="156" font-size="11" fill="var(--ink)">−1（恒定）</text><rect x="400" y="200" width="15.096490996388544" height="16" fill="var(--warm)" opacity="0.8"></rect><text x="400" y="194" font-size="11" fill="var(--muted)">曲率标尺 1/√(4Λ)</text><text x="425.0964909963885" y="213" font-size="11" fill="var(--ink)">4.8×10²⁵ m</text><text x="400" y="252" font-size="11.5" fill="var(--ink-2)">≈ 1.6 Gpc（3.09×10¹⁶ m = 1 pc）</text><circle cx="180" cy="300" r="31.70516348017067" fill="none" stroke="var(--accent)" stroke-width="1.4"></circle><text x="180" y="352" font-size="11" text-anchor="middle" fill="var(--muted)">曲率半径示意</text></g></svg>
+    <svg viewBox="0 0 720 380" role="img" aria-label="宇宙学常数取不同值时的等效密度、曲率标尺与状态方程"><title>宇宙学常数取不同值时的等效密度、曲率标尺与状态方程</title><desc>宇宙学常数取不同值时的等效密度、曲率标尺与状态方程</desc><g><text x="60" y="70" font-size="12" fill="var(--muted)">真空场方程</text><text x="60" y="106" font-size="17" fill="var(--ink)">Gμν = Λ gμν</text><text x="60" y="140" font-size="11.5" fill="var(--muted)">几何自己撑起常数曲率</text><text x="60" y="176" font-size="11.5" fill="var(--muted)">R = −4Λ，Rμν = −Λ gμν</text><text x="60" y="212" font-size="11.5" fill="var(--muted)">p = −ρ：负压强</text></g><g><rect x="400" y="80" width="46.66060743964377" height="16" fill="var(--accent)" opacity="0.8"></rect><text x="400" y="74" font-size="11" fill="var(--muted)">等效密度 ρΛ</text><text x="456.66060743964374" y="93" font-size="11" fill="var(--ink)">5.89×10⁻²⁷ kg/m³</text><text x="400" y="134" font-size="11" fill="var(--muted)">状态方程 w = p/ρ</text><line x1="560" y1="136" x2="560" y2="162" stroke="var(--ink-2)" stroke-width="1"></line><rect x="476" y="142" width="84" height="16" fill="var(--red)" opacity="0.8"></rect><text x="570" y="156" font-size="11" fill="var(--ink)">−1（恒定）</text><rect x="400" y="200" width="15.096490996388544" height="16" fill="var(--warm)" opacity="0.8"></rect><text x="400" y="194" font-size="11" fill="var(--muted)">曲率标尺 1/√(4Λ)</text><text x="425.0964909963885" y="213" font-size="11" fill="var(--ink)">4.8×10²⁵ m</text><text x="400" y="252" font-size="11.5" fill="var(--ink-2)">≈ 1.6 Gpc（3.09×10¹⁶ m = 1 pc）</text><circle cx="180" cy="300" r="31.70516348017067" fill="none" stroke="var(--accent)" stroke-width="1.4"></circle><text x="180" y="352" font-size="11" text-anchor="middle" fill="var(--muted)">曲率半径示意</text></g></svg>
   </div>
-  <figcaption class="lab-foot"><p>图上取 \(\Lambda=1.1\times10^{-52}\ \mathrm{m^{-2}}\)：左边是真空场方程 \(G_{\mu\nu}=-\Lambda g_{\mu\nu}\)，也就是 \(R=4\Lambda\)、\(R_{\mu\nu}=\Lambda g_{\mu\nu}\)。右边三行读数依次是等效<span class="term" data-cat="C" data-term="t-vol07-0126" data-block="36" data-start="159" data-end="161" tabindex="0">密度</span> \(\rho_{\Lambda}=\Lambda c^{2}/(8\pi G)=5.89\times10^{-27}\ \mathrm{kg/m^{3}}\)、<span class="term" data-cat="C" data-term="t-vol07-0160" data-block="36" data-start="242" data-end="248" tabindex="0">状态方程参数</span> \(w=p/\rho=-1\)、<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="36" data-start="265" data-end="269" tabindex="0">曲率标尺</span> \(1/\sqrt{4\Lambda}=4.8\times10^{25}\ \mathrm m\approx1.6\ \mathrm{G<span class="term" data-cat="C" data-term="t-vol07-0161" data-block="36" data-start="338" data-end="340" tabindex="0">pc</span>}\)，正好是宇宙学尺度。把 \(\Lambda\) 取大，\(\rho_{\Lambda}\) 按 \(\Lambda\) 成正比升高，曲率标尺按 \(1/\sqrt{\Lambda}\) 缩短；把 \(\Lambda\) 取到 \(0\)，\(\rho_{\Lambda}\) 与曲率一起归零，太阳系尺度上本来就可以忽略。\(w=-1\) 是恒定值，与 \(\Lambda\) 取多少无关。</p></figcaption>
+  <figcaption class="lab-foot"><p>图上取 \(\Lambda=1.1\times10^{-52}\ \mathrm{m^{-2}}\)：左边是真空场方程 \(G_{\mu\nu}=\Lambda g_{\mu\nu}\)，也就是 \(R=-4\Lambda\)、\(R_{\mu\nu}=-\Lambda g_{\mu\nu}\)。右边三行读数依次是等效<span class="term" data-cat="C" data-term="t-vol07-0126" data-block="36" data-start="159" data-end="161" tabindex="0">密度</span> \(\rho_{\Lambda}=\Lambda c^{2}/(8\pi G)=5.89\times10^{-27}\ \mathrm{kg/m^{3}}\)、<span class="term" data-cat="C" data-term="t-vol07-0160" data-block="36" data-start="242" data-end="248" tabindex="0">状态方程参数</span> \(w=p/\rho=-1\)、<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="36" data-start="265" data-end="269" tabindex="0">曲率标尺</span> \(1/\sqrt{4\Lambda}=4.8\times10^{25}\ \mathrm m\approx1.6\ \mathrm{G<span class="term" data-cat="C" data-term="t-vol07-0161" data-block="36" data-start="338" data-end="340" tabindex="0">pc</span>}\)，正好是宇宙学尺度。把 \(\Lambda\) 取大，\(\rho_{\Lambda}\) 按 \(\Lambda\) 成正比升高，曲率标尺按 \(1/\sqrt{\Lambda}\) 缩短；把 \(\Lambda\) 取到 \(0\)，\(\rho_{\Lambda}\) 与曲率一起归零，太阳系尺度上本来就可以忽略。\(w=-1\) 是恒定值，与 \(\Lambda\) 取多少无关。</p></figcaption>
 </figure>
 
 <h2 id="s-L6-10-04">8πG/c⁴：每一处 c 的来路</h2>
@@ -258,7 +259,7 @@
 <p>于是完整的<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="49" data-start="5" data-end="8" tabindex="0">场方程</span>是</p>
 
 <div class="eq" id="eq-7-2-10-21">
-  \[ G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G}{c^{4}}T_{\mu\nu}. \]
+  \[ G_{\mu\nu}-\Lambda g_{\mu\nu}=\frac{8\pi G}{c^{4}}T_{\mu\nu}. \]
 </div>
 
 <p>三个因子各有来路，不是凑出来的。\(8\pi\) 来自 \(4\pi\times2\)：\(4\pi\) 是<span class="term" data-cat="T" data-term="t-vol07-0158" data-block="50" data-start="54" data-end="58" tabindex="0">高斯定理</span>里<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="50" data-start="59" data-end="61" tabindex="0">球面</span>立体角的老朋友（\(\nabla^{2}(1/r)=-4\pi\delta^{3}(\mathbf r)\)），\(2\) 是 \(G_{00}\) 里那个 \(2/c^{2}\)。\(G\) 是牛顿常数，从泊松方程里带进来的。\(c^{4}\) 是度规的 \(1/c^{2}\) 与能动张量的 \(c^{2}\) 相乘后再平方的结果。任何一个因子错位，<span class="term" data-cat="C" data-term="t-vol07-0109" data-block="50" data-start="238" data-end="242" tabindex="0">牛顿极限</span>就对不上。</p>
@@ -292,14 +293,14 @@
 <p><span class="term" data-cat="T" data-term="t-vol07-0047" data-block="60" data-start="0" data-end="3" tabindex="0">场方程</span>写完了，还有几件必须顺手做的事。第一件是取迹。\(G^{\mu}{}_{\mu}=R-2R=-R\)，所以带 \(\Lambda\) 的场方程取迹得</p>
 
 <div class="eq" id="eq-7-2-10-22">
-  \[ -R+4\Lambda=8\pi G\,T,\qquad T=g^{\mu\nu}T_{\mu\nu}. \]
+  \[ -R-4\Lambda=8\pi G\,T,\qquad T=g^{\mu\nu}T_{\mu\nu}. \]
 </div>
 
 <p>\(4\Lambda\) 里的 4 是时空维数：\(g^{\mu\nu}g_{\mu\nu}=4\)。这个数在别的维数里会变，四维引力的一切系数都带着它。</p>
 
 <p>真空且 \(\Lambda=0\)：\(T=0\) 给 \(R=0\)，代回 \(G_{\mu\nu}=0\) 得 \(R_{\mu\nu}=0\)。<span class="term" data-cat="P" data-term="t-vol07-0117" data-block="62" data-start="75" data-end="77" tabindex="0">黎曼</span>仍可非零，<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="62" data-start="82" data-end="84" tabindex="0">外尔</span>部分负责<span class="term" data-cat="C" data-term="t-vol07-0049" data-block="62" data-start="88" data-end="91" tabindex="0">引力波</span>。</p>
 
-<p>真空但 \(\Lambda\ne0\)：\(T=0\) 给 \(-R+4\Lambda=0\)，即 \(R=4\Lambda\)。代回 \(R_{\mu\nu}-\tfrac12(4\Lambda)g_{\mu\nu}+\Lambda g_{\mu\nu}=0\)，得 \(R_{\mu\nu}=\Lambda g_{\mu\nu}\)。这个解叫<span class="term" data-cat="C" data-term="t-vol07-0164" data-block="63" data-start="173" data-end="178" tabindex="0">德西特时空</span>（\(\Lambda\gt0\)）或<span class="term" data-cat="C" data-term="t-vol07-0165" data-block="63" data-start="196" data-end="202" tabindex="0">反德西特时空</span>（\(\Lambda\lt0\)）。它不是平的，但每一点的曲率都一样——最大对称，就像<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="63" data-start="245" data-end="247" tabindex="0">球面</span>在二维里那样。<span class="term" data-cat="C" data-term="t-vol07-0037" data-block="63" data-start="254" data-end="259" tabindex="0">宇宙学常数</span>主导的时期，背景就是德西特。</p>
+<p>真空但 \(\Lambda\ne0\)：\(T=0\) 给 \(-R-4\Lambda=0\)，即 \(R=-4\Lambda\)。代回 \(R_{\mu\nu}-\tfrac12(-4\Lambda)g_{\mu\nu}-\Lambda g_{\mu\nu}=0\)，得 \(R_{\mu\nu}=-\Lambda g_{\mu\nu}\)。要求最大对称时，这个标准解叫<span class="term" data-cat="C" data-term="t-vol07-0164" data-block="63" data-start="173" data-end="178" tabindex="0">德西特时空</span>（\(\Lambda\gt0\)）或<span class="term" data-cat="C" data-term="t-vol07-0165" data-block="63" data-start="196" data-end="202" tabindex="0">反德西特时空</span>（\(\Lambda\lt0\)）。它不是平的，但每一点的曲率都一样——最大对称，就像<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="63" data-start="245" data-end="247" tabindex="0">球面</span>在二维里那样。<span class="term" data-cat="C" data-term="t-vol07-0037" data-block="63" data-start="254" data-end="259" tabindex="0">宇宙学常数</span>主导的时期，背景就是德西特。</p>
 
 <p>第三件是守恒的自洽性。对 (7.2.12) 取<span class="term" data-cat="C" data-term="t-vol07-0080" data-block="64" data-start="23" data-end="25" tabindex="0">协变</span><span class="term" data-cat="C" data-term="t-vol07-0136" data-block="64" data-start="25" data-end="27" tabindex="0">散度</span>：左边 \(G_{\mu\nu}\) 的散度由<span class="term" data-cat="P" data-term="t-vol07-0137" data-block="64" data-start="50" data-end="53" tabindex="0">比安基</span>为零，\(\Lambda g_{\mu\nu}\) 的散度由<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="64" data-start="83" data-end="85" tabindex="0">度规</span>相容为零；右边 \(\kappa\nabla^{\mu}T_{\mu\nu}\)。两边都为零，一切自洽。\(\kappa\) 是常数，不参与求导，所以它不会破坏守恒——这也是为什么右端的系数只能是一个常数。</p>
 
@@ -330,15 +331,15 @@
 
 <p><b>量纲：</b>\(T_{00}=\rho c^{2}\) 是 \(\mathrm{kg\,m^{-1}\,s^{-2}}\)，乘 \(\kappa\) 得 \(\mathrm{m^{-2}}\)，正是 \(G_{00}\) 的量纲 \(\checkmark\)。<b>核对：</b>若 \(\rho=1\ \mathrm{kg\,m^{-3}}\)，则 \(\kappa\rho c^{2}=2.08\times10^{-43}\times9\times10^{16}=1.87\times10^{-26}\ \mathrm{m^{-2}}\)；对应的 \(\nabla^{2}\Phi=4\pi G\rho=8.4\times10^{-10}\ \mathrm{s^{-2}}\)，而 \(2\nabla^{2}\Phi/c^{2}=2\times8.4\times10^{-10}/9\times10^{16}=1.87\times10^{-26}\ \mathrm{m^{-2}}\)，两条路给出同一个数 \(\checkmark\)。<b>要点：</b>\(\kappa\) 极小，要显著弯曲时空，需要极大的<span class="term" data-cat="C" data-term="t-vol07-0058" data-block="73" data-start="490" data-end="494" tabindex="0">能量密度</span>。</p>
 
-<p><b>算例 10.2 · 带 \(\Lambda\) 的<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="74" data-start="25" data-end="27" tabindex="0">真空</span>：<span class="term" data-cat="C" data-term="t-vol07-0086" data-block="74" data-start="28" data-end="29" tabindex="0">迹</span>与<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="74" data-start="30" data-end="34" tabindex="0">曲率标尺</span>。</b>取 \(\Lambda=1.1\times10^{-52}\ \mathrm{m^{-2}}\)（算例 9.2 的观测值），真空 \(T_{\mu\nu}=0\)。求 \(R\)、\(R_{\mu\nu}\) 与曲率标尺 \(1/\sqrt{R}\)。</p>
+<p><b>算例 10.2 · 带 \(\Lambda\) 的<span class="term" data-cat="C" data-term="t-vol07-0122" data-block="74" data-start="25" data-end="27" tabindex="0">真空</span>：<span class="term" data-cat="C" data-term="t-vol07-0086" data-block="74" data-start="28" data-end="29" tabindex="0">迹</span>与<span class="term" data-cat="C" data-term="t-vol07-0123" data-block="74" data-start="30" data-end="34" tabindex="0">曲率标尺</span>。</b>取 \(\Lambda=1.1\times10^{-52}\ \mathrm{m^{-2}}\)（算例 9.2 的观测值），真空 \(T_{\mu\nu}=0\)。求 \(R\)、\(R_{\mu\nu}\) 与曲率标尺 \(1/\sqrt{|R|}\)。</p>
 
-<p><b>取迹：</b>\(-R+4\Lambda=0\)，得 \(R=4\Lambda=4.4\times10^{-52}\ \mathrm{m^{-2}}\)。</p>
+<p><b>取迹：</b>\(-R-4\Lambda=0\)，得 \(R=-4\Lambda=-4.4\times10^{-52}\ \mathrm{m^{-2}}\)。</p>
 
-<p><b><span class="term" data-cat="P" data-term="t-vol07-0119" data-block="76" data-start="0" data-end="2" tabindex="0">里奇</span>：</b>由 \(G_{\mu\nu}+\Lambda g_{\mu\nu}=0\) 与 \(R=4\Lambda\) 得 \(R_{\mu\nu}=\Lambda g_{\mu\nu}=1.1\times10^{-52}g_{\mu\nu}\)。</p>
+<p><b><span class="term" data-cat="P" data-term="t-vol07-0119" data-block="76" data-start="0" data-end="2" tabindex="0">里奇</span>：</b>由 \(G_{\mu\nu}-\Lambda g_{\mu\nu}=0\) 与 \(R=-4\Lambda\) 得 \(R_{\mu\nu}=-\Lambda g_{\mu\nu}=-1.1\times10^{-52}g_{\mu\nu}\)。</p>
 
-<p><b>曲率标尺：</b>\(1/\sqrt{R}=1/\sqrt{4.4\times10^{-52}}=4.8\times10^{25}\ \mathrm m\)，约 \(1.6\ \mathrm{G<span class="term" data-cat="C" data-term="t-vol07-0161" data-block="77" data-start="93" data-end="95" tabindex="0">pc</span>}\)（\(1\ \mathrm{pc}=3.09\times10^{16}\ \mathrm m\)）。</p>
+<p><b>曲率标尺：</b>\(1/\sqrt{|R|}=1/\sqrt{4.4\times10^{-52}}=4.8\times10^{25}\ \mathrm m\)，约 \(1.6\ \mathrm{G<span class="term" data-cat="C" data-term="t-vol07-0161" data-block="77" data-start="93" data-end="95" tabindex="0">pc</span>}\)（\(1\ \mathrm{pc}=3.09\times10^{16}\ \mathrm m\)）。</p>
 
-<p><b>量纲：</b>\(\Lambda\) 是 \(\mathrm{m^{-2}}\)，\(R\) 同量纲，\(1/\sqrt R\) 是 \(\mathrm m\) \(\checkmark\)。<b>核对：</b>\(R_{\mu\nu}=\Lambda g_{\mu\nu}\) <span class="term" data-cat="C" data-term="t-vol07-0063" data-block="78" data-start="129" data-end="131" tabindex="0">缩并</span>得 \(R=4\Lambda\) \(\checkmark\)；\(G_{\mu\nu}=\Lambda g_{\mu\nu}-2\Lambda g_{\mu\nu}=-\Lambda g_{\mu\nu}\)，故 \(G_{\mu\nu}+\Lambda g_{\mu\nu}=0\) \(\checkmark\)。<b>要点：</b>\(\Lambda\) 虽极小，在 \(10^{26}\ \mathrm m\) 的宇宙尺度上会主导膨胀；太阳系的曲率标尺只有 \(10^{11}\ \mathrm m\) 量级，所以 \(\Lambda\) 在局部可以忽略。</p>
+<p><b>量纲：</b>\(\Lambda\) 是 \(\mathrm{m^{-2}}\)，\(R\) 同量纲，\(1/\sqrt{|R|}\) 是 \(\mathrm m\) \(\checkmark\)。<b>核对：</b>\(R_{\mu\nu}=-\Lambda g_{\mu\nu}\) <span class="term" data-cat="C" data-term="t-vol07-0063" data-block="78" data-start="129" data-end="131" tabindex="0">缩并</span>得 \(R=-4\Lambda\) \(\checkmark\)；\(G_{\mu\nu}=-\Lambda g_{\mu\nu}+2\Lambda g_{\mu\nu}=\Lambda g_{\mu\nu}\)，故 \(G_{\mu\nu}-\Lambda g_{\mu\nu}=0\) \(\checkmark\)。<b>要点：</b>\(\Lambda\) 虽极小，在 \(10^{26}\ \mathrm m\) 的宇宙尺度上会主导膨胀；太阳系的曲率标尺只有 \(10^{11}\ \mathrm m\) 量级，所以 \(\Lambda\) 在局部可以忽略。</p>
 
 <h2 id="s-L6-10-08">练习</h2>
 
