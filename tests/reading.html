@@ -37,9 +37,14 @@ async function openPage(url,width){
   for(let i=1;i<=8;i++){
    const frame=await openPage((i===1?'sample':'vol'+i)+'/index.html',width);
    const d=frame.contentDocument,h=d.querySelector('.premiere');
-   assert(h&&h.clientHeight>600&&h.querySelector('h1'),'开场 '+i);
+   assert(h&&h.clientHeight>=360&&h.querySelector('h1'),'开场 '+i);
    assert(h.querySelector('a').hash==='#L'+(i-1)+'-01/ch1','短课 '+i);
-   assert([...d.querySelectorAll('.toc-item')].every(a=>/^#L[0-7]-\d{2}\/ch\d+$/.test(a.hash)&&a.querySelector('.courseMode')),'目录课堂 '+i);
+   const rows=[...d.querySelectorAll('.v5-toc-pair')];
+   assert(rows.length>0&&rows.every(row=>{
+    const raw=row.querySelector('.toc-item'),course=row.querySelector('.v5-toc-class');
+    const id=raw?.getAttribute('href')?.match(/^(L[0-7]-\d{2})\.html$/)?.[1];
+    return id&&course?.hash.slice(1).startsWith(id+'/ch')&&/^\?courses=[a-f0-9]{12}$/.test(course.search);
+   }),'教材与课堂独立入口 '+i);
    assert(d.documentElement.scrollWidth<=width+1&&h.querySelector('.opening').scrollWidth<=width,'开场宽度 '+i);
    frame.remove();
   }

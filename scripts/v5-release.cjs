@@ -15,6 +15,14 @@ const sharedScene=/(<(?:script|link)\b[^<>]*?\b(?:src|href)="(?:\.\.\/)?(?:v5\/(
 const sceneRefs=(html,release='')=>html.replace(sharedScene,(_all,base)=>base+(release?'?release='+release:''));
 const volumeBase=/(<link\b[^<>]*?\bhref="assets\/base\.css)(?:\?release=[a-f0-9]{12})?/gi;
 const baseRefs=(html,release='')=>html.replace(volumeBase,(_all,base)=>base+(release?'?release='+release:''));
+const chapterOrClass=/<div class="toc-ch" id="(ch[0-9]+)"|(<a class="v5-toc-class"[^<>]*?href="\.\.\/index\.html)(?:\?courses=[a-f0-9]{12})?(#[Ll][0-7]-[0-9]{2}\/)ch[0-9]+(?=")/g;
+function volumeLinks(html,release=''){
+ let chapter='ch1';
+ return html.replace(chapterOrClass,(full,heading,prefix,course)=>{
+  if(heading){chapter=heading;return full}
+  return prefix+(release?'?courses='+release:'')+course+chapter;
+ });
+}
 const symbols='<script src="../assets/symbols.js"></script>';
 function sitePath(url){
  const m=url.match(/^(\.?\/)?([a-z0-9._/-]+\.(?:js|css|webp|webm|vtt))(?:\?[^#]*)?$/i);
@@ -28,7 +36,7 @@ function generate(read){
   return prefix+(p??url)+suffix;
  };
  const normalized=home.replace(meta,'').replace(resource,visit);
- const hierarchy=indexes.map(p=>[p,baseRefs(sceneRefs(read(p).toString())).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
+ const hierarchy=indexes.map(p=>[p,volumeLinks(baseRefs(sceneRefs(read(p).toString()))).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
  const tools=utilities.map(p=>[p,sceneRefs(read(p).toString().replace(meta,'')).replace(/(data\/search-index\.js|store\.js)(?:\?release=[a-f0-9]{12})?(?=")/g,'$1')]);
  for(const p of ['data/search-index.js','notes/store.js','notes/notes.css'])paths.add(p);
  ['sample/assets/katex.css','v5/finale/aperture.ogg','v5/finale/aperture.webm','v5/finale/horizon.webp','v5/finale/horizon-mobile.webp','v5/finale/moon.webp','v5/finale/moon-mobile.webp'].forEach(p=>paths.add(p));
@@ -45,7 +53,7 @@ function generate(read){
  for(const p of indexes){
   const html=read(p).toString();
   assert.ok(html.includes(symbols),p+' 缺少教材目录脚本');
-  out[p]=baseRefs(sceneRefs(theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols),release),release);
+  out[p]=volumeLinks(baseRefs(sceneRefs(theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols),release),release),release);
  }
  for(const [p,html] of tools){
   out[p]=sceneRefs(html,release).replace(/(data\/search-index\.js|store\.js)(?=")/g,'$1?release='+release).replace('</head>',manifestTag+'</head>');

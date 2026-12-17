@@ -49,7 +49,9 @@ with http.server.ThreadingHTTPServer(
             page.locator("#fullText").click()
             page.wait_for_url("**/sample/L0-01.html#s-L0-01-01")
             page.goto(base + "vol5/index.html")
-            link = page.locator(".toc-item").filter(has=page.locator(".courseMode")).nth(14)
+            row = page.locator(".v5-toc-pair").nth(14)
+            assert row.locator(".toc-item").get_attribute("href") == "L4-15.html"
+            link = row.locator(".v5-toc-class")
             assert re.search(r"index[.]html\?courses=[a-f0-9]{12}#L4-15/ch3$", link.get_attribute("href") or "")
             link.click()
             page.wait_for_url(re.compile(r"/index[.]html\?courses=[a-f0-9]{12}#L4-15/ch3$"))

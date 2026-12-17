@@ -78,5 +78,11 @@ test('Vol 6 supplemental polarization, momentum and geometry obey physical compa
 });
 test('Vol 6 launch links preserve all print-reader entries',()=>{
  const index=fs.readFileSync(at('vol6/index.html'),'utf8');
- for(const id of ids){a.ok(index.includes('href="'+id+'.html"'),id);a.ok(index.includes('#'+id+'/ch1'),id);}
+ for(const id of ids){
+  const start=index.indexOf('href="'+id+'.html"');
+  a.ok(start>=0,id);
+  const chapter=[...index.slice(0,start).matchAll(/class="toc-ch" id="(ch\d+)"/g)].at(-1)?.[1];
+  a.ok(chapter,id);
+  a.ok(index.slice(start,index.indexOf('</div>',start)).includes('#'+id+'/'+chapter+'"'),id+' '+chapter);
+ }
 });

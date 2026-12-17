@@ -1,7 +1,7 @@
 {
   "format": "landau-v5-release",
   "version": 1,
-  "release": "e950775078f7",
+  "release": "cb33e2bbcc3a",
   "volumes": [
     "sample/index.html",
     "vol2/index.html",
