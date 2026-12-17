@@ -1,5 +1,5 @@
 {
   "root": [".nojekyll", "index.html", "foundation.html", "progress.html", "search.html", "spec.html", "symbols.html"],
   "directories": ["assets", "data", "docs", "formulas", "glossary", "notes", "probe", "sample", "theme", "v4", "v5", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7", "vol8"],
-  "extensions": [".css", ".csv", ".html", ".js", ".json", ".md", ".ogg", ".svg", ".vtt", ".webm", ".webp"]
+  "extensions": [".css", ".csv", ".html", ".js", ".json", ".md", ".ogg", ".m4a", ".svg", ".vtt", ".webm", ".webp", ".woff2"]
 }

@@ -6,7 +6,7 @@ const SCENES=Object.freeze(['black-hole','moon','comet','rings','binary','neutro
 const LEGACY=Object.freeze(['black-hole','neutron-star','pillars','rings','galaxy','afterglow']);
 const NINE_SHOTS=[
  // [start/end overscan, start/end x in vw, start/end y in vh]
- [1.091,1.228,.45,-2.2,.4,-1.2],    // approach the black-hole rim
+ [1,1.19,0,-2.2,0,-1.2],    // approach the black-hole rim
  [1.204,1.103,2.9,1.0,3.5,-1.7],    // rise and pull back from the Moon
  [1.096,1.143,-3.4,3.35,-2.0,1.9],  // cross diagonally with the comet
  [1.106,1.222,3.55,-3.4,.6,-1.7],   // skim across the ring plane
@@ -51,7 +51,7 @@ function desired(phase,reduced=false,count=SCENES.length){
 function camera(index,phase,edition=SCENES.length){
  if(edition===SCENES.length){
   const [z0,z1,x0,x1,y0,y1]=NINE_SHOTS[index]??NINE_SHOTS[0];
-  const k=smooth(phase,index-1,index+1);
+  const k=smooth(phase,Math.max(0,index-1),index+1);
   // Overscan from 1.045+ covers a ~3.7vw move even on a narrow viewport.
   return {zoom:mix(z0,z1,k),x:mix(x0,x1,k),y:mix(y0,y1,k)};
  }
@@ -120,7 +120,7 @@ function mount(home){
  function usePoster(layer){
   const img=layer?.querySelector('img[data-aperture-src]');
   if(!img||img.hasAttribute('src'))return;
-  const url=path=>path+(release?'?release='+release:'');
+  const url=path=>path.split('?')[0]+(release?'?release='+release:'');
   const source=layer.querySelector('source[data-aperture-srcset]');
   if(source)source.srcset=url(source.dataset.apertureSrcset);
   img.src=url(img.dataset.apertureSrc);
@@ -179,6 +179,7 @@ function mount(home){
   const label=media?.matches?'系统低动态已开启':stillMode?'恢复流动镜头':'改用静态观览';
   if(toggle){
    if(toggle.textContent!==label)toggle.textContent=label;
+   attr(toggle,"title",label);
    attr(toggle,'aria-pressed',reduced);if(toggle.disabled!==!!media?.matches)toggle.disabled=!!media?.matches;
   }
   if(dock){
