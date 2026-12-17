@@ -79,7 +79,7 @@
 
 <p>想象一圈检验粒子在真空里自由漂浮，彼此之间没有弹簧，也没有电磁力。<span class="term" data-cat="C" data-term="t-vol08-0112" data-block="14" data-start="33" data-end="36" tabindex="0">引力波</span>经过时，没有谁“推”谁；每一颗都沿自己的测地线走，可测地线之间的距离会变。两颗粒子之间的坐标间隔是 \(\mathrm dx^{i}\)，本卷取号差 \((+,-,-,-)\)。在同一坐标时刻，固有空间距离的平方为 \(\mathrm d\ell^2=-g_{ij}\mathrm dx^i\mathrm dx^j\)。记正定空间度规的扰动为 \(H_{ij}=-h_{ij}^{\rm TT}\)，下文的正号伸缩振幅由 \(H_{ij}\) 读出。探测器里的镜子就是这圈粒子中的两颗。</p>
 
-<p>在真空、远离源的地方，残余<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="15" data-start="13" data-end="15" tabindex="0">规范</span>还能再挤掉四个分量。取 \(h_{0\mu}=0\)、\(h^{i}{}_{i}=0\)、\(\partial_{i}h_{ij}=0\)：第一组消掉时间分量与混合分量，第二组抹掉迹，第三组对平面<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="15" data-start="112" data-end="113" tabindex="0">波</span>要求偏振张量与波矢缩并为零。沿 \(z\) 传播时，带 \(z\) 指标的空间扰动分量为零；横向分量仍随 \(t-z/c\) 变化。三组合起来叫 TT 规范——transverse、traceless。</p>
+<p>对真空非零频率平面波，用四个保持谐和条件的残余规范振幅令 \(h_{0\mu}=0\)。和原有谐和条件联立，再得到无迹与横向；横向意味着偏振张量与波矢缩并为零。不能把这些条件重复计数。在 \(+---\) 下，物理空间应变 \(H_{ij}=-h_{ij}\)。沿 \(z\) 传播时只余横截面内的分量：</p>
 
 <div class="eq" id="eq-8-3-10-02">
   \[ H_{ij}=h_{+}\,e^{+}_{ij}+h_{\times}\,e^{\times}_{ij},\qquad
@@ -171,8 +171,8 @@
 </div>
 
 <div class="eq" id="eq-8-3-10-04">
-  \[ h_{ij}\approx\frac{2G}{c^{4}r}\ddot Q_{ij}^{\rm TT},
-     \qquad F=\frac{c^{3}}{32\pi G}\langle\dot h_{ij}\dot h^{ij}\rangle. \]
+  \[ H_{ij}\approx\frac{2G}{c^{4}r}\ddot Q_{ij}^{\rm TT},
+     \qquad F=\frac{c^{3}}{32\pi G}\langle\dot H_{ij}\dot H^{ij}\rangle. \]
 </div>
 
 <p>公式里每个系数都有来路。\(2G/(c^{4}r)\) 来自<span class="term" data-cat="C" data-term="t-vol08-0184" data-block="25" data-start="30" data-end="33" tabindex="0">线性化</span>方程的格林函数：源在远处产生的扰动按 \(1/r\) 衰减，两个时间导数来自四极矩的“二阶变”。\(1/5\) 来自对球面角的平均，把不同方向辐射的功率积掉。\(c^3/(32\pi G)\) 是引力波的有效<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="25" data-start="133" data-end="135" tabindex="0">能流</span>系数（点表示对以秒计的时间求导），和电磁<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="25" data-start="141" data-end="142" tabindex="0">波</span>的 \(1/\mu_{0}\) 位置相当。圆轨道双星的 \(32/5\) 是把四极矩代入后组合出来的，不能凭<span class="term" data-cat="C" data-term="t-vol08-0030" data-block="25" data-start="196" data-end="198" tabindex="0">量纲</span>猜；漏掉它，答案差 6.4 倍。</p>
@@ -221,9 +221,9 @@
      \qquad k=0,\pm1. \]
 </div>
 
-<p>\(a(t)\) 是<span class="term" data-cat="C" data-term="t-vol08-0194" data-block="34" data-start="10" data-end="14" tabindex="0">尺度因子</span>，\(k\) 是空间<span class="term" data-cat="C" data-term="t-vol08-0117" data-block="34" data-start="24" data-end="26" tabindex="0">曲率</span>的符号。这个度规没有“中心”：每一点都等价，星系不是在一个静止空间的边缘往外飞。星系是 comoving 的，坐标 \(r\) 不动，物理距离 \(d=a\chi\) 随 \(a\) 变大。这句话必须咬住，否则后面的红移会被误读成“星系在静止空间里飞散”，接着就会拿狭义相对论的速度相加去算，算出超<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="34" data-start="175" data-end="177" tabindex="0">光速</span>的假象。</p>
+<p>\(a(t)\) 是<span class="term" data-cat="C" data-term="t-vol08-0194" data-block="34" data-start="10" data-end="14" tabindex="0">尺度因子</span>，\(k\) 是空间<span class="term" data-cat="C" data-term="t-vol08-0117" data-block="34" data-start="24" data-end="26" tabindex="0">曲率</span>的符号。这个度规没有“中心”：每一点都等价，星系不是在一个静止空间的边缘往外飞。理想共动星系的 \(r\) 和 \(\chi=\int_0^r\mathrm dr^\prime/\sqrt{1-k(r^\prime)^2}\) 不动，同片径向固有距离 \(d=a\chi\) 随 \(a\) 变大。这句话必须咬住，否则后面的红移会被误读成“星系在静止空间里飞散”，接着就会拿狭义相对论的速度相加去算，算出超<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="34" data-start="175" data-end="177" tabindex="0">光速</span>的假象。</p>
 
-<p>把度规代进 \(G_{00}=8\pi G T_{00}\)，时间–时间分量给 Friedmann 方程：</p>
+<p>把度规代进本卷 \(G_{\mu\nu}-\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}\)，时间–时间分量给 Friedmann 方程：</p>
 
 <div class="eq" id="eq-8-3-10-06">
   \[ H^{2}\equiv\Bigl(\frac{\dot a}{a}\Bigr)^{2}
@@ -295,7 +295,7 @@
     <div class="ctrl"><label for="s-z">红移 \(z\) <output id="o-z">0.99</output></label><input id="s-z" type="range" min="0" max="1000" step="1" value="97" data-dp="2"></div>
     <div class="readout" id="frw-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>滑块按 \(z=1089.9\,u^{3}\) 映射，\(u\) 是滑块的归一化位置：低红移段因此有足够行程，读数直接给真实 \(z\)。左端 \(z=0\) 是今天，\(a=1\)，\(T=2.725\ \mathrm K\)；右端 \(z=1089.9\) 是 CMB 的复合时期，\(1+z=1090.9\)，\(T=2973\ \mathrm K\)。中间任取一点，波长被拉长 \(1+z\) 倍，温度同倍压低；只有 \(z\ll1\) 时，\(cz\) 才近似多普勒速度。</p></figcaption>
+<figcaption class="lab-foot"><p>滑块把位置 \(u\) 映成 \(z=1089.9u^3\)。从今天到右端复合时期，直接核对波长倍率 \(1+z\)、尺度比 \(1/(1+z)\) 与温标 \(2.725(1+z)\,\mathrm K\)。左侧时间曲线只用纯物质模型 \(t/t_0=a^{3/2}\) 提供示意位置，并非精确的含辐射与 Λ 宇宙年龄史。</p></figcaption>
 </figure>
 
 
@@ -306,7 +306,7 @@
 
 <p><b>第一，没有渐近平直背景。</b>平坦空间里的 \(S\) 矩阵、粒子数、真空态都依赖“无穷远是什么”。<span class="term" data-cat="C" data-term="t-vol08-0180" data-block="45" data-start="47" data-end="50" tabindex="0">FRW</span> 没有渐近平直的无穷远，宇宙学里不能直接搬 \(S\) 矩阵，只能算<span class="term" data-cat="C" data-term="t-vol08-0031" data-block="45" data-start="84" data-end="86" tabindex="0">局域</span>观测量：红移、角功率谱、\(n\) 点关联。把粒子物理的散射截面照抄到早期宇宙，先要问一句“这里的入态和出态定义在哪张背景上”。</p>
 
-<p><b>第二，真空不是唯一的。</b><span class="term" data-cat="C" data-term="t-vol08-0098" data-block="46" data-start="11" data-end="15" tabindex="0">弯曲时空</span>里“哪个态是真空”依赖观察者与全局选择，不同真空之间粒子数不同，会产生粒子创造。霍金温度 \(T_{H}=\hbar c^{3}/(8\pi GMk_{B})\) 对太阳<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="46" data-start="100" data-end="102" tabindex="0">质量</span>约 \(6.2\times10^{-8}\ \mathrm K\)，远低于 <span class="term" data-cat="C" data-term="t-vol08-0197" data-block="46" data-start="140" data-end="143" tabindex="0">CMB</span> 的 \(2.725\ \mathrm K\)，所以恒星质量黑洞今天不蒸发；原初小黑洞的 \(T_H\) 可以很高，蒸发在原理上允许。黑洞蒸发的末段仍然是开放问题。</p>
+<p><b>第二，真空不是唯一的。</b><span class="term" data-cat="C" data-term="t-vol08-0098" data-block="46" data-start="11" data-end="15" tabindex="0">弯曲时空</span>里“哪个态是真空”依赖观察者与全局选择，不同真空之间粒子数不同，会产生粒子创造。霍金温度 \(T_{H}=\hbar c^{3}/(8\pi GMk_{B})\) 对太阳<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="46" data-start="100" data-end="102" tabindex="0">质量</span>约 \(6.2\times10^{-8}\ \mathrm K\)，远低于 <span class="term" data-cat="C" data-term="t-vol08-0197" data-block="46" data-start="140" data-end="143" tabindex="0">CMB</span> 的 \(2.725\ \mathrm K\)，因此在这种背景下恒星质量黑洞通常净吸热；霍金辐射本身并不关掉；原初小黑洞的 \(T_H\) 可以很高，蒸发在原理上允许。黑洞蒸发的末段仍然是开放问题。</p>
 
 <p><b>第三，引力不可重整。</b>\(G\) 的<span class="term" data-cat="C" data-term="t-vol08-0030" data-block="47" data-start="17" data-end="19" tabindex="0">量纲</span>是质量 \(-2\)（\(\hbar=c=1\)），引力子交换的圈图发散需要无穷多个反项，只能当<span class="term" data-cat="C" data-term="t-vol08-0128" data-block="47" data-start="67" data-end="71" tabindex="0">有效场论</span>，截断在<span class="term" data-cat="P" data-term="t-vol08-0200" data-block="47" data-start="75" data-end="78" tabindex="0">普朗克</span>能标 \(M_{\rm Pl}\approx1.22\times10^{19}\ \mathrm{GeV}\)。这不是说低能计算没意义：低能下有效场论给出有限的预言，只是不能把截断以上的<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="47" data-start="171" data-end="174" tabindex="0">自由度</span>当成不存在。</p>
 
@@ -322,12 +322,12 @@
 <p>把<span class="term" data-cat="C" data-term="t-vol08-0156" data-block="52" data-start="1" data-end="3" tabindex="0">四极</span>公式、<span class="term" data-cat="C" data-term="t-vol08-0192" data-block="52" data-start="6" data-end="8" tabindex="0">并合</span><span class="term" data-cat="C" data-term="t-vol08-0024" data-block="52" data-start="8" data-end="10" tabindex="0">能量</span>、<span class="term" data-cat="C" data-term="t-vol08-0198" data-block="52" data-start="11" data-end="15" tabindex="0">哈勃常数</span>与 CMB 温度放在一起算一遍。三组数字分别对应三种尺度：双星轨道、黑洞并合、整片天空。每组都先把单位换干净，再代入。</p>
 
 <div class="note">
-  <p><b>算例 10.1　双星四极功率。</b>\(m_{1}=1.4398\,M_{\odot}\)、\(m_{2}=1.3888\,M_{\odot}\)、\(P_{b}=2.79\times10^{4}\ \mathrm s\)、\(e=0.617\)。由 Kepler 得 \(a=1.949\times10^{9}\ \mathrm m\)；偏心率因子 \(f(e)=11.83\)；代入偏心率修正的四极公式给 \(P_{\rm GW}=7.77\times10^{24}\ \mathrm W\)。与观测的 \(\dot P_{b}\) 换算出的 \(7.83\times10^{24}\ \mathrm W\) 相差约 \(0.8\%\)，在舍入与观测误差之内。这是四极公式最早、最干净的一次检验。</p>
+  <p><b>算例 10.1　双星四极功率。</b>\(m_{1}=1.4398\,M_{\odot}\)、\(m_{2}=1.3888\,M_{\odot}\)、\(P_{b}=2.79\times10^{4}\ \mathrm s\)、\(e=0.617\)。由 Kepler 得 \(a=1.949\times10^{9}\ \mathrm m\)；偏心率因子 \(f(e)\approx11.84\)；代入偏心率修正的四极公式给 \(P_{\rm GW}=7.77\times10^{24}\ \mathrm W\)。与观测的 \(\dot P_{b}\) 换算出的 \(7.83\times10^{24}\ \mathrm W\) 相差约 \(0.8\%\)，在舍入与观测误差之内。这是四极公式最早、最干净的一次检验。</p>
   <p><b>算例 10.2　并合的量级。</b>\(36+29\to62\,M_{\odot}\)，<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="54" data-start="40" data-end="42" tabindex="0">质量</span>亏损 \(3\,M_{\odot}\)，对应能量 \(3\times1.989\times10^{30}\times(2.998\times10^{8})^{2}=5.4\times10^{47}\ \mathrm J\)，约 \(3\,M_{\odot}c^{2}\)。若在 \(0.2\ \mathrm s\) 内放完，平均功率 \(2.7\times10^{48}\ \mathrm W\)，峰值 \(3.6\times10^{49}\ \mathrm W\) 是同量级偏上。别把峰值当平均：<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="54" data-start="291" data-end="292" tabindex="0">波</span>形是 chirp，末段最亮。</p>
   <p><b>算例 10.3　CMB 温度与<span class="term" data-cat="P" data-term="t-vol08-0199" data-block="55" data-start="15" data-end="17" tabindex="0">哈勃</span>时间。</b>\(H_{0}=70\ \mathrm{km\,s^{-1}\,Mpc^{-1}}=7.0\times10^{4}/(3.086\times10^{22})=2.27\times10^{-18}\ \mathrm{s^{-1}}\)；\(1/H_{0}=4.41\times10^{17}\ \mathrm s=14.0\ \mathrm{Gyr}\)。CMB：\(1+z=1090.9\)，\(T=2.7255\times1090.9=2973\ \mathrm K\)，\(a_{e}=1/1090.9=9.17\times10^{-4}\)。年龄 \(13.3\ \mathrm{Gyr}\) 小于 \(14.0\ \mathrm{Gyr}\)，差额来自膨胀史不是匀速。</p>
 </div>
 
-<p>三组数字的量级差得很远：\(7.77\times10^{24}\ \mathrm W\)、\(3.6\times10^{49}\ \mathrm W\)、\(2973\ \mathrm K\)。它们却由同一个 \(G_{\mu\nu}=8\pi G T_{\mu\nu}\) 管着。第一组检验四极公式，第二组检验强<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="56" data-start="157" data-end="158" tabindex="0">场</span>并合的能量账，第三组检验 <span class="term" data-cat="C" data-term="t-vol08-0180" data-block="56" data-start="171" data-end="174" tabindex="0">FRW</span> 红移。三个检验各管一段，不能拿一个的成功去担保另一个。</p>
+<p>三组数字的量级差得很远：\(7.77\times10^{24}\ \mathrm W\)、\(3.6\times10^{49}\ \mathrm W\)、\(2973\ \mathrm K\)。它们却由同一个 \(G_{\mu\nu}-\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}\) 管着。第一组检验四极公式，第二组检验强<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="56" data-start="157" data-end="158" tabindex="0">场</span>并合的能量账，第三组检验 <span class="term" data-cat="C" data-term="t-vol08-0180" data-block="56" data-start="171" data-end="174" tabindex="0">FRW</span> 红移。三个检验各管一段，不能拿一个的成功去担保另一个。</p>
 
 <div class="wrong">
   <p><b>在源附近取 <span class="term" data-cat="C" data-term="t-vol08-0195" data-block="57" data-start="6" data-end="11" tabindex="0">TT 规范</span>。</b>源附近 \(T_{\mu\nu}\ne0\)，\(h_{0\mu}\) 与迹分量由源决定，不能随意抹掉。TT 只在真空远区成立；在源附近要保留 \(h_{0\mu}\) 与迹，或用谐和<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="57" data-start="104" data-end="106" tabindex="0">规范</span>解完整的<span class="term" data-cat="C" data-term="t-vol08-0184" data-block="57" data-start="110" data-end="113" tabindex="0">线性化</span>方程。在源附近硬取 TT，算出的辐射与源的能量损失对不上。</p>
@@ -350,7 +350,7 @@
 
 <p>再看光锥。把弦抽掉，光不需要<span class="term" data-cat="C" data-term="t-vol08-0019" data-block="63" data-start="14" data-end="16" tabindex="0">介质</span>也能走。<span class="term" data-cat="T" data-term="t-vol08-0006" data-block="63" data-start="20" data-end="26" tabindex="0">麦克斯韦方程</span>给出的也是<span class="term" data-cat="T" data-term="t-vol08-0005" data-block="63" data-start="31" data-end="35" tabindex="0">波动方程</span>，速度是 \(c\)。若不同<span class="term" data-cat="C" data-term="t-vol08-0046" data-block="63" data-start="49" data-end="52" tabindex="0">参考系</span>看到的<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="63" data-start="55" data-end="57" tabindex="0">光速</span>不同，麦克斯韦方程就会挑出一个特殊参考系；可实验找不到这个参考系。于是只能要求时空间隔 \(s^{2}=c^{2}t^{2}-x^{2}\) 在所有参考系里不变。间隔不变逼出四维记号、上<span class="term" data-cat="C" data-term="t-vol08-0078" data-block="63" data-start="150" data-end="152" tabindex="0">下标</span>、<span class="term" data-cat="C" data-term="t-vol08-0201" data-block="63" data-start="153" data-end="157" tabindex="0">场强张量</span>，也逼出“<span class="term" data-cat="C" data-term="t-vol08-0003" data-block="63" data-start="162" data-end="165" tabindex="0">作用量</span>必须是<span class="term" data-cat="C" data-term="t-vol08-0053" data-block="63" data-start="168" data-end="173" tabindex="0">洛伦兹标量</span>”。第四卷与第六卷的电<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="63" data-start="184" data-end="186" tabindex="0">磁场</span>论，就是这条要求的具体产物。没有它，写下的方程换一个参考系就变形，后续的<span class="term" data-cat="C" data-term="t-vol08-0012" data-block="63" data-start="222" data-end="224" tabindex="0">场论</span>全部散架。</p>
 
-<p>日食底片把问题推到引力。<span class="term" data-cat="C" data-term="t-vol08-0163" data-block="64" data-start="12" data-end="14" tabindex="0">光线</span>经过太阳边缘会弯，弯的角度只由 \(GM/c^{2}\) 与碰撞参数定；同一组 \(GM/c^{2}\) 也决定水星近日点进动与<span class="term" data-cat="C" data-term="t-vol08-0191" data-block="64" data-start="78" data-end="82" tabindex="0">引力红移</span>。三个检验共用一个参数，不能各调一个数去凑。要做到这一点，引力不能只是“一种力”叠在<span class="term" data-cat="C" data-term="t-vol08-0086" data-block="64" data-start="124" data-end="128" tabindex="0">平直时空</span>上，它必须改变时空本身的<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="64" data-start="140" data-end="142" tabindex="0">度规</span>。<span class="term" data-cat="C" data-term="t-vol08-0186" data-block="64" data-start="143" data-end="147" tabindex="0">等效原理</span>说，所有物体在同一点以同样方式下落；引力又<span class="term" data-cat="C" data-term="t-vol08-0088" data-block="64" data-start="168" data-end="170" tabindex="0">耦合</span>一切能量，于是“把引力几何化”成了唯一自洽的写法。<span class="term" data-cat="T" data-term="t-vol08-0134" data-block="64" data-start="195" data-end="201" tabindex="0">爱因斯坦方程</span> \(G_{\mu\nu}=8\pi G T_{\mu\nu}\) 不是从天上掉下来的，它是“引力源是全部能量”与“自由落体普适”这两条要求挤出来的。</p>
+<p>日食底片把问题推到引力。<span class="term" data-cat="C" data-term="t-vol08-0163" data-block="64" data-start="12" data-end="14" tabindex="0">光线</span>经过太阳边缘会弯，弯的角度只由 \(GM/c^{2}\) 与碰撞参数定；同一组 \(GM/c^{2}\) 也决定水星近日点进动与<span class="term" data-cat="C" data-term="t-vol08-0191" data-block="64" data-start="78" data-end="82" tabindex="0">引力红移</span>。三个检验共用一个参数，不能各调一个数去凑。要做到这一点，引力不能只是“一种力”叠在<span class="term" data-cat="C" data-term="t-vol08-0086" data-block="64" data-start="124" data-end="128" tabindex="0">平直时空</span>上，它必须改变时空本身的<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="64" data-start="140" data-end="142" tabindex="0">度规</span>。<span class="term" data-cat="C" data-term="t-vol08-0186" data-block="64" data-start="143" data-end="147" tabindex="0">等效原理</span>说，所有物体在同一点以同样方式下落；引力又<span class="term" data-cat="C" data-term="t-vol08-0088" data-block="64" data-start="168" data-end="170" tabindex="0">耦合</span>一切能量，于是“把引力几何化”成了唯一自洽的写法。<span class="term" data-cat="T" data-term="t-vol08-0134" data-block="64" data-start="195" data-end="201" tabindex="0">爱因斯坦方程</span> \(G_{\mu\nu}-\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}\) 不是从天上掉下来的，它是“引力源是全部能量”与“自由落体普适”这两条要求挤出来的。</p>
 
 <p>CMB 天图把<span class="term" data-cat="C" data-term="t-vol08-0194" data-block="65" data-start="7" data-end="11" tabindex="0">尺度因子</span>摊开给人看。宇宙早期是一锅 \(3000\ \mathrm K\) 左右的等离子体，自由电子把光子抓得死死的；温度降到约 \(3000\ \mathrm K\)，电子与质子结合成氢，光子才脱身。那些光子走了约 \(133\) 亿年，<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="65" data-start="127" data-end="129" tabindex="0">波长</span>被 \(a(t)\) 拉长了 \(1090.9\) 倍，温度从 \(2973\ \mathrm K\) 压到 \(2.725\ \mathrm K\)。天图上的每一块冷斑热斑，都是复合时刻的密度起伏；它们的角尺度，又反过来量出空间的<span class="term" data-cat="C" data-term="t-vol08-0117" data-block="65" data-start="245" data-end="247" tabindex="0">曲率</span>。红移公式 \(1+z=a_{0}/a_{e}\) 在这里不是一条练习题，是读这张图的尺子。</p>
 
@@ -358,7 +358,7 @@
 
 <p>两端的数字最能说明这条链有多长：一端是 4 公里臂长上 \(2\times10^{-18}\ \mathrm m\) 的位移，另一端是 \(13.3\ \mathrm Gyr\) 前 \(2973\ \mathrm K\) 的余辉。一个来自<span class="term" data-cat="C" data-term="t-vol08-0156" data-block="67" data-start="120" data-end="122" tabindex="0">四极</span>公式的 \(h\)，一个来自 <span class="term" data-cat="C" data-term="t-vol08-0180" data-block="67" data-start="137" data-end="140" tabindex="0">FRW</span> 的 \(1+z\)，中间隔着<span class="term" data-cat="C" data-term="t-vol08-0184" data-block="67" data-start="155" data-end="158" tabindex="0">线性化</span>、格林函数、尺度因子与复合物理，却都从同一行方程出发。把这些零件拆开，任何一件都只是数学；装回去，它们能同时预言镜子的抖动与天空的温度。</p>
 
-<p>方程还留着没合上的角：引力的紫外完备没有定论，真空能与 \(\Lambda\) 的账差约 \(120\) 个量级，奇点处经典理论失效。这些不是这一卷能解决的问题，也不是加一个修正项就能糊过去的。页到这里为止，黑板上留下的还是那一行 \(G_{\mu\nu}=8\pi G T_{\mu\nu}\)，以及它旁边两个刚算完的数。</p>
+<p>方程还留着没合上的角：引力的紫外完备没有定论，真空能与 \(\Lambda\) 的账差约 \(120\) 个量级，奇点处经典理论失效。这些不是这一卷能解决的问题，也不是加一个修正项就能糊过去的。页到这里为止，黑板上留下的还是那一行 \(G_{\mu\nu}-\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}\)，以及它旁边两个刚算完的数。</p>
 
 <figure class="lab" id="fig-map">
   <div class="lab-head"><span class="fig-no">图 3-12</span><h3>八卷依赖图：每块零件最后都装进同一个方程</h3></div>
@@ -425,7 +425,7 @@
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(\Box\bar h_{\mu\nu}=0\) 出发，取<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="72" data-start="35" data-end="38" tabindex="0">平面波</span> \(\bar h_{\mu\nu}=\varepsilon_{\mu\nu}e^{ik_{\lambda}x^{\lambda}}\)，证明 \(k^{2}=0\) 与 \(k_{\mu}\varepsilon^{\mu\nu}=0\)；再说明 TT 如何把 10 个分量减到 2 个。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>把平面波代进 \(\Box\bar h_{\mu\nu}=0\)：\(\Box e^{ikx}=-k^{2}e^{ikx}\)，故 \(k^{2}=0\)，即 \(\omega^{2}=|\mathbf k|^{2}\)（\(c=1\)）。谐和<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="73" data-start="122" data-end="124" tabindex="0">规范</span> \(\partial_{\mu}\bar h^{\mu\nu}=0\) 给 \(k_{\mu}\varepsilon^{\mu\nu}=0\)：振幅与 \(k\) 正交，四个分量被约束。</p>
-    <p>计数：\(\varepsilon_{\mu\nu}\) 对称给 10；谐和规范 4 条减到 6；残余规范 \(\xi^{\mu}\)（满足 \(\Box\xi=0\)）再用 4 条，其中 \(h_{0\mu}=0\) 三条、\(h^{i}{}_{i}=0\) 一条，减到 2；\(\partial_{i}h_{ij}=0\) 是谐和规范剩下的纵向条件，不再额外减。结果就是 \(h_{+}\) 与 \(h_{\times}\)。</p>
+<p>计数：对称振幅共有 10 个分量，谐和条件约束 4 个，残余四个规范振幅可令 \(h_{0\mu}=0\)。由这两组条件联立可得空间横向无迹，不额外减自由度。最终保留两种独立偏振。</p>
   </div></details>
 </div>
 
@@ -440,8 +440,8 @@
 <div class="ex">
   <p class="q"><span class="n">3</span><span class="tag">综合</span><span>取 \(H_{0}=70\ \mathrm{km\,s^{-1}\,Mpc^{-1}}\)，算 \(H_{0}\) 的 SI 值、<span class="term" data-cat="P" data-term="t-vol08-0199" data-block="78" data-start="68" data-end="70" tabindex="0">哈勃</span>时间；再用 \(z=0.05\) 与 \(z=2\) 分别说明 \(v=cz\) 何时可用、何时失效。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(H_{0}=7.0\times10^{4}/3.086\times10^{22}=2.27\times10^{-18}\ \mathrm{s^{-1}}\)；\(1/H_{0}=4.41\times10^{17}\ \mathrm s=14.0\ \mathrm{Gyr}\)。这是“匀速膨胀的假想年龄”，实际年龄 \(13.3\ \mathrm{Gyr}\) 更小，因为膨胀史有加速与减速两段。</p>
-    <p>\(z=0.05\)：\(v=cz=1.5\times10^{4}\ \mathrm{km/s}\)，与 \(H_{0}d\) 的偏差在 \(z^{2}/2\) 量级（约 \(0.1\%\)），可当退行速度用。\(z=2\)：\(v=cz=6.0\times10^{5}\ \mathrm{km/s}\)，两倍<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="80" data-start="155" data-end="157" tabindex="0">光速</span>；正确读法是 \(a_{e}=a_{0}/3\)，<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="80" data-start="182" data-end="184" tabindex="0">波长</span>被拉长 3 倍。此时“速度”不是<span class="term" data-cat="C" data-term="t-vol08-0031" data-block="80" data-start="200" data-end="202" tabindex="0">局域</span>速度，狭义相对论没有被违反。</p>
+    <p>\(H_{0}=7.0\times10^{4}/3.086\times10^{22}=2.27\times10^{-18}\ \mathrm{s^{-1}}\)；\(1/H_{0}=4.41\times10^{17}\ \mathrm s=14.0\ \mathrm{Gyr}\)。这是“匀速膨胀的假想年龄”，所选模型年龄 \(13.3\ \mathrm{Gyr}\) 由整个 \(H(a)\) 积分得到，不是由加速期与减速期的存在直接判定。</p>
+    <p>\(z=0.05\)：\(v=cz=1.5\times10^{4}\ \mathrm{km/s}\)，可用于低红移近似；高阶绝对项是 \(O(z^2)\)，相对误差是 \(O(z)\)，具体系数取决于使用的距离定义和宇宙模型。\(z=2\)：\(v=cz=6.0\times10^{5}\ \mathrm{km/s}\)，两倍<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="80" data-start="155" data-end="157" tabindex="0">光速</span>；正确读法是 \(a_{e}=a_{0}/3\)，<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="80" data-start="182" data-end="184" tabindex="0">波长</span>被拉长 3 倍。此时“速度”不是<span class="term" data-cat="C" data-term="t-vol08-0031" data-block="80" data-start="200" data-end="202" tabindex="0">局域</span>速度，狭义相对论没有被违反。</p>
   </div></details>
 </div>
 
@@ -1751,10 +1751,10 @@
     document.getElementById('o-z').textContent = num(z, z < 10 ? 2 : 1);
     var tail;
     if(z < 0.001){ tail = '　今天：1+z = 1，T = 2.725 K'; }
-    else if(z < 0.1){ tail = '　z≪1：cz 近似多普勒速度'; }
-    else if(z > 1000){ tail = '　CMB 复合时期：T ≈ 2973 K'; }
+    else if(z < 0.1){ tail = '　z≪1：低红移线性尺，需另查本动'; }
+    else if(z > 1000){ tail = '　接近复合时期；温标按当前 z 更新'; }
     else if(z < 1){ tail = '　z≳0.1：cz 只是线性近似'; }
-    else { tail = '　cz 已不是速度，读 a₀/aₑ'; }
+    else { tail = '　不把 cz 当局域速度，读 a₀/aₑ'; }
     document.getElementById('frw-read').textContent =
       '1+z = ' + num(onez, onez < 10 ? 3 : 1) +
       '　a/a₀ = ' + num(a, a > 0.01 ? 4 : 5) +

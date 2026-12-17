@@ -40,5 +40,11 @@
     "lessons": 22,
     "sections": 184,
     "review": "VOL7-CLASSROOM-QA.md"
+  },
+  "7": {
+    "title": "第八卷",
+    "lessons": 10,
+    "sections": 82,
+    "review": "VOL8-CLASSROOM-QA.md"
   }
 }

@@ -58,9 +58,9 @@
      \qquad \frac{\mathrm d^{2}\mathbf x}{\mathrm dt^{2}}=-\nabla\Phi. \]
 </div>
 
-<p>这一行要逐字核对。取 \(\Phi=-GM/r\)，则 \(g_{00}=1-2GM/r\)，在 \(r=2GM\) 处为零，无穷远趋于 \(+1\)，与渐近平直的要求一致。若照抄负号写成 \(g_{00}=-1+2GM/r\)，虽然在 \(r=2GM\) 也过零，无穷远却趋于 \(-1\)：时间与空间的角色整支反了，与 \((+,-,-,-)\) 的渐近平直矛盾。两套<span class="term" data-cat="C" data-term="t-vol08-0002" data-block="6" data-start="186" data-end="188" tabindex="0">号差</span>整体差一个负号，\(\mathrm ds^{2}=0\) 的零锥不变，物理等价；但一页里只能有一种，中途换号必须整页换。</p>
+<p>在 \(+---\) 约定、\(c=1\) 下取 \(\Phi=-GM/r\)，有 \(g_{00}=1+2\Phi\)。静态史瓦西的精确时间系数用面积半径写正好是 \(1-r_s/r\)；不能把弱场近似延伸到视界。将整个度规反号是换到另一套号差、不是反转物理引力；错误的是只翻时间项而混用两套约定。</p>
 
-<p>测地线给出<span class="term" data-cat="C" data-term="t-vol08-0182" data-block="7" data-start="5" data-end="9" tabindex="0">牛顿极限</span>。\(\Gamma^{i}{}_{00}=\tfrac12g^{ij}(2\partial_{j}\Phi)\)，静态下 \(g^{ij}\approx-\delta^{ij}\)，故 \(\Gamma^{i}{}_{00}\approx\partial_{i}\Phi\)；低速时 \(\dot t\approx1\)、\(\dot x^{i}\approx v^{i}\ll1\)，测地线方程只剩 \(\ddot x^{i}\approx-\Gamma^{i}{}_{00}=-\partial_{i}\Phi\)，即 \(\mathbf a=-\nabla\Phi\)。\(\Phi\) 为负，\(-\nabla\Phi\) 指向<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="7" data-start="327" data-end="329" tabindex="0">质量</span>，方向正确。整条推导没有用到“光有质量”之类的假设：测地线只含 \(\dot x^{\mu}\)，不含 \(m\)，零质量粒子照样适用。</p>
+<p>测地线给出<span class="term" data-cat="C" data-term="t-vol08-0182" data-block="7" data-start="5" data-end="9" tabindex="0">牛顿极限</span>。\(\Gamma^{i}{}_{00}=-\tfrac12g^{ij}\partial_j g_{00}=-g^{ij}\partial_j\Phi\)，静态下 \(g^{ij}\approx-\delta^{ij}\)，故 \(\Gamma^{i}{}_{00}\approx\partial_{i}\Phi\)；低速时 \(\dot t\approx1\)、\(\dot x^{i}\approx v^{i}\ll1\)，测地线方程只剩 \(\ddot x^{i}\approx-\Gamma^{i}{}_{00}=-\partial_{i}\Phi\)，即 \(\mathbf a=-\nabla\Phi\)。\(\Phi\) 为负，\(-\nabla\Phi\) 指向<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="7" data-start="327" data-end="329" tabindex="0">质量</span>，方向正确。整条推导没有用到“光有质量”之类的假设：测地线只含 \(\dot x^{\mu}\)，不含 \(m\)，零质量粒子照样适用。</p>
 
 <figure class="lab" id="fig-weak">
   <div class="lab-head"><span class="fig-no">图 3-05</span><h3>\(g_{00}=1+2\Phi\)：弱<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="8" data-start="20" data-end="21" tabindex="0">场</span>与精确<span class="term" data-cat="P" data-term="t-vol08-0181" data-block="8" data-start="24" data-end="27" tabindex="0">史瓦西</span>在时间分量上重合</h3></div>
@@ -132,7 +132,7 @@
   <figcaption class="lab-foot"><p>两栏横轴都是 \(u=2|\Phi|/c^{2}=r_{s}/r\)。左栏青色实线是 \(g_{00}=1-u\)，它同时也是史瓦西精确值：时间分量没有高阶修正；朱红虚线是 \(-(1+2\Phi)\)，属于另一套号差，画在这里是为了看清它把渐近值带到 \(-1\)。右栏赭色实线是精确的 \(|g_{rr}|=1/(1-u)\)，赭色虚线是弱场近似 \(1+u\)。这张图把参数固定为 \(u=0.20\)：太阳实际的 \(2.12\times10^{-6}\) 在这个纵轴尺度上两条线完全重合，看不出差别，而 \(0.20\) 正好让 \(4\Phi^{2}=4\%\) 的偏差可见。中子星表面 \(|\Phi|/c^{2}\approx0.1\) 落在两者之间，弱场展开已经开始吃力。</p></figcaption>
 </figure>
 
-<p>空间分量就没有这么幸运。精确的 \(g_{rr}=-(1-r_{s}/r)^{-1}\) 展开是 \(-(1+2\Phi+4\Phi^{2}+\cdots)\)，弱场近似只保留到 \(1+2\Phi\)，相对误差约 \(4\Phi^{2}\)。太阳表面 \(|\Phi|/c^{2}=2.12\times10^{-6}\)，误差 \(1.8\times10^{-11}\)，完全可以忽略；中子星表面 \(|\Phi|/c^{2}\sim0.1\)，误差到 \(4\%\)，弱场展开已经吃力。图里参数固定为 \(u=0.2\)，两条赭色线已经能看出缝；\(u\) 再大一点，精确线会冲出图顶，而弱场线还在稳稳地走直线——这就是“近似到头”的样子。</p>
+<p>对史瓦西面积半径 \(r\)，令 \(u=r_s/r=2|\Phi|/c^2\)。精确 \(|g_{rr}|=(1-u)^{-1}=1+u+u^2+\cdots\)，首阶近似 \(1+u\) 相对精确值的误差是 \(u^2\)。太阳表面约 \(1.8\times10^{-11}\)，图示 \(u=0.20\) 时 4%。</p>
 
 <h2 id="s-L7-09-02"><span class="term" data-cat="C" data-term="t-vol08-0182" data-block="11" data-start="0" data-end="4" tabindex="0">牛顿极限</span>把 \(8\pi G\) 钉死</h2>
 
@@ -199,7 +199,7 @@
       <text class="lbl" x="104" y="116">r → r_s 时曲面竖直</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>赤道面嵌入曲面 \(z(r)=2\sqrt{r_{s}(r-r_{s})}\)，纵轴以 \(r_{s}\) 为单位。这张图把参数固定为 \(r/r_{s}=3.0\)：太阳表面在 \(2.36\times10^{5}\,r_{s}\)，远在图右端之外，选 \(3.0\) 才能让漏斗的弯折与视界附近的拉长同时落进一张图。标记点的圆周是 \(2\pi r\)，而沿曲面量出的径向距离比 \(r-r_{s}\) 长，比值就是 \(\sqrt{g_{rr}}=1/\sqrt{1-r_{s}/r}\)。\(r\to r_{s}\) 时曲面竖直，坐标径向距离被拉长，但<span class="term" data-cat="C" data-term="t-vol08-0087" data-block="21" data-start="280" data-end="284" tabindex="0">曲率标量</span> \(48G^{2}M^{2}/r^{6}\) 在 \(r=r_{s}\) 完全有限——那里是坐标奇点，不是真奇点。</p></figcaption>
+  <figcaption class="lab-foot"><p>赤道面嵌入曲面 \(z(r)=2\sqrt{r_{s}(r-r_{s})}\)，纵轴以 \(r_{s}\) 为单位。这张图把参数固定为 \(r/r_{s}=3.0\)：太阳表面在 \(2.36\times10^{5}\,r_{s}\)，远在图右端之外，选 \(3.0\) 才能让漏斗的弯折与视界附近的拉长同时落进一张图。标记点的圆周是 \(2\pi r\)，而沿曲面量出的径向距离比 \(r-r_{s}\) 长，局部长度元的比值是 \(\sqrt{|g_{rr}|}=1/\sqrt{1-r_{s}/r}\)。\(r\to r_{s}\) 时曲面竖直，坐标径向距离被拉长，但<span class="term" data-cat="C" data-term="t-vol08-0087" data-block="21" data-start="280" data-end="284" tabindex="0">曲率标量</span> \(48G^{2}M^{2}/(c^{8}r^{6})\) 在 \(r=r_{s}\) 完全有限——那里是坐标奇点，不是真奇点。</p></figcaption>
 </figure>
 
 <h2 id="s-L7-09-04"><span class="term" data-cat="C" data-term="t-vol08-0179" data-block="22" data-start="0" data-end="5" tabindex="0">史瓦西度规</span>与它的三个数</h2>
@@ -221,9 +221,9 @@
   <tr><td>\(R_{\odot}/r_{s}\)</td><td>\(2.36\times10^{5}\)</td><td>太阳表面离视界多远</td></tr>
 </table>
 
-<p>视界不是“时空的边界”，也不是“曲率无穷大”。在 \(r=r_{s}\) 处 \(g_{00}=0\)、\(g_{rr}\) 发散，这是坐标选择的产物；换一套坐标（Kruskal–Szekeres）可以光滑穿过去。判据是<span class="term" data-cat="C" data-term="t-vol08-0087" data-block="25" data-start="110" data-end="114" tabindex="0">曲率标量</span>：\(R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=48G^{2}M^{2}/r^{6}\)，在 \(r=r_{s}\) 有限，在 \(r=0\) 发散。区分坐标奇点与真奇点，靠的正是这种坐标不变的量。</p>
+<p>视界不是“时空的边界”，也不是“曲率无穷大”。在 \(r=r_{s}\) 处 \(g_{00}=0\)、\(g_{rr}\) 发散，这是坐标选择的产物；换一套坐标（Kruskal–Szekeres）可以光滑穿过去。判据是<span class="term" data-cat="C" data-term="t-vol08-0087" data-block="25" data-start="110" data-end="114" tabindex="0">曲率标量</span>：\(R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=48G^{2}M^{2}/(c^{8}r^{6})\)，在 \(r=r_{s}\) 有限，在 \(r=0\) 发散。区分坐标奇点与真奇点，靠的正是这种坐标不变的量。</p>
 
-<p>弱场回退也要对得上：\(r\gg r_{s}\) 时 \(1-r_{s}/r\approx1+2\Phi\)，空间分量回到 \(-(1-2\Phi)\)，与弱场<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="26" data-start="80" data-end="82" tabindex="0">度规</span>一致。所以史瓦西解不是“另一个理论”，它是弱场度规在<span class="term" data-cat="C" data-term="t-vol08-0153" data-block="26" data-start="108" data-end="111" tabindex="0">球对称</span>真空下的精确延拓。三大检验的数值——水星近日点每世纪多转 \(43.0''\)、太阳边缘星光偏折 \(1.751''\)（<span class="term" data-cat="P" data-term="t-vol08-0160" data-block="26" data-start="172" data-end="174" tabindex="0">牛顿</span>值 \(0.876''\) 的两倍）、<span class="term" data-cat="C" data-term="t-vol08-0191" data-block="26" data-start="193" data-end="197" tabindex="0">引力红移</span>——都在第 7 卷 L6-13 与后面的算例里核过，这里只留一句：三者共用同一个 \(GM/c^{2}=1.477\ \mathrm{km}\)，不是三个可调参数。</p>
+<p>弱场式的空间部分用各向同性坐标，史瓦西公式用面积半径。通过 \(r=\rho(1+r_s/(4\rho))^2\) 转到各向同性径向坐标后，弱场空间因子才可逐项与 \(1-2\Phi/c^2\) 比较。在同一张图按面积半径比较径向系数时用 \(1+u\)。</p>
 
 <p>三个检验各自读度规的哪一块，值得分开说。红移只读 \(g_{00}\)：发射点与接收点的钟速之比，空间部分不参与。<span class="term" data-cat="C" data-term="t-vol08-0163" data-block="27" data-start="57" data-end="59" tabindex="0">光线</span>偏折读 \(g_{00}\) 与 \(g_{rr}\) 两块，各贡献一半；只把时间分量算进去，得到的是牛顿的 \(0.876''\)，正好差一倍——1919 年那次测量的意义就在这里。水星进动则要读到 \(g_{rr}\) 的下一阶：\(1/(1-r_{s}/r)\) 展开后的 \(4\Phi^{2}\) 项，与轨道角速度的修正合起来，才给出每圈 \(5.021\times10^{-7}\ \mathrm{rad}\)。三项检验不是三套理论，是同一张度规的三个侧面。</p>
 
@@ -321,7 +321,7 @@
 
 <p>1960 年那台实验的<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="36" data-start="11" data-end="12" tabindex="0">场</span>地是一条 \(22.5\ \mathrm m\) 高的塔。γ 射线源放在塔底，吸收体放在塔顶，两者对调再测一次，把源与吸收体的角色交换，抵消系统误差。塔顶的钟比塔底快，光子爬上去丢掉一点<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="36" data-start="105" data-end="107" tabindex="0">能量</span>，<span class="term" data-cat="C" data-term="t-vol08-0061" data-block="36" data-start="108" data-end="110" tabindex="0">频率</span>低一点点。这点差别只有 \(2.45\times10^{-15}\)，可共振吸收的线宽足够窄，量得出来。</p>
 
-<p>静止在 \(r\) 处的钟走得慢：\(\mathrm d\tau=\sqrt{g_{00}(r)}\,\mathrm dt\)。同一个坐标时间间隔里，发射点与接收点的固有时之比是 \(\sqrt{g_{00}(r_{e})/g_{00}(r_{o})}\)。频率正比于固有时率，于是</p>
+<p>静止于同一静态时空的两位观测者满足 \(\mathrm d\tau=\sqrt{g_{00}}\mathrm dt\)。同一束光沿零测地线的 Killing 频率守恒；本地测量频率是单位固有时间内的相位变化，所以 \(\nu_{\rm local}=\nu_{\rm Killing}/\sqrt{g_{00}}\)。在 \(c=1\) 的单位里：</p>
 
 <div class="eq" id="eq-8-3-9-06">
   \[ 1+z\equiv\frac{\nu_{e}}{\nu_{o}}
@@ -412,8 +412,8 @@
 <div class="ex">
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(g_{00}=1+2\Phi\) 出发，算 \(\Gamma^{i}{}_{00}\)，并用低速测地线证明 \(\mathbf a=-\nabla\Phi\)。说明为什么不需要假设“光有<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="52" data-start="100" data-end="102" tabindex="0">质量</span>”。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(\Gamma^{i}{}_{00}=\tfrac12g^{ij}(2\partial_{j}\Phi)\)；静态下 \(g^{ij}\approx-\delta^{ij}\)，故 \(\Gamma^{i}{}_{00}\approx\partial_{i}\Phi\)。测地线 \(\ddot x^{i}+\Gamma^{i}{}_{\mu\nu}\dot x^{\mu}\dot x^{\nu}=0\)，低速时 \(\dot t\approx1\)、\(\dot x^{i}\approx v^{i}\ll1\)，只剩 \(\ddot x^{i}\approx-\Gamma^{i}{}_{00}=-\partial_{i}\Phi\)，即 \(\mathbf a=-\nabla\Phi\)。</p>
-    <p>核对：若把 \(g_{00}\) 写成负号，\(\Gamma^{i}{}_{00}\) 与 \(\mathbf a\) 一起翻，最终得到 \(\mathbf a=+\nabla\Phi\)，与<span class="term" data-cat="P" data-term="t-vol08-0160" data-block="54" data-start="96" data-end="98" tabindex="0">牛顿</span>相反。光的零质量：测地线方程只含 \(\dot x\)，不含 \(m\)，<span class="term" data-cat="C" data-term="t-vol08-0176" data-block="54" data-start="135" data-end="139" tabindex="0">零测地线</span>同样适用。</p>
+    <p>\(\Gamma^{i}{}_{00}=-\tfrac12g^{ij}\partial_j g_{00}=-g^{ij}\partial_j\Phi\)；静态下 \(g^{ij}\approx-\delta^{ij}\)，故 \(\Gamma^{i}{}_{00}\approx\partial_{i}\Phi\)。测地线 \(\ddot x^{i}+\Gamma^{i}{}_{\mu\nu}\dot x^{\mu}\dot x^{\nu}=0\)，低速时 \(\dot t\approx1\)、\(\dot x^{i}\approx v^{i}\ll1\)，只剩 \(\ddot x^{i}\approx-\Gamma^{i}{}_{00}=-\partial_{i}\Phi\)，即 \(\mathbf a=-\nabla\Phi\)。</p>
+<p>核对：完整更换号差同时改变 \(g^{ij}\) 与 \(g_{00}\) 的符号，联络与物理加速度不因此反转。低速近似不能用来导出光路；光的计算须从零测地线出发。</p>
   </div></details>
 </div>
 

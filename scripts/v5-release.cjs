@@ -5,7 +5,7 @@ const {createHash}=require('node:crypto');
 const volumes=['sample','vol2','vol3','vol4','vol5','vol6','vol7','vol8'];
 const indexes=volumes.map(dir=>dir+'/index.html');
 const homeSky=['horizon','neutron','pillars','rings','galaxy','afterglow','moon','comet','binary','lens'].flatMap(p=>[p+'.webp',p+'-mobile.webp']).concat(['charge.webp','globe.webp'],volumes.map((_,i)=>'volume-'+(i+1)+'.webp')).map(p=>'v5/sky/'+p);
-const classrooms=['vol1-a','vol1-b','vol1-c','vol2-a','vol2-b','vol2-c','vol3-a','vol3-b','vol3-c','vol4-a','vol4-b','vol4-c','vol5-a','vol5-b','vol5-c','vol6-a','vol6-b','vol6-c','vol7-a','vol7-b','vol7-c'].map(name=>'v5/classrooms/'+name+'.json');
+const classrooms=['vol1-a','vol1-b','vol1-c','vol2-a','vol2-b','vol2-c','vol3-a','vol3-b','vol3-c','vol4-a','vol4-b','vol4-c','vol5-a','vol5-b','vol5-c','vol6-a','vol6-b','vol6-c','vol7-a','vol7-b','vol7-c','vol8-a','vol8-b','vol8-c'].map(name=>'v5/classrooms/'+name+'.json');
 const utilities=['foundation.html','search.html','symbols.html','progress.html','spec.html','notes/manage.html'];
 const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
 const body=/<body\b[^>]*>/i;

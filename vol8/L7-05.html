@@ -336,13 +336,13 @@
      \sigma_{ij}=0\ \ (i\ne j). \]
 </div>
 
-<p>两块同号电荷之间的斥力，就是这片真空里的张力传过去的。把闭合面取在两个电荷中间，\(\oint\sigma_{ij}\mathrm dA_j\) 不为零；这不是“超距作用”，而是“面内的场在推面外的场”。对全空间<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="66" data-start="106" data-end="108" tabindex="0">积分</span> \(\int\partial_jT^{ji}\mathrm d^3x=0\)（无穷远无<span class="term" data-cat="C" data-term="t-vol08-0143" data-block="66" data-start="152" data-end="154" tabindex="0">通量</span>），场自己不会凭空产生净<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="66" data-start="166" data-end="168" tabindex="0">动量</span>；净力只能来自局部项 \(-F^\nu{}_\mu j^\mu\)。局部记账与整体积分两种说法必须同时成立，缺一条就会得出“场自己推自己”的悖论。</p>
+<p>两块同号电荷的斥力可以由分隔面上有方向的应力积分得到。对称中面上的电场平行于该面，因此参与的是横向压力项，不能笼统称为沿场线拉的张力。把闭合面取在两个电荷中间，\(\oint\sigma_{ij}\mathrm dA_j\) 不为零；这不是“超距作用”，而是“面内的场在推面外的场”。对全空间<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="66" data-start="106" data-end="108" tabindex="0">积分</span> \(\int\partial_jT^{ji}\mathrm d^3x=0\)（无穷远无<span class="term" data-cat="C" data-term="t-vol08-0143" data-block="66" data-start="152" data-end="154" tabindex="0">通量</span>），场自己不会凭空产生净<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="66" data-start="166" data-end="168" tabindex="0">动量</span>；净力只能来自局部项 \(-F^\nu{}_\mu j^\mu\)。局部记账与整体积分两种说法必须同时成立，缺一条就会得出“场自己推自己”的悖论。</p>
 
 <div class="eq" id="eq-8-2-5-15">
-  \[ F_i=\oint_{\partial V}\sigma_{ij}\,\mathrm dA_j. \]
+  \[ F_i=\oint_{\partial V}\sigma_{ij}\,\mathrm dA_j-\frac{\mathrm d}{\mathrm dt}\int_Vg^{\rm field}_i\,\mathrm d^3x. \]
 </div>
 
-<p>纯<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="67" data-start="1" data-end="3" tabindex="0">磁场</span>的结论一样，只是把 \(E\) 换成 \(B\)：沿磁力线是张力 \(\frac12B^2\)，垂直方向是压力 \(-\frac12B^2\)。这也是为什么两根平行同向电流会相互吸引——它们之间的磁场被挤在中间，<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="67" data-start="109" data-end="111" tabindex="0">横向</span>压力把两根导线推向彼此。太阳风推彗尾、磁约束聚变装置里的等离子体被“箍”住，用的都是这一格应力，而不是别的什么力。</p>
+<p>纯<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="67" data-start="1" data-end="3" tabindex="0">磁场</span>的结论一样，只是把 \(E\) 换成 \(B\)：沿磁力线是张力 \(\frac12B^2\)，垂直方向是压力 \(-\frac12B^2\)。这也是为什么两根平行同向电流会相互吸引。在两线之间，由每根线给出的磁场方向相反；等强时中线抵消，外侧则可以相加。受力方向最直接用另一线的磁场与电流作叉乘验证。</p>
 
 <p>把同样的账用到螺线管：管内 \(\mathbf B\) 均匀，\(\sigma\) 沿轴向是张力、径向是压力；管壁受到的磁压 \(p=B^2/2\) 向外推，靠线圈的张力拉住。磁约束装置里说得更直白：等离子体被磁场“箍”住，靠的是横向磁压，而不是某种神秘的吸引力。</p>
 
@@ -375,7 +375,7 @@
   <figcaption class="lab-foot"><p>中心方块代表一小块场。朱红箭头沿场方向、大小 \(\frac12E^2\)，是张力；赭金箭头垂直于场方向、大小相同，是压力。固定场方向 \(\phi=25^\circ\)、纯电场、\(E=1.00\)：取 \(25^\circ\) 而不是 \(0^\circ\)，是因为沿 \(0^\circ\) 时张力箭头压在坐标轴上，横向压力与纵轴重合，四个箭头挤成两条线；斜一点，主轴与坐标轴才分得开。只画纯电场，是因为纯磁场那张图与它逐字相同，只需把标签 \(E\) 换成 \(B\)——应力块里 \(E\) 与 \(B\) 以 \(E_iE_j+B_iB_j\) 的形式对称出现，静图没法用开关切，画一张并注明即可。\(\mathbf E\) 与 \(\mathbf B\) 不平行时形状不再是单轴拉压，那属于两个场叠加，本图不画。</p></figcaption>
 </figure>
 
-<p>应力不是“场线之间真的连着橡皮筋”。它是说：把任意一块体积内的场与外界隔开，外界对这块场的总作用可以用边界上的 \(\sigma_{ij}\) 积分算出来。若把电荷包在面内，这个积分就是电荷受到的力；若把电荷放在面外，积分给出的是场通过边界传进来的动量流。两种用法都只用到边界上的场值，不需要知道远处电荷的位置。</p>
+<p>应力不是“场线之间真的连着橡皮筋”。它是说：把任意一块体积内的场与外界隔开，外界对这块场的总作用可以用边界上的 \(\sigma_{ij}\) 积分算出来。若把电荷包在面内且内部的场动量不随时间改变，边界应力积分就是电荷受力；一般须减去内部场动量的变化率。若把电荷放在面外，积分给出的是场通过边界传进来的动量流。两种用法都只用到边界上的场值，不需要知道远处电荷的位置。</p>
 
 <div class="wrong">
   <p><b>把 \(T^{ij}\) 直接当应力用。</b>\(T^{ij}=-\sigma^{ij}\)，差一个负号。用 \(T\) 算力会得到“同号电荷相吸”的反向结论。判断办法：取纯电场 \(\mathbf E=(E,0,0)\)，沿场线的应力必须是正的（拉），而 \(T^{xx}=-\frac12E^2\) 是负的；正的那一个是 \(\sigma\)。</p>
@@ -406,7 +406,7 @@
      J^\mu_D=x_\nu T^{\mu\nu},\qquad \partial_\mu J^\mu_D=T^\mu{}_\mu. \]
 </div>
 
-<p>给<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="81" data-start="1" data-end="2" tabindex="0">场</span>加一个<span class="term" data-cat="C" data-term="t-vol08-0041" data-block="81" data-start="5" data-end="8" tabindex="0">质量项</span> \(\frac12m^2A^2\)（Proca 形式），能动张量多出 \(-m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹变成 \(-m^2A^2+\frac12\cdot4m^2A^2=m^2A^2\ne0\)。三件事同时发生：<span class="term" data-cat="C" data-term="t-vol08-0105" data-block="81" data-start="142" data-end="146" tabindex="0">规范变换</span>改变作用量，纵向<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="81" data-start="154" data-end="156" tabindex="0">极化</span>不再退耦（<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="81" data-start="161" data-end="164" tabindex="0">自由度</span>由 2 变 3），标度不变被破坏。这不是三个独立事实，而是“\(m\ne0\)”的三张面孔。第四张面孔在 L7-07：<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="81" data-start="223" data-end="226" tabindex="0">平面波</span>的 \(T^{\mu\nu}=u\hat k^\mu\hat k^\nu\)，无迹等价于 \(\hat k^2=0\)，即 \(k^2=0\)。</p>
+<p>给<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="81" data-start="1" data-end="2" tabindex="0">场</span>加一个<span class="term" data-cat="C" data-term="t-vol08-0041" data-block="81" data-start="5" data-end="8" tabindex="0">质量项</span> \(\frac12m^2A^2\)（Proca 形式），能动张量多出 \(m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹变成 \(m^2A^2-\frac12\cdot4m^2A^2=-m^2A^2\)。三件事同时发生：<span class="term" data-cat="C" data-term="t-vol08-0105" data-block="81" data-start="142" data-end="146" tabindex="0">规范变换</span>改变作用量，纵向<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="81" data-start="154" data-end="156" tabindex="0">极化</span>不再退耦（<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="81" data-start="161" data-end="164" tabindex="0">自由度</span>由 2 变 3），标度不变被破坏。这不是三个独立事实，而是“\(m\ne0\)”的三张面孔。第四张面孔在 L7-07：<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="81" data-start="223" data-end="226" tabindex="0">平面波</span>的 \(T^{\mu\nu}=u\hat k^\mu\hat k^\nu\)，无迹等价于 \(\hat k^2=0\)，即 \(k^2=0\)。</p>
 
 <div class="eq" id="eq-8-2-5-18">
   \[ T^\mu{}_\mu=m^2A^2\ne0. \]
@@ -465,7 +465,7 @@
 
 <p>再往前一步是引力。把普通<span class="term" data-cat="C" data-term="t-vol08-0029" data-block="93" data-start="12" data-end="14" tabindex="0">导数</span>换成<span class="term" data-cat="C" data-term="t-vol08-0084" data-block="93" data-start="16" data-end="18" tabindex="0">协变</span>导数，\(\nabla_\mu T^{\mu\nu}=0\) 仍然成立，但它不再给出一个守恒的能量积分——<span class="term" data-cat="C" data-term="t-vol08-0099" data-block="93" data-start="71" data-end="74" tabindex="0">引力场</span>自己也携带能量，而引力的能量不能<span class="term" data-cat="C" data-term="t-vol08-0031" data-block="93" data-start="90" data-end="92" tabindex="0">局域</span>化成一个张量，只能写成<span class="term" data-cat="C" data-term="t-vol08-0148" data-block="93" data-start="103" data-end="106" tabindex="0">赝张量</span>或<span class="term" data-cat="C" data-term="t-vol08-0049" data-block="93" data-start="107" data-end="110" tabindex="0">边界项</span>。这是 L7-08 的主题。眼下能说的是：电磁场的 \(T^{\mu\nu}\) 是一个定义良好的局域张量，引力的“能量密度”不是；两者不可混为一谈。</p>
 
-<p>与下一课怎么接。L7-06 把时间冻结：\(\partial_t=0\)，于是 \(T^{0i}=0\)，能量密度与应力都只由静态场决定。<span class="term" data-cat="P" data-term="t-vol08-0090" data-block="94" data-start="69" data-end="71" tabindex="0">库仑</span>场的 \(T^{00}=\frac12E^2\) 对全空间积分给出<span class="term" data-cat="C" data-term="t-vol08-0091" data-block="94" data-start="104" data-end="107" tabindex="0">点电荷</span>的自能，结果是发散的；应力积分给出两块电荷之间的力，结果有限。同一个张量，一个积分发散、一个积分收敛，这个对比正是下一课研究<span class="term" data-cat="C" data-term="t-vol08-0149" data-block="94" data-start="169" data-end="173" tabindex="0">多极展开</span>与有限尺寸的起点。发散不是算错了，而是“点电荷”这个理想化在经典电动力学里的边界；把电荷看成有限半径的球壳，能量就有限，算例 5.1 给的就是这个数。</p>
+<p>与下一课怎么接。L7-06 把时间冻结：\(\partial_t=0\)；纯静电或纯静磁特例中 \(T^{0i}=0\)，一般静态交叉场仍可能有恒定能流，能量密度与应力都只由静态场决定。<span class="term" data-cat="P" data-term="t-vol08-0090" data-block="94" data-start="69" data-end="71" tabindex="0">库仑</span>场的 \(T^{00}=\frac12E^2\) 对全空间积分给出<span class="term" data-cat="C" data-term="t-vol08-0091" data-block="94" data-start="104" data-end="107" tabindex="0">点电荷</span>的自能，结果是发散的；应力积分给出两块电荷之间的力，结果有限。同一个张量，一个积分发散、一个积分收敛，这个对比正是下一课研究<span class="term" data-cat="C" data-term="t-vol08-0149" data-block="94" data-start="169" data-end="173" tabindex="0">多极展开</span>与有限尺寸的起点。发散不是算错了，而是“点电荷”这个理想化在经典电动力学里的边界；把电荷看成有限半径的球壳，能量就有限，算例 5.1 给的就是这个数。</p>
 
 <h2 id="s-L7-05-08">练习</h2>
 
@@ -479,10 +479,10 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">2</span><span class="tag">变形</span><span>用缩并与分量两条路证明 \(T^\mu{}_\mu=0\)；再加 Proca <span class="term" data-cat="C" data-term="t-vol08-0041" data-block="100" data-start="42" data-end="45" tabindex="0">质量项</span> \(\frac12m^2A^2\)，证明迹变成 \(m^2A^2\)，并说明这与<span class="term" data-cat="C" data-term="t-vol08-0123" data-block="100" data-start="86" data-end="90" tabindex="0">规范不变</span>、<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="100" data-start="91" data-end="93" tabindex="0">极化</span><span class="term" data-cat="C" data-term="t-vol08-0022" data-block="100" data-start="93" data-end="96" tabindex="0">自由度</span>的关系。</span></p>
+  <p class="q"><span class="n">2</span><span class="tag">变形</span><span>用缩并与分量两条路证明 \(T^\mu{}_\mu=0\)；再加 Proca <span class="term" data-cat="C" data-term="t-vol08-0041" data-block="100" data-start="42" data-end="45" tabindex="0">质量项</span> \(\frac12m^2A^2\)，证明迹变成 \(-m^2A^2\)（一般不恒为零），并说明这与<span class="term" data-cat="C" data-term="t-vol08-0123" data-block="100" data-start="86" data-end="90" tabindex="0">规范不变</span>、<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="100" data-start="91" data-end="93" tabindex="0">极化</span><span class="term" data-cat="C" data-term="t-vol08-0022" data-block="100" data-start="93" data-end="96" tabindex="0">自由度</span>的关系。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>缩并路：\(T^\mu{}_\mu=-F^{\mu\lambda}F_{\mu\lambda}+\frac14\cdot4F^2\)，而 \(F^{\mu\lambda}F_{\mu\lambda}=F^2\)，故迹为零。分量路：\(T^{ii}\) 求和 \(=-(E^2+B^2)+\frac32(E^2+B^2)=\frac12(E^2+B^2)=T^{00}\)，故 \(T^{00}-\sum_iT^{ii}=0\)。</p>
-    <p>Proca：张量多出 \(-m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹为 \(-m^2A^2+\frac12\cdot4m^2A^2=m^2A^2\ne0\)。于是<span class="term" data-cat="C" data-term="t-vol08-0147" data-block="102" data-start="102" data-end="106" tabindex="0">标度不变</span>被破坏；同时 \(m^2A^2\) 在 \(A_\mu\to A_\mu+\partial_\mu\chi\) 下变，规范不变也破。规范不变要求光子只有两个<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="102" data-start="184" data-end="186" tabindex="0">横向</span>极化，纵向模之所以退耦，靠的正是 \(k^2=0\)。所以“<span class="term" data-cat="C" data-term="t-vol08-0146" data-block="102" data-start="216" data-end="218" tabindex="0">无迹</span> / 规范不变 / 两个极化 / \(m=0\)”是同一事实的四个投影。</p>
+    <p>Proca：张量多出 \(m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹为 \(m^2A^2-\frac12\cdot4m^2A^2=-m^2A^2\)。于是<span class="term" data-cat="C" data-term="t-vol08-0147" data-block="102" data-start="102" data-end="106" tabindex="0">标度不变</span>被破坏；同时 \(m^2A^2\) 在 \(A_\mu\to A_\mu+\partial_\mu\chi\) 下变，规范不变也破。规范不变要求光子只有两个<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="102" data-start="184" data-end="186" tabindex="0">横向</span>极化，纵向模之所以退耦，靠的正是 \(k^2=0\)。所以“<span class="term" data-cat="C" data-term="t-vol08-0146" data-block="102" data-start="216" data-end="218" tabindex="0">无迹</span> / 规范不变 / 两个极化 / \(m=0\)”是同一事实的四个投影。</p>
   </div></details>
 </div>
 

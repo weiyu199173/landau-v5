@@ -72,3 +72,5 @@ jobs:
         run: python3 tests/v5/vol6-classrooms-smoke.py
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/vol7-classrooms-smoke.py
+      - if: matrix.engine == 'chromium'
+        run: python3 tests/v5/vol8-classrooms-smoke.py

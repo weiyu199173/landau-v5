@@ -90,7 +90,7 @@
 
 <p>这套方程没有错，问题在 \(N\)。取 \(N=10\)，十个方程，手算得动，可鼓包的形状被十个点画成一段折线，拐角全是假的。取 \(N=10^{6}\)，形状够了，方程多到写不下，更别说算。真正让人不安的是第三件事：弦本身没有分段。你按 1 cm 切，我按 0.9 cm 切，两人写出的 \(N\) 不同、\(q_n\) 不同、方程个数不同，可拨的是同一根弦，听到的是同一个音。</p>
 
-<p>物理答案不能依赖切法。要让“切法”从结果里消失，只能换未知量：不再给每一段一个数，而是给每一个位置一个数。位置是连续的，所以未知量是一个二元函数 \(\phi(x,t)\)——弦在位置 \(x\)、时刻 \(t\) 的位移。给定这个函数，整条弦的形状就定了；给定 \(t_0\) 时刻的 \(\phi(x,t_0)\) 与 \(\partial_t\phi(x,t_0)\)，以后怎么动也定了。<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="15" data-start="197" data-end="200" tabindex="0">自由度</span>从“有限个”变成“连续无穷多”，这就是<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="15" data-start="219" data-end="220" tabindex="0">场</span>。</p>
+<p>物理答案不能依赖切法。要让“切法”从结果里消失，只能换未知量：不再给每一段一个数，而是给每一个位置一个数。位置是连续的，所以未知量是一个二元函数 \(\phi(x,t)\)——弦在位置 \(x\)、时刻 \(t\) 的位移。给定这个函数，整条弦的形状就定了；给定 \(t_0\) 时刻的 \(\phi(x,t_0)\) 与 \(\partial_t\phi(x,t_0)\)，再指定与初值相容的边界条件（如固定端或自由端），便能确定以后怎么动。<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="15" data-start="197" data-end="200" tabindex="0">自由度</span>从“有限个”变成“连续无穷多”，这就是<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="15" data-start="219" data-end="220" tabindex="0">场</span>。</p>
 
 <p>换掉未知量之后，第三卷的 \(L=\sum_n[\cdots]\) 立刻写不下去：求和的上限成了无穷。救它的办法不是把 \(N\) 取到无穷再硬算，而是先把“每一小段贡献多少”写成“单位长度贡献多少”，再对长度<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="16" data-start="105" data-end="107" tabindex="0">积分</span>。那台把“一段的<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="16" data-start="115" data-end="117" tabindex="0">能量</span>”换算成“单位长度能量”的机器，就是<span class="term" data-cat="C" data-term="t-vol08-0009" data-block="16" data-start="135" data-end="143" tabindex="0">拉格朗日密度 <button type="button" class="sym-hit" data-sym="LagDensity" data-vol="8">ℒ</button></span>。</p>
 
@@ -153,14 +153,14 @@
 
 <h2 id="s-L7-01-03">三维<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="25" data-start="2" data-end="3" tabindex="0">场</span>：<span class="term" data-cat="C" data-term="t-vol08-0003" data-block="25" data-start="4" data-end="7" tabindex="0">作用量</span>是密度在四维上的<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="25" data-start="15" data-end="17" tabindex="0">积分</span></h2>
 
-<p>弦是一维的。换成一块鼓面、一炉温度、一片电<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="26" data-start="21" data-end="23" tabindex="0">磁场</span>，思路不变，只是空间从一条线变成三维：</p>
+<p>弦是一维的。换成一块鼓面、一炉温度、一片电<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="26" data-start="21" data-end="23" tabindex="0">磁场</span>，思路不变，只是空间可以从一维变为二维（鼓面）或三维（以下公式）：</p>
 
 <div class="eq" id="eq-8-1-1-06">
   \[ S[\phi]=\int\mathcal L(\phi,\partial_\mu\phi)\,\mathrm d^3x\,\mathrm dt
           =\int\mathcal L(\phi,\partial_\mu\phi)\,\mathrm d^4x. \]
 </div>
 
-<p>\(\mathcal L\) 现在是“单位体积、单位时间”的<span class="term" data-cat="C" data-term="t-vol08-0008" data-block="27" data-start="30" data-end="35" tabindex="0">拉格朗日量</span>。式中的 <button type="button" class="sym-hit" data-sym="dmu" data-vol="8">∂<sub>μ</sub></button> 是四维<span class="term" data-cat="C" data-term="t-vol08-0033" data-block="27" data-start="46" data-end="48" tabindex="0">偏导</span>，\(\partial_\mu=\partial/\partial x^\mu\)；同一个<span class="term" data-cat="C" data-term="t-vol08-0034" data-block="27" data-start="93" data-end="95" tabindex="0">指标</span>一上一下出现，表示对它求和。场的取值可以是标量（温度、压强）、<span class="term" data-cat="C" data-term="t-vol08-0035" data-block="27" data-start="126" data-end="128" tabindex="0">矢量</span>（<span class="term" data-cat="C" data-term="t-vol08-0036" data-block="27" data-start="129" data-end="132" tabindex="0">电磁势</span> \(A_\mu\)）、<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="27" data-start="144" data-end="146" tabindex="0">张量</span>（<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="27" data-start="147" data-end="149" tabindex="0">度规</span>扰动 \(h_{\mu\nu}\)）——本卷第 4 课与第 8 课会分别用上后两种。分量越多，每点携带的<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="27" data-start="201" data-end="204" tabindex="0">自由度</span>越多，但“作用量是密度的积分”这条骨架一个字不改。</p>
+<p>\(\mathcal L\) 现在是“单位空间体积”的<span class="term" data-cat="C" data-term="t-vol08-0008" data-block="27" data-start="30" data-end="35" tabindex="0">拉格朗日量</span>。式中的 <button type="button" class="sym-hit" data-sym="dmu" data-vol="8">∂<sub>μ</sub></button> 是四维<span class="term" data-cat="C" data-term="t-vol08-0033" data-block="27" data-start="46" data-end="48" tabindex="0">偏导</span>，\(\partial_\mu=\partial/\partial x^\mu\)；同一个<span class="term" data-cat="C" data-term="t-vol08-0034" data-block="27" data-start="93" data-end="95" tabindex="0">指标</span>一上一下出现，表示对它求和。场的取值可以是标量（温度、压强）、<span class="term" data-cat="C" data-term="t-vol08-0035" data-block="27" data-start="126" data-end="128" tabindex="0">矢量</span>（<span class="term" data-cat="C" data-term="t-vol08-0036" data-block="27" data-start="129" data-end="132" tabindex="0">电磁势</span> \(A_\mu\)）、<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="27" data-start="144" data-end="146" tabindex="0">张量</span>（<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="27" data-start="147" data-end="149" tabindex="0">度规</span>扰动 \(h_{\mu\nu}\)）——本卷第 4 课与第 8 课会分别用上后两种。分量数不一定等于物理自由度数；约束和规范冗余可减少独立成分。实际的<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="27" data-start="201" data-end="204" tabindex="0">自由度</span>由模型决定，但“作用量是密度的积分”这条骨架一个字不改。</p>
 
 <p>先算<span class="term" data-cat="C" data-term="t-vol08-0030" data-block="28" data-start="2" data-end="4" tabindex="0">量纲</span>，这是最省事的检查。取 \(c=\hbar=1\)，作用量 \(S\) 无量纲（它除以 \(\hbar\) 就是<span class="term" data-cat="C" data-term="t-vol08-0039" data-block="28" data-start="60" data-end="62" tabindex="0">相位</span>）；由于 \([\mathrm d^4x]=L^4\)，必须有</p>
 
@@ -249,9 +249,9 @@
 
 <h2 id="s-L7-01-04"><span class="term" data-cat="C" data-term="t-vol08-0031" data-block="29" data-start="629" data-end="632" tabindex="0">局域性</span>：为什么不能写 \(\phi(x)\phi(y)\)</h2>
 
-<p>现在轮到作用量本身。既然 \(\mathcal L\) 是密度的积分，它就只能依赖“这一点”的场。能不能写一项 \(\phi(x)\phi(y)\)，\(x\ne y\)？数学上式子写得出来，物理上会出事。设想在 \(x\) 处拨一下场，让 \(\phi(x)\) 变一点；如果 \(\mathcal L\) 里有 \(\phi(x)\phi(y)\)，那么 \(y\) 处的项立刻跟着变，<span class="term" data-cat="C" data-term="t-vol08-0004" data-block="29" data-start="854" data-end="856" tabindex="0">变分</span>给出的<span class="term" data-cat="C" data-term="t-vol08-0042" data-block="29" data-start="859" data-end="862" tabindex="0">场方程</span>在 \(x\) 处会含 \(\phi(y)\)。方程不再是<span class="term" data-cat="C" data-term="t-vol08-0011" data-block="29" data-start="891" data-end="896" tabindex="0">偏微分方程</span>，而是积分–微分方程：\(x\) 处的加速度由远处的场决定，扰动传播没有速度上限。</p>
+<p>本课使用局域的基本场作用量：密度在 \(x\) 处只看那里场及其有限阶导数。如果直接加入同一时刻两地相乘的项 \(\phi(t,\mathbf x)\phi(t,\mathbf y)\)，会让局部方程即时依赖远处；若没有其他结构，就不能用它表示相对论中有限速传播的直接相互作用。有效描述里能出现非局域核，例如消去一个传播场后得到的响应；是否因果要检查时序与核的支持。</p>
 
-<p>这与第五卷的<span class="term" data-cat="C" data-term="t-vol08-0043" data-block="29" data-start="944" data-end="946" tabindex="0">光锥</span>直接冲突。<span class="term" data-cat="P" data-term="t-vol08-0044" data-block="29" data-start="951" data-end="953" tabindex="0">朗道</span>《场论》§1 开篇说“相互作用以有限速度传播”，翻译成作用量的语言就是一句话：\(\mathcal L\) 只含同一点的场与有限阶<span class="term" data-cat="C" data-term="t-vol08-0029" data-block="29" data-start="1018" data-end="1020" tabindex="0">导数</span>。这不是“为了计算方便”的近似，而是构造原则。违反了它，<span class="term" data-cat="P" data-term="t-vol08-0045" data-block="29" data-start="1048" data-end="1051" tabindex="0">洛伦兹</span>不变性通常也保不住——远处的“同时”在不同<span class="term" data-cat="C" data-term="t-vol08-0046" data-block="29" data-start="1072" data-end="1075" tabindex="0">参考系</span>里不同，跨点配对没有公认的先后。</p>
+<p>相对论的基本传播方程尊重<span class="term" data-cat="C" data-term="t-vol08-0043" data-block="29" data-start="944" data-end="946" tabindex="0">光锥</span>。对于本卷的局域基本模型，场及有限阶<span class="term" data-cat="C" data-term="t-vol08-0029" data-block="29" data-start="1018" data-end="1020" tabindex="0">导数</span>都在同一点求值。非局域的有效表示也可能符合因果性；关键是是否暗中用异地「同时」替代了有限速度传播。</p>
 
 <p>用<span class="term" data-cat="C" data-term="t-vol08-0047" data-block="29" data-start="1093" data-end="1097" tabindex="0">泛函导数</span>看更清楚。标量场的作用量变分可以写成</p>
 
@@ -286,7 +286,7 @@
       <text class="lbl" x="262" y="312">N = 8：求和逼近积分，误差 0.31%</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>金色矩形是 \(\sum_i\mathcal L(x_i)\Delta x\)，青色曲线是 \(\mathcal L(x)\)。\(N=8\) 时相对误差约 \(0.31\%\)；\(N=16\) 降到 \(0.077\%\)，按 \(1/N^{2}\) 走。红色虚线从第三格指向远处，被划掉：每一项只属于自己那一格，不能把 \(x_2\) 的场和远处的场配成一个乘积。局域性就是这条“不许跨格”的规矩。</p></figcaption>
+  <figcaption class="lab-foot"><p>金色矩形是 \(\sum_i\mathcal L(x_i)\Delta x\)，青色曲线是 \(\mathcal L(x)\)。\(N=8\) 时相对误差约 \(0.31\%\)；\(N=16\) 降到 \(0.077\%\)，按 \(1/N^{2}\) 走。红色虚线从第三格指向远处：这里排除的是基本模型中人为在同一时刻把本格的 \(x_2\) 的场直接乘上远处的场。积分中的求和本身不等于非局域瞬时作用。</p></figcaption>
 </figure>
 
 <h2 id="s-L7-01-05">变分：场方程是被推出来的</h2>
@@ -298,7 +298,7 @@
      +\frac{\partial\mathcal L}{\partial(\partial_\mu\phi)}\,\partial_\mu\delta\phi\Bigr]\mathrm d^4x. \]
 </div>
 
-<p>第二项含 \(\partial_\mu\delta\phi\)，做<span class="term" data-cat="C" data-term="t-vol08-0048" data-block="29" data-start="2101" data-end="2105" tabindex="0">分部积分</span>，把它变成 \(-\partial_\mu\bigl(\partial\mathcal L/\partial(\partial_\mu\phi)\bigr)\delta\phi\)，外加一个<span class="term" data-cat="C" data-term="t-vol08-0049" data-block="29" data-start="2200" data-end="2203" tabindex="0">边界项</span>。边界项是 \(\int\partial_\mu(\cdots)\,\mathrm d^4x\)，按<span class="term" data-cat="T" data-term="t-vol08-0050" data-block="29" data-start="2253" data-end="2257" tabindex="0">高斯定理</span>化成边界上的<span class="term" data-cat="C" data-term="t-vol08-0051" data-block="29" data-start="2263" data-end="2266" tabindex="0">面积分</span>；因为 \(\delta\phi\) 在边界为零，它消失。为什么必须要求边界为零？变分比较的是“同一组边界数据下”的两条历史。边界放开，作用量的差里会混进边界上的变化，\(\delta S=0\) 就不再唯一确定内部的方程。</p>
+<p>第二项含 \(\partial_\mu\delta\phi\)，做<span class="term" data-cat="C" data-term="t-vol08-0048" data-block="29" data-start="2101" data-end="2105" tabindex="0">分部积分</span>，把它变成 \(-\partial_\mu\bigl(\partial\mathcal L/\partial(\partial_\mu\phi)\bigr)\delta\phi\)，外加一个<span class="term" data-cat="C" data-term="t-vol08-0049" data-block="29" data-start="2200" data-end="2203" tabindex="0">边界项</span>。边界项是 \(\int\partial_\mu(\cdots)\,\mathrm d^4x\)，按<span class="term" data-cat="T" data-term="t-vol08-0050" data-block="29" data-start="2253" data-end="2257" tabindex="0">高斯定理</span>化成边界上的<span class="term" data-cat="C" data-term="t-vol08-0051" data-block="29" data-start="2263" data-end="2266" tabindex="0">面积分</span>；因为 \(\delta\phi\) 在边界为零，它消失。这里为什么选边界为零的变分？变分比较的是“同一组边界数据下”的两条历史。边界也可以放开，但要处理边界项，指定自然边界条件或增补边界作用量；不能忽略它后直接说\(\delta S=0\) 就不再唯一确定内部的方程。</p>
 
 <div class="eq" id="eq-8-1-1-10">
   \[ \frac{\partial\mathcal L}{\partial\phi}
@@ -324,7 +324,7 @@
      \quad\Longrightarrow\quad L_{\rm eff}=V\mathcal L. \]
 </div>
 
-<p>把 \(V\) 吸收进坐标重标度，就回到一个单自由度系统的 \(L=T-V\)。所以第三卷的质点<span class="term" data-cat="P" data-term="t-vol08-0052" data-block="29" data-start="3404" data-end="3408" tabindex="0">拉格朗日</span>不是“被场论推翻”，而是零维场——没有空间梯度——的特例。反过来，场论真正新增的内容全在空间<span class="term" data-cat="C" data-term="t-vol08-0015" data-block="29" data-start="3454" data-end="3457" tabindex="0">梯度项</span>：它把“相邻点的差异”记成能量，才让扰动以有限速度传播。</p>
+<p>把 \(V\) 吸收进坐标重标度，就回到一个单自由度系统的 \(L=T-V\)。所以第三卷的质点<span class="term" data-cat="P" data-term="t-vol08-0052" data-block="29" data-start="3404" data-end="3408" tabindex="0">拉格朗日</span>不是“被场论推翻”，而是零维场——没有空间梯度——的特例。反过来，由质点走向这里的连续弦，关键新增了空间<span class="term" data-cat="C" data-term="t-vol08-0015" data-block="29" data-start="3454" data-end="3457" tabindex="0">梯度项</span>：它把“相邻点的差异”记成能量，才让扰动以有限速度传播。</p>
 
 <p>这条回望也解释了本卷的位置。前七卷里，力学用有限个 \(q_i\)，电磁用 \(A_\mu(x)\)，引力用 \(g_{\mu\nu}(x)\)；三种写法的骨架是同一个作用量原理。第 8 卷不引入新原理，只是把“密度 + 变分”这套语言推到引力的门口。你在这一节学会的每一步，后面九节会反复用。</p>
 
@@ -338,7 +338,7 @@
 
 <p>第三，导数阶数要低。若 \(\mathcal L\) 含 \((\Box\phi)^2\)（<button type="button" class="sym-hit" data-sym="Box" data-vol="8">□</button> 是<span class="term" data-cat="P" data-term="t-vol08-0020" data-block="29" data-start="3958" data-end="3962" tabindex="0">达朗贝尔</span>算符，\(\Box=\partial_\mu\partial^\mu\)），变分会给出四阶方程，初值要多给一层，而且这样的系统通常带负能自由度——能量可以往下掉到负无穷，真空不稳定。这条限制不是审美，是稳定性。</p>
 
-<p>三条合起来，最简的标量场密度只剩</p>
+<p>在这三个选择之下，再限定自由、实、规范归一化的二次标量模型，最简单的密度是</p>
 
 <div class="eq" id="eq-8-1-1-13">
   \[ \mathcal L=\frac12(\partial_\mu\phi)(\partial^\mu\phi)-\frac12m^2\phi^2. \]
@@ -361,10 +361,10 @@
 <p>长波时 \(ka\ll1\)，把正弦展开：\(\sin(ka/2)\approx(ka/2)\bigl[1-(ka)^2/24\bigr]\)，于是</p>
 
 <div class="eq" id="eq-8-1-1-15">
-  \[ \omega\approx ck\Bigl[1-\frac{(ka)^{2}}{24}\Bigr]. \]
+  \[ \omega\approx c|k|\Bigl[1-\frac{(ka)^{2}}{24}\Bigr]. \]
 </div>
 
-<p>连续弦的 \(\omega=ck\) 是括号里只留 1 的结果。修正项 \((ka)^2/24\) 就是“离散性”的账。要求误差小于 \(1\%\)，需 \(ka\lt0.49\)，即<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="29" data-start="4970" data-end="4972" tabindex="0">波长</span>大于约 \(12.8a\)；波长再短，连续描述就开始骗人。到 \(ka=\pi\)（<span class="term" data-cat="C" data-term="t-vol08-0057" data-block="29" data-start="5014" data-end="5018" tabindex="0">布里渊区</span>边界），<span class="term" data-cat="C" data-term="t-vol08-0058" data-block="29" data-start="5022" data-end="5025" tabindex="0">群速度</span> \(\mathrm d\omega/\mathrm dk\) 为零，波根本传不动——连续弦却还在说它以 \(c\) 跑。</p>
+<p>连续弦的正频率 \(\omega=c|k|\) 是括号里只留 1 的结果。修正项 \((ka)^2/24\) 就是“离散性”的账。要求误差小于 \(1\%\)，需 \(ka\lt0.49\)，即<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="29" data-start="4970" data-end="4972" tabindex="0">波长</span>大于约 \(12.8a\)；波长再短，连续描述就开始骗人。到 \(ka=\pi\)（<span class="term" data-cat="C" data-term="t-vol08-0057" data-block="29" data-start="5014" data-end="5018" tabindex="0">布里渊区</span>边界），<span class="term" data-cat="C" data-term="t-vol08-0058" data-block="29" data-start="5022" data-end="5025" tabindex="0">群速度</span> \(\mathrm d\omega/\mathrm dk\) 为零，区边的窄带波包峰不整体前进（格点仍可振荡）——连续模型却仍预测其群速度为 \(c\) 跑。</p>
 
 <figure class="lab" id="fig-disp">
   <div class="lab-head"><span class="fig-no">图 1-04</span><h3>离散<span class="term" data-cat="C" data-term="t-vol08-0059" data-block="29" data-start="5096" data-end="5098" tabindex="0">色散</span>：长波重合，短波分家</h3></div>
@@ -384,7 +384,7 @@
     </svg>
   </div>
   <div class="lab-controls">
-    <div class="ctrl"><label for="s-ka">无量纲波数 \(ka\) <output id="o-ka">0.60</output></label><input id="s-ka" type="range" min="0.05" max="3.14" step="0.01" value="0.6" data-dp="2"></div>
+    <div class="ctrl"><label for="s-ka">无量纲波数 \(ka\) <output id="o-ka">0.60</output></label><input id="s-ka" type="range" min="0.05" max="3.141592653589793" step="any" value="0.6" data-dp="3"></div>
     <div class="readout" id="disp-read"></div>
   </div>
   <figcaption class="lab-foot"><p>青色实线是离散链的精确色散 \(\omega/\omega_{\max}=\sin(ka/2)\)，金色虚线是连续弦的 \(\omega/\omega_{\max}=ka/2\)。拖 \(ka\)：\(ka\lt0.3\) 时两条线几乎重合；\(ka=0.6\) 时相对误差约 \(1.5\%\)；滑到 \(ka=\pi\)，青色线走平（群速度为零），金色线已经超出图顶，误差 \(36\%\)。连续弦在短波处不是“稍微不准”，而是完全失效。</p></figcaption>
@@ -1590,13 +1590,14 @@
     if(yCo > 70){ el('circle', {cx:xm, cy:yCo, r:4.0, class:'dot2'}, gDyn); }
 
     var cont = ka / 2, ratio = Math.sin(ka / 2) / cont;
+    var atEdge = Math.abs(ka-Math.PI)<1e-12, vgRatio = atEdge ? 0 : Math.cos(ka/2);
+    if (atEdge) document.getElementById('o-ka').textContent = 'π';
     var err = (1 - ratio) * 100;
     var tail;
-    if(ka > 3.0){ tail = '　连续描述失效：群速度趋于零，误差 ' + num(err, 1) + '%'; }
-    else if(ka < 0.3){ tail = '　长波极限，两者几乎重合'; }
-    else { tail = '　相对误差 ' + num(err, 2) + '%'; }
+    tail = '　相对偏差（以连续频率为分母） ' + num(err, 2) +
+      '%　离散群速度 / c = ' + num(vgRatio, 4);
     document.getElementById('disp-read').textContent =
-      'ka = ' + num(ka, 2) + '　离散 ω/ωmax = ' + num(Math.sin(ka / 2), 3) +
+      'ka = ' + (atEdge ? 'π' : num(ka, 3)) + '　离散 ω/ωmax = ' + num(Math.sin(ka / 2), 3) +
       '　连续 ka/2 = ' + num(cont, 3) + tail;
   }
 

@@ -78,11 +78,11 @@
 
 <p>取一个具体构型：<span class="term" data-cat="C" data-term="t-vol08-0040" data-block="12" data-start="8" data-end="11" tabindex="0">标量场</span> <button type="button" class="sym-hit" data-sym="varphi" data-vol="8">φ</button>（每点一个数）在 \(t=0\) 时取 \(\phi(x)=A\,e^{-x^{2}/(2w^{2})}\)，速度处处为零。\(w\) 是鼓包的宽度，\(A\) 是高度。松手之后，这个形状会怎么变？如果 \(\phi\) 真的像一根被拨动的弦，鼓包会分成两半往左右跑；如果<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="12" data-start="149" data-end="151" tabindex="0">质量</span>很大，它可能只是原地塌一点、抖几下。两种结局的差别，全在方程里。再问第二个问题：这个鼓包一共带多少能量？这要看<span class="term" data-cat="C" data-term="t-vol08-0070" data-block="12" data-start="206" data-end="210" tabindex="0">能量密度</span>怎么分布，以及它怎么对空间<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="12" data-start="223" data-end="225" tabindex="0">积分</span>。两个问题，一条方程、一个<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="12" data-start="238" data-end="240" tabindex="0">张量</span>。</p>
 
-<p>先算标量场的理由很实在。电<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="13" data-start="13" data-end="15" tabindex="0">磁场</span>有四个分量 \(A_{\mu}\)，可只有两个物理<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="13" data-start="40" data-end="42" tabindex="0">极化</span>，多出来的两个要靠<span class="term" data-cat="C" data-term="t-vol08-0105" data-block="13" data-start="51" data-end="55" tabindex="0">规范变换</span>消掉；<span class="term" data-cat="C" data-term="t-vol08-0099" data-block="13" data-start="58" data-end="61" tabindex="0">引力场</span>更麻烦，<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="13" data-start="65" data-end="67" tabindex="0">度规</span> \(g_{\mu\nu}\) 本身就是动力学变量，还要处理坐标选择的冗余。标量场没有这些包袱：一个函数 \(\phi(x)\)，一个密度 \(\mathcal L\)，<span class="term" data-cat="C" data-term="t-vol08-0004" data-block="13" data-start="152" data-end="154" tabindex="0">变分</span>一次得方程，再对度规变分一次得守恒量。它不是“最简单的<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="13" data-start="181" data-end="182" tabindex="0">场</span>”这种审美判断，而是唯一能把每一步都摊在纸上的模型。把这里的符号、因子、<span class="term" data-cat="C" data-term="t-vol08-0049" data-block="13" data-start="218" data-end="221" tabindex="0">边界项</span>全部对齐，换成四个分量的 \(A_\mu\) 时，多出来的<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="13" data-start="250" data-end="253" tabindex="0">自由度</span>会不会坏事？换成引力时，源又为什么必须是一个张量？</p>
+<p>自由实标量<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="13" data-start="181" data-end="182" tabindex="0">场</span>只有一个独立场分量，便于拆开<span class="term" data-cat="C" data-term="t-vol08-0004" data-block="13" data-start="152" data-end="154" tabindex="0">变分</span>步骤。自由 Maxwell 场的四个势分量不是四个传播<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="13" data-start="250" data-end="253" tabindex="0">自由度</span>：规范冗余和约束合起来留下两个横向偏振。引力的<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="13" data-start="65" data-end="67" tabindex="0">度规</span>又要求处理坐标选择。</p>
 
 <p>别把“一个分量”读成“没有方向”。\(\phi\) 本身是标量，可它的梯度 \(\partial_{\mu}\phi\) 是货真价实的<span class="term" data-cat="C" data-term="t-vol08-0081" data-block="14" data-start="67" data-end="71" tabindex="0">四维矢量</span>，换<span class="term" data-cat="C" data-term="t-vol08-0046" data-block="14" data-start="73" data-end="76" tabindex="0">参考系</span>会变。鼓包越陡，梯度越大，能量越高。把标量场想成一块可以鼓起来的海绵：鼓包的高度是 \(\phi\)，鼓包的陡峭程度决定弹性能，<span class="term" data-cat="C" data-term="t-vol08-0041" data-block="14" data-start="140" data-end="143" tabindex="0">质量项</span>则像一层看不见的胶，把鼓包往中心拉。这个图像比“每点一个数”更能解释后面的公式。</p>
 
-<p>密度不能随手写。三条筛子把候选式筛到几乎唯一。第一，\(\mathcal L\) 必须是<span class="term" data-cat="C" data-term="t-vol08-0053" data-block="15" data-start="44" data-end="49" tabindex="0">洛伦兹标量</span>，否则第 2 课“<span class="term" data-cat="C" data-term="t-vol08-0003" data-block="15" data-start="58" data-end="61" tabindex="0">作用量</span>在换系下不变”的论证立刻作废。第二，只许含同一点的场与有限阶<span class="term" data-cat="C" data-term="t-vol08-0029" data-block="15" data-start="91" data-end="93" tabindex="0">导数</span>，跨点的 \(\phi(x)\phi(y)\) 会把<span class="term" data-cat="C" data-term="t-vol08-0011" data-block="15" data-start="119" data-end="124" tabindex="0">偏微分方程</span>变成积分–微分方程，扰动传播就没有速度上限。第三，导数阶数要低；出现 \(\Box\phi\) 之类的二阶导数会给出四阶方程，初值要多给一层，而且通常伴随负能自由度。满足这三条、只保留二次项的最简组合是</p>
+<p>本课挑的是局域、实、自由、二次且仅含一阶<span class="term" data-cat="C" data-term="t-vol08-0029" data-block="15" data-start="91" data-end="93" tabindex="0">导数</span>的标量模型。正号时间动能与非负质量平方使平直时空的自由能量非负；这不是关于所有相互作用或有效高阶导数模型的唯一性断言。</p>
 
 <div class="eq" id="eq-8-1-3-01">
   \[ \mathcal L=\frac12\partial_{\mu}\phi\,\partial^{\mu}\phi-\frac12 m^{2}\phi^{2}
@@ -124,7 +124,7 @@
      (\Box+m^{2})\phi=0,\qquad \Box=\partial_t^{2}-\nabla^{2}. \]
 </div>
 
-<p>这就是 <span class="term" data-cat="T" data-term="t-vol08-0109" data-block="25" data-start="4" data-end="19" tabindex="0">Klein–Gordon 方程</span>。结构是“<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="25" data-start="24" data-end="25" tabindex="0">波</span>动算子加一个常数”。\(m=0\) 时退化成第四卷的<span class="term" data-cat="T" data-term="t-vol08-0005" data-block="25" data-start="51" data-end="55" tabindex="0">波动方程</span> \(\Box\phi=0\)，扰动以<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="25" data-start="74" data-end="76" tabindex="0">光速</span>传播；\(m\neq0\) 时多出一个 \(m^{2}\)，最低<span class="term" data-cat="C" data-term="t-vol08-0061" data-block="25" data-start="108" data-end="110" tabindex="0">频率</span>被抬到 \(m\)，扰动再也追不上光。检查符号的办法只有一个：代<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="25" data-start="142" data-end="145" tabindex="0">平面波</span>进去，看 \(\omega^{2}\) 的符号对不对。若 \(\omega^{2}\) 在某个<span class="term" data-cat="C" data-term="t-vol08-0060" data-block="25" data-start="192" data-end="194" tabindex="0">波数</span>处变负，方程本身就已经告诉你真空不稳定，不必再算<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="25" data-start="218" data-end="220" tabindex="0">能量</span>。</p>
+<p>当 \(m=0\) 时得到<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="25" data-start="74" data-end="76" tabindex="0">光速</span><span class="term" data-cat="C" data-term="t-vol08-0018" data-block="25" data-start="24" data-end="25" tabindex="0">波</span>动方程。\(m>0\) 时，正<span class="term" data-cat="C" data-term="t-vol08-0061" data-block="25" data-start="108" data-end="110" tabindex="0">频率</span>模式的下限为角频率 \(m\)，有限<span class="term" data-cat="C" data-term="t-vol08-0060" data-block="25" data-start="192" data-end="194" tabindex="0">波数</span>的窄带群速度小于 1。但最高阶项仍是同一个波动算子，因此紧支撑扰动仍受光锥限制，波前不能用群速度代替。</p>
 
 <div class="wrong">
   <p><b>把<span class="term" data-cat="C" data-term="t-vol08-0041" data-block="26" data-start="1" data-end="4" tabindex="0">质量项</span>写成正号。</b>\(\mathcal L=\frac12(\partial\phi)^{2}+\frac12m^{2}\phi^{2}\) 变分给 \((\Box-m^{2})\phi=0\)，短波极限还像样，长波极限 \(\omega^{2}=\mathbf k^{2}-m^{2}\) 变成负的，解指数增长。有人辩解说“只是把 \(m\) 换成 \(im\)”，可这样一来<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="26" data-start="189" data-end="190" tabindex="0">场</span>在空间上按 \(e^{-m|x|}\) 衰减、在时间上按 \(e^{mt}\) 爆炸，<span class="term" data-cat="C" data-term="t-vol08-0070" data-block="26" data-start="233" data-end="237" tabindex="0">能量密度</span>无下界，真空不稳定。质量项的负号是稳定场的标志，不能改。</p>
@@ -142,7 +142,7 @@
      \omega^{2}=\mathbf k^{2}+m^{2}. \]
 </div>
 
-<p>这条曲线是双曲线，不是直线。四条性质要分清。第一，\(\mathbf k=0\) 时 \(\omega=m\)：静止的<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="30" data-start="59" data-end="60" tabindex="0">场</span>不以零频振荡，而是以<span class="term" data-cat="C" data-term="t-vol08-0061" data-block="30" data-start="70" data-end="72" tabindex="0">频率</span> \(m\) 原地振荡。第二，\(|\mathbf k|\gg m\) 时 \(\omega\approx|\mathbf k|\)，短<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="30" data-start="140" data-end="141" tabindex="0">波</span>极限回到<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="30" data-start="145" data-end="147" tabindex="0">光速</span>，<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="30" data-start="148" data-end="150" tabindex="0">质量</span>变得无关紧要。第三，\(\omega^{2}-\mathbf k^{2}=m^{2}\) 是<span class="term" data-cat="P" data-term="t-vol08-0045" data-block="30" data-start="196" data-end="199" tabindex="0">洛伦兹</span>不变量，所以这条曲线在任何<span class="term" data-cat="C" data-term="t-vol08-0069" data-block="30" data-start="212" data-end="215" tabindex="0">惯性系</span>里都长一个样；它是四维<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="30" data-start="226" data-end="228" tabindex="0">动量</span>“长度固定”在 \((\omega,\mathbf k)\) 平面上的投影。第四，\(1/m\) 是场在空间上能保持变化的最小尺度，再短的扰动会被<span class="term" data-cat="C" data-term="t-vol08-0041" data-block="30" data-start="301" data-end="304" tabindex="0">质量项</span>压回去，这个长度就是约化<span class="term" data-cat="C" data-term="t-vol08-0107" data-block="30" data-start="316" data-end="321" tabindex="0">康普顿波长</span>。</p>
+<p>色散关系 \(\omega^2=k^2+m^2\) 是双曲线。\(k=0\) 模式作空间均匀振荡，角<span class="term" data-cat="C" data-term="t-vol08-0061" data-block="30" data-start="70" data-end="72" tabindex="0">频率</span> \(m\)；\(|k|\gg m\) 时接近无<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="30" data-start="148" data-end="150" tabindex="0">质量</span>色散。<span class="term" data-cat="P" data-term="t-vol08-0045" data-block="30" data-start="196" data-end="199" tabindex="0">洛伦兹</span>换系保持 \(\omega^2-k^2=m^2\)。\(1/m\) 是质量与梯度在自由方程中相当的约化康普顿尺度，不是最小尺寸或最短<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="30" data-start="140" data-end="141" tabindex="0">波</span>长；自由方程允许更高波数的模式。</p>
 
 <figure class="lab" id="fig-kg">
   <div class="lab-head"><span class="fig-no">图 1-08</span><h3>Klein–Gordon 色散：质量把<span class="term" data-cat="C" data-term="t-vol08-0043" data-block="31" data-start="19" data-end="21" tabindex="0">光锥</span>抬起来</h3></div>
@@ -177,7 +177,7 @@
     <div class="ctrl"><label for="s-k">波数 \(k\)（固定 \(m=1\)）<output id="o-k">1.50</output></label><input id="s-k" type="range" min="0" max="3" step="0.01" value="1.5" data-dp="2"></div>
     <div class="readout" id="kg-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>横轴 \(k=|\mathbf k|\)，纵轴 \(\omega\)，长度单位都是 \(m=1\)。金色虚线是零质量的光锥 \(\omega=k\)，青色曲线是 \(\omega=\sqrt{k^{2}+1}\)。拖滑块：工作点沿青色曲线移动，读数给出 \(\omega\)、<span class="term" data-cat="C" data-term="t-vol08-0110" data-block="32" data-start="138" data-end="141" tabindex="0">相速度</span> \(\omega/k\) 与<span class="term" data-cat="C" data-term="t-vol08-0058" data-block="32" data-start="156" data-end="159" tabindex="0">群速度</span> \(k/\omega\)。\(k\to0\) 的端点要单独看：\(\omega\to1\)，群速度 \(k/\omega\to0\)，场不再传播，只是原地以频率 \(m\) 振荡；相速度 \(\omega/k\) 则发散，它不是信号速度。拖到 \(k=3\)，两条线只差约 \(5\%\)，相速度与群速度都贴近 \(1\)，质量在短波里被“稀释”。</p></figcaption>
+  <figcaption class="lab-foot"><p>横轴 \(k=|\mathbf k|\)，纵轴 \(\omega\)，均以质量尺度归一化，取 \(m=1\)。金色虚线是零质量的光锥 \(\omega=k\)，青色曲线是 \(\omega=\sqrt{k^{2}+1}\)。拖滑块：工作点沿青色曲线移动，读数给出 \(\omega\)、<span class="term" data-cat="C" data-term="t-vol08-0110" data-block="32" data-start="138" data-end="141" tabindex="0">相速度</span> \(\omega/k\) 与<span class="term" data-cat="C" data-term="t-vol08-0058" data-block="32" data-start="156" data-end="159" tabindex="0">群速度</span> \(k/\omega\)。\(k\to0\) 的端点要单独看：\(\omega\to1\)，群速度 \(k/\omega\to0\)，场不再传播，只是原地以频率 \(m\) 振荡；在 k=0 不定义相速度；当 k 从正值趋零，\(\omega/k\) 的极限发散，它不是信号速度。拖到 \(k=3\)，两条线只差约 \(5\%\)，相速度与群速度都贴近 \(1\)，质量在短波里被“稀释”。</p></figcaption>
 </figure>
 
 <p>相速度与群速度的对比要单独算。</p>
@@ -188,17 +188,17 @@
      v_{\rm ph}v_{\rm g}=1. \]
 </div>
 
-<p>相速度超过 \(1\)（即超过光速），会不会违反因果？不会。相速度描述的是等<span class="term" data-cat="C" data-term="t-vol08-0039" data-block="34" data-start="38" data-end="40" tabindex="0">相位</span>面的移动。一个无限长的正弦波没有起点也没有终点，不携带任何信息；把两个正弦波叠加成<span class="term" data-cat="C" data-term="t-vol08-0111" data-block="34" data-start="81" data-end="83" tabindex="0">波包</span>，波包的速度是群速度，而群速度永远小于 \(1\)。极端情形 \(\mathbf k\to0\)：\(v_{\rm ph}\to\infty\)，\(v_{\rm g}\to0\)。等相位面“无处不在”地同步移动，可这个场根本没有在传播，只是原地以频率 \(m\) 振荡。把相速度当成“信号速度”是最常见的误读之一。真正该看的是群速度，它等于波包峰值的移动速度，也等于<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="34" data-start="267" data-end="270" tabindex="0">能量流</span>动的速度。</p>
+<p>相速度描述等<span class="term" data-cat="C" data-term="t-vol08-0039" data-block="34" data-start="38" data-end="40" tabindex="0">相位</span>面的运动，不是因果信号速度。窄带<span class="term" data-cat="C" data-term="t-vol08-0111" data-block="34" data-start="81" data-end="83" tabindex="0">波包</span>的包络近似沿群速度移动；自由单色波的平均能流除以平均能量密度也是 \(k/\omega\)。波前取决于微分方程的特征锥，这里等于光锥，不能把任意包络峰的速度定义成波前。</p>
 
 <p><b>算例 3.1　\(\pi\) 介子的康普顿波长与静止频率。</b>\(\pi^{\pm}\) 质量 \(m=139.57\ \mathrm{MeV}/c^{2}\)。用 \(\hbar c=197.327\ \mathrm{MeV\cdot fm}\)，约化康普顿波长 \(\lambda_{C}=\hbar/(mc)=197.327/139.57=1.414\ \mathrm{fm}=1.414\times10^{-15}\ \mathrm{m}\)。静止频率 \(f=mc^{2}/h=139.57\times10^{6}\times1.602\times10^{-19}/(6.626\times10^{-34})=3.37\times10^{22}\ \mathrm{Hz}\)，周期 \(2.96\times10^{-23}\ \mathrm{s}\)。与电子比：\(\lambda_{C}(e)=197.327/0.511=386\ \mathrm{fm}\)，比值 \(386/1.414=273\)，正是 \(m_{\pi}/m_{e}=139.57/0.511=273\)。核对的坑在这里：约化<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="35" data-start="503" data-end="505" tabindex="0">波长</span>乘普通频率得不到 \(c\)（\(1.414\times10^{-15}\times3.37\times10^{22}=4.8\times10^{7}\ \mathrm{m/s}\)），正确的配法是 \(\lambda_{C}\times(2\pi f)=c\)。\(1/m\)、\(2\pi/m\)、\(h/(mc)\) 三个“波长”差 \(2\pi\)，混用是这一页最常见的错。</p>
 
-<p><b>算例 3.2　\(k=1\ \mathrm{fm^{-1}}\) 处的相速度与群速度。</b>同样取 \(\pi\) 介子，\(m=139.57\ \mathrm{MeV}\)，<span class="term" data-cat="C" data-term="t-vol08-0060" data-block="36" data-start="85" data-end="87" tabindex="0">波数</span> \(k=1.000\ \mathrm{fm^{-1}}\) 即 \(197.33\ \mathrm{MeV}\)。色散给 \(\omega=\sqrt{139.57^{2}+197.33^{2}}=\sqrt{19480+38938}=241.70\ \mathrm{MeV}\)。相速度 \(\omega/k=241.70/197.33=1.2249\)，群速度 \(k/\omega=0.8164\)，乘积 \(1.2249\times0.8164=1.000\)。换到 SI：\(v_{\rm ph}=3.672\times10^{8}\ \mathrm{m/s}\)、\(v_{\rm g}=2.447\times10^{8}\ \mathrm{m/s}\)。相速度超过 \(c\) 却不违反因果，原因在前面说过：它不携带信息。群速度 \(0.816c\) 才是波包（也就是<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="36" data-start="479" data-end="481" tabindex="0">能量</span>）的速度，永远小于 \(c\)。</p>
+<p><b>算例 3.2　介子尺度上的相速度与群速度。</b>用 \(m=139.57\ \mathrm{MeV}\) 和 \(k=197.33\ \mathrm{MeV}\)（对应约 \(1\ \mathrm{fm^{-1}}\)），得正频率 \(\omega\approx241.70\ \mathrm{MeV}\)。换回速度单位，相速度约 \(1.225c\)，窄带群速度约 \(0.816c\)。相速度不传递局域信息，群速度也不等于因果波前的传播速度。</p>
 
 <p>这条双曲线还有一个边界。它只在“自由场”里成立。一旦加上 \(\phi^{4}\)，两个平面波会散射，\(\omega^{2}=\mathbf k^{2}+m^{2}\) 只是小振幅极限下的近似；振幅一大，频率会被自己的非线性项修正。把背景换成<span class="term" data-cat="C" data-term="t-vol08-0098" data-block="37" data-start="122" data-end="126" tabindex="0">弯曲时空</span>、让 \(g_{\mu\nu}\) 自己动起来，平面波只剩短波近似；<span class="term" data-cat="C" data-term="t-vol08-0112" data-block="37" data-start="160" data-end="163" tabindex="0">引力波</span>就是在这种背景上传播的。<span class="term" data-cat="C" data-term="t-vol08-0056" data-block="37" data-start="175" data-end="179" tabindex="0">色散关系</span>越干净，越说明背后的假设少，不是说明物理简单。</p>
 
 <h2 id="s-L7-03-04"><span class="term" data-cat="C" data-term="t-vol08-0101" data-block="38" data-start="0" data-end="4" tabindex="0">能动张量</span>从哪来：对<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="38" data-start="9" data-end="11" tabindex="0">度规</span><span class="term" data-cat="C" data-term="t-vol08-0004" data-block="38" data-start="11" data-end="13" tabindex="0">变分</span></h2>
 
-<p><span class="term" data-cat="C" data-term="t-vol08-0070" data-block="39" data-start="0" data-end="4" tabindex="0">能量密度</span>与<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="39" data-start="5" data-end="7" tabindex="0">能流</span>可以靠诺特定理（时空平移）凑出来，也可以靠“对度规变分”直接读出来。两条路给同一个<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="39" data-start="48" data-end="50" tabindex="0">张量</span>，但第二种更通用：到了引力，<span class="term" data-cat="C" data-term="t-vol08-0042" data-block="39" data-start="64" data-end="67" tabindex="0">场方程</span>右边要写的就是这个张量；那时只有变分法能用。这一页只用变分法，并且只用一套符号：</p>
+<p>在最小耦合的自由标量场中，平直时空用平移对称得到的正则<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="39" data-start="48" data-end="50" tabindex="0">张量</span>与度规变分所得一致。引力的局部源由所选物质作用量对度规的响应确定；若换非最小耦合，平直到弯曲的延拓不同，局部张量也可改变。</p>
 
 <div class="eq" id="eq-8-1-3-07">
   \[ S_{\rm m}=-\int\mathcal L_{\rm m}\sqrt{-g}\,\mathrm d^{4}x,\qquad
@@ -268,7 +268,7 @@
 
 <p>总四<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="52" data-start="2" data-end="4" tabindex="0">动量</span>是 \(P^{\nu}=\int T^{0\nu}\,\mathrm d^{3}x\)，\(P^{0}\) 是总能量，\(P^{i}\) 是总动量。对<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="52" data-start="79" data-end="82" tabindex="0">平面波</span> \(\phi=A\cos(\mathbf k\cdot\mathbf x-\omega t)\)，把三项代进去求一个周期的平均：\(\overline{\dot\phi^{2}}=\frac12A^{2}\omega^{2}\)、\(\overline{(\nabla\phi)^{2}}=\frac12A^{2}\mathbf k^{2}\)，于是平均能量密度是 \(\frac12A^{2}\omega^{2}\)（用了 \(\omega^{2}=\mathbf k^{2}+m^{2}\)）。这个结果在第 7 节会以更直接的方式出现：<span class="term" data-cat="C" data-term="t-vol08-0115" data-block="52" data-start="353" data-end="356" tabindex="0">振动场</span>的平均能量密度在空间上竟然是常数。</p>
 
-<p>拿一个静态构型看看。取 \(\phi(x)=A\,e^{-x^{2}/(2w^{2})}\)，一个宽度为 \(w\) 的<span class="term" data-cat="P" data-term="t-vol08-0068" data-block="53" data-start="60" data-end="62" tabindex="0">高斯</span>鼓包，\(m=1\)。能量密度</p>
+<p>在初始切片取 \(\dot\phi=0\)、\(\phi(x)=Ae^{-x^2/(2w^2)}\)，并不假设随后始终静止。保留宽度 \(w\) 与质量 \(m\)；图示再用 \(m=1\)。如果把沿 x 变化的模式放在三维且另外两个方向均匀，沿 x 积分所得是每单位横截面积的能量。</p>
 
 <div class="eq" id="eq-8-1-3-14">
   \[ T^{00}(x)=\frac12(\partial_{x}\phi)^{2}+\frac12m^{2}\phi^{2}
@@ -282,7 +282,7 @@
      \ \ge\ E_{\min}=\frac{\sqrt{\pi}}{\sqrt{2}}\,mA^{2}, \]
 </div>
 
-<p>等号在 \(w=1/(\sqrt2\,m)\) 处取到：场的“尺寸”被<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="55" data-start="35" data-end="37" tabindex="0">质量</span>钉在 \(1/m\) 附近。这就是<span class="term" data-cat="C" data-term="t-vol08-0107" data-block="55" data-start="54" data-end="59" tabindex="0">康普顿波长</span>的另一种读法——不是一个量子力学的附加假设，而是能量最小化的结果。把场压得更窄，梯度能爆炸；拉得更宽，质量能线性增长。两头都费能量，中间有个谷底。</p>
+<p>当 \(m>0\)、峰值 \(A\) 固定且仅在这族一维高斯初始构型里改变 \(w\)，能量在 \(w=1/(\sqrt2 m)\) 最小。它体现<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="55" data-start="35" data-end="37" tabindex="0">质量</span>项和梯度项的竞争，但不是自由场的稳定静态解，也没有给任意初态规定最小宽度。</p>
 
 <figure class="lab" id="fig-prof">
   <div class="lab-head"><span class="fig-no">图 1-09</span><h3>场构型与能量密度：鼓包越窄，中心越空</h3></div>
@@ -305,14 +305,14 @@
       <text class="lbl" x="452" y="286" text-anchor="middle">3</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>固定 \(A=1\)、\(m=1\)、\(w=0.6\)。青色是场 \(\phi(x)\)，朱红虚线是能量密度 \(T^{00}(x)\)。梯度项在中心为零，所以能量密度在 \(x=0\) 处凹下去；两侧坡最陡的地方各长出一个峰，位置在 \(x=\pm w\sqrt{1-m^{2}w^{2}}=\pm0.48\)。峰高 \(0.723\)，中心只有 \(0.500\)。把 \(w\) 加宽到 \(1\) 以上，两个峰会向中间合拢成一个单峰；把 \(w\) 压到 \(1/m\) 以下，中心越来越空，梯度能占的份额越来越大。总能量按 \(E(w)=\sqrt{\pi}A^{2}(1/4w+m^{2}w/2)\) 走，这一页的算例 3.3 会把三种宽度代进去。</p></figcaption>
+  <figcaption class="lab-foot"><p>固定 \(A=1\)、\(m=1\)、\(w=0.6\)。青色是场 \(\phi(x)\)，朱红虚线是能量密度 \(T^{00}(x)\)。梯度项在中心为零，所以能量密度在 \(x=0\) 处凹下去；总密度在两侧各有一个峰，位置在 \(x=\pm w\sqrt{1-m^{2}w^{2}}=\pm0.48\)。峰高 \(0.732\)，中心只有 \(0.500\)。把 \(w\) 加宽到 \(1\) 以上，两个峰会向中间合拢成一个单峰；把 \(w\) 压到 \(1/m\) 以下，中心值固定为 0.500；梯度能占总能量的份额更大。总能量按 \(E(w)=\sqrt{\pi}A^{2}(1/4w+m^{2}w/2)\) 走，这一页的算例 3.3 会把三种宽度代进去。</p></figcaption>
 </figure>
 
-<p><b>算例 3.3　鼓包的能量。</b>取 \(A=1\)、\(m=1\)（<span class="term" data-cat="C" data-term="t-vol08-0065" data-block="58" data-start="31" data-end="35" tabindex="0">自然单位</span>）、\(w=1\)。解析式给 \(E=\sqrt{\pi}\times1\times(0.25+0.5)=0.75\times1.7725=1.329\)。数值<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="58" data-start="115" data-end="117" tabindex="0">积分</span> \(\int[\frac12(\partial_x\phi)^{2}+\frac12m^{2}\phi^{2}]\mathrm dx\) 在 \(x\in[-8,8]\) 上应当给同一个数，差多少就是截断误差。取 \(w=0.707\)，能量降到 \(1.253\)；取 \(w=2.5\)，质量项占主导，能量升到 \(2.39\) 左右。谷底的位置 \(w=1/(\sqrt2 m)\) 与 \(m\) 成反比：质量越大，场被钉得越紧。</p>
+<p><b>算例 3.3　鼓包的能量。</b>取 \(A=1\)、\(m=1\)（<span class="term" data-cat="C" data-term="t-vol08-0065" data-block="58" data-start="31" data-end="35" tabindex="0">自然单位</span>）、\(w=1\)。解析式给 \(E=\sqrt{\pi}\times1\times(0.25+0.5)=0.75\times1.7725=1.329\)。数值<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="58" data-start="115" data-end="117" tabindex="0">积分</span> \(\int[\frac12(\partial_x\phi)^{2}+\frac12m^{2}\phi^{2}]\mathrm dx\) 在 \(x\in[-8,8]\) 上应当给同一个数，差多少就是截断误差。取 \(w=0.707\)，能量降到 \(1.253\)；取 \(w=2.5\)，质量项占主导，能量升到 \(2.39\) 左右。谷底的位置 \(w=1/(\sqrt2 m)\) 与 \(m\) 成反比：在此固定峰值的试探族里，质量越大，能量谷底所对应的宽度越小。</p>
 
 <h2 id="s-L7-03-06">改进项：总量不变，<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="59" data-start="9" data-end="11" tabindex="0">能量</span>搬家</h2>
 
-<p>同一个<span class="term" data-cat="C" data-term="t-vol08-0003" data-block="60" data-start="3" data-end="6" tabindex="0">作用量</span>、同一条运动方程，还能写出另一个同样守恒的<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="60" data-start="27" data-end="29" tabindex="0">张量</span>。对自由<span class="term" data-cat="C" data-term="t-vol08-0040" data-block="60" data-start="33" data-end="36" tabindex="0">标量场</span>，标准做法是在正则张量上加一项“<span class="term" data-cat="C" data-term="t-vol08-0116" data-block="60" data-start="52" data-end="54" tabindex="0">超势</span>”：</p>
+<p>同一个<span class="term" data-cat="C" data-term="t-vol08-0003" data-block="60" data-start="3" data-end="6" tabindex="0">作用量</span>、同一条运动方程，还能写出另一个同样守恒的<span class="term" data-cat="C" data-term="t-vol08-0037" data-block="60" data-start="27" data-end="29" tabindex="0">张量</span>。对自由<span class="term" data-cat="C" data-term="t-vol08-0040" data-block="60" data-start="33" data-end="36" tabindex="0">标量场</span>，这里先展示一种做法：在正则张量上加一项“<span class="term" data-cat="C" data-term="t-vol08-0116" data-block="60" data-start="52" data-end="54" tabindex="0">超势</span>”：</p>
 
 <div class="eq" id="eq-8-1-3-16">
   \[ T_{\rm imp}^{\mu\nu}=T^{\mu\nu}
@@ -332,9 +332,9 @@
       +\frac16\oint\nabla(\phi^{2})\cdot\mathrm d\mathbf S. \]
 </div>
 
-<p>中间那步用了静态构型下 \(\Box\phi^{2}=-\nabla^{2}\phi^{2}\)，于是 \(g^{00}\Box\phi^{2}=-\nabla^{2}\phi^{2}\)，两项相减只剩 \(+\partial_{i}\partial_{i}\phi^{2}\)。最后一步是<span class="term" data-cat="T" data-term="t-vol08-0050" data-block="63" data-start="145" data-end="149" tabindex="0">高斯定理</span>，把体<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="63" data-start="152" data-end="154" tabindex="0">积分</span>换成<span class="term" data-cat="C" data-term="t-vol08-0051" data-block="63" data-start="156" data-end="159" tabindex="0">面积分</span>；<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="63" data-start="160" data-end="161" tabindex="0">场</span>在无穷远衰减得足够快时，这个面积分为零。所以改进项只把能量在空间里搬了个位置，总量一分不少。</p>
+<p>在平直时空，\(\partial^0\partial^0F-g^{00}\Box F=\partial_t^2F-(\partial_t^2F-\nabla^2F)=\nabla^2F\)，其中 \(F=\phi^2\)，不必假定<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="63" data-start="160" data-end="161" tabindex="0">场</span>静止。场及其导数充分衰减时，边界通量消失；边界未消失时则不能宣布总量不变。</p>
 
-<p>那为什么还要它？因为它对应另一种引力<span class="term" data-cat="C" data-term="t-vol08-0088" data-block="64" data-start="18" data-end="20" tabindex="0">耦合</span>。若作用量里带一项 \(\xi R\phi^{2}\)（\(\xi\) 是无<span class="term" data-cat="C" data-term="t-vol08-0030" data-block="64" data-start="58" data-end="60" tabindex="0">量纲</span>常数，四维共形耦合取 \(\xi=1/6\)），对<span class="term" data-cat="C" data-term="t-vol08-0038" data-block="64" data-start="85" data-end="87" tabindex="0">度规</span><span class="term" data-cat="C" data-term="t-vol08-0004" data-block="64" data-start="87" data-end="89" tabindex="0">变分</span>时这一项会贡献一份，总源正好是 \(T_{\rm imp}\)；若只取最小耦合（\(\xi=0\)，场与<span class="term" data-cat="C" data-term="t-vol08-0117" data-block="64" data-start="141" data-end="143" tabindex="0">曲率</span>没有直接耦合），源就是正则的 \(T\)。两种写法都对，取哪一种取决于作用量里有没有 \(R\phi^{2}\)。这句话是这一页最要紧的结论：\(T\) 不是“能量本身”，而是“作用量对度规的响应”；作用量里多一项与曲率的耦合，响应就多一块。</p>
+<p>平直时空的超势可以任取系数，本图用正号来展示局部密度如何重新分布。若要求自由无质量标量在四维的共形改进张量在壳无迹，按本页 \((+,-,-,-)\) 及标准正能量张量，须加入 \((g^{\mu\nu}\Box-\partial^\mu\partial^\nu)\phi^2/6\)，正好与图示项反号。可用 \(T^\mu{}_{\mu}=-(\partial\phi)^2\) 和 \(\Box\phi^2=2(\partial\phi)^2\) 直接复核。弯曲时空的非最小<span class="term" data-cat="C" data-term="t-vol08-0088" data-block="64" data-start="18" data-end="20" tabindex="0">耦合</span>还会有显式<span class="term" data-cat="C" data-term="t-vol08-0117" data-block="64" data-start="141" data-end="143" tabindex="0">曲率</span>贡献。</p>
 
 <figure class="lab" id="fig-imp">
   <div class="lab-head"><span class="fig-no">图 1-10</span><h3>正则 \(T^{00}\) 与改进 \(T^{00}\)：总量一样，形状不同</h3></div>
@@ -376,10 +376,10 @@
      =\frac12A^{2}\omega^{2}. \]
 </div>
 
-<p>逐点看，\(T^{00}=\frac12A^{2}\omega^{2}-\frac12A^{2}k^{2}\cos 2(kx-\omega t)\)，它随相位摆动，摆幅 \(\frac12A^{2}k^{2}\)，并不是常数。场在剧烈振荡，<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="70" data-start="120" data-end="122" tabindex="0">能量</span>在动能项与“梯度加<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="70" data-start="131" data-end="133" tabindex="0">质量</span>”项之间来回倒，每一刻的总和跟着相位起伏。取一个周期平均，\(\overline{\sin^{2}}=\overline{\cos^{2}}=1/2\)，起伏被抹平，才得到上面那条 \(1/2A^{2}\omega^{2}\)。这条平均值与位置无关，也与时间无关：能量密度整体跟着<span class="term" data-cat="C" data-term="t-vol08-0111" data-block="70" data-start="273" data-end="275" tabindex="0">波包</span>走，但它的平均高度在空间里是均匀的。</p>
+<p>逐点看，\(T^{00}=\frac12A^{2}\omega^{2}-\frac12A^{2}k^{2}\cos 2(kx-\omega t)\)，它随相位摆动，摆幅 \(\frac12A^{2}k^{2}\)，并不是常数。场在剧烈振荡，<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="70" data-start="120" data-end="122" tabindex="0">能量</span>在动能项与“梯度加<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="70" data-start="131" data-end="133" tabindex="0">质量</span>”项之间来回倒，每一刻的局部总和跟着相位起伏。取一个周期平均，\(\overline{\sin^{2}}=\overline{\cos^{2}}=1/2\)，起伏被抹平，才得到上面那条 \(1/2A^{2}\omega^{2}\)。这条平均值与位置无关，也与时间无关：能量密度整体跟着<span class="term" data-cat="C" data-term="t-vol08-0111" data-block="70" data-start="273" data-end="275" tabindex="0">波包</span>走，但它的平均高度在空间里是均匀的。</p>
 
 <div class="wrong">
-  <p><b>把周期平均当成瞬时值。</b>看到 \(T^{00}\) 里有 \(\sin^{2}\) 与 \(\cos^{2}\)，就想用 \(\sin^{2}+\cos^{2}=1\) 把两项并成常数。并之前先看系数：\(\sin^{2}\) 前的系数是 \(\frac12A^{2}(\omega^{2}+k^{2})\)，\(\cos^{2}\) 前是 \(\frac12m^{2}A^{2}\)，两者不相等（差 \(\frac12A^{2}k^{2}\)）。只有先对时间平均，两个平方项各自变成 \(1/2\)，系数才允许合并成 \(\frac12A^{2}\omega^{2}\)。图 1-11 里朱红实线在均值上下摆动，金色虚线才是那条水平线。</p>
+  <p><b>把周期平均当成瞬时值。</b>看到 \(T^{00}\) 里有 \(\sin^{2}\) 与 \(\cos^{2}\)，就想用 \(\sin^{2}+\cos^{2}=1\) 把两项并成常数。并之前先看系数：\(\sin^{2}\) 前的系数是 \(\frac12A^{2}(\omega^{2}+k^{2})\)，\(\cos^{2}\) 前是 \(\frac12m^{2}A^{2}\)，两者不相等（差 \(A^{2}k^{2}\)）。只有先对时间平均，两个平方项各自变成 \(1/2\)，系数才允许合并成 \(\frac12A^{2}\omega^{2}\)。图 1-11 里朱红实线在均值上下摆动，金色虚线才是那条水平线。</p>
 </div>
 
 <figure class="lab" id="fig-osc">
@@ -1908,8 +1908,8 @@
     el('circle', {cx: X(k), cy: Y(w0), r: 5, fill: tk.red}, gDyn);
 
     var tail;
-    if(k < 0.03){
-      tail = '　端点：k→0，群速度→0（不再传播），相速度发散';
+    if(k === 0){
+      tail = '　k = 0：空间均匀振荡，群速度为零，相速度无定义';
     } else if(k > 2.9){
       tail = '　k≫m：两线贴近，v_ph 与 v_g 都趋近 1';
     } else {
@@ -1917,7 +1917,7 @@
     }
     document.getElementById('kg-read').textContent =
       'm = 1.00　k = ' + num(k, 2) + '　ω = ' + num(w0, 3) +
-      '　v_ph = ' + (k > 0 ? num(w0 / k, 3) : '∞') +
+      '　v_ph = ' + (k > 0 ? num(w0 / k, 3) : '不定义') +
       '　v_g = ' + num(k / w0, 3) + tail;
   }
 

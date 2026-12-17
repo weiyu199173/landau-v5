@@ -128,7 +128,7 @@
       <text class="lbl" x="480" y="270">两个分量相差 90°</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>左边是垂直于 \(\hat{\mathbf k}\) 的横截面：线偏振的端点被方程锁在一条直线上，圆偏振的端点被锁在一个圆上。右边沿传播方向画出两个分量：线偏振时 \(E_1\) 与 \(E_2\) 同相，两条曲线重合；圆偏振时相差 \(90^\circ\)，实线与虚线错开四分之一周期。两个分量各自的振幅平方和 \(c_1^2+c_2^2\) 始终为 1，换极化不换能量。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边是垂直于 \(\hat{\mathbf k}\) 的横截面：线偏振的端点被方程锁在一条直线上，圆偏振的端点被锁在一个圆上。右边沿传播方向画出两个分量：线偏振时 \(E_1\) 与 \(E_2\) 同相，两条曲线同相（等幅时重合）；圆偏振时相差 \(90^\circ\)，实线与虚线错开四分之一周期。两个分量各自的振幅平方和 \(c_1^2+c_2^2\) 始终为 1，换极化不换能量。</p></figcaption>
 </figure>
 
 <p>把 \(F_{\mu\nu}\) 代进 L7-05 的<span class="term" data-cat="C" data-term="t-vol08-0101" data-block="20" data-start="27" data-end="31" tabindex="0">能动张量</span>，逐格算很直接：\(\mathbf E\perp\mathbf B\perp\hat{\mathbf k}\)、\(|\mathbf E|=|\mathbf B|\)、\(\mathbf E\times\mathbf B=E^2\hat{\mathbf k}\)，于是</p>
@@ -157,7 +157,7 @@
 <p>并要求 \(a_\mu\) 在一个<span class="term" data-cat="C" data-term="t-vol08-0032" data-block="27" data-start="17" data-end="19" tabindex="0">波长</span>内变化很小。把 \(F_{\mu\nu}\) 展开，首项含 \(k\)、次项含 \(\partial a\)：\(F_{\mu\nu}=e^{i\psi}[\,i(k_\mu a_\nu-k_\nu a_\mu)+(\partial_\mu a_\nu-\partial_\nu a_\mu)\,]\)。代入 \(\partial^\mu F_{\mu\nu}=0\)，首阶给出与平面波同样的两个条件，外加一条管振幅的方程：</p>
 
 <div class="eq" id="eq-8-2-7-06">
-  \[ k_\mu=\partial_\mu\psi,\qquad g^{\mu\nu}k_\mu k_\nu=0,\qquad \partial_\mu\bigl(a^2k^{\mu}\bigr)=0 . \]
+  \[ k_\mu=\partial_\mu\psi,\qquad g^{\mu\nu}k_\mu k_\nu=0,\qquad \nabla_\mu\bigl(a^2k^{\mu}\bigr)=0 . \]
 </div>
 
 <p>第一条只是定义：相位函数的梯度就是当地的波矢，告诉波往哪跑、波长多长。第二条是程函方程，写成相位就是 \((\partial_t\psi)^2-(\nabla\psi)^2=0\)，即 \(|\nabla\psi|=|\partial_t\psi|\)。取 \(\psi=\omega t-W(\mathbf x)\) 得 \(|\nabla W|=\omega\)：波前 \(W=const\) 以单位速度推进。这与零<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="28" data-start="210" data-end="212" tabindex="0">质量</span>粒子的哈密顿–<span class="term" data-cat="C" data-term="t-vol08-0054" data-block="28" data-start="219" data-end="222" tabindex="0">雅可比</span>方程 \(p^2=0\) 是同一个式子，只是把<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="28" data-start="245" data-end="247" tabindex="0">动量</span>换成了相位梯度。</p>
@@ -191,12 +191,12 @@
       <line class="axis" x1="510" y1="62" x2="510" y2="70"/>
       <text class="lbl" x="514" y="66">λ</text>
       <text class="lbl" x="66" y="286">λ/L = 0.06，ε ≈ 1%：够用</text>
-      <text class="lbl" x="386" y="286">λ/L = 0.5，ε ≈ 8%：失效</text>
+      <text class="lbl" x="386" y="286">λ/L = 0.5：尺度分离弱，需看误差与容差</text>
       <text class="lbl" x="66" y="304">赭金虚线：包络；青色：载波</text>
       <text class="lbl" x="386" y="304">一个波长内振幅就变了</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>赭金虚线是振幅包络 \(a(x)\)，变化尺度 \(L\)；青色是载波，波长 \(\lambda\)。左图 \(\lambda/L=0.06\)，次阶项与首阶项之比 \(\epsilon=\lambda/(2\pi L)\approx1\%\)，几何光学够用；要把 \(\epsilon\) 压到 \(1\%\) 以下，需 \(\lambda/L\lt0.063\)。右图 \(\lambda/L=0.5\)，\(\epsilon\approx8\%\)，一个波长内振幅就变了，次阶项与首阶项同量级，必须解完整<span class="term" data-cat="T" data-term="t-vol08-0005" data-block="32" data-start="255" data-end="259" tabindex="0">波动方程</span>。判据不是“波长短”，而是“波长比变化尺度短多少倍”。</p></figcaption>
+  <figcaption class="lab-foot"><p>赭金虚线是振幅包络 \(a(x)\)，变化尺度 \(L\)；青色是载波，波长 \(\lambda\)。左图 \(\lambda/L=0.06\)，次阶项与首阶项之比 \(\epsilon=\lambda/(2\pi L)\approx1\%\)，几何光学够用；要把 \(\epsilon\) 压到 \(1\%\) 以下，需 \(\lambda/L\lt0.063\)。右图 \(\lambda/L=0.5\)，\(\epsilon\approx8\%\)，一个波长内的包络变化更明显；是否改解完整波动方程取决于所需精度及具体边界，8% 不是实测误差或普适失效阈值。</p></figcaption>
 </figure>
 
 <h2 id="s-L7-07-04"><span class="term" data-cat="C" data-term="t-vol08-0163" data-block="33" data-start="0" data-end="2" tabindex="0">光线</span>、<span class="term" data-cat="T" data-term="t-vol08-0169" data-block="33" data-start="3" data-end="7" tabindex="0">费马原理</span>与判据</h2>
