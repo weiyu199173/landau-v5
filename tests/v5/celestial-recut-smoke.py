@@ -24,6 +24,8 @@ launch = {"executable_path": exe, "args": ["--no-sandbox", "--disable-gpu"]} if 
 def seek(page, name, scene):
     page.evaluate("(id)=>document.getElementById(id).scrollIntoView({behavior:'instant'})", name)
     expect(page.locator("#home")).to_have_attribute("data-celestial-active", scene)
+    idx=SCENES.index(scene)
+    page.wait_for_function("(i)=>LandauHomeJourney.getState().ready[i]",arg=idx)
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), name
     return page.locator(ACTIVITY)
 
@@ -36,8 +38,6 @@ with (nullcontext(args.url) if args.url else HOST()) as url, sync_playwright() a
         errors=[]
         page.on("pageerror",lambda e:errors.append(str(e)))
         page.goto(url,wait_until="load")
-        page.wait_for_function("LandauHomeJourney.getState().ready.every(Boolean)")
-        page.evaluate("Promise.all([...document.querySelectorAll('.journey-layer img')].map(img=>img.decode()))")
         home=page.locator("#home")
         expect(home).to_have_attribute("data-celestial-motion","continuous")
         cues=set()

@@ -1,7 +1,7 @@
 {
   "format": "landau-v5-release",
   "version": 1,
-  "release": "cb33e2bbcc3a",
+  "release": "41af3b2ea527",
   "volumes": [
     "sample/index.html",
     "vol2/index.html",
@@ -37,7 +37,7 @@
     "v4/learning.js": "e68c9ad3fa016814f821bdd9ab1abd9daee73286683795322f755536099d7a67",
     "v4/math.js": "dc169dd492cdd4799d1d18215f75f379f5bb72ffb251821e55a3ee85071dd9a3",
     "v4/reading.css": "feadc1e3b7ec04aeaf14bda3efdcfd42e78e8d4cb951320d8894cd56ae1907dd",
-    "v4/reading.js": "583134389e6fb660b49b47ca1065c092098ae8fe703c6fb6304bb8d5533b4d80",
+    "v4/reading.js": "78747e6b2d994f2ce06ecd555a8954c9c4f57bed54a60c425284c6bc9bf5aac7",
     "v4/scenes/1.svg": "653412fe3800785a85f9279095a450af88be610307ff960e7b03756e79a99bc9",
     "v4/scenes/2.svg": "faeced66152c641102111ccfc91823d7ef72335de1d22b0da29937e9addd2078",
     "v4/scenes/3.svg": "e9ddfca919af8172ac7c1b9ebf5381ea01ed32b4636013a103778be6843ad6de",
@@ -108,7 +108,7 @@
     "v5/reading-map.css": "989d85d1c3ca604024c9d6de25a9e6b37509baa3713d16c22e1f4ed1d687427e",
     "v5/reading-map.js": "0547a1b2d94f8a6ccd72e89a21471d3f9e528a45a872dac7d8ebafffbc120336",
     "v5/review-preview.css": "de56930f9e0f090620c21e09e76f7297bef995a2de45a9a5231b236255b4eca9",
-    "v5/review-preview.js": "a87a6766820a6b851b1be1fe1630dacc1415187eed93402828181cca75666afa",
+    "v5/review-preview.js": "a9d2e01426e63f04481223a9d0266ed971f38b5f0804250e0fd86e0aa46f7019",
     "v5/scene-system.css": "80dff175181be0bf0b035d432bde968d7e6c34b987006a2e75bd932ac430dcec",
     "v5/scene-system.js": "044bb9763d69a674831f3c34093127802a368118121e6adb3801180f5d39656e",
     "v5/section-checks.css": "519262f7c0b6e0f02d20581a0d6aa80929455dcbd64bd0e601b664a8c5af5afc",

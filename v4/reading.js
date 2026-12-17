@@ -61,11 +61,20 @@ window.LandauReading = function(c){
    frame=document.createElement('iframe');
    frame.title=c.title+' · 教材原文';
    frame.src=url+'?iv=embed'+(window.location?.protocol==='file:'?'#'+anchor:'');
-   frame.onload=()=>{
-    if(!frame.isConnected)return;
+   // In WebKit the embedded document can be readable before its slow subresources
+   // settle. Observe the correct document, never the about:blank placeholder.
+   function ready(onLoad){
+    if(loaded||!frame.isConnected)return loaded;
     let doc;
     try{doc=frame.contentDocument}catch{}
-    if(doc?.URL==='about:blank')return;
+    if(doc?.URL==='about:blank')return false;
+    if(!doc&&(!onLoad||window.location?.protocol!=='file:'))return false;
+    if(doc?.URL&&window.location?.href){
+     const expected=new URL(frame.src,window.location.href), actual=new URL(doc.URL);
+     if(actual.origin!==expected.origin||actual.pathname!==expected.pathname||actual.search!==expected.search)return false;
+    }
+    if(doc?.querySelector&&!doc.querySelector('article.lesson'))return false;
+    if(!onLoad&&(!doc||doc.readyState==='loading'||!doc.getElementById(anchor)))return false;
     frame.removeAttribute('aria-busy');
     loaded=true;
     status.remove();
@@ -76,9 +85,24 @@ window.LandauReading = function(c){
     }
     align();
     if(c.ready)c.ready(frame,view);
-   };
+    return true;
+   }
+   frame.onload=()=>ready(true);
    frame.setAttribute('aria-busy','true');
    host.append(frame,status);
+   if(typeof window.setTimeout==='function'){
+    const deadline=Date.now()+10000;
+    const watch=()=>{
+     if(!frame.isConnected||ready(false))return;
+     if(Date.now()>=deadline){
+      frame.removeAttribute('aria-busy');
+      status.textContent='教材原文载入超时，可用上方「独立阅读」打开。';
+      return;
+     }
+     window.setTimeout(watch,120);
+    };
+    window.setTimeout(watch,120);
+   }
   }else align();
  }
  controls.forEach(b=>b.onclick=()=>view(b.dataset.read));

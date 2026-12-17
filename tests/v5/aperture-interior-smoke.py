@@ -44,6 +44,8 @@ with host() as site, sync_playwright() as p:
         press(practice)
         expect(page.locator('#desk')).to_have_attribute('data-view','text' if w<=600 or h<=440 else 'pair')
         expect(page.locator('#original iframe')).to_be_visible()
+        original=page.frame_locator('#original iframe')
+        expect(original.locator('article.lesson h1')).to_be_visible(timeout=20000)
         expect(page.locator('#original iframe')).not_to_have_attribute('aria-busy','true',timeout=15000)
         assert page.evaluate('scrollY')<=1
         inspect_controls(page)

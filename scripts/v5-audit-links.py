@@ -38,10 +38,10 @@ class Page(HTMLParser):
             elif value:
                 self.refs.append((tag, value, self.getpos()[0]))
 
-def audit():
-    files = subprocess.check_output(
-        ["git", "ls-files", "-z"], cwd=ROOT).decode().strip("\0").split("\0")
-    pages = {p: Page((ROOT/p).read_text(encoding="utf-8")) for p in files if p.endswith(".html")}
+def audit(root=ROOT, files=None):
+    if files is None:
+        files = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().strip("\0").split("\0")
+    pages = {p: Page((root/p).read_text(encoding="utf-8")) for p in files if p.endswith(".html")}
     errors = []
     stats = Counter(pages=len(pages))
     for origin, page in pages.items():
@@ -63,9 +63,9 @@ def audit():
                 errors.append(f"{origin}:{line}: URL escapes Pages prefix: {value}")
                 continue
             path = posixpath.normpath(unquote(dest.path[len(PREFIX):]))
-            if (ROOT/path).is_dir():
+            if (root/path).is_dir():
                 path = posixpath.normpath(path + "/index.html")
-            if not (ROOT/path).is_file():
+            if not (root/path).is_file():
                 errors.append(f"{origin}:{line}: missing {tag} target {value}")
                 continue
             frag = unquote(dest.fragment)

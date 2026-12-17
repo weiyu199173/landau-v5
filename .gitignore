@@ -8,3 +8,6 @@ backups/
 
 # Python audit helpers
 __pycache__/
+
+# Generated deploy artifacts
+/dist/

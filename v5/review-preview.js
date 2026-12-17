@@ -6,10 +6,10 @@
   function issue(course) {
     const context = course || '全站';
     const url = new URL(ISSUE);
-    url.searchParams.set('title','[V5 审核] '+context+'：');
+    url.searchParams.set('title','[V5 勘误与反馈] '+context+'：');
     url.searchParams.set('body',[
       '范围：'+context,
-      '预览构建：'+code,
+      '发布构建：'+code,
       '问题分类（内容 / 交互 / 视觉 / 性能）：',
       '怎么操作才能看到：',
       '实际结果：',
@@ -23,14 +23,7 @@
   const home = document.getElementById('v5PreviewFeedback');
   if (home) {
     home.href = issue(null);
-    const box = home.closest('.v5-previewNote');
-    const paragraph = box?.querySelector('p');
-    const bank = globalThis.LandauV5Authored;
-    if (paragraph && bank) {
-      const schools = Object.values(bank);
-      const tasks = schools.reduce((sum, row) => sum + row.targets.length, 0);
-      paragraph.textContent = '八卷教材可浏览；'+schools.length+'/178 节已配逐小节互动题（'+tasks+' 道）。整课制作与独立复核未完成。';
-    }
+
   }
   const paper = document.getElementById('paper');
   if (!paper) return;
@@ -41,7 +34,7 @@
     const nav = document.createElement('div');
     nav.className = 'v5-courseFeedback';
     const note = document.createElement('span');
-    note.textContent = '审核预览 · '+key;
+    note.textContent = '勘误反馈 · '+key;
     const link = document.createElement('a');
     link.href = issue(key);
     link.textContent = '反馈本课问题 ↗';

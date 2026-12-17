@@ -1,0 +1,68 @@
+name: Landau V5 deployable package
+on:
+  workflow_run:
+    workflows: ["Landau V5 checks"]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      publish_pages:
+        description: "Publish to GitHub Pages (requires Settings > Pages > GitHub Actions)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: landau-v5-package-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  package:
+    if: >
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main'
+      && github.event.workflow_run.head_repository.full_name == github.repository)
+      || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - if: github.event_name == 'workflow_dispatch' && inputs.publish_pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list --workflow v5-ci.yml --branch main --commit "$GITHUB_SHA" --event push --limit 10 --json conclusion \
+            | python3 -c 'import json,sys; sys.exit(0 if any(r["conclusion"]=="success" for r in json.load(sys.stdin)) else "This commit has not passed V5 CI on main.")'
+      - run: node scripts/v5-release.cjs --check
+      - run: python3 deploy/package.py --output dist/site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: landau-v5-static
+          path: dist/site/
+          include-hidden-files: true
+          if-no-files-found: error
+      - if: github.event_name == 'workflow_dispatch' && inputs.publish_pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/site
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_pages && github.ref == 'refs/heads/main'
+    needs: package
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
