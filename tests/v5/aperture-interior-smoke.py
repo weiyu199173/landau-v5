@@ -32,6 +32,11 @@ with host() as site, sync_playwright() as p:
         ctx=browser.new_context(viewport={'width':w,'height':h},has_touch=is_touch,is_mobile=is_touch,reduced_motion='reduce')
         page=ctx.new_page()
         page.set_default_timeout(9000)
+        reader_network = []
+        page.on('request', lambda r: reader_network.append(('request', r.url)) if '?iv=embed' in r.url else None)
+        page.on('response', lambda r: reader_network.append(('response',r.status,r.url)) if '?iv=embed' in r.url else None)
+        page.on('requestfailed', lambda r: reader_network.append(('failed',r.failure,r.url)) if '?iv=embed' in r.url else None)
+        page.on('pageerror', lambda e: reader_network.append(('error',str(e))))
         def press(loc):
             # Linux WebKit's simulated touch stalls when a subframe is still reflowing.
             # Its mobile geometry and actual hit targets are verified with pointer input.
@@ -45,7 +50,19 @@ with host() as site, sync_playwright() as p:
         expect(page.locator('#desk')).to_have_attribute('data-view','text' if w<=600 or h<=440 else 'pair')
         expect(page.locator('#original iframe')).to_be_visible()
         original=page.frame_locator('#original iframe')
-        expect(original.locator('article.lesson h1')).to_be_visible(timeout=20000)
+        try:
+            expect(original.locator('article.lesson h1')).to_be_visible(timeout=20000)
+        except AssertionError:
+            info=page.locator('#original iframe').evaluate('''f=>{
+                const doc=f.contentDocument;
+                const box=f.getBoundingClientRect();
+                return {src:f.src,url:doc?.URL,state:doc?.readyState,hasArticle:!!doc?.querySelector('article.lesson'),
+                  h1:doc?.querySelector('h1')?.textContent,box:[box.x,box.y,box.width,box.height],
+                  view:document.querySelector('#desk').dataset.view,scrollY,innerWidth,
+                  status:document.querySelector('.readerStatus')?.textContent}
+            }''')
+            print('READER DIAGNOSTICS',engine,w,h,info,reader_network[-20:],flush=True)
+            raise
         expect(page.locator('#original iframe')).not_to_have_attribute('aria-busy','true',timeout=15000)
         assert page.evaluate('scrollY')<=1
         inspect_controls(page)
