@@ -33,7 +33,7 @@
 <header class="lesson-head">
   <div class="kicker"><span>第 5 卷 · 第 1 章 · L4-06</span></div>
   <h1>速度合成与光行差</h1>
-  <p class="standfirst">两艘飞船同向飞，各相对地球 \(0.8c\) 与 \(0.6c\)。把两个数加起来是 \(1.4c\)，比光还快。可地面站测到的合成速度是 \(0.946c\)，稳稳压在光速以下。差的那一截不是仪器误差，是分母里多出的 \(1+uv/c^2\)。同一条修正项，换个方向看，还解释了为什么跑得越快，满天星星越往前方挤。</p>
+  <p class="standfirst">两艘飞船沿同一方向运动：A 相对地球为 \(0.8c\)，B 相对 A 为 \(0.6c\)。若把两段换系按伽利略规则直接相加，则为 \(1.4c\)，比光还快。可地面站测到的合成速度是 \(0.946c\)，稳稳压在光速以下。差的那一截不是仪器误差，是分母里多出的 \(1+uv/c^2\)。同一条修正项，换个方向看，还解释了为什么跑得越快，满天星星越往前方挤。</p>
   <div class="byline">
     <span><b>朱纯</b> 著</span>
     <span>建议 3 学时</span>
@@ -83,7 +83,7 @@
 
 <h2 id="s-L4-06-02">分母为什么能把速度压住</h2>
 
-<p>设 \(u\lt c\)、\(v\lt c\)，要证 \(|u'|\lt c\)。算 \(c-u'\)：</p>
+<p>设 \(|u|&lt;c\)、\(|v|&lt;c\)，要证 \(|u'|\lt c\)。算 \(c-u'\)：</p>
 
 <div class="eq" id="eq-5-1-6-05">
   \[ c-u'=c-\frac{u-v}{1-uv/c^2}=\frac{c(1-uv/c^2)-u+v}{1-uv/c^2}=\frac{(c-u)(c+v)/c}{1-uv/c^2}. \]
@@ -199,11 +199,11 @@
 <h2 id="s-L4-06-08">练习</h2>
 
 <div class="ex">
-  <p class="q"><span class="n">1</span><span class="tag">基础</span><span>两束光相向传播，地面系测得各为 \(c\)。一束光看另一束的速度是多少？</span></p>
+  <p class="q"><span class="n">1</span><span class="tag">基础</span><span>两束光相向传播，地面系测得各为 \(c\)。求地面系两束光彼此接近的速率，并说明能否把其中一束当惯性参考系。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p><b>计算：</b>取 \(u=c\)、\(v=-c\)，代同向公式：\(u'=\dfrac{c-(-c)}{1-c(-c)/c^2}=\dfrac{2c}{2}=c\)。</p>
+    <p><b>计算：</b>在地面惯性系把两束光的坐标速度分别写成 \(+c\) 和 \(-c\)，它们在相遇前的坐标间距每秒减小 \(2c\)。这不等于把任何光的速度变换到了另一个光的静止系。</p>
     <p><b>也可直接答：</b><span class="term" data-cat="T" data-term="t-vol05-0007" data-block="57" data-start="6" data-end="10" tabindex="0">光速不变</span>，任何<span class="term" data-cat="C" data-term="t-vol05-0006" data-block="57" data-start="13" data-end="16" tabindex="0">惯性系</span>测得的光速都是 \(c\)，不必算。</p>
-    <p><b>要点：</b>“相对速度”在相对论中不是 \(2c\)。两束光在地面系中的接近速率是 \(2c\)，那是两个坐标差的变化率，不是谁看谁的速度。区分“坐标差的变化率”与“换系后的速度”。</p>
+    <p><b>要点：</b>不存在光子的静止惯性系；洛伦兹 boost 要求 \(|v|&lt;c\)，不能代 \(v=-c\)。两束光在地面系中的接近速率是 \(2c\)，那是两个坐标差的变化率，不是谁看谁的速度。区分“坐标差的变化率”与“换系后的速度”。</p>
   </div></details>
 </div>
 

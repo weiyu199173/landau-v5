@@ -120,7 +120,7 @@
 
 <p>这个式子值得停一下。它说：只要知道一个匀速运动电荷的电场，磁场不用另算，叉乘一下就有。方向用<span class="term" data-cat="C" data-term="t-vol05-0172" data-block="26" data-start="46" data-end="50" tabindex="0">右手定则</span>，大小是 \(vE_\perp/c^2\)。实验室里 \(v\ll c\)，所以 \(B\) 比 \(E/c\) 小得多——一根通电导线周围 \(B\) 很弱，原因就在这里，不是"磁比电弱"这种形而上的说法，而是 \(v/c^2\) 这个因子。</p>
 
-<p>为什么说它是"电场的<span class="term" data-cat="T" data-term="t-vol05-0021" data-block="27" data-start="10" data-end="14" tabindex="0">时间膨胀</span>修正"？回到电荷静止系，横向电场是 \(E'_\perp=q/(4\pi\varepsilon_0r'^2)\)。换到实验室系，横向距离不变，但纵向<span class="term" data-cat="C" data-term="t-vol05-0046" data-block="27" data-start="88" data-end="92" tabindex="0">长度收缩</span>，场线在运动方向上被压扁；同时场值 \(E_\perp=\gamma E'_\perp\)。压扁使场线在横向更密，这就是 \(\gamma\) 的来源。至于磁场，它是"电场在另一个系里的剩余"：在电荷系里没有磁力，在实验室系里电荷在动，同一份相互作用必须由 \(q\mathbf E+q\mathbf v\times\mathbf B\) 两部分合起来承担。</p>
+<p>为什么说它是"电场的<span class="term" data-cat="T" data-term="t-vol05-0021" data-block="27" data-start="10" data-end="14" tabindex="0">时间膨胀</span>修正"？回到电荷静止系，横向电场是 \(E'_\perp=q/(4\pi\varepsilon_0r'^2)\)。换到实验室系，横向距离不变，但纵向<span class="term" data-cat="C" data-term="t-vol05-0046" data-block="27" data-start="88" data-end="92" tabindex="0">长度收缩</span>，相同实验室时间的空间点与共动系距离不同；该事件的横向场分量为 \(E_\perp=\gamma E'_\perp\)。横向增强由局部场分量变换给出，而不是通过纯几何挤压假定。这是 \(\gamma\) 的来源。至于磁场，它是"电场在另一个系里的剩余"：在电荷系里没有磁力，在实验室系里电荷在动，同一份相互作用必须由 \(q\mathbf E+q\mathbf v\times\mathbf B\) 两部分合起来承担。</p>
 
 <figure class="lab" id="fig-move">
   <div class="lab-head"><span class="fig-no">图 3-03</span><h3>匀速运动的电荷：场线压扁，横场按 γ 抬头</h3></div>
@@ -129,7 +129,7 @@
     <div class="ctrl"><label for="s-bq">电荷速度 β = v/c <output id="o-bq">0.60</output></label><input id="s-bq" type="range" min="0" max="0.95" step="0.01" value="0.6" data-dp="2"></div>
     <div class="readout" id="move-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边是随电荷一起看的场线：电荷沿 \(+x\) 运动，场线在运动方向上被压成椭圆，长短轴之比是 \(\gamma\)。右边横轴是观测方向与运动方向的夹角 θ，纵轴是同一距离处场强与库仑值的比。拖 β：左图的椭圆越来越扁，右图的曲线在 θ=90° 处抬高到 \(\gamma\)，在 θ=0° 处压到 \(1/\gamma^2\)。β→0 时两图都退回圆与水平线，这就是静电学。</p></figcaption>
+  <figcaption class="lab-foot"><p>左图是实验室同时截面的场强各向异性示意，不是实际场线。电荷沿 \(+x\) 运动；椭圆帮忙辨认各向异性，共动系本身的库仑场是球对称的。右边横轴是观测方向与运动方向的夹角 θ，纵轴是同一距离处场强与库仑值的比。拖 β：左图的椭圆越来越扁，右图的曲线在 θ=90° 处抬高到 \(\gamma\)，在 θ=0° 处压到 \(1/\gamma^2\)。β→0 时两图都退回圆与水平线，这就是静电学。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-14-05">两个<span class="term" data-cat="C" data-term="t-vol05-0086" data-block="30" data-start="2" data-end="5" tabindex="0">不变量</span>：什么能转掉，什么转不掉</h2>
@@ -137,12 +137,12 @@
 <p>六条公式里有些组合在换系时不动。由 \(F^{\mu\nu}\) 可以构造</p>
 
 <div class="eq" id="eq-5-3-14-06">
-  \[ \frac12F^{\mu\nu}F_{\mu\nu}=B^2-\frac{E^2}{c^2},\qquad \frac14F^{\mu\nu}\tilde F_{\mu\nu}=\mathbf E\cdot\mathbf B. \]
+  \[ \frac12F^{\mu\nu}F_{\mu\nu}=B^2-\frac{E^2}{c^2},\qquad \frac14F^{\mu\nu}\tilde F_{\mu\nu}=-\frac{\mathbf E\cdot\mathbf B}{c}. \]
 </div>
 
 <p>把六条变换公式代进去，长长的式子会一项项消掉，最后只剩上面两个。这两个数在任何<span class="term" data-cat="C" data-term="t-vol05-0006" data-block="32" data-start="39" data-end="42" tabindex="0">惯性系</span>里都一样，所以它们能回答"能不能把场转干净"这个问题。</p>
 
-<p>判据如下。若 \(cB\gt E\)，即 \(B^2-E^2/c^2\gt0\)，存在一个系使 \(\mathbf E'=0\)，场是<span class="term" data-cat="C" data-term="t-vol05-0173" data-block="33" data-start="67" data-end="70" tabindex="0">纯磁场</span>；若 \(E\gt cB\)，存在一个系使 \(\mathbf B'=0\)，场是<span class="term" data-cat="C" data-term="t-vol05-0174" data-block="33" data-start="111" data-end="114" tabindex="0">纯电场</span>；若 \(E=cB\) 且 \(\mathbf E\cdot\mathbf B=0\)，两个不变量都是零，这是<span class="term" data-cat="C" data-term="t-vol05-0175" data-block="33" data-start="169" data-end="173" tabindex="0">纯辐射场</span>，<span class="term" data-cat="C" data-term="t-vol05-0176" data-block="33" data-start="174" data-end="177" tabindex="0">平面波</span>是典型例子，它在任何系里都保持 \(E=cB\)，既转不成纯电也转不成纯磁。</p>
+<p>取 \(\epsilon^{0123}=+1\)，用本书 SI 场张量约定。若 \(\mathbf E\cdot\mathbf B\ne0\)，有限 boost 后仍然不能是纯电或纯磁。现在假设两场正交。若 \(cB\gt E\)，即 \(B^2-E^2/c^2\gt0\)，存在一个系使 \(\mathbf E'=0\)，场是<span class="term" data-cat="C" data-term="t-vol05-0173" data-block="33" data-start="67" data-end="70" tabindex="0">纯磁场</span>；若 \(E\gt cB\)，存在一个系使 \(\mathbf B'=0\)，场是<span class="term" data-cat="C" data-term="t-vol05-0174" data-block="33" data-start="111" data-end="114" tabindex="0">纯电场</span>；若 \(E=cB\) 且 \(\mathbf E\cdot\mathbf B=0\)，两个不变量都是零，这是<span class="term" data-cat="C" data-term="t-vol05-0175" data-block="33" data-start="169" data-end="173" tabindex="0">纯辐射场</span>，<span class="term" data-cat="C" data-term="t-vol05-0176" data-block="33" data-start="174" data-end="177" tabindex="0">平面波</span>是典型例子，它在任何系里都保持 \(E=cB\)，既转不成纯电也转不成纯磁。</p>
 
 <p>纯电系或纯磁系的速度也能写出来。\(\mathbf B'=0\) 要求 \(\mathbf B=\mathbf v\times\mathbf E/c^2\)，解出 \(\mathbf v=c^2(\mathbf E\times\mathbf B)/E^2\)。这个式子只在 \(E\gt cB\) 时有意义，因为那时分子的大小不超过 \(cE^2\)，速度不超过 \(c\)。反过来求纯磁系，把 \(E\) 与 \(cB\) 对调即可。</p>
 
@@ -151,7 +151,7 @@
 <figure class="lab" id="fig-inv">
   <div class="lab-head"><span class="fig-no">图 3-04</span><h3>换系只能让点在<span class="term" data-cat="C" data-term="t-vol05-0074" data-block="36" data-start="7" data-end="10" tabindex="0">双曲线</span>上滑，不能离开它</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="电场与磁场在换系时沿不变量双曲线滑动"></svg></div>
-  <figcaption class="lab-foot"><p>横轴是 \(cB/E_0\)，纵轴是 \(E/E_0\)。每次 <span class="term" data-cat="T" data-term="t-vol05-0035" data-block="37" data-start="32" data-end="37" tabindex="0">boost</span> 都把代表场状态的点沿一条双曲线推走，曲线本身由不变量 \(E^2-c^2B^2\) 定死，青色、朱红、赭金三条分别对应<span class="term" data-cat="C" data-term="t-vol05-0177" data-block="37" data-start="97" data-end="99" tabindex="0">电型</span>、<span class="term" data-cat="C" data-term="t-vol05-0178" data-block="37" data-start="100" data-end="102" tabindex="0">磁型</span>、零型。拖 β：点滑动，但永远不离开自己那条曲线；电型曲线与纵轴的交点就是纯电系，磁型曲线与横轴的交点就是纯磁系，零型曲线只在两条对角线之间。按钮切换初值，看三条曲线的差别。</p></figcaption>
+  <figcaption class="lab-foot"><p>横轴是 \(cB/E_0\)，纵轴是 \(E/E_0\)。每次 <span class="term" data-cat="T" data-term="t-vol05-0035" data-block="37" data-start="32" data-end="37" tabindex="0">boost</span> 都把代表场状态的点沿一条双曲线推走，曲线本身由不变量 \(E^2-c^2B^2\) 定死，青色、朱红、赭金三条分别对应<span class="term" data-cat="C" data-term="t-vol05-0177" data-block="37" data-start="97" data-end="99" tabindex="0">电型</span>、<span class="term" data-cat="C" data-term="t-vol05-0178" data-block="37" data-start="100" data-end="102" tabindex="0">磁型</span>、零型。拖 β：点滑动，但永远不离开自己那条曲线；电型曲线与纵轴的交点就是纯电系，磁型曲线与横轴的交点就是纯磁系，零型状态落在对应对角线上，其中的非零场不能经有限 boost 消掉任一种场。曲线仅描述所选分量的几何。按钮切换初值，看三条曲线的差别。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-14-06">数值算例</h2>
@@ -166,7 +166,7 @@
 
 <p>\(\gamma=1.667\)。电场 \(E'_y=\gamma E_0=1.667\times10^6\ \mathrm{V/m}\)，横向电场被放大。磁场 \(B'_z=\gamma(0-vE_0/c^2)=-1.667\times0.8E_0/c=-1.333E_0/c=-4.44\times10^{-3}\ \mathrm{T}\)（恢复单位：除以 \(c=2.998\times10^8\ \mathrm{m/s}\)）。</p>
 
-<p>纯磁系：本系已有 \(\mathbf B=0\)，所以 \(S\) 自己就是纯电系。<span class="term" data-cat="C" data-term="t-vol05-0086" data-block="44" data-start="42" data-end="45" tabindex="0">不变量</span> \(B^2-E^2/c^2=-E_0^2/c^2\lt0\)，判据说"存在纯电系"，指的就是 \(S\)。若要从别的系找回来，速度是 \(\mathbf v=c^2(\mathbf E\times\mathbf B)/E^2\)，本例 \(\mathbf E\perp\mathbf B\) 且 \(\mathbf B=0\)，给出 \(\mathbf v=0\)，回到 \(S\)。量纲：\(E/c\) 为 \(\mathrm{T}\)。适用条件：\(v\lt c\)；若 \(E=cB\)（<span class="term" data-cat="C" data-term="t-vol05-0176" data-block="44" data-start="293" data-end="296" tabindex="0">平面波</span>），不存在纯电系或纯磁系，任何系里都保持 \(E'=cB'\)。</p>
+<p>纯电系：本系已有 \(\mathbf B=0\)，所以 \(S\) 自己就是纯电系。<span class="term" data-cat="C" data-term="t-vol05-0086" data-block="44" data-start="42" data-end="45" tabindex="0">不变量</span> \(B^2-E^2/c^2=-E_0^2/c^2\lt0\)，判据说"存在纯电系"，指的就是 \(S\)。若要从别的系找回来，速度是 \(\mathbf v=c^2(\mathbf E\times\mathbf B)/E^2\)，本例 \(\mathbf E\perp\mathbf B\) 且 \(\mathbf B=0\)，给出 \(\mathbf v=0\)，回到 \(S\)。量纲：\(E/c\) 为 \(\mathrm{T}\)。适用条件：\(v\lt c\)；若 \(E=cB\)（<span class="term" data-cat="C" data-term="t-vol05-0176" data-block="44" data-start="293" data-end="296" tabindex="0">平面波</span>），不存在纯电系或纯磁系，任何系里都保持 \(E'=cB'\)。</p>
 
 <div class="wrong">
   <span class="tag">以为磁场"只是电场的运动修正"，可以单独不存在</span>

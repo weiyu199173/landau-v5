@@ -53,7 +53,7 @@
 
 <h2 id="s-L4-05-01">变换的骨架：四条要求</h2>
 
-<p><span class="term" data-cat="C" data-term="t-vol05-0006" data-block="6" data-start="0" data-end="3" tabindex="0">惯性系</span>这个词的含义是：自由粒子在其中走直线。一个粒子在 \(S\) 里走直线，换到 \(S'\) 里也必须走直线，否则 \(S'\) 就不配叫惯性系，<span class="term" data-cat="T" data-term="t-vol05-0005" data-block="6" data-start="75" data-end="80" tabindex="0">相对性原理</span>也就没有落脚处。直线在坐标变换下仍是直线，这个几何要求等价于<b>变换是<span class="term" data-cat="C" data-term="t-vol05-0024" data-block="6" data-start="113" data-end="115" tabindex="0">线性</span>的</b>：新坐标只能是旧坐标乘常数再相加，不能出现平方、倒数、三角函数。设</p>
+<p><span class="term" data-cat="C" data-term="t-vol05-0006" data-block="6" data-start="0" data-end="3" tabindex="0">惯性系</span>这个词的含义是：自由粒子在其中走直线。一个粒子在 \(S\) 里走直线，换到 \(S'\) 里也必须走直线，否则 \(S'\) 就不配叫惯性系，<span class="term" data-cat="T" data-term="t-vol05-0005" data-block="6" data-start="75" data-end="80" tabindex="0">相对性原理</span>也就没有落脚处。直线在坐标变换下仍是直线，标准惯性坐标还要求时空均匀：同一位移的坐标变换不依赖所选事件。配合重合原点条件，得到<b>变换是<span class="term" data-cat="C" data-term="t-vol05-0024" data-block="6" data-start="113" data-end="115" tabindex="0">线性</span>的</b>：新坐标只能是旧坐标乘常数再相加，不能出现平方、倒数、三角函数。设</p>
 
 <div class="eq" id="eq-5-1-5-01">
   \[ x'=Ax+Bt,\qquad t'=Cx+Dt,\qquad y'=y,\qquad z'=z. \]
@@ -141,7 +141,7 @@
 
 <h2 id="s-L4-05-04"><span class="term" data-cat="C" data-term="t-vol05-0037" data-block="28" data-start="0" data-end="3" tabindex="0">斜坐标</span>：换系到底改了什么</h2>
 
-<p>把 \(S'\) 的坐标架画到 \(S\) 的时空图上，会看到一件不舒服的事：方格变成了平行四边形。\(ct'\) 轴是 \(O'\) 的<span class="term" data-cat="C" data-term="t-vol05-0019" data-block="29" data-start="69" data-end="72" tabindex="0">世界线</span>，方程 \(x=vt\)，斜率 \(\beta\)；\(x'\) 轴是 \(S'\) 里“<span class="term" data-cat="C" data-term="t-vol05-0011" data-block="29" data-start="117" data-end="119" tabindex="0">同时</span>”的那一串<span class="term" data-cat="C" data-term="t-vol05-0017" data-block="29" data-start="124" data-end="126" tabindex="0">事件</span>，它由光信号校准定出，方程 \(ct=\beta x\)，也斜着。两条轴不再垂直。</p>
+<p>把 \(S'\) 的坐标架画到 \(S\) 的时空图上，会看到一件不舒服的事：方格变成了平行四边形。\(ct'\) 轴是 \(O'\) 的<span class="term" data-cat="C" data-term="t-vol05-0019" data-block="29" data-start="69" data-end="72" tabindex="0">世界线</span>，方程 \(x=vt=\beta ct\)，所以以 \(x\) 为横轴、\(ct\) 为纵轴时斜率是 \(1/\beta\)（\(\beta=0\) 为竖直），相对竖直的倾角正切是 \(\beta\)；\(x'\) 轴是 \(S'\) 里“<span class="term" data-cat="C" data-term="t-vol05-0011" data-block="29" data-start="117" data-end="119" tabindex="0">同时</span>”的那一串<span class="term" data-cat="C" data-term="t-vol05-0017" data-block="29" data-start="124" data-end="126" tabindex="0">事件</span>，它由光信号校准定出，方程 \(ct=\beta x\)，也斜着。两条轴不再垂直。</p>
 
 <p>轴上的刻度也被拉长。\(S'\) 里的一米，在图上对应 \(\gamma\) 倍的横向距离；\(S'\) 里的一秒，对应 \(\gamma\) 倍的时间。不这么标，光速在图上就不是 \(45^\circ\) 了。换句话说，“斜”和“长”不是画图时的随意选择，而是被<span class="term" data-cat="T" data-term="t-vol05-0007" data-block="30" data-start="132" data-end="136" tabindex="0">光速不变</span>唯一确定的。光的世界线在图上永远 \(45^\circ\)，无论换成哪套斜轴——这就是光速不变的几何版本：换轴可以，<span class="term" data-cat="C" data-term="t-vol05-0070" data-block="30" data-start="194" data-end="196" tabindex="0">光锥</span>不能动。</p>
 
@@ -153,7 +153,7 @@
     <div class="ctrl"><label for="s-x14">事件横坐标 x <output id="o-x14">1.4</output></label><input id="s-x14" type="range" min="0" max="3" step="0.1" value="1.4" data-dp="1"></div>
     <div class="readout" id="skew-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>金线是 \(S'\) 的两条轴，金色细线是 \(S'\) 的等 \(x'\) 线与等 \(ct'\) 线。青点 \(P\) 的事件固定 \(ct=2.4\)，横坐标由滑块给。虚线沿斜轴方向画到两条轴上，交点就是读数。拖 \(\beta\)：网格越剪越斜，\(P\) 在 \(S'\) 中的 \(x'\) 与 \(ct'\) 一起变，但它的<span class="term" data-cat="C" data-term="t-vol05-0050" data-block="32" data-start="169" data-end="172" tabindex="0">固有时</span>（到原点的间隔）不变。拖横坐标，看 \(P\) 怎样沿一条等 \(ct'\) 线滑动。</p></figcaption>
+  <figcaption class="lab-foot"><p>金线是 \(S^{\prime}\) 的两条轴，金色细线分别表示恒定的 \(x^{\prime}\) 与 \(ct^{\prime}\)。青点 \(P\) 的 \(S\) 系 \(ct=2.4\ \mathrm m\) 固定，横坐标由滑块给出；拖横坐标沿 \(S\) 的等 \(ct\) 线移动，并不保持 \(ct^{\prime}\) 不变。虚线平行于另一根斜轴，交点与按该轴单位校准后的读数对应。对固定 \(P\) 拖动 \(\beta\)，到原点的间隔平方不变；只有类时事件对才可由它求直连惯性时钟的固有时。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-05-05">三条结论是同一张表的三个切面</h2>
@@ -263,7 +263,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>正变换：</b>\(x'=\gamma(x+vt)\)、\(t'=\gamma(t+vx/c^2)\)、\(y'=y\)、\(z'=z\)。</p>
     <p><b>逆变换：</b>\(x=\gamma(x'-vt')\)、\(t=\gamma(t'-vx'/c^2)\)。</p>
-    <p><b>要点：</b>\(S'\) 沿 \(-x\) 等价于把 \(v\) 换成 \(-v\) 代入标准式。检查逆变换最快的方法：把正变换连做两次，看是否回到 \((x,t)\)。</p>
+    <p><b>要点：</b>\(S'\) 沿 \(-x\) 等价于把 \(v\) 换成 \(-v\) 代入标准式。检查逆变换最快的方法：按 \(+v\) 和 \(-v\) 各做一次，看是否回到 \((x,t)\)。</p>
   </div></details>
 </div>
 
@@ -924,10 +924,16 @@ function bootVol5(){
       var xp = g*(xt-b*ct);
       var tp = g*(ct-b*xt);
       var PX = ox+sc*xt, PY = oy-sc*ct;
-      var F1X = ox+sc*xp, F1Y = oy-sc*(b*xp);
-      var F2X = ox+sc*(b*tp), F2Y = oy-sc*tp;
-      el('line', {x1:PX, y1:PY, x2:F1X, y2:F1Y, stroke:tk().accent, 'stroke-width':'1.1', 'stroke-dasharray':'4 4'}, gDyn);
-      el('line', {x1:PX, y1:PY, x2:F2X, y2:F2Y, stroke:tk().accent, 'stroke-width':'1.1', 'stroke-dasharray':'4 4'}, gDyn);
+      var F1X = ox+sc*g*xp, F1Y = oy-sc*g*b*xp;
+      var F2X = ox+sc*g*b*tp, F2Y = oy-sc*g*tp;
+      /* Keep the axis feet visible even for a large boost; no coordinate is changed. */
+      var lx = Math.min(0, F1X-32, F2X-32), ly = Math.min(0, F1Y-32, F2Y-32);
+      var hx = Math.max(720, F1X+32, F2X+32), hy = Math.max(360, F1Y+32, F2Y+32);
+      svg.setAttribute('viewBox', [lx,ly,hx-lx,hy-ly].join(' '));
+      el('line', {x1:ox,y1:oy,x2:F1X,y2:F1Y,stroke:tk().warm,'stroke-width':'1.6'}, gDyn);
+      el('line', {x1:ox,y1:oy,x2:F2X,y2:F2Y,stroke:tk().warm,'stroke-width':'1.6'}, gDyn);
+      el('line', {x1:PX, y1:PY, x2:F1X, y2:F1Y, 'data-coordinate-projection':'x-prime', stroke:tk().accent, 'stroke-width':'1.1', 'stroke-dasharray':'4 4'}, gDyn);
+      el('line', {x1:PX, y1:PY, x2:F2X, y2:F2Y, 'data-coordinate-projection':'ct-prime', stroke:tk().accent, 'stroke-width':'1.1', 'stroke-dasharray':'4 4'}, gDyn);
       el('circle', {cx:PX, cy:PY, r:6, fill:tk().accent}, gDyn);
       el('text', {x:PX+9, y:PY-8, 'font-size':'10.5', fill:tk().accent, text:'P'}, gDyn);
       el('circle', {cx:F1X, cy:F1Y, r:4, fill:tk().warm}, gDyn);

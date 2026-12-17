@@ -22,5 +22,11 @@
     "lessons": 23,
     "sections": 184,
     "review": "VOL4-CLASSROOM-QA.md"
+  },
+  "4": {
+    "title": "第五卷",
+    "lessons": 23,
+    "sections": 166,
+    "review": "VOL5-CLASSROOM-QA.md"
   }
 }

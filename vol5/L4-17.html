@@ -184,7 +184,7 @@
 <figure class="lab" id="fig-wave">
   <div class="lab-head"><span class="fig-no">图 3-13</span><h3><span class="term" data-cat="C" data-term="t-vol05-0176" data-block="39" data-start="0" data-end="3" tabindex="0">平面波</span>：振幅可以缩，E 与 B 的比例缩不掉</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="平面波沿传播方向boost时电场与磁场振幅同比例缩小"></svg></div>
-  <figcaption class="lab-foot"><p>上格是 \(E_y\)（青），下格是 \(B_z\)（朱红虚线），横轴是沿传播方向的距离。拖滑块：两格振幅同步缩小，形状不变。读数给出振幅因子、\(E'\)、\(B'\) 与比值 \(E'/(cB')\)，后者恒为 1。\(\beta=0.6\) 时因子是 0.5，\(E'=1.5\ \mathrm{V/m}\)、\(B'=5.0\times10^{-9}\ \mathrm{T}\)，与算例 17.2 一致。</p></figcaption>
+  <figcaption class="lab-foot"><p>上格画 \(E_y\)，下格画 \(B_z\)；浅线为原系，实色线是沿波传播方向 \(\beta=0.6\) 的固定对比。横轴用各系自身的无量纲相位，不是同一把长度尺。多普勒因子 \(D=\sqrt{(1-\beta)/(1+\beta)}=0.5\)：\(E'=1.5\ \mathrm{V/m}\)、\(B'=5.0\times10^{-9}\ \mathrm T\)，且 \(k'/k=\omega'/\omega=D\)。非零零型的 \(E'/(cB')=1\) 保持。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-17-05">两个场不能<span class="term" data-cat="C" data-term="t-vol05-0011" data-block="41" data-start="5" data-end="7" tabindex="0">同时</span>消掉</h2>
@@ -193,7 +193,7 @@
 
 <p>能消掉的只是其中一个。<span class="term" data-cat="C" data-term="t-vol05-0173" data-block="43" data-start="11" data-end="14" tabindex="0">纯磁场</span> \(E=0,B\ne0\) 的第一<span class="term" data-cat="C" data-term="t-vol05-0086" data-block="43" data-start="32" data-end="35" tabindex="0">不变量</span>是 \(B^2\gt0\)，恒为<span class="term" data-cat="C" data-term="t-vol05-0178" data-block="43" data-start="51" data-end="53" tabindex="0">磁型</span>：永远存在一个系让 \(\mathbf E'=0\)，却永远不存在让 \(\mathbf B'=0\) 的系。L4-14 练习 3 问过“纯磁场能不能完全变成<span class="term" data-cat="C" data-term="t-vol05-0174" data-block="43" data-start="132" data-end="135" tabindex="0">纯电场</span>”，答案是不能；这里给出了完整的理由——不是算不出来，而是不变量不允许。</p>
 
-<p>如果 \(\mathbf E\cdot\mathbf B\ne0\)，连消掉一个都做不到。理由很短：若某系里 \(\mathbf E'=0\)，则 \(\mathbf E'\cdot\mathbf B'=0\)；第二不变量不变，原系的 \(\mathbf E\cdot\mathbf B\) 就必须为零，矛盾。\(\mathbf B'=0\) 同理。这种场能做的极限是找一个“<span class="term" data-cat="C" data-term="t-vol05-0203" data-block="44" data-start="188" data-end="190" tabindex="0">主系</span>”，使 \(\mathbf E'\parallel\mathbf B'\)，两个场都还在，只是被摆成同向。分类是绝对的：磁型永远是磁型，<span class="term" data-cat="C" data-term="t-vol05-0177" data-block="44" data-start="258" data-end="260" tabindex="0">电型</span>永远是电型，<span class="term" data-cat="C" data-term="t-vol05-0179" data-block="44" data-start="266" data-end="269" tabindex="0">辐射型</span>永远是辐射型。</p>
+<p>如果 \(\mathbf E\cdot\mathbf B\ne0\)，连消掉一个都做不到。理由很短：若某系里 \(\mathbf E'=0\)，则 \(\mathbf E'\cdot\mathbf B'=0\)；第二不变量不变，原系的 \(\mathbf E\cdot\mathbf B\) 就必须为零，矛盾。\(\mathbf B'=0\) 同理。这种场能做的极限是找一个“<span class="term" data-cat="C" data-term="t-vol05-0203" data-block="44" data-start="188" data-end="190" tabindex="0">主系</span>”，使 \(\mathbf E'\parallel\mathbf B'\)，两个场都还在；点积为正时同向，为负时反向。分类是绝对的：磁型永远是磁型，<span class="term" data-cat="C" data-term="t-vol05-0177" data-block="44" data-start="258" data-end="260" tabindex="0">电型</span>永远是电型，<span class="term" data-cat="C" data-term="t-vol05-0179" data-block="44" data-start="266" data-end="269" tabindex="0">辐射型</span>永远是辐射型。</p>
 
 <h2 id="s-L4-17-06">数值算例</h2>
 
@@ -252,7 +252,7 @@
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span>若 \(\mathbf E\cdot\mathbf B\ne0\)，能不能找到一个系使 \(\mathbf E'=0\) 或 \(\mathbf B'=0\)？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>不能。</b>若某系里 \(\mathbf E'=0\)，则 \(\mathbf E'\cdot\mathbf B'=0\)；但第二不变量不变，原系的 \(\mathbf E\cdot\mathbf B\) 也必须为零，矛盾。\(\mathbf B'=0\) 同理。</p>
-    <p><b>那能做什么：</b>可以找到一个系使 \(\mathbf E'\parallel\mathbf B'\)（<span class="term" data-cat="C" data-term="t-vol05-0203" data-block="69" data-start="49" data-end="51" tabindex="0">主系</span>），此时 \(\mathbf E'\cdot\mathbf B'\ne0\) 但夹角为零；两个场都消不掉。这个系里电场与磁场同向，场看起来“最整齐”，却仍然电、磁兼备。</p>
+    <p><b>那能做什么：</b>可以找到一个系使 \(\mathbf E'\parallel\mathbf B'\)（<span class="term" data-cat="C" data-term="t-vol05-0203" data-block="69" data-start="49" data-end="51" tabindex="0">主系</span>），此时 \(\mathbf E'\cdot\mathbf B'\ne0\) ；点积为正时夹角为零，为负时夹角为 \(\pi\)。两个场都消不掉。</p>
     <p><b>要点：</b>\(\mathbf E\cdot\mathbf B\ne0\) 的场是螺旋型的，任何<span class="term" data-cat="C" data-term="t-vol05-0006" data-block="70" data-start="45" data-end="48" tabindex="0">惯性系</span>里都<span class="term" data-cat="C" data-term="t-vol05-0011" data-block="70" data-start="50" data-end="52" tabindex="0">同时</span>有电和磁，不存在“干净化”的可能。</p>
   </div></details>
 </div>
@@ -893,7 +893,7 @@ function bootVol5(){
     el('line', {x1:X0, y1:YB, x2:X1, y2:YB, class:'axis'}, gBase);
     el('text', {x:24, y:YE-70, 'font-size':'11', fill:tk().accent, text:'E y'}, gBase);
     el('text', {x:24, y:YB-70, 'font-size':'11', fill:tk().red, text:'B z'}, gBase);
-    el('text', {x:X1-64, y:YB+30, 'font-size':'10', fill:tk().muted, text:'传播方向 x'}, gBase);
+    el('text', {x:X1-64, y:YB+30, 'font-size':'10', fill:tk().muted, text:'归一化相位'}, gBase);
     var i, xx;
     for(i=0;i<=4;i++){
       xx=px(i*Math.PI);

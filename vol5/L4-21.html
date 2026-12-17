@@ -111,31 +111,31 @@
   \[ A^\mu(x)=\frac{q\,u^\mu}{4\pi\,(u\cdot R)}\Big|_{\text{推迟}},\qquad R^\mu=x^\mu-r^\mu(\tau), \]
 </div>
 
-<p>推迟时刻由 \((x-r)^2=0\)、\(x^0>r^0\) 定出。它不是简单地把时间减去 \(r/c\)：对高速源，这个方程是隐式的，解出来的时刻还依赖源在那时的速度，势的分母里于是出现 \(1-\mathbf v\cdot\hat{\mathbf n}/c\) 一类的因子。</p>
+<p>推迟时刻由 \((x-r)^2=0\)、\(x^0>r^0\) 定出。它不是简单地把时间减去 \(r/c\)：对高速源，这个方程是隐式的，推迟时刻由源在光锥交点的位置决定；求解光锥 δ 函数时对时刻求导，其雅可比使势的分母出现 \(1-\mathbf v\cdot\hat{\mathbf n}/c\) 一类的因子。</p>
 
 <p>对这个势求场，结果干净地分成两块。一块是“<span class="term" data-cat="C" data-term="t-vol05-0237" data-block="25" data-start="21" data-end="24" tabindex="0">速度场</span>”，正比于 \(1/R^2\)，形状是随电荷一起平移的压缩<span class="term" data-cat="C" data-term="t-vol05-0171" data-block="25" data-start="53" data-end="56" tabindex="0">库仑场</span>；另一块是“<span class="term" data-cat="C" data-term="t-vol05-0236" data-block="25" data-start="62" data-end="66" tabindex="0">加速度场</span>”，正比于 \(1/R\)，只在电荷加速时出现。<span class="term" data-cat="C" data-term="t-vol05-0202" data-block="25" data-start="90" data-end="92" tabindex="0">能流</span>是场的平方：速度场给 \(1/R^4\)，乘球面积 \(R^2\) 后按 \(1/R^2\) 衰减，积分到无穷远为零；加速度场给 \(1/R^2\)，乘 \(R^2\) 后与距离无关，才是真正辐射出去的能量。匀速时加速度场恒为零，所以“匀速电荷不辐射”不是假设，是这套势的直接推论。</p>
 
-<p>这也解释了为什么远场只记得加速度。你在很远的地方架一台天线，测到的场只与电荷在推迟时刻的加速度有关；它当时的速度只通过多普勒式的角度因子影响频率与方向。射电天文学家测脉冲星、加速器物理学家测<span class="term" data-cat="C" data-term="t-vol05-0057" data-block="26" data-start="95" data-end="97" tabindex="0">束流</span>损失，用的都是这一条。</p>
+<p>这也解释了为什么远场只记得加速度。你在很远的地方架一台天线，加速度是辐射项出现的必要因素；远场的幅值、偏振和方向还依赖推迟速度与观测方向。射电天文学家测脉冲星、加速器物理学家测<span class="term" data-cat="C" data-term="t-vol05-0057" data-block="26" data-start="95" data-end="97" tabindex="0">束流</span>损失，用的都是这一条。</p>
 
 <h2 id="s-L4-21-05"><span class="term" data-cat="C" data-term="t-vol05-0242" data-block="27" data-start="0" data-end="5" tabindex="0">辐射反作用</span>：那点“拖拽”什么时候能忽略</h2>
 
 <p>辐射带走能量与动量，电荷自己必然受到反作用。<span class="term" data-cat="C" data-term="t-vol05-0243" data-block="28" data-start="22" data-end="31" tabindex="0">亚伯拉罕–洛伦兹力</span>写成</p>
 
 <div class="eq" id="eq-5-3-21-05">
-  \[ \mathbf F_{\mathrm{rad}}=\frac{q^2}{6\pi\varepsilon_0c^3}\dot{\mathbf a}=\tau\dot{\mathbf a},\qquad \tau=\frac{q^2}{6\pi\varepsilon_0mc^3}. \]
+  \[ \mathbf F_{\mathrm{rad}}=\frac{q^2}{6\pi\varepsilon_0c^3}\dot{\mathbf a}=m\tau\dot{\mathbf a},\qquad \tau=\frac{q^2}{6\pi\varepsilon_0mc^3}. \]
 </div>
 
-<p>它正比于加速度的变化率（<span class="term" data-cat="C" data-term="t-vol05-0244" data-block="29" data-start="12" data-end="15" tabindex="0">急动度</span>），不是速度，也不是加速度。静止电荷即使处在强场里也没有这项反作用，因为它不辐射。对电子，\(\tau\approx6.3\times10^{-24}\ \mathrm s\)——光走过一个<span class="term" data-cat="C" data-term="t-vol05-0245" data-block="29" data-start="110" data-end="116" tabindex="0">经典电子半径</span>所需的时间量级。</p>
+<p>它正比于加速度的变化率（<span class="term" data-cat="C" data-term="t-vol05-0244" data-block="29" data-start="12" data-end="15" tabindex="0">急动度</span>），不是速度，也不是加速度。持续静止且无加速度的电荷不辐射；某时刻速度恰为零不能排除该时刻的加速辐射。自力的瞬时功率也不必等于负的远场辐射功率，两者可相差近场能量的时间导数。对电子，\(\tau\approx6.3\times10^{-24}\ \mathrm s\)——光走过一个<span class="term" data-cat="C" data-term="t-vol05-0245" data-block="29" data-start="110" data-end="116" tabindex="0">经典电子半径</span>所需的时间量级。</p>
 
 <p>麻烦在于把这项塞进运动方程：</p>
 
 <div class="eq" id="eq-5-3-21-06">
-  \[ m\mathbf a=\mathbf F_{\mathrm{ext}}+\tau\dot{\mathbf a}. \]
+  \[ m\mathbf a=\mathbf F_{\mathrm{ext}}+m\tau\dot{\mathbf a}. \]
 </div>
 
 <p>方程从二阶升到三阶，多出一个初始条件，也多出一个解：\(\mathbf a\propto\mathrm e^{t/\tau}\)。没有外力，加速度也指数增长，能量凭空冒出来。这个“狂奔解”在物理上不能接受。正确的处理是把 \(\dot{\mathbf a}\approx\dot{\mathbf F}_{\mathrm{ext}}/m\) 代回右边，把三阶降回二阶，得到<span class="term" data-cat="T" data-term="t-vol05-0246" data-block="31" data-start="185" data-end="194" tabindex="0">朗道–栗弗席兹方程</span>。代价是丢掉尺度为 \(\tau\) 的快速瞬变，但对宏观运动无关紧要。</p>
 
-<p>适用判据只有一句：一个周期内辐射掉的能量远小于粒子的<span class="term" data-cat="C" data-term="t-vol05-0023" data-block="32" data-start="26" data-end="28" tabindex="0">动能</span>，\(PT\ll E\)。直线加速器里 \(P/c\) 与每米增益差二十个量级，反作用完全不必管；强激光打电子，单个周期内就能辐射掉可观份额，这时微扰式的反作用力失效，要换整套处理方法。</p>
+<p>判断何时可忽略自力，要检查外力变化时标远大于 τ，并估算所关注时间段的能量损失。例如一个周期内辐射掉的能量远小于粒子的<span class="term" data-cat="C" data-term="t-vol05-0023" data-block="32" data-start="26" data-end="28" tabindex="0">动能</span>，\(PT\ll E_{\rm kin}\) 是一项实用能量检查。辐射损失不可忽略时，不能再用无自力的轨道直接预测长期运动。</p>
 
 <p>三种辐射——<span class="term" data-cat="C" data-term="t-vol05-0247" data-block="33" data-start="6" data-end="10" tabindex="0">回旋辐射</span>（非相对论，\(\gamma\approx1\)）、<span class="term" data-cat="C" data-term="t-vol05-0238" data-block="33" data-start="36" data-end="40" tabindex="0">同步辐射</span>（\(\gamma\gg1\)，<span class="term" data-cat="C" data-term="t-vol05-0157" data-block="33" data-start="56" data-end="59" tabindex="0">连续谱</span>）、<span class="term" data-cat="C" data-term="t-vol05-0248" data-block="33" data-start="61" data-end="65" tabindex="0">轫致辐射</span>（电荷在<span class="term" data-cat="C" data-term="t-vol05-0171" data-block="33" data-start="69" data-end="72" tabindex="0">库仑场</span>里被偏折）——在经典层面都长在 5.3.18 上，区别只在加速度的来源与几何。不要把它们当成三条独立定律去背；先问“\(a\) 与 \(\mathbf v\) 什么关系、\(\gamma\) 多大”，再代公式。</p>
 
@@ -155,7 +155,7 @@
   \[ P=\frac{2.56\times10^{-8}}{4.50\times10^{15}}=5.7\times10^{-24}\ \mathrm W. \]
 </div>
 
-<p>对照加速器的增益：每米辐射掉的能量是 \(P/c=5.7\times10^{-24}/(3.0\times10^8)=1.9\times10^{-32}\ \mathrm{J/m}\)；加速器每米给电子的能量约 \(10^7\ \mathrm{eV/m}=1.6\times10^{-12}\ \mathrm{J/m}\)。两者相差 \(10^{20}\) 倍，辐射损失可以当零。量纲：\(P\) 为 \(\mathrm W\)，\(P/c\) 为 \(\mathrm{J/m}\)。适用条件：非相对论、直线加速。要点是“加速就辐射”与“辐射显著”之间隔着 \(q^2a^2/c^3\) 这个极小的系数。</p>
+<p>对照加速器的增益：非相对论例的每米损失需除以粒子当下速率 \(v\)，不能除以光速。例取 \(v=0.01c\)，得 \(P/v\approx1.9\times10^{-30}\ \mathrm{J/m}\)；同一时刻纵向外力做功每米约 \(m_ea=9.1\times10^{-16}\ \mathrm{J/m}\)，相差约 \(5\times10^{14}\) 倍。适用条件：非相对论、直线加速。要点是“加速就辐射”与“辐射显著”之间隔着 \(q^2a^2/c^3\) 这个极小的系数。</p>
 
 <p><b>算例 21.2 · <span class="term" data-cat="C" data-term="t-vol05-0238" data-block="40" data-start="10" data-end="14" tabindex="0">同步辐射</span>：1 GeV 电子在 1 T 磁场中。</b>取 \(E=1.0\ \mathrm{GeV}\)、\(B=1.0\ \mathrm T\)。求回旋半径、加速度、辐射功率与每圈损失。</p>
 
@@ -165,7 +165,7 @@
   \[ P=\frac{q^2\gamma^4a^2}{6\pi\varepsilon_0c^3}=\frac{(2.56\times10^{-38})(1.47\times10^{13})(7.3\times10^{32})}{4.50\times10^{15}}=6.0\times10^{-8}\ \mathrm W. \]
 </div>
 
-<p>每圈时间 \(T=2\pi r/c=2\pi(3.34)/(3.0\times10^8)=7.0\times10^{-8}\ \mathrm s\)，每圈损失 \(\Delta E=PT=(6.0\times10^{-8})(7.0\times10^{-8})=4.2\times10^{-15}\ \mathrm J=26\ \mathrm{keV}\)。量纲：\(\gamma^4\) 无量纲，\(a^2\) 的 \(\mathrm{m^2/s^4}\) 与 \(c^3\) 约成 \(\mathrm W\)。适用条件：电子、圆轨道、\(v\approx1\)。能量再高，\(\gamma^4\) 让损失按四次方涨；这就是高能电子环必须算“补能”的原因，也是为什么下一代环形<span class="term" data-cat="C" data-term="t-vol05-0146" data-block="42" data-start="339" data-end="342" tabindex="0">对撞机</span>更愿意用质子。</p>
+<p>每圈时间 \(T=2\pi r/c=2\pi(3.34)/(3.0\times10^8)=7.0\times10^{-8}\ \mathrm s\)，每圈损失 \(\Delta E=PT=(6.0\times10^{-8})(7.0\times10^{-8})=4.2\times10^{-15}\ \mathrm J=26\ \mathrm{keV}\)。量纲：\(\gamma^4\) 无量纲，\(a^2\) 的 \(\mathrm{m^2/s^4}\) 与 \(c^3\) 约成 \(\mathrm W\)。适用条件：电子、圆轨道、\(v\approx1\)。提高能量时要说明固定条件。超相对论下固定磁场 \(B\) 给 \(r\propto\gamma\)，故功率 \(P\propto\gamma^2\)、每圈损失 \(\Delta E\propto\gamma^3\)；固定半径才得到四次方标度。这就是高能电子环必须算“补能”的原因，也是为什么下一代环形<span class="term" data-cat="C" data-term="t-vol05-0146" data-block="42" data-start="339" data-end="342" tabindex="0">对撞机</span>更愿意用质子。</p>
 
 <div class="wrong">
   <span class="tag">对高速电荷直接用拉莫尔公式</span>

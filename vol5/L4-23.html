@@ -53,7 +53,7 @@
 
 <p>\(c=1\) 不是“把光速忘了”，而是选了一把新尺子：长度与时间用同一单位，速度变成无量纲数。这样 \(E\)、\(p\)、\(m\) 同量纲，\(p^\mu=(E,\mathbf p)\) 不需要 \(c\)；\(\rho\)、\(p\) 同量纲，<span class="term" data-cat="C" data-term="t-vol05-0063" data-block="6" data-start="126" data-end="128" tabindex="0">声速</span> \(c_s=\sqrt{\mathrm dp/\mathrm d\rho}\) 是纯数。代价是每次要报实验数字时，得把 \(c\)、\(\hbar\)、\(\varepsilon_0\) 放回去。</p>
 
-<p>换算只需要记住三个锚点。第一，\(\hbar c=197.327\ \mathrm{MeV\cdot fm}=0.1973\ \mathrm{GeV\cdot fm}\)，它把能量与长度接起来：\(E=1\ \mathrm{GeV}\) 对应 \(\lambda=0.197\ \mathrm{fm}\)。第二，\(1\ \mathrm{eV}=1.602\times10^{-19}\ \mathrm{J}\)，它把<span class="term" data-cat="C" data-term="t-vol05-0208" data-block="7" data-start="209" data-end="213" tabindex="0">自然单位</span>与 SI 接起来。第三，电子质量 \(m_e=0.511\ \mathrm{MeV}=9.109\times10^{-31}\ \mathrm{kg}\)，它是核对数量级最常用的标尺。</p>
+<p>换算只需要记住三个锚点。第一，\(\hbar c=197.327\ \mathrm{MeV\cdot fm}=0.1973\ \mathrm{GeV\cdot fm}\)，它把能量与长度接起来：对能量 \(E=1\ \mathrm{GeV}\) 的光子，约化波长 \(\bar\lambda=\hbar c/E\approx0.197\ \mathrm{fm}\)，通常波长则是 \(2\pi\bar\lambda\approx1.24\ \mathrm{fm}\)。第二，\(1\ \mathrm{eV}=1.602\times10^{-19}\ \mathrm{J}\)，它把<span class="term" data-cat="C" data-term="t-vol05-0208" data-block="7" data-start="209" data-end="213" tabindex="0">自然单位</span>与 SI 接起来。第三，电子的静能 \(m_ec^2=0.511\ \mathrm{MeV}\)，对应质量 \(m_e=9.109\times10^{-31}\ \mathrm{kg}\)，它是核对数量级最常用的标尺。</p>
 
 <table>
   <thead><tr><th>量</th><th>\(c=1\) 记账</th><th>SI 记账</th><th>恢复单位的系数</th></tr></thead>
@@ -67,12 +67,12 @@
   </tbody>
 </table>
 
-<p>恢复单位时最容易错的是“只换数字、不换量纲”。例如 \(<span class="term" data-cat="C" data-term="t-vol05-0132" data-block="8" data-start="28" data-end="34" tabindex="0">E=mc^2</span>\) 在 \(c=1\) 下写成 \(E=m\)；要 SI 数字，必须把 \(c^2=8.988\times10^{16}\ \mathrm{m^2/s^2}\) 乘回去，而不是把 \(m\) 的数值直接当焦耳。再如<span class="term" data-cat="T" data-term="t-vol05-0234" data-block="8" data-start="142" data-end="147" tabindex="0">拉莫尔公式</span>，若把 \(c=1\) 代进去，分母的 \(c^3\) 消失，功率单位立刻从 \(\mathrm W\) 变成“什么都不是”。看到 \(\varepsilon_0\)、\(c^3\) <span class="term" data-cat="C" data-term="t-vol05-0011" data-block="8" data-start="239" data-end="241" tabindex="0">同时</span>出现，就该知道这一式属于 SI，不能与 \(c=1\) 的式子逐项相消。</p>
+<p>恢复单位时最容易错的是“只换数字、不换量纲”。例如 \(<span class="term" data-cat="C" data-term="t-vol05-0132" data-block="8" data-start="28" data-end="34" tabindex="0">E=mc^2</span>\) 在 \(c=1\) 下写成 \(E=m\)；要 SI 数字，必须把 \(c^2=8.988\times10^{16}\ \mathrm{m^2/s^2}\) 乘回去，而不是把 \(m\) 的数值直接当焦耳。再如<span class="term" data-cat="T" data-term="t-vol05-0234" data-block="8" data-start="142" data-end="147" tabindex="0">拉莫尔公式</span>，若把 \(c=1\) 代进去，分母的 \(c^3\) 消失，功率仍有能量／时间的量纲，但必须整套换算，不能保留 SI 数值直接删去 \(c^3\)。看到 \(\varepsilon_0\)、\(c^3\) <span class="term" data-cat="C" data-term="t-vol05-0011" data-block="8" data-start="239" data-end="241" tabindex="0">同时</span>出现，就该知道这一式属于 SI，不能与 \(c=1\) 的式子逐项相消。</p>
 
 <figure class="lab" id="fig-units">
   <div class="lab-head"><span class="fig-no">图 3-29</span><h3>同一个<span class="term" data-cat="C" data-term="t-vol05-0142" data-block="9" data-start="3" data-end="5" tabindex="0">能标</span>，两套账并排读</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="给定能量时自然单位与国际单位制的数值对照"></svg></div>
-  <figcaption class="lab-foot"><p>左列是 \(c=1\) 记账，右列是 SI。拖滑块改变能标（对数刻度，从 \(1\ \mathrm{MeV}\) 到 \(1\ \mathrm{TeV}\)）：左边长度按 \(\hbar c/E\) 给出 \(\mathrm{fm}\)，右边同一个长度换成 \(\mathrm m\)，质量一栏从 \(\mathrm{GeV}\) 换成 \(\mathrm{kg}\)。两列说的是同一件事，数字差着 \(10^{9}\) 到 \(10^{27}\)，因为单位不同，不是物理不同。</p></figcaption>
+  <figcaption class="lab-foot"><p>把能标固定为 \(1\ \mathrm{GeV}\)。光子用 \(\bar\lambda=\hbar c/E\) 得约化波长 \(0.197\ \mathrm{fm}\)，通常波长还要乘 \(2\pi\)。质量一行是把这个能标另当作一个有质量粒子的静能，用 \(m=E/c^2\) 换单位，不表示该光子有质量。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-23-02">运动学五条：换系先换<span class="term" data-cat="C" data-term="t-vol05-0038" data-block="11" data-start="10" data-end="13" tabindex="0">同时面</span></h2>
@@ -92,14 +92,14 @@
 <figure class="lab" id="fig-map">
   <div class="lab-head"><span class="fig-no">图 3-30</span><h3>一条 β 轴上的三个区间与四个读数</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 350" role="img" aria-label="洛伦兹因子与动量能量比随速度变化，并标出牛顿区、相对论区与极端相对论区"></svg></div>
-  <figcaption class="lab-foot"><p>横轴 β，纵轴<span class="term" data-cat="C" data-term="t-vol05-0011" data-block="19" data-start="7" data-end="9" tabindex="0">同时</span>画 \(\gamma\)（青色）与 \(\beta\gamma=p/E\)（朱红虚线），上限取 20。背景三段字标出牛顿区（β<0.1）、相对论区、极端相对论区（β>0.9）。拖滑块：β=0.6 时 \(\gamma=1.25\)，<span class="term" data-cat="C" data-term="t-vol05-0023" data-block="19" data-start="125" data-end="127" tabindex="0">动能</span>只占 \(20\%\)；β=0.99 时 \(\gamma=7.09\)，动能占 \(86\%\)；β=0.999 时 \(\gamma=22.4\)，几乎全部能量都在运动里。读数还给出 \(\gamma-1\) 与 \(p/E\)，后者永远小于 1。</p></figcaption>
+  <figcaption class="lab-foot"><p>青线为 \(\gamma=E/m\)，朱红虚线为 \(\beta\gamma=p/m\)（\(c=1\)）；若除以总能量，读到的是 \(\beta=p/E\)。图定格 \(\beta=0.6\)，\(\gamma=1.25\)，\(p/m=0.75\)，动能占总能量的 20%。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-23-04">场五条：两行方程与两个<span class="term" data-cat="C" data-term="t-vol05-0086" data-block="20" data-start="11" data-end="14" tabindex="0">不变量</span></h2>
 
 <p>第一条，<span class="term" data-cat="C" data-term="t-vol05-0167" data-block="21" data-start="4" data-end="8" tabindex="0">场强张量</span>的分量 \(F^{0i}=-E_i\)、\(F^{ij}=-\epsilon^{ijk}B_k\)（\(c=1\) 记账）。第二条，\(F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu\)。第三条，<span class="term" data-cat="T" data-term="t-vol05-0190" data-block="21" data-start="131" data-end="137" tabindex="0">麦克斯韦方程</span>的两行形式 \(\partial_\mu F^{\mu\nu}=j^\nu\)、\(\partial_\mu\tilde F^{\mu\nu}=0\)。第四条，两个不变量 \(B^2-E^2\) 与 \(\mathbf E\cdot\mathbf B\)。第五条，场的<span class="term" data-cat="C" data-term="t-vol05-0201" data-block="21" data-start="271" data-end="275" tabindex="0">能动张量</span> \(T^{\mu\nu}=-F^{\mu\alpha}F^{\nu\beta}g_{\alpha\beta}+\frac14g^{\mu\nu}F^2\)。</p>
 
-<p>这五条要连同单位账一起记。SI 记账里 \(F^{0i}=-E_i/c\)，因为 \(A^0=\phi/c\)；\(c=1\) 时才写成 \(-E_i\)。若从 L4-14 的 SI 公式直接跳到 L4-17 的张量，中间必须做一次 \(E\to E/c\) 的替换，否则量纲对不上。两个不变量的符号约定也随<span class="term" data-cat="C" data-term="t-vol05-0002" data-block="22" data-start="154" data-end="156" tabindex="0">度规</span>走：本卷取 \((+,-,-,-)\)，于是 \(F_{\mu\nu}F^{\mu\nu}=2(B^2-E^2)\)；换成 \((-,+,+,+)\) 会整体反号。做题时先看度规，再看符号。</p>
+<p>这五条要连同单位账一起记。SI 记账里 \(F^{0i}=-E_i/c\)，因为 \(A^0=\phi/c\)；\(c=1\) 时才写成 \(-E_i\)。若从 L4-14 的 SI 公式直接跳到 L4-17 的张量，中间必须做一次 \(E\to E/c\) 的替换，否则量纲对不上。两个不变量的符号约定也随<span class="term" data-cat="C" data-term="t-vol05-0002" data-block="22" data-start="154" data-end="156" tabindex="0">度规</span>走：本卷取 \((+,-,-,-)\)，于是 \(F_{\mu\nu}F^{\mu\nu}=2(B^2-E^2)\)；若固定 \(F_{\mu\nu}\)，只把度规整体换号，升两个指标的号相消，\(F_{\mu\nu}F^{\mu\nu}\) 不反号。比较不同教材时，另查场分量、对偶与取向的约定。</p>
 
 <p>“<span class="term" data-cat="C" data-term="t-vol05-0117" data-block="23" data-start="1" data-end="3" tabindex="0">协变</span>”不等于“不变”。张量方程在换系下形式不变，但分量会变：\(E\) 与 \(B\) 会互相渗，\(T^{00}\) 会混进压强。真正换系不变的是<span class="term" data-cat="C" data-term="t-vol05-0106" data-block="23" data-start="75" data-end="77" tabindex="0">标量</span>：\(s^2\)、\(m^2\)、\(E^2-B^2\)、\(\mathbf E\cdot\mathbf B\)、\(F_{\mu\nu}F^{\mu\nu}\)。遇到“这个量换系后是多少”的问题，先找它能不能写成标量；能，就直接报原值，比逐分量变换快得多。</p>
 
@@ -1086,13 +1086,13 @@ function bootVol5(){
       var left = [
         'E = ' + sci(E, 2) + ' GeV',
         'm = ' + sci(E, 2) + ' GeV',
-        'λ = ' + sci(lam, 2) + ' fm',
+        'λ̄ = ' + sci(lam, 2) + ' fm',
         't = ' + sci(lam, 2) + ' fm'
       ];
       var right = [
         'E = ' + sci(E * 1.602e-10, 2) + ' J',
         'm = ' + sci(E * 1.783e-27, 2) + ' kg',
-        'λ = ' + sci(lam * 1e-15, 2) + ' m',
+        'λ̄ = ' + sci(lam * 1e-15, 2) + ' m',
         't = ' + sci(lam * 1e-15 / 2.998e8, 2) + ' s'
       ];
       var i;
@@ -1146,7 +1146,7 @@ function bootVol5(){
     el('path', {d:d1, fill:'none', stroke:tk().accent, 'stroke-width':'2.2'}, gBase);
     el('path', {d:d2, fill:'none', stroke:tk().red, 'stroke-width':'1.8', 'stroke-dasharray':'6 4'}, gBase);
     el('text', {x:X1 - 96, y:Y1 + 22, 'font-size':'10', fill:tk().accent, text:'γ'}, gBase);
-    el('text', {x:X1 - 96, y:Y1 + 38, 'font-size':'10', fill:tk().red, text:'βγ = p/E'}, gBase);
+    el('text', {x:X1 - 96, y:Y1 + 38, 'font-size':'10', fill:tk().red, text:'βγ = p/m（c=1）'}, gBase);
     var gDyn = el('g', {}, svg);
 
     function draw(){

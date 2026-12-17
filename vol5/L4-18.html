@@ -79,6 +79,7 @@
 <figure class="lab" id="fig-split">
   <div class="lab-head"><span class="fig-no">图 3-14</span><h3>一个方程，四列切片：点 ν 看它拆成哪条三维方程</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="源方程按指标nu拆成四个三维方程，矩阵对应列高亮"></svg></div>
+  <div class="lab-controls"><div class="seg" role="group" aria-label="选择方程的自由指标 ν"><button type="button" data-nu="0" aria-pressed="true">ν=0：电荷</button><button type="button" data-nu="1" aria-pressed="false">ν=1：x 电流</button><button type="button" data-nu="2" aria-pressed="false">ν=2：y 电流</button><button type="button" data-nu="3" aria-pressed="false">ν=3：z 电流</button></div><output id="fig-split-output" aria-live="polite"></output></div>
   <figcaption class="lab-foot"><p>取样板场 \(\mathbf E=(2x,3y,0)\)、\(\mathbf B=(0,0,4y)\)（<span class="term" data-cat="C" data-term="t-vol05-0208" data-block="12" data-start="52" data-end="56" tabindex="0">自然单位</span>，\(x,y\) 以米计），在 \(x=y=1\) 处读数。点四个按钮：亮起的是 \(F\) 的第 \(\nu\) 列，右边逐项列出 \(\partial_\mu F^{\mu\nu}\) 的四个值。\(\nu=0\) 给 \(2+3=5=\rho\)；\(\nu=1\) 给 \(\partial_yB_z=4=j_x\)；\(\nu=2,3\) 全为零，因为该方向的电流为零。表里的符号与右边的数是同一件事的两种写法。</p></figcaption>
 </figure>
 
@@ -153,15 +154,15 @@
 <p>这不是“光速碰巧等于 1”，而是“取 \(c=1\) 之后，<span class="term" data-cat="C" data-term="t-vol05-0215" data-block="32" data-start="30" data-end="34" tabindex="0">色散关系</span>读作 \(\omega=k\)”。恢复 SI 时它写成 \(\omega=kc\)，\(k=2\pi/\lambda\)，<span class="term" data-cat="C" data-term="t-vol05-0026" data-block="32" data-start="95" data-end="97" tabindex="0">相速</span> \(\omega/k=c\)。图 3-15 拖的是 \(\omega\)：波数跟着变，波长跟着变，但 \(\omega/k\) 始终是 1，法拉第与安培的残差始终为零。</p>
 
 <figure class="lab" id="fig-disp">
-  <div class="lab-head"><span class="fig-no">图 3-15</span><h3>平面波：拖频率，波长跟着变，ω/k 不动</h3></div>
-  <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="平面波的电场与磁场随频率改变波长而相速度保持不变"></svg></div>
-  <figcaption class="lab-foot"><p>上格青色是 \(E_y\)，下格朱红虚线是 \(B_z\)，横轴是传播方向 \(z\)（米）。取 \(E_0=B_0=1.0\)、\(\omega=k\)。拖滑块：两条曲线的波长一起缩短，峰仍然对齐，振幅仍然相等。读数给出 \(\omega\)、\(k\)、\(\lambda=2\pi/k\)、相速 \(\omega/k\) 与两行方程的残差，残差恒为 0。频率越高，同样长度里塞进的波峰越多。</p></figcaption>
+  <div class="lab-head"><span class="fig-no">图 3-15</span><h3>真空平面波：两条场曲线同相，ω/k=1</h3></div>
+  <div class="lab-stage"><svg viewBox="0 0 720 340" role="img" aria-label="沿 x 传播的真空平面波，电场沿 y，磁场沿 z，同相，固定角频率 2"></svg></div>
+  <figcaption class="lab-foot"><p>上格青色为 \(E_y\)，下格朱红虚线为 \(B_z\)。由 \(\mathbf E\times\mathbf B\) 确定波沿 \(+x\) 传播，横轴是 \(x\)（米），快照取 \(t=0\)。本图固定 \(\omega=k=2\)，两场的相位为 \(kx-\omega t\)，波长 \(\lambda=\pi\ \mathrm m\)；自然单位中 \(E_0=B_0=1\)，相速 \(\omega/k=1\)。</p></figcaption>
 </figure>
 
 <figure class="lab" id="fig-cont">
   <div class="lab-head"><span class="fig-no">图 3-16</span><h3><span class="term" data-cat="C" data-term="t-vol05-0181" data-block="35" data-start="0" data-end="4" tabindex="0">电荷守恒</span>：两根柱子什么时候正好抵消</h3></div>
   <div class="lab-stage"><svg viewBox="0 0 720 330" role="img" aria-label="电荷密度的时变率与电流散度在色散关系成立时相互抵消"></svg></div>
-  <figcaption class="lab-foot"><p>取 \(\rho=\rho_0\cos(\omega t-kz)\)、\(j_z=\rho_0\cos(\omega t-kz)\)，在 \(\sin=1\) 的相位上读数。青色柱是 \(\partial_t\rho=-\omega\rho_0\)，朱红柱是 \(\nabla\cdot\mathbf j=+k\rho_0\)，金色柱是两者之和。拖滑块：只在 \(k/\omega=1\) 时两根柱子等高反号、和为零；偏到 1.4 时和变成 \(+0.8\rho_0\)，电荷不再守恒。真实场不会给出这种组合，因为源方程的左手边不允许。</p></figcaption>
+  <figcaption class="lab-foot"><p>对照取 \(\rho=\rho_0\cos(\omega t-kz)\)、\(j_z=\rho_0\cos(\omega t-kz)\)，在 \(\sin(\omega t-kz)=1\) 处读数。图固定 \(\omega=k=2\)、\(\rho_0=1\)，时间项为 −2、空间项为 +2、和为零。若只改为 \(k/\omega=1.4\)，保留原电流幅值会使和变成 \(+0.8\rho_0\)；那只是一个不满足连续性的试探，不能作为给定 Maxwell 源。</p></figcaption>
 </figure>
 
 <h2 id="s-L4-18-06">数值算例</h2>
@@ -776,7 +777,9 @@ function bootVol5(){
       }
     }
 
-    var cur = 0;
+    var activeNu = document.querySelector('#fig-split .seg [aria-pressed="true"]');
+    var cur = Number(activeNu?.dataset.nu ?? 0);
+    var splitOut = document.getElementById('fig-split-output');
     function draw(){
       L.clear(gDyn);
       var x0 = X0 + cur*W;
@@ -798,15 +801,16 @@ function bootVol5(){
       el('line', {x1:TX, y1:TY+112, x2:TX+300, y2:TY+112, stroke:tk().rule}, gDyn);
       el('text', {x:TX, y:TY+134, 'font-size':'11', fill:tk().red, text:'左式和 = '+num(sum,1)+'　右式 j'+['⁰','¹','²','³'][cur]+' = '+num(rhs[cur],1)}, gDyn);
       el('text', {x:TX, y:TY+160, 'font-size':'11', fill:tk().ink2, text:eqs[cur]}, gDyn);
+      if(splitOut) splitOut.textContent='ν='+cur+'：源方程左边 '+num(sum,1)+'，右边 '+num(rhs[cur],1)+'。';
     }
 
     var btns = L.$$('#fig-split .seg button');
     btns.forEach(function(btn){
-      btn.addEventListener('click', function(){
+      btn.onclick = function(){
         cur = parseInt(btn.getAttribute('data-nu'), 10);
         btns.forEach(function(b){ b.setAttribute('aria-pressed', b===btn ? 'true' : 'false'); });
         draw();
-      });
+      };
     });
     draw();
   })();
@@ -825,7 +829,7 @@ function bootVol5(){
     el('line', {x1:X0, y1:YB, x2:X1, y2:YB, class:'axis'}, gBase);
     el('text', {x:24, y:YE-58, 'font-size':'11', fill:tk().accent, text:'E y'}, gBase);
     el('text', {x:24, y:YB-58, 'font-size':'11', fill:tk().red, text:'B z'}, gBase);
-    el('text', {x:X1-10, y:YB+38, 'text-anchor':'end', 'font-size':'10', fill:tk().muted, text:'z (m)'}, gBase);
+    el('text', {x:X1-10, y:YB+38, 'text-anchor':'end', 'font-size':'10', fill:tk().muted, text:'x (m)'}, gBase);
     var i, zz;
     for(i=0;i<=4;i++){
       zz=px(i*2);
@@ -848,6 +852,7 @@ function bootVol5(){
       el('path', {d:d1, fill:'none', stroke:tk().accent, 'stroke-width':'2.2'}, gDyn);
       el('path', {d:d2, fill:'none', stroke:tk().red, 'stroke-width':'2.2', 'stroke-dasharray':'6 4'}, gDyn);
       var lam=2*Math.PI/k;
+      el('text', {x:X1-7,y:34,'text-anchor':'end','font-size':'10',fill:tk().muted,text:'固定：ω = k = '+num(k,1)+'；λ = '+num(lam,3)+' m'}, gDyn);
     }
     draw();
   })();

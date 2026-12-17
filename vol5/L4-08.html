@@ -87,7 +87,7 @@
   \[ A_\mu=\eta_{\mu\nu}A^\nu=(A^0,-A^1,-A^2,-A^3). \]
 </div>
 
-<p>口诀是“时间分量不变号，空间分量变号”。再降一次要回到原样，靠的是 \(\eta^{\mu\nu}\eta_{\nu\rho}=\delta^\mu{}_\rho\)：先降后升等于没动。度规在这里不是可有可无的符号游戏；它决定了“长度”怎么算，也决定了后面 \(E^2-p^2c^2\) 的正负。本卷全书统一 \((+,-,-,-)\)，跨书对照时先把对方的约定换过来，别在一行算式里混两种。</p>
+<p>口诀是“时间分量不变号，空间分量变号”。用逆度规升回上标后恢复原分量，靠的是 \(\eta^{\mu\nu}\eta_{\nu\rho}=\delta^\mu{}_\rho\)：先降后升等于没动。度规在这里不是可有可无的符号游戏；它决定了“长度”怎么算，也决定了后面 \(E^2-p^2c^2\) 的正负。本卷全书统一 \((+,-,-,-)\)，跨书对照时先把对方的约定换过来，别在一行算式里混两种。</p>
 
 <p>两个<span class="term" data-cat="C" data-term="t-vol05-0084" data-block="16" data-start="2" data-end="6" tabindex="0">四维矢量</span>的点积定义成一上一下的<span class="term" data-cat="C" data-term="t-vol05-0109" data-block="16" data-start="17" data-end="19" tabindex="0">缩并</span>：</p>
 
@@ -118,7 +118,7 @@
 <p><span class="term" data-cat="C" data-term="t-vol05-0085" data-block="24" data-start="0" data-end="2" tabindex="0">指标</span>记号最大的好处，是许多错误不用算就能看出来。下面五条按检查顺序排列，拿到一个式子先扫一眼，多数毛病在十秒内现形。</p>
 
 <ul>
-  <li><b><span class="term" data-cat="C" data-term="t-vol05-0113" data-block="25" data-start="0" data-end="4" tabindex="0">自由指标</span>必须两边同侧。</b>等式两边没被<span class="term" data-cat="C" data-term="t-vol05-0109" data-block="25" data-start="17" data-end="19" tabindex="0">缩并</span>掉的指标叫自由指标，位置要一致。\(p'^\mu=\Lambda^\mu{}_\nu p^\nu\) 合法：右边的 \(\nu\) 一上一下缩掉，剩下 \(\mu\) 在上，与左边相配。\(p'^\mu=\Lambda^\mu{}_\nu p_\nu\) 不合法：右边缩并后没有自由指标，左边却有一个 \(\mu\)，两边不匹配。</li>
+  <li><b><span class="term" data-cat="C" data-term="t-vol05-0113" data-block="25" data-start="0" data-end="4" tabindex="0">自由指标</span>必须两边同侧。</b>等式两边没被<span class="term" data-cat="C" data-term="t-vol05-0109" data-block="25" data-start="17" data-end="19" tabindex="0">缩并</span>掉的指标叫自由指标，位置要一致。\(p'^\mu=\Lambda^\mu{}_\nu p^\nu\) 合法：右边的 \(\nu\) 一上一下缩掉，剩下 \(\mu\) 在上，与左边相配。\(p'^\mu=\Lambda^\mu{}_\nu p_\nu\) 不合法：右式的两个 \(\nu\) 都在下方，不能缩并；这不是 \(\mu\) 消失了。可以先用逆度规把 \(p_\nu\) 升成上标分量，再按第一式变换。</li>
   <li><b>重复指标只能一上一下。</b>同一个字母在一项里出现两次，必须一次<span class="term" data-cat="C" data-term="t-vol05-0103" data-block="26" data-start="29" data-end="31" tabindex="0">上标</span>一次<span class="term" data-cat="C" data-term="t-vol05-0105" data-block="26" data-start="33" data-end="35" tabindex="0">下标</span>，才触发求和。两次都在上方，或两次都在下方，都不是合法缩并。</li>
   <li><b>同一指标不得出现三次。</b>出现三次，求和方式无法确定：先跟谁配？这种式子一律视为写错，不要试图解释。</li>
   <li><b>量纲要齐。</b>\(x^0=ct\) 与 \(x^1\) 同为长度；<span class="term" data-cat="C" data-term="t-vol05-0004" data-block="28" data-start="31" data-end="35" tabindex="0">四维动量</span> \(p^0=E/c\) 与 \(p^i\) 同为动量。量纲不齐，说明某个 \(c\) 放错了位置。</li>
@@ -193,7 +193,7 @@
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>写出 \(A^\mu=(5,1,2,3)\) 的<span class="term" data-cat="C" data-term="t-vol05-0108" data-block="51" data-start="27" data-end="31" tabindex="0">协变分量</span>，并求 \(A^\mu A_\mu\)。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b><span class="term" data-cat="C" data-term="t-vol05-0117" data-block="52" data-start="0" data-end="2" tabindex="0">协变</span>：</b>\(A_\mu=(5,-1,-2,-3)\)，只把三个空间分量变号。</p>
-    <p><b><span class="term" data-cat="C" data-term="t-vol05-0107" data-block="53" data-start="0" data-end="2" tabindex="0">点积</span>：</b>\(25-1-4-9=11\)。结果为正，说明这是<span class="term" data-cat="C" data-term="t-vol05-0033" data-block="53" data-start="28" data-end="30" tabindex="0">类时</span>矢量；若为负则<span class="term" data-cat="C" data-term="t-vol05-0041" data-block="53" data-start="37" data-end="39" tabindex="0">类空</span>，为零则<span class="term" data-cat="C" data-term="t-vol05-0042" data-block="53" data-start="43" data-end="45" tabindex="0">类光</span>。</p>
+    <p><b><span class="term" data-cat="C" data-term="t-vol05-0107" data-block="53" data-start="0" data-end="2" tabindex="0">点积</span>：</b>\(25-1-4-9=11\)。结果为正，说明这是<span class="term" data-cat="C" data-term="t-vol05-0033" data-block="53" data-start="28" data-end="30" tabindex="0">类时</span>矢量；若为负则<span class="term" data-cat="C" data-term="t-vol05-0041" data-block="53" data-start="37" data-end="39" tabindex="0">类空</span>，模方为零且矢量非零才是<span class="term" data-cat="C" data-term="t-vol05-0042" data-block="53" data-start="43" data-end="45" tabindex="0">类光</span>。</p>
     <p><b>要点：</b>“类时”不是“时间分量大”，而是平方差为正。\(A^0=5\) 与空间模 \(\sqrt{14}\approx3.74\) 比较，\(5\gt3.74\)，所以类时；这个比较与平方差的符号是同一件事。</p>
   </div></details>
 </div>
