@@ -39,7 +39,7 @@ function generate(read){
  const hierarchy=indexes.map(p=>[p,volumeLinks(baseRefs(sceneRefs(read(p).toString()))).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
  const tools=utilities.map(p=>[p,sceneRefs(read(p).toString().replace(meta,'')).replace(/(data\/search-index\.js|store\.js)(?:\?release=[a-f0-9]{12})?(?=")/g,'$1')]);
  for(const p of ['data/search-index.js','notes/store.js','notes/notes.css'])paths.add(p);
- ['sample/assets/katex.css','v5/finale/aperture.ogg','v5/finale/aperture.webm','v5/finale/horizon.webp','v5/finale/horizon-mobile.webp','v5/finale/moon.webp','v5/finale/moon-mobile.webp'].forEach(p=>paths.add(p));
+ ['sample/assets/katex.css','v5/finale/titles.woff2','v5/finale/aperture.ogg','v5/finale/aperture.m4a','v5/finale/aperture.webm','v5/finale/horizon.webp','v5/finale/horizon-mobile.webp','v5/finale/moon.webp','v5/finale/moon-mobile.webp'].forEach(p=>paths.add(p));
  const assets=Object.fromEntries([...paths].sort().map(p=>[p,hash(read(p))]));
  const release=hash(JSON.stringify([normalized,hierarchy,tools,assets])).slice(0,12);
  const updated=normalized.replace(resource,(all,prefix,url,suffix)=>{
