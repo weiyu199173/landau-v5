@@ -5,10 +5,10 @@
 .readingModes [data-read=text]{border-color:#79e6da;color:#9ff9ee}
 .readingModes [aria-pressed=true],.readingModes button:hover{background:#9af2e5;color:#07172a}
 #desk .columns{height:calc(100dvh - 186px)}
-#desk aside{top:186px}
+#desk .columns>:is(#left,#right){top:186px}
 #original{flex:1;min-width:0;background:#081323;border-left:1px solid #51677e}
 #original iframe{display:block;width:100%;height:100%;border:0}
-#desk[data-view=guide] #original,#desk[data-view=text] #paper,#desk:not([data-view=guide]) aside,#desk:not([data-view=guide]) .bar button{display:none}
+#desk[data-view=guide] #original,#desk[data-view=text] #paper,#desk:not([data-view=guide]) .columns>:is(#left,#right),#desk:not([data-view=guide]) .bar button{display:none}
 #desk[data-view=pair] #paper{box-sizing:border-box;flex:0 0 50%;padding-inline:clamp(16px,2vw,40px)}
 #desk[data-view=pair] .coursePlate{display:none}
 #desk .katex,#me .katex{font-size:1.12em;letter-spacing:normal;text-transform:none;white-space:normal}
@@ -20,7 +20,7 @@
  .readingModes button,.readingModes a{font-size:13px;grid-column:span 2;padding:0 2px}
  #desk #pinText,#desk #fullText{grid-column:span 3}
  #desk .columns{height:calc(100dvh - 224px)}
- #desk aside{top:224px}
+ #desk .columns>:is(#left,#right){top:224px}
  #desk[data-view=pair] .columns{flex-direction:column}
  #desk[data-view=pair] #paper,#original{min-height:0}
  #desk[data-view=pair] #original{border:0;border-top:3px solid #70e2d7}

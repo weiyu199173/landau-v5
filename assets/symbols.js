@@ -41,7 +41,8 @@
     }
     rows.forEach(function (d) {
       var tr = document.createElement('tr');
-      tr.innerHTML = '<td class="sym-cell"><span class="sym-glyph">' + d.disp + '</span></td>' +
+      tr.innerHTML = '<td class="sym-cell"><button type="button" class="sym-glyph sym-hit" data-sym="' + esc(d.key) +
+        '" data-vol="' + esc(d.vol) + '" aria-haspopup="dialog" aria-expanded="false">' + d.disp + '</button></td>' +
         '<td>' + esc(d.read) + '</td>' +
         '<td>' + esc(d.hand) + '</td>' +
         '<td>' + esc(d.meaning) + '</td>' +
@@ -50,6 +51,16 @@
     });
     t.appendChild(tb);
     return t;
+  }
+
+  function tableRegion(table) {
+    var wrap=document.createElement('div');
+    wrap.className='sym-table-region';
+    wrap.tabIndex=0;
+    wrap.setAttribute('role','region');
+    wrap.setAttribute('aria-label','符号表，可横向滚动');
+    wrap.appendChild(table);
+    return wrap;
   }
 
   function volumeOfPage() {
@@ -79,7 +90,7 @@
     note.textContent = '符号、读法、手写要点与在本卷的含义放在一处。正文里带下划虚线的符号可以直接点开同一张卡片。';
     sec.appendChild(note);
 
-    sec.appendChild(buildTable(vol));
+    sec.appendChild(tableRegion(buildTable(vol)));
 
     var anchor = main.querySelector('.section-title') || main.querySelector('.toc');
     if (anchor) main.insertBefore(sec, anchor);
@@ -129,7 +140,7 @@
     var closer=card.querySelector('.sym-close');
     closer.addEventListener('click', function(){closeCard(true)});
     closer.focus({preventScroll:true});
-    if(card.getBoundingClientRect().bottom>window.innerHeight)card.scrollIntoView({block:'nearest'});
+    if(window.innerWidth>700 && card.getBoundingClientRect().bottom>window.innerHeight)card.scrollIntoView({block:'nearest'});
   }
 
   document.addEventListener('click', function (e) {
@@ -157,7 +168,7 @@
         h.className = 'sym-vol-title';
         h.textContent = VOL_NAME[v];
         container.appendChild(h);
-        container.appendChild(t);
+        container.appendChild(tableRegion(t));
       });
       if (!container.firstChild) {
         var empty = document.createElement('p');

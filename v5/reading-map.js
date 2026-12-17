@@ -165,7 +165,8 @@
       position();
       panel.hidden = false;
       toggle.setAttribute('aria-expanded', 'true');
-      list.querySelector('a')?.focus({preventScroll:true});
+      panel.scrollTop = 0;
+      closeButton.focus({preventScroll:true});
     });
     closeButton.addEventListener('click', () => close(true));
     document.addEventListener('pointerdown', event => {

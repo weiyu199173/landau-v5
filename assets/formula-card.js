@@ -106,6 +106,7 @@
     panel.setAttribute('aria-modal', 'false');
     panel.setAttribute('aria-labelledby', 'fc-panel-title');
     panel.setAttribute('aria-hidden', 'true');
+    panel.inert = true;
     panel.innerHTML =
       '<div class="fc-handle" aria-hidden="true"><span></span></div>' +
       '<div class="fc-panel-head">' +
@@ -126,7 +127,7 @@
     bodyEl = panel.querySelector('.fc-body');
 
     closeBtn.addEventListener('click', function () { closePanel(true); });
-    scrim.addEventListener('click', function () { closePanel(false); });
+    scrim.addEventListener('click', function () { closePanel(true); });
     bindDrag();
   }
 
@@ -295,9 +296,12 @@
     }
     lastFocus = trigger || null;
     render(card);
+    panel.inert = false;
+    panel.setAttribute('aria-modal', String(isMobile()));
     panel.setAttribute('aria-hidden', 'false');
     if (bodyEl) bodyEl.scrollTop = 0;
     html.classList.add('fc-open');
+    if (isMobile()) html.classList.add('fc-lock');
     open = true;
     try { closeBtn.focus({ preventScroll: true }); } catch (e) {}
     try {
@@ -308,8 +312,9 @@
   function closePanel(restoreFocus) {
     if (!open) return;
     open = false;
-    html.classList.remove('fc-open');
+    html.classList.remove('fc-open','fc-lock');
     if (panel) {
+      panel.inert = true;
       panel.setAttribute('aria-hidden', 'true');
       panel.style.transform = '';
       panel.style.transition = '';
@@ -492,7 +497,7 @@
       drag = null;
       panel.style.transition = '';
       panel.style.transform = '';
-      if (dy > 80) closePanel(false);
+      if (dy > 80) closePanel(true);
     }
     handle.addEventListener('pointerup', end);
     handle.addEventListener('pointercancel', end);
@@ -518,6 +523,7 @@
   }
 
   function onKeydown(e) {
+    if (open && isMobile() && e.key === 'Tab' && window.LabTheme?.trapDialogTab(panel, e)) return;
     if (e.key === 'Escape' && open) {
       e.preventDefault();
       closePanel(true);
@@ -542,9 +548,12 @@
     window.addEventListener('glossopen', function () { if (open) closePanel(false); });
     if (mq.addEventListener) {
       mq.addEventListener('change', function () {
-        if (!isMobile() && open) {
-          panel.style.transform = '';
-        }
+        if (!open) return;
+        const mobile=isMobile();
+        panel.setAttribute('aria-modal',String(mobile));
+        html.classList.toggle('fc-lock',mobile);
+        panel.style.transform = '';
+        panel.style.transition = '';
       });
     }
   }

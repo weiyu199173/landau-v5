@@ -321,3 +321,7 @@ html.fc-open .fc-panel{
 @media (prefers-reduced-motion:reduce){
   .fc-panel, .fc-scrim{ transition:none !important; }
 }
+
+@media screen and (max-width:899px){
+ html.fc-lock,html.fc-lock body{overflow:hidden}
+}

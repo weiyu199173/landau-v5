@@ -26,7 +26,7 @@
  .cover .toc-item .no{position:absolute;top:calc(50% - 34px);left:6px;font:12px monospace;background:#020a17d9;border-radius:8px;padding:3px 6px;color:white}
  .cover .courseMode{display:block;font:600 12px/1.5 system-ui;color:var(--teal);margin-top:6px}
  .cover .toc{column-gap:26px}
- #desk.outlineMode :is(.bar button,aside){display:none}
+ #desk.outlineMode :is(.bar button,#left,#right){display:none}
  #desk.outlineMode .trailer{margin-bottom:18px}
  .outlineSteps button{display:block;text-align:left;width:100%;margin-bottom:10px;min-height:50px}
  #desk.outlineMode[data-view=pair] .trailer{display:none}

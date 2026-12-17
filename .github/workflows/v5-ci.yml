@@ -48,6 +48,7 @@ jobs:
       - run: python3 -m pip install playwright==1.51.0
       - run: python3 -m playwright install --with-deps ${{ matrix.engine }}
       - run: python3 scripts/v5-browser.py ${{ matrix.engine }}
+      - run: python3 tests/v5/aperture-interior-smoke.py ${{ matrix.engine }}
       - if: matrix.engine == 'chromium'
         run: python3 tests/v5/integration-smoke.py
       - if: matrix.engine == 'chromium'

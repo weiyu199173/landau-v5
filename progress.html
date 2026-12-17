@@ -8,9 +8,10 @@
 <link rel="stylesheet" href="sample/assets/base.css">
 <script src="assets/paper.js"></script>
 <link rel="stylesheet" href="assets/paper.css">
-<link rel="stylesheet" href="v5/scene-system.css?release=acd16470c6d3">
-<link rel="stylesheet" href="v5/observatory.css?release=acd16470c6d3">
-<meta name="landau-release" content="acd16470c6d3">
+<link rel="stylesheet" href="notes/notes.css?release=e950775078f7">
+<link rel="stylesheet" href="v5/scene-system.css?release=e950775078f7">
+<link rel="stylesheet" href="v5/observatory.css?release=e950775078f7">
+<meta name="landau-release" content="e950775078f7">
 </head>
 <body data-v5-observatory="progress">
 
@@ -42,7 +43,7 @@
 
 <footer class="foot"><b>从初中到朗道场论</b> · 第二版 · 朱纯 著 · 断网可读</footer>
 
-<script src="notes/store.js?release=acd16470c6d3"></script>
+<script src="notes/store.js?release=e950775078f7"></script>
 <script src="notes/data/manifest.js"></script>
 <script src="notes/data/vol1.js"></script>
 <script src="notes/data/vol2.js"></script>
@@ -149,11 +150,12 @@
         btn.type='button';
         btn.className='pstat '+statusOf(les.id);
         btn.textContent=STATUS[statusOf(les.id)];
-        btn.setAttribute('aria-label','切换 '+les.id+' 的阅读状态');
+        btn.setAttribute('aria-label','切换 '+les.id+' 的阅读状态：'+btn.textContent);
         btn.addEventListener('click',function(){
           var s=cycle(les.id);
           btn.className='pstat '+s;
           btn.textContent=STATUS[s];
+          btn.setAttribute('aria-label','切换 '+les.id+' 的阅读状态：'+btn.textContent);
           renderSummary();
         });
         row.appendChild(btn);
@@ -178,6 +180,6 @@
 </script>
 
 <script src="assets/landau-pack.js"></script>
-<script src="v5/scene-system.js?release=acd16470c6d3" defer></script>
+<script src="v5/scene-system.js?release=e950775078f7" defer></script>
 </body>
 </html>

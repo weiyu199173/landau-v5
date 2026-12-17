@@ -137,28 +137,23 @@
     const prompts=['车向左开，刹车距离会是负数吗？','当时间间隔趋近于零，速度还剩下什么？','一根细线，怎样改变运动的自由度？','乘上一个虚数，平面为什么会旋转？','追着一束光飞行，你会看见什么？','如果电荷现在移动，远处何时知道？','三角形的内角和，能告诉我们空间的形状吗？','把一根弦分成无数段，运动方程会怎样改变？'];
     const hero=document.createElement('section');
     hero.className='premiere';
+    hero.dataset.volume=String(volume);
     hero.innerHTML='<div class="cosmos"></div><canvas aria-hidden="true"></canvas><div class="opening"><div class="series"></div><div class="headline"></div><p></p><div class="launch"><a>开始互动导学 →</a><a>阅读第一节</a><a>章节目录 ↓</a></div></div><button type="button">暂停星轨</button>';
     hero.querySelector('.series').textContent=cover.querySelector('.series').textContent;
     hero.querySelector('.headline').append(title);
     hero.querySelector('p').textContent=prompts[volume-1];
     const links=hero.querySelectorAll('a');
-    // Retain the textbook href as a no-script fallback.
-    let chapter='ch1';
-    cover.querySelectorAll('.toc-ch,.toc-item').forEach(item=>{
-      if(item.classList.contains('toc-ch')){chapter=item.id;return}
+    // Keep separate textbook and classroom links in the chapter catalogue.
+    cover.querySelectorAll('.toc-item').forEach(item=>{
       const key=item.getAttribute('href').match(/^(L[0-7]-\d{2})\.html$/)?.[1];
       if(!key)return;
-      item.href=SITE+'index.html'+courseQuery+'#'+key+'/'+chapter;
       item.dataset.film=String(volume-1);item.dataset.take=key.slice(-2);
-      const tag=document.createElement('span');tag.className='courseMode';
-      tag.textContent=SHORT_COURSES.includes(key)?'互动实验 →':'章节导读 →';
-      item.querySelector('.tt')?.append(tag);
     });
     const style=document.createElement('link');
     style.rel='stylesheet';style.href=SITE+'v4/cinema.css';document.head.append(style);
     const film=document.createElement('script');
     film.src=SITE+'v4/cinema.js';document.head.append(film);
-    links[0].href=first.href;links[1].textContent='本卷导言 ↓';links[1].href='#intro';cover.id='intro';
+    links[0].href=SITE+'index.html'+courseQuery+'#'+first.getAttribute('href').slice(0,-5)+'/'+cover.querySelector('.toc-ch').id;links[1].textContent='本卷导言 ↓';links[1].href='#intro';cover.id='intro';
     links[2].href='#'+cover.querySelector('.toc-ch').id;
     cover.before(hero);
     const canvas=hero.querySelector('canvas'),ctx=canvas.getContext('2d');
@@ -210,8 +205,34 @@
     still.addEventListener?.('change',()=>motion(still.matches));
     new IntersectionObserver(([item])=>{visible=item.isIntersecting;queue()}).observe(hero);
     window.addEventListener('resize',queue);
-    motion(paused);
+    const paperMode=()=>{if(root.dataset.mode==='light'){visible=false;motion(true)}else{visible=true;motion(still.matches)}};
+    window.addEventListener('ld-themechange',paperMode);
+    if(root.dataset.mode==='light')motion(true);else motion(paused);
     if(/^#ch\d+$/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+
+  function mountMobileNav(bar,nav){
+    if(!nav||bar.querySelector('.reader-menu')||!window.matchMedia)return;
+    const media=matchMedia('(max-width:700px)');
+    const marker=document.createComment('reader navigation');
+    const menu=document.createElement('details');
+    const title=document.createElement('summary');
+    menu.className='reader-menu';
+    title.textContent='目录与工具';
+    menu.append(title);
+    nav.before(marker);
+    const move=()=>{
+      menu.open=false;
+      if(media.matches){marker.after(menu);menu.append(nav)}
+      else{marker.after(nav);menu.remove()}
+    };
+    menu.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&menu.open){e.preventDefault();menu.open=false;title.focus()}
+    });
+    menu.addEventListener('click',e=>{if(e.target.closest('a[href]'))menu.open=false});
+    document.addEventListener('pointerdown',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false});
+    if(media.addEventListener)media.addEventListener('change',move);else media.addListener(move);
+    move();
   }
 
   function mount() {
@@ -257,6 +278,15 @@
       });
     }
 
+    if(nav){
+      const here=location.pathname.replace(/\/$/,'/index.html');
+      nav.querySelectorAll('a[aria-current="page"]').forEach(a=>{
+        const target=new URL(a.href,location.href);
+        if(target.origin!==location.origin||target.hash||target.pathname.replace(/\/$/,'/index.html')!==here)
+          a.removeAttribute('aria-current');
+      });
+    }
+    mountMobileNav(bar,nav);
     if (bar.querySelector('.theme-toggle')) return;
     var btn = document.createElement('button');
     btn.type = 'button';
@@ -279,6 +309,18 @@
   else mount();
 
   window.LabTheme = {
+    trapDialogTab: function(panel,e) {
+      const stops=[...panel.querySelectorAll('a[href],button,input,select,textarea,summary,[tabindex]')]
+        .filter(el=>el.tabIndex>=0&&!el.disabled&&el.getClientRects().length&&getComputedStyle(el).visibility==='visible');
+      if(!stops.length)return false;
+      const at=stops.indexOf(document.activeElement);
+      if(at<0||e.shiftKey&&at===0||!e.shiftKey&&at===stops.length-1){
+        e.preventDefault();
+        (e.shiftKey?stops.at(-1):stops[0]).focus();
+        return true;
+      }
+      return false;
+    },
     setMode: function (m) {
       if (m === 'night') root.setAttribute('data-mode', 'night');
       else root.setAttribute('data-mode','light');

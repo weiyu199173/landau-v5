@@ -72,8 +72,10 @@ function mount({paper,course,apply,getReading}){
   if(!lab||!anchor||!h)return;
   original.dataset.fullClassroom=course.key;
   const eyebrow=original.querySelector('.eyebrow');if(eyebrow)eyebrow.textContent=course.book+'　/　'+course.key+'　·　完整互动课堂';
-  const hook=make(doc,'aside');hook.className='v5ClassHook';
-  add(hook,'span','本课要解决的问题');add(hook,'h3',d.question);add(hook,'p',d.why);
+  const hook=make(doc,'section');hook.className='v5ClassHook';
+  add(hook,'span','本课要解决的问题');
+  const question=add(hook,'h3',d.question);question.id=course.key+'-opening-question';
+  hook.setAttribute('aria-labelledby',question.id);add(hook,'p',d.why);
   h.after(hook);
   lab.before(modelHost(doc,d.model,apply,getReading));
   root.LandauClassroomExtra?.mount(course.key,lab);

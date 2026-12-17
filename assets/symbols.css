@@ -100,3 +100,13 @@
 @media (max-width:720px){
   .symbols-page{padding:30px 16px 70px}
 }
+@media screen{
+ .sym-table-region{min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+ .sym-table-region:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+ .sym-table-region .sym-cell button{min-height:44px;min-width:44px;text-align:center}
+ .sym-table-region .symbol-table th{color:var(--ink-2)}
+}
+@media screen and (max-width:720px){
+ .sym-table-region .symbol-table{display:table;min-width:34rem}
+ .sym-table-region .sym-first{white-space:normal}
+}

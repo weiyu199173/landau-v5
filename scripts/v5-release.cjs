@@ -11,7 +11,7 @@ const meta=/<meta name="landau-release" content="[a-f0-9]{12}">\n?/;
 const body=/<body\b[^>]*>/i;
 const resource=/(<(?:script|link|source|track|img|video)\b[^<>]*?\b(?:srcset|src|href|poster)=")([^"]+)(")/gi;
 const theme=/<script data-reader-theme="1" src="\.\.\/assets\/paper\.js(?:\?courses=[a-f0-9]+)?"><\/script>/;
-const sharedScene=/(<(?:script|link)\b[^<>]*?\b(?:src|href)="(?:\.\.\/)?v5\/(?:scene-system\.(?:js|css)|observatory\.css))(?:\?release=[a-f0-9]{12})?/gi;
+const sharedScene=/(<(?:script|link)\b[^<>]*?\b(?:src|href)="(?:\.\.\/)?(?:v5\/(?:scene-system\.(?:js|css)|observatory\.css)|notes\/notes\.css))(?:\?release=[a-f0-9]{12})?/gi;
 const sceneRefs=(html,release='')=>html.replace(sharedScene,(_all,base)=>base+(release?'?release='+release:''));
 const volumeBase=/(<link\b[^<>]*?\bhref="assets\/base\.css)(?:\?release=[a-f0-9]{12})?/gi;
 const baseRefs=(html,release='')=>html.replace(volumeBase,(_all,base)=>base+(release?'?release='+release:''));
@@ -22,7 +22,7 @@ function sitePath(url){
 }
 function hash(value){return createHash('sha256').update(value).digest('hex')}
 function generate(read){
- const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','v4/catalog.js','v4/courses.js','assets/reader-space.css',...homeSky,...classrooms,'v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
+ const home=read('index.html').toString(),paths=new Set(['assets/paper.js','assets/symbols.js','assets/symbols.css','v4/catalog.js','v4/courses.js','assets/reader-space.css','assets/aperture-tokens.css','assets/glossary.js','assets/formula-card.js','assets/formula-card.css',...homeSky,...classrooms,'v5/observatory.css','v5/observatory-orbit.svg','v5/spacetime/media/retarded-light.webm','v5/spacetime/media/retarded-light.vtt','v5/spacetime/media/retarded-light-poster.webp',...volumes.map(dir=>dir+'/assets/base.css'),...volumes.map((_,i)=>'v4/scenes/'+(i+1)+'.svg')]);
  const visit=(_all,prefix,url,suffix)=>{
   const p=sitePath(url);if(p)paths.add(p);
   return prefix+(p??url)+suffix;
@@ -30,7 +30,7 @@ function generate(read){
  const normalized=home.replace(meta,'').replace(resource,visit);
  const hierarchy=indexes.map(p=>[p,baseRefs(sceneRefs(read(p).toString())).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
  const tools=utilities.map(p=>[p,sceneRefs(read(p).toString().replace(meta,'')).replace(/(data\/search-index\.js|store\.js)(?:\?release=[a-f0-9]{12})?(?=")/g,'$1')]);
- for(const p of ['data/search-index.js','notes/store.js'])paths.add(p);
+ for(const p of ['data/search-index.js','notes/store.js','notes/notes.css'])paths.add(p);
  ['sample/assets/katex.css','v5/finale/aperture.ogg','v5/finale/aperture.webm','v5/finale/horizon.webp','v5/finale/horizon-mobile.webp','v5/finale/moon.webp','v5/finale/moon-mobile.webp'].forEach(p=>paths.add(p));
  const assets=Object.fromEntries([...paths].sort().map(p=>[p,hash(read(p))]));
  const release=hash(JSON.stringify([normalized,hierarchy,tools,assets])).slice(0,12);

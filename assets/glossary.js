@@ -48,6 +48,7 @@
     panel.setAttribute('aria-modal', 'false');
     panel.setAttribute('aria-labelledby', 'gloss-panel-title');
     panel.setAttribute('aria-hidden', 'true');
+    panel.inert = true;
     panel.innerHTML =
       '<div class="gloss-handle" aria-hidden="true"><span></span></div>' +
       '<div class="gloss-panel-head">' +
@@ -77,7 +78,7 @@
     bodyEl = panel.querySelector('.gloss-panel-body');
 
     closeBtn.addEventListener('click', function () { closePanel(true); });
-    scrim.addEventListener('click', function () { closePanel(false); });
+    scrim.addEventListener('click', function () { closePanel(true); });
     panel.addEventListener('click', onPanelClick);
     bindDrag();
   }
@@ -160,6 +161,8 @@
     if (!open) previousHash = location.hash.indexOf('#t-') === 0 ? '' : location.hash;
     lastFocus = trigger;
     fillPanel(findItem(trigger.getAttribute('data-term')), trigger);
+    panel.inert = false;
+    panel.setAttribute('aria-modal', String(isMobile()));
     panel.setAttribute('aria-hidden', 'false');
     html.classList.add('gloss-open');
     try {
@@ -174,6 +177,7 @@
     open = true;
     updateHash(trigger.getAttribute('data-term'));
     window.requestAnimationFrame(function () {
+      if (!open) return;
       try { closeBtn.focus({ preventScroll: true }); } catch (e) { closeBtn.focus(); }
     });
   }
@@ -183,6 +187,7 @@
     open = false;
     html.classList.remove('gloss-open');
     html.classList.remove('gloss-lock');
+    panel.inert = true;
     panel.setAttribute('aria-hidden', 'true');
     panel.style.transform = '';
     panel.style.transition = '';
@@ -379,7 +384,7 @@
       drag = null;
       panel.style.transition = '';
       panel.style.transform = '';
-      if (dy > 80) closePanel(false);
+      if (dy > 80) closePanel(true);
     }
     handle.addEventListener('pointerup', end);
     handle.addEventListener('pointercancel', end);
@@ -397,6 +402,7 @@
   }
 
   function onKeydown(e) {
+    if (open && isMobile() && e.key === 'Tab' && window.LabTheme?.trapDialogTab(panel, e)) return;
     if (e.key === 'Escape' && open) {
       e.preventDefault();
       closePanel(true);
@@ -431,10 +437,12 @@
     document.addEventListener('keydown', onKeydown);
     if (mq.addEventListener) {
       mq.addEventListener('change', function () {
-        if (!isMobile() && open) {
-          html.classList.remove('gloss-lock');
-          panel.style.transform = '';
-        }
+        if (!open) return;
+        const mobile=isMobile();
+        panel.setAttribute('aria-modal',String(mobile));
+        html.classList.toggle('gloss-lock',mobile);
+        panel.style.transform = '';
+        panel.style.transition = '';
       });
     }
     openFromHash();

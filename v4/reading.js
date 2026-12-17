@@ -4,6 +4,8 @@ window.LandauReading = function(c){
  const url=c.url+'/'+c.key+'.html', fullText=document.getElementById('fullText');
  let anchor=c.anchor;
  const controls=[...desk.querySelectorAll('[data-read]')];
+ const compact=window.matchMedia?.('(max-width: 600px), (max-height: 440px)') ?? {matches:false};
+ const locateMode=()=>desk.dataset.view==='text'||(compact.matches&&desk.dataset.view!=='pair')?'text':'pair';
  if(!c.ready)desk.querySelector("[data-read=guide]").textContent="互动导学";
  let frame, loaded=false, position=null, revision=0;
  const status=document.createElement('div');
@@ -58,7 +60,7 @@ window.LandauReading = function(c){
   if(!frame){
    frame=document.createElement('iframe');
    frame.title=c.title+' · 教材原文';
-   frame.src=url+'?iv=embed#'+anchor;
+   frame.src=url+'?iv=embed'+(window.location?.protocol==='file:'?'#'+anchor:'');
    frame.onload=()=>{
     if(!frame.isConnected)return;
     let doc;
@@ -81,21 +83,21 @@ window.LandauReading = function(c){
  }
  controls.forEach(b=>b.onclick=()=>view(b.dataset.read));
  fullText.href=url+'#'+anchor;
- document.getElementById('pinText').onclick=()=>view(desk.dataset.view==='text'?'text':'pair',true);
+ document.getElementById('pinText').onclick=()=>view(locateMode(),true);
  desk.onclick=e=>{
   const link=e.target.closest('a');
   if(!e.defaultPrevented&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&
      link&&link!==fullText&&link.id!=='fullText'&&link.target!=='_blank'&&link.getAttribute('href')===url+'#'+anchor){
-   e.preventDefault();view('pair',true);
+   e.preventDefault();view(locateMode(),true);
   }else if(e.target.closest('#term,#derive,#notes'))view('guide');
  };
  // Current-course anchor navigation without rewriting the shareable course route.
  window.LandauReaderNavigate=(id,nextAnchor)=>{
   if(id!==c.key||desk.hidden||typeof nextAnchor!=='string'||!/^s-L[0-7]-\d{2}-\d{2}$/.test(nextAnchor)||!nextAnchor.startsWith('s-'+c.key+'-'))return false;
-  view(desk.dataset.view==='text'?'text':'pair',true,nextAnchor);
+  view(locateMode(),true,nextAnchor);
   return true;
  };
- view(c.ready?'pair':'guide');
+ view(c.ready?(compact.matches?'text':'pair'):'guide');
 };
 
 // Read headings from the same document the student sees. No synthetic quiz scores.

@@ -205,7 +205,7 @@
 @media screen{
  #desk .bar{height:var(--v5-bar)}
  #desk .columns{height:calc(100dvh - var(--v5-header) - var(--v5-bar) - var(--v5-modes))}
- #desk aside{top:calc(var(--v5-header) + var(--v5-bar) + var(--v5-modes))}
+ #desk .columns>:is(#left,#right){top:calc(var(--v5-header) + var(--v5-bar) + var(--v5-modes))}
 }
 @media(prefers-reduced-motion:reduce){
  .v5Veil::before,.v5Veil::after{animation:none}
