@@ -47,14 +47,14 @@
 
 <h2 id="s-L5-07-01">一个量，管住三类现象</h2>
 
-<p>法拉第的定量结论短得惊人：只要穿过回路的<span class="term" data-cat="C" data-term="t-vol06-0081" data-block="5" data-start="20" data-end="23" tabindex="0">磁通量</span>在变，回路里就有<span class="term" data-cat="C" data-term="t-vol06-0115" data-block="5" data-start="31" data-end="34" tabindex="0">电动势</span>；变化越快，电动势越大；磁通不变，哪怕强到把<span class="term" data-cat="C" data-term="t-vol06-0099" data-block="5" data-start="56" data-end="58" tabindex="0">铁芯</span>吸住，电动势也是零。</p>
+<p>取固定回路和固定跨面。<span class="term" data-cat="C" data-term="t-vol06-0081" data-block="5" data-start="20" data-end="23" tabindex="0">磁通量</span>在变，环路的感应<span class="term" data-cat="C" data-term="t-vol06-0115" data-block="5" data-start="31" data-end="34" tabindex="0">电动势</span>便非零；符号由取向和变化的方向共同决定。</p>
 
 <div class="eq" id="eq-6-2-7-01">
-  \[ \mathcal E=\oint_L\mathbf E\cdot\mathrm d\mathbf l=-\frac1c\frac{\mathrm d\Phi_B}{\mathrm dt},\qquad \Phi_B=\int_S\mathbf B\cdot\mathrm d\mathbf A. \]
+  \[ \mathcal E=\oint_L\mathbf E\cdot\mathrm d\mathbf l=-\frac1c\frac{\mathrm d\Phi_B}{\mathrm dt},\qquad \Phi_B=\int_S\mathbf B\cdot\mathrm d\mathbf A\quad(L,S\text{ 固定}). \]
   <span class="no">(6.2.1)</span>
 </div>
 
-<p>式子里没有“导线”“磁铁”“运动”这些词，只有磁通量与它的时间导数。这正是它的力量：磁通变化的原因可以是磁铁动、线圈动、<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="6" data-start="60" data-end="62" tabindex="0">磁场</span>自己变，公式一律照办。法拉第一辈子没能说清“为什么”，但他给出了一条把三类现象装进同一个括号的定量规律。</p>
+<p>固定线圈时，移动磁铁或改变源电流都可使所穿磁通改变。若回路本身也在移动，总电动势还需算载流子随导体运动时的磁力；后一节给出适用的通量公式。</p>
 
 <p>单位核对值得单独写一行。\(\Phi_B\) 是 \(\mathrm{G\cdot cm^2}\)，除以 \(c\) 的 \(\mathrm{cm/s}\)，再除以时间，得到 \(\mathrm{G\cdot cm}\)；而 \(1\ \mathrm G=1\ \mathrm{<span class="term" data-cat="C" data-term="t-vol06-0010" data-block="7" data-start="139" data-end="147" tabindex="0">statV/cm</span>}\)，所以结果是 statV。若漏掉 \(1/c\)，<span class="term" data-cat="C" data-term="t-vol06-0021" data-block="7" data-start="175" data-end="177" tabindex="0">量纲</span>会差一个速度，数值会错 \(3\times10^{10}\) 倍——这是<span class="term" data-cat="C" data-term="t-vol06-0003" data-block="7" data-start="213" data-end="216" tabindex="0">高斯制</span>里最容易犯、也最容易被“数量级看起来还行”掩盖的错误。</p>
 
@@ -63,10 +63,10 @@
   <div class="lab-stage"><svg viewBox="0 0 720 360" role="img" aria-label="磁铁靠近线圈，以及穿过线圈的磁通随距离变化的曲线"></svg></div>
   <div class="lab-controls">
     <div class="ctrl"><label for="s-z">磁铁到线圈的距离 z <output id="o-z">3.0</output> cm</label><input id="s-z" type="range" min="0.5" max="8" step="0.1" value="3" data-dp="1"></div>
-    <div class="ctrl"><label for="s-v">靠近速度 v <output id="o-v">10</output> cm/s</label><input id="s-v" type="range" min="1" max="40" step="1" value="10" data-dp="0"></div>
+    <div class="ctrl"><label for="s-v">靠近速度 v <output id="o-v">10</output> cm/s</label><input id="s-v" type="range" min="0" max="40" step="1" value="10" data-dp="0"></div>
     <div class="readout" id="emf-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边是线圈与正在靠近的磁铁，箭头是速度；右边是穿过线圈的磁通 \(\Phi_B(z)\)，金色标点是当前距离。拖距离：标点沿曲线滑动，曲线越陡的地方（贴近线圈时）斜率越大。拖速度：磁通不变，但 \(\mathrm d\Phi/\mathrm dt=v\,|\mathrm d\Phi/\mathrm dz|\) 按 \(v\) 成比例涨，读数里的电动势跟着涨。磁铁停住（\(v=0\)）时电动势为零，尽管此刻磁通很大。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边是线圈与正在靠近的磁铁，箭头是速度；右边是穿过线圈的磁通 \(\Phi_B(z)\)，金色标点是当前距离。拖距离：标点沿曲线滑动，曲线越陡的地方（贴近线圈时）斜率越大。拖速度：磁通不变，但 \(\mathrm d\Phi/\mathrm dt=v\,|\mathrm d\Phi/\mathrm dz|\) 按 \(v\) 成比例涨，读数里的电动势跟着涨。在这张忽略自感的示意图中，磁铁停住（\(v=0\)）时电动势为零，尽管此刻磁通很大。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-07-02">从一圈回路推到每一点</h2>
@@ -100,7 +100,7 @@
 
 <p>想一个具体<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="18" data-start="5" data-end="6" tabindex="0">场</span>面：条形磁铁 N 极朝线圈，向线圈推近。穿过线圈的磁通在增大。假设感应<span class="term" data-cat="C" data-term="t-vol06-0089" data-block="18" data-start="41" data-end="43" tabindex="0">电流</span>产生的<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="18" data-start="46" data-end="48" tabindex="0">磁场</span>与磁铁同向——也就是把负号改成正号——那么线圈会<em>吸引</em>磁铁，磁铁被加速，靠近得更快，磁通增长更快，感应电流更大，吸力更大。这是一个正反馈：不推它，它自己加速；线圈还在发热。能量从无到有，<span class="term" data-cat="C" data-term="t-vol06-0118" data-block="18" data-start="140" data-end="143" tabindex="0">永动机</span>成了。</p>
 
-<p>取负号（楞次），感应磁场与磁铁反向，磁铁受到排斥。要让它继续靠近，外力必须做正功；这份机械功正好变成回路里的<span class="term" data-cat="C" data-term="t-vol06-0119" data-block="19" data-start="54" data-end="57" tabindex="0">焦耳热</span>。账本对得上，永动机没有出现。</p>
+<p>取负号（楞次），感应磁场与磁铁反向，磁铁受到排斥。要让它继续靠近，外力必须做正功；在纯电阻近似且忽略自感时，这份机械功正好变成回路里的<span class="term" data-cat="C" data-term="t-vol06-0119" data-block="19" data-start="54" data-end="57" tabindex="0">焦耳热</span>。账本对得上，永动机没有出现。</p>
 
 <p>把账写细一点。磁铁以速度 \(v\) 被推近，外力克服斥力做功，功率 \(P_{\text{机}}=F_{\text{外}}v\)；回路发热 \(P_{\text{热}}=\mathcal E^2/R\)。取正号时 \(P_{\text{机}}\) 变负（磁铁对外输出能量），而 \(P_{\text{热}}\) 仍为正，总能量不守恒。这不是“有点别扭”，是硬矛盾。所以负号是能量守恒允许的唯一符号；楞次定律只是它的文字版：感应效应总是反抗引起它的变化。</p>
 
@@ -113,16 +113,16 @@
     <div class="ctrl"><label for="s-vv">磁铁速度（正为靠近） <output id="o-vv">10</output> cm/s</label><input id="s-vv" type="range" min="-30" max="30" step="1" value="10" data-dp="0"></div>
     <div class="readout" id="lenz-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>拖速度滑块穿过零：速度为零时箭头全部消失，感应电流为零；往正方向（靠近）走，线圈上的箭头是一个绕向，磁铁旁边标“斥”；往负方向（远离）走，绕向反转，标“吸”。读数给出感应磁场与磁铁磁场同向还是反向、磁铁受力的方向，以及功率的正负。无论靠近还是远离，磁力总与速度反向，外力总要做正功——这才是负号的物理内容。</p></figcaption>
+  <figcaption class="lab-foot"><p>拖速度滑块穿过零：速度为零时箭头全部消失，感应电流为零；往正方向（靠近）走，线圈上的箭头是一个绕向，磁铁旁边标“斥”；往负方向（远离）走，绕向反转，标“吸”。读数给出感应磁场与磁铁磁场同向还是反向、磁铁受力的方向，以及功率的正负。在这张忽略自感、由外力维持速度的纯电阻示意图中，非零速度时磁力与速度反向，外力做正功——这才是负号的物理内容。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-07-04">动生与感生：同一套<span class="term" data-cat="C" data-term="t-vol06-0120" data-block="24" data-start="9" data-end="13" tabindex="0">通量法则</span></h2>
 
 <p>导体棒在<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="25" data-start="4" data-end="6" tabindex="0">磁场</span>里以速度 \(\mathbf v\) 滑动，棒内<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="25" data-start="30" data-end="32" tabindex="0">电荷</span>跟着走，受<span class="term" data-cat="C" data-term="t-vol06-0121" data-block="25" data-start="37" data-end="41" tabindex="0">洛伦兹力</span> \(\mathbf F=(q/c)\mathbf v\times\mathbf B\)。沿棒积分，得到<span class="term" data-cat="C" data-term="t-vol06-0115" data-block="25" data-start="93" data-end="96" tabindex="0">电动势</span> \(\mathcal E=\dfrac1c\int(\mathbf v\times\mathbf B)\cdot\mathrm d\mathbf l\)。这条路上没有“感应<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="25" data-start="183" data-end="185" tabindex="0">电场</span>”，只有磁场对运动电荷的力，通常叫<span class="term" data-cat="C" data-term="t-vol06-0122" data-block="25" data-start="202" data-end="207" tabindex="0"><em>动生</em>电动势</span>。</p>
 
-<p>换到棒的静止参考系看：磁场在变（棒“看到”的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="26" data-start="22" data-end="23" tabindex="0">场</span>在变），于是由<span class="term" data-cat="T" data-term="t-vol06-0114" data-block="26" data-start="30" data-end="35" tabindex="0">法拉第定律</span>出现<span class="term" data-cat="C" data-term="t-vol06-0086" data-block="26" data-start="37" data-end="41" tabindex="0">涡旋电场</span>，\(\mathcal E=\oint\mathbf E\cdot\mathrm d\mathbf l\)。两种算法给同一个数。这不是两套定律，而是同一件事在两个参考系里的两种记账；把它们拆成互不相干的“动生定律”和“感生定律”，反而要记两遍、还要担心边界情形。</p>
+<p>匀速棒的瞬时静止系与实验室有不同的电<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="26" data-start="22" data-end="23" tabindex="0">场</span>和磁场。即便实验室中是均匀静磁场，棒系也可有一个均匀、静止的电场；不需要磁场随时间变化，也不要求电场有旋度。比较参考系时还须变换仪器和回路状态，不能假定环路电动势数值在各参考系都相同。</p>
 
-<p>通量法则统一了它们：无论磁通变化来自场变还是回路动，\(\mathcal E=-\frac1c\mathrm d\Phi_B/\mathrm dt\) 都成立。严格的拆分要用到 \(\nabla\cdot\mathbf B=0\)（L5-05），拆出来的两项分别对应“感生”和“动生”。做计算时不必拆，直接用<span class="term" data-cat="C" data-term="t-vol06-0008" data-block="27" data-start="154" data-end="156" tabindex="0">通量</span>；只有讨论“力是谁给的”时才需要分清。</p>
+<p>对连续运动或形变的闭合导体回路，令 \(\mathbf u\) 为各回路元的速度。采用一致的环绕与面法向，同一参考系中有 \(\mathcal E=\oint_{L(t)}(\mathbf E+\mathbf u\times\mathbf B/c)\cdot\mathrm d\mathbf l=-c^{-1}\mathrm d\Phi_B/\mathrm dt\)。固定回路取 \(\mathbf u=0\)；运动回路的总导数还包括几何变化，与固定点的场偏导不同。</p>
 
 <p>这里有一个常见的坑：动生电动势里的 \(\mathbf v\) 是<em>导体</em>的速度，不是电荷的热运动速度。导线里电子的随机热运动速度约 \(10^7\ \mathrm{cm/s}\)，方向乱，平均为零，不产生净电动势。若误把热运动速度代进公式，会算出一个巨大且方向随机的“电动势”，与实验完全不符。</p>
 
@@ -145,7 +145,7 @@
   \[ \frac{\mathcal E_2}{\mathcal E_1}=\frac{N_2}{N_1}=\frac{V_2}{V_1}. \]
 </div>
 
-<p>降压、升压全靠<span class="term" data-cat="C" data-term="t-vol06-0128" data-block="33" data-start="7" data-end="9" tabindex="0">匝比</span>，与频率、铁芯材料、导线粗细都无关（理想情形）。功率也得对上：理想变压器不储存能量，\(V_1I_1=V_2I_2\)，所以<span class="term" data-cat="C" data-term="t-vol06-0089" data-block="33" data-start="71" data-end="73" tabindex="0">电流</span>按匝比反着变——升压必降流，降压可升流。这一点是“变压器不能凭空放大功率”的记账方式，也是远距离输电用高压的理由：同样的功率，电压高十倍，电流就小十倍，线路损耗 \(I^2R\) 小一百倍。</p>
+<p>降压、升压全靠<span class="term" data-cat="C" data-term="t-vol06-0128" data-block="33" data-start="7" data-end="9" tabindex="0">匝比</span>，与频率、铁芯材料、导线粗细都无关（理想情形）。功率也得对上：理想变压器无损，这里的稳态交流用同相有效值写功率：\(V_1I_1=V_2I_2\)，所以<span class="term" data-cat="C" data-term="t-vol06-0089" data-block="33" data-start="71" data-end="73" tabindex="0">电流</span>按匝比反着变——升压必降流，降压可升流。这一点是“变压器不能凭空放大功率”的记账方式，也是远距离输电用高压的理由：同样的功率，电压高十倍，电流就小十倍，线路损耗 \(I^2R\) 小一百倍。</p>
 
 <figure class="lab" id="fig-trans">
   <div class="lab-head"><span class="fig-no">图 2-03</span><h3>匝比决定电压比：\(V_2/V_1=N_2/N_1\)</h3></div>
@@ -168,7 +168,7 @@
   \[ \mathbf E=-\nabla\phi-\frac1c\frac{\partial\mathbf A}{\partial t}. \]
 </div>
 
-<p>多出来的 \(-\frac1c\partial_t\mathbf A\) 就是涡旋部分，它沿<span class="term" data-cat="C" data-term="t-vol06-0088" data-block="39" data-start="46" data-end="50" tabindex="0">闭合回路</span>的积分给出<span class="term" data-cat="C" data-term="t-vol06-0115" data-block="39" data-start="55" data-end="58" tabindex="0">电动势</span>；\(-\nabla\phi\) 那部分沿闭合回路积分为零，仍然对应“<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="39" data-start="93" data-end="95" tabindex="0">电荷</span>发出的”静电场。L5-11 会把 \(\mathbf A\) 与<span class="term" data-cat="C" data-term="t-vol06-0130" data-block="39" data-start="127" data-end="132" tabindex="0">规范自由度</span>展开；这里只要知道：感应现象没有推翻电势，只是把它降级为“静电场那部分的势”。</p>
+<p>含 \(\partial_t\mathbf A\) 的那一项可给出非零环流，梯度项沿<span class="term" data-cat="C" data-term="t-vol06-0088" data-block="39" data-start="46" data-end="50" tabindex="0">闭合回路</span>的积分为零。但 \(\mathbf A\) 和 \(\phi\) 都有<span class="term" data-cat="C" data-term="t-vol06-0130" data-block="39" data-start="127" data-end="132" tabindex="0">规范自由度</span>，不能在任意规范中把两项分别唯一归给某类源。L5-11 会展开矢势与规范的关系。</p>
 
 <div class="wrong">
   <span class="tag">“电动势是力，单位是牛顿”</span>

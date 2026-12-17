@@ -181,7 +181,7 @@
     <div class="ctrl"><label for="s-B20">磁场 B <output id="o-B20">100</output> statV/cm</label><input id="s-B20" type="range" min="0" max="150" step="5" value="100" data-dp="0"></div>
     <div class="readout" id="lag-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>左边两根柱：青柱是 \(\mathcal L=(E^{2}-B^{2})/8\pi\)，会变号；金柱是能量密度 \(u=(E^{2}+B^{2})/8\pi\)，恒为正。右边是 E–B 平面，金色对角线是 \(\mathcal L=0\) 的<span class="term" data-cat="C" data-term="t-vol06-0251" data-block="41" data-start="121" data-end="123" tabindex="0">零场</span>线，红点跟着两个滑块走。拖到对角线上：\(\mathcal L\) 归零，但金柱仍然很高——平面波有能量，只是拉格朗日密度恰好相消。两柱单位都是 erg/cm³。</p></figcaption>
+  <figcaption class="lab-foot"><p>左边两根柱：青柱是 \(\mathcal L=(E^{2}-B^{2})/8\pi\)，会变号；金柱是能量密度 \(u=(E^{2}+B^{2})/8\pi\)，恒为正。右边是 E–B 平面，金色对角线只标出 \(\mathcal L=0\)，不能单凭等幅断言 \(\mathbf E\cdot\mathbf B=0\) 或场为零。红点跟着两个滑块走。拖到对角线上：\(\mathcal L\) 归零，但金柱仍然很高——平面波有能量，只是拉格朗日密度恰好相消。两柱单位都是 erg/cm³。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-20-06">数值算例</h2>
@@ -214,7 +214,7 @@
 
 <p><b>能流：</b>\(S=\dfrac{c}{4\pi}E^{2}=\dfrac{2.998\times10^{10}\times2.500\times10^{3}}{12.57}=5.96\times10^{12}\ \mathrm{erg/(cm^{2}\cdot s)}\)。</p>
 
-<p><b>量纲：</b>\(E^{2}/8\pi\) 与 \(B^{2}/8\pi\) 都是 erg/cm³，相减仍是同量纲，所以 \(\mathcal L=0\) 是两个同量纲量精确相消，不是量纲错。<b>特例检查：</b>\(E=B\) 恒有 \(\mathcal L=0\)（<span class="term" data-cat="C" data-term="t-vol06-0251" data-block="51" data-start="125" data-end="127" tabindex="0">零场</span>）；\(u\) 里两项相加，\(u=E^{2}/4\pi\neq0\)。<b>适用条件：</b>真空平面波，\(E\perp B\)、\(E=B\)。<b>要点：</b>\(\mathcal L\) 与 \(u\) 差一个 \(B^{2}\) 项的符号，不能把 \(\mathcal L\) 当能量密度。真正的能量密度要从<span class="term" data-cat="C" data-term="t-vol06-0050" data-block="51" data-start="274" data-end="278" tabindex="0">能动张量</span> \(T^{00}\) 读，下一课会说清。</p>
+<p><b>量纲：</b>\(E^{2}/8\pi\) 与 \(B^{2}/8\pi\) 都是 erg/cm³，相减仍是同量纲，所以 \(\mathcal L=0\) 是两个同量纲量精确相消，不是量纲错。<b>特例检查：</b>\(E=B\) 恒有 \(\mathcal L=0\)，但还需 \(\mathbf E\perp\mathbf B\) 才有非零的零型场（参见术语 <span class="term" data-cat="C" data-term="t-vol06-0251" data-block="51" data-start="125" data-end="127" tabindex="0">零场</span>）；\(u\) 里两项相加，\(u=E^{2}/4\pi\neq0\)。<b>适用条件：</b>真空平面波，\(E\perp B\)、\(E=B\)。<b>要点：</b>\(\mathcal L\) 与 \(u\) 差一个 \(B^{2}\) 项的符号，不能把 \(\mathcal L\) 当能量密度。真正的能量密度要从<span class="term" data-cat="C" data-term="t-vol06-0050" data-block="51" data-start="274" data-end="278" tabindex="0">能动张量</span> \(T^{00}\) 读，下一课会说清。</p>
 
 <div class="wrong">
   <span class="tag">场项符号写反</span>
@@ -259,7 +259,7 @@
     <p>错在把<span class="term" data-cat="C" data-term="t-vol06-0260" data-block="67" data-start="3" data-end="9" tabindex="0">拉格朗日密度</span>当能量密度。\(\mathcal L\propto E^{2}-B^{2}\)，能量密度 \(u\propto E^{2}+B^{2}\)，差一个 \(B^{2}\) 项的符号。</p>
     <p><b>数字：</b>\(E_{0}=B_{0}=50\ \mathrm{<span class="term" data-cat="C" data-term="t-vol06-0010" data-block="68" data-start="29" data-end="37" tabindex="0">statV/cm</span>}\) 时 \(\mathcal L=0\)，但 \(u=1.99\times10^{2}\ \mathrm{erg/cm^{3}}\)、能流 \(S=5.96\times10^{12}\ \mathrm{erg/(cm^{2}\cdot s)}\)，都不是零。</p>
     <p><b>正确读法：</b>能量密度与能流来自<span class="term" data-cat="C" data-term="t-vol06-0050" data-block="69" data-start="14" data-end="18" tabindex="0">能动张量</span> \(T^{\mu\nu}\)（L5-21），\(T^{00}=(E^{2}+B^{2})/8\pi\)。\(\mathcal L\) 只决定动力学方程，不直接是能量。</p>
-    <p><b>更深一层：</b>对<span class="term" data-cat="C" data-term="t-vol06-0251" data-block="70" data-start="6" data-end="8" tabindex="0">零场</span>（平面波），\(\mathcal L=0\) 恰好是“<span class="term" data-cat="C" data-term="t-vol06-0049" data-block="70" data-start="35" data-end="38" tabindex="0">作用量</span>对整体缩放 \(A\to\lambda A\) 不变”的表现，与能量是否为零无关。</p>
+    <p><b>更深一层：</b>平面波是非零的零型场：两个不变量都为零，能量密度却为正。缩放势会改变其场强和能量，不能当作规范变换；密度恰好为零也不意味着一般作用量具有缩放对称性。</p>
   </div></details>
 </div>
 

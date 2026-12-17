@@ -109,7 +109,7 @@
   <span class="no">(6.4.17)</span>
 </div>
 
-<p>令 \(\theta\) 为 \(\mathbf n\) 与 \(\mathbf v\) 的夹角。\(\beta\ll1\) 时分母趋近 1，回到 L5-18 的 \(\sin^{2}\theta\) 偶极图样——两个胖瓣，前后对称。\(\beta\to1\) 时，分母里的</p>
+<p>令 \(\theta\) 为 \(\mathbf n\) 与 \(\mathbf v\) 的夹角。\(\beta\ll1\) 时分母趋近 1，回到 L5-18 的偶极图样 \(\sin^{2}\Theta\)，这里 \(\Theta\) 是观察方向与加速度的夹角，不是一般的速度夹角 \(\theta\)。\(\beta\to1\) 时，分母里的</p>
 
 <div class="eq" id="eq-6-4-23-06">
   \[ 1-\beta\cos\theta\;\approx\;\frac{1}{2\gamma^{2}}+\frac{\theta^{2}}{2} \]
@@ -117,9 +117,9 @@
 
 <p>在 \(\theta=0\) 取最小值 \(1/(2\gamma^{2})\)，在 \(\theta\sim1\) 取 \(\sim1\)。五次方在分母，意味着偏出 \(1/\gamma\) 之后就被猛烈压低。</p>
 
-<p>定量感：轴上因子是 \((2\gamma^{2})^{5}\)，\(\theta=1/\gamma\) 处是 \((\gamma^{2})^{5}\)，两者差 \(2^{5}=32\) 倍。强度降到峰值 \(1/32\) 的特征角由 \(1-\beta\cos\theta=2/(2\gamma^{2})\) 给出 \(\theta\approx1/\gamma\)。</p>
+<p>定量感：轴上因子是 \((2\gamma^{2})^{5}\)，\(\theta=1/\gamma\) 处是 \((\gamma^{2})^{5}\)，两者差 \(2^{5}=32\) 倍。这个 32 倍只比较分母的增强因子，不是完整角分布的强度比；分子也随角度变，并且可以为零。在圆轨道平面内，横向加速有节点 \(\theta=\arccos\beta\approx1/\gamma\)。</p>
 
-<p>机制不在频率变换里，而在<span class="term" data-cat="C" data-term="t-vol06-0280" data-block="23" data-start="12" data-end="16" tabindex="0">时间压缩</span>。观察者看到的是<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="23" data-start="24" data-end="26" tabindex="0">电荷</span>在一段极短的<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="23" data-start="32" data-end="34" tabindex="0">推迟</span>时间里发出的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="23" data-start="40" data-end="41" tabindex="0">场</span>，“挤”进一段极短的观测时间：\(\mathrm dt=(1-\beta\cos\theta)\,\mathrm dt'\)。\(\beta\to1\) 且 \(\theta\) 小时，压缩因子 \(\sim1/(2\gamma^{2})\)，功率被放大到 \((1-\beta\cos\theta)^{-5}\)，同时脉冲变短、谱变宽。<span class="term" data-cat="T" data-term="t-vol06-0281" data-block="23" data-start="210" data-end="215" tabindex="0">多普勒频移</span>是同一个因子的另一面，但“为什么都朝前”这个方向性问题，来自这个压缩因子，不是来自频移本身。</p>
+<p>机制不在频率变换里，而在<span class="term" data-cat="C" data-term="t-vol06-0280" data-block="23" data-start="12" data-end="16" tabindex="0">时间压缩</span>。观察者看到的是<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="23" data-start="24" data-end="26" tabindex="0">电荷</span>在一段极短的<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="23" data-start="32" data-end="34" tabindex="0">推迟</span>时间里发出的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="23" data-start="40" data-end="41" tabindex="0">场</span>，“挤”进一段极短的观测时间：\(\mathrm dt=(1-\beta\cos\theta)\,\mathrm dt'\)。\(\beta\to1\) 且 \(\theta\) 小时，压缩因子 \(\sim1/(2\gamma^{2})\)。观测时间下 \(r^2\mathbf S\cdot\mathbf n\) 的分母为六次方；乘上 \(\mathrm dt/\mathrm dt'=1-\beta\cos\theta\) 改按源时间计，才得到 (6.4.17) 的五次方。<span class="term" data-cat="T" data-term="t-vol06-0281" data-block="23" data-start="210" data-end="215" tabindex="0">多普勒频移</span>是同一个因子的另一面，但“为什么都朝前”这个方向性问题，来自这个压缩因子，不是来自频移本身。</p>
 
 <figure class="lab" id="fig-beam">
   <div class="lab-head"><span class="fig-no">图 4-13</span><h3>越接近光速，辐射越挤进前方一个 1/γ 的锥</h3></div>
@@ -128,7 +128,7 @@
     <div class="ctrl"><label for="s-gam">洛伦兹因子 γ 的指数 <output id="o-gam">3.00</output></label><input id="s-gam" type="range" min="0.03" max="3" step="0.01" value="1.29" data-dp="2"></div>
     <div class="readout" id="beam-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>极坐标图是 \(\mathrm dP/\mathrm d\Omega\) 在轨道平面内的截面，径向取对数（六个数量级），电荷在圆心，朝右运动；三个灰色圆环依次是峰值的 \(10^{0}\)、\(10^{-2}\)、\(10^{-4}\)。拖滑块让 \(\gamma\) 变大：前瓣越来越尖，最后缩成贴着右轴的一根针；金色两条线标出 \(\pm1/\gamma\) 的锥边。右侧三根柱子给出轴上、\(\theta=1/\gamma\)、\(\theta=90^\circ\) 三处的强度，长度按对数算——轴上与侧向的差距可以到十几个数量级，<span class="term" data-cat="C" data-term="t-vol06-0013" data-block="25" data-start="269" data-end="271" tabindex="0">线性</span>坐标根本画不出来。</p></figcaption>
+  <figcaption class="lab-foot"><p>极坐标图是 \(\mathrm dP/\mathrm d\Omega\) 在轨道平面内的截面，径向取对数（六个数量级），电荷在圆心，朝右运动；三个灰色圆环依次是峰值的 \(10^{0}\)、\(10^{-2}\)、\(10^{-4}\)。拖滑块让 \(\gamma\) 变大：前瓣越来越尖，最后缩成贴着右轴的一根针；金色两线标出 \(\pm1/\gamma\) 的特征角，不是统一强度边界；轨道平面节点在 \(\pm\arccos\beta\)。右侧三根柱子给出轴上、\(\theta=1/\gamma\)、\(\theta=90^\circ\) 三处的强度，长度按对数算——轴上与侧向的差距可以到十几个数量级，<span class="term" data-cat="C" data-term="t-vol06-0013" data-block="25" data-start="269" data-end="271" tabindex="0">线性</span>坐标根本画不出来。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-23-04">总功率：相对论<span class="term" data-cat="T" data-term="t-vol06-0245" data-block="26" data-start="7" data-end="12" tabindex="0">拉莫尔公式</span></h2>
@@ -162,7 +162,7 @@
 
 <h2 id="s-L5-23-05"><span class="term" data-cat="C" data-term="t-vol06-0242" data-block="34" data-start="0" data-end="4" tabindex="0">同步辐射</span>：一台机器里的三个数</h2>
 
-<p>电子在均匀<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="35" data-start="5" data-end="7" tabindex="0">磁场</span>中做螺旋运动。设 \(\mathbf B\perp\mathbf v\)，横向加速度由<span class="term" data-cat="C" data-term="t-vol06-0121" data-block="35" data-start="50" data-end="54" tabindex="0">洛伦兹力</span>提供：\(m\gamma a=eBv/c\approx eBc\)（\(\beta\approx1\)），故 \(a=eB/(\gamma m)\)。代进上面的（ii）：</p>
+<p>电子一般在均匀<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="35" data-start="5" data-end="7" tabindex="0">磁场</span>中做螺旋运动；此处选垂直情形 \(\mathbf B\perp\mathbf v\)，轨道为圆，横向加速度由<span class="term" data-cat="C" data-term="t-vol06-0121" data-block="35" data-start="50" data-end="54" tabindex="0">洛伦兹力</span>提供：\(m\gamma a=|e|Bv/c\approx |e|B\)（\(\beta\approx1\)），故 \(a=eB/(\gamma m)\)。代进上面的（ii）：</p>
 
 <div class="eq" id="eq-6-4-23-08">
   \[ P=\frac{2e^{4}B^{2}\gamma^{2}}{3m^{2}c^{3}}. \]
@@ -177,13 +177,13 @@
 
 <p>（这里的 \(\rho\) 是几何半径，不是<span class="term" data-cat="C" data-term="t-vol06-0141" data-block="37" data-start="22" data-end="26" tabindex="0">电荷密度</span>，见卷首符号表。同一个字母在不同节里意思不同，读公式先看定义式。）</p>
 
-<p>谱为什么宽：把单个电子的辐射看成一系列极短脉冲，间隔是回旋周期 \(T_{B}=2\pi/\omega_{B}\)，脉冲宽度被<span class="term" data-cat="C" data-term="t-vol06-0241" data-block="38" data-start="63" data-end="65" tabindex="0">聚束</span>压缩到 \(\sim T_{B}/\gamma^{3}\)。脉冲越窄、谱越宽。傅里叶变换给特征角频率</p>
+<p>谱为什么宽：把单个电子的辐射看成一系列极短脉冲，间隔是相对论回旋周期 \(T_{\rm orbit}=2\pi\gamma/\omega_{B}\)，脉冲宽度被<span class="term" data-cat="C" data-term="t-vol06-0241" data-block="38" data-start="63" data-end="65" tabindex="0">聚束</span>压缩到 \(\sim T_{\rm orbit}/\gamma^{3}\)。脉冲越窄、谱越宽。傅里叶变换给特征角频率</p>
 
 <div class="eq" id="eq-6-4-23-10">
   \[ \omega_{c}=\frac{3}{2}\gamma^{2}\omega_{B},\qquad \omega_{B}=\frac{eB}{mc}. \]
 </div>
 
-<p>\(\omega_{c}\) 以上按 \(\exp(-\omega/\omega_{c})\) 衰减；\(\omega\ll\omega_{c}\) 处谱近似 \(\propto\omega^{1/3}\)；\(\omega\sim\omega_{c}\) 附近达到峰值。这就是“宽而连续”的来源——不是一条线，而是一片，从 \(\omega_{B}\) 一直铺到 \(\omega_{c}\) 以外。</p>
+<p>\(\omega_{c}\) 以上按 \(\exp(-\omega/\omega_{c})\) 衰减；\(\omega\ll\omega_{c}\) 处谱近似 \(\propto\omega^{1/3}\)；标准角积分谱按 \(\omega/\omega_c\) 作横轴时峰值约在 \(0.29\omega_c\)。理想周期轨道的谱由回旋基频及其谐波组成；高相对论阶数很密时用连续包络近似，\(\omega_c\) 不是截止。</p>
 
 <p>为什么它能当光源：把电子能量提高一倍，\(\omega_{c}\propto\gamma^{2}\propto E^{2}\)，临界能量涨四倍。配上<span class="term" data-cat="C" data-term="t-vol06-0283" data-block="40" data-start="74" data-end="77" tabindex="0">插入件</span>（<span class="term" data-cat="C" data-term="t-vol06-0284" data-block="40" data-start="78" data-end="81" tabindex="0">波荡器</span>）的周期磁场，就能把谱调到需要的波段。全世界同步辐射装置的设计，很大程度上就是在解这条标度律：要更硬的 X 射线，就得更高的能量，也得更大的环。</p>
 
@@ -230,7 +230,7 @@
    \hbar\omega_{c}=1.055\times10^{-27}\times1.01\times10^{18}=1.07\times10^{-9}\ \mathrm{erg}=0.67\ \mathrm{keV}. \]
 </div>
 
-<p><b>锥角：</b>\(1/\gamma=5.1\times10^{-4}\ \mathrm{rad}=0.029^{\circ}\)；强度降到峰值 \(1/32\) 的角 \(1/\gamma=5.1\times10^{-4}\ \mathrm{rad}\)。</p>
+<p><b>锥角：</b>\(1/\gamma=5.1\times10^{-4}\ \mathrm{rad}=0.029^{\circ}\)，为聚束的特征半角，不是统一的峰值下降阈值。</p>
 
 <p><b><span class="term" data-cat="C" data-term="t-vol06-0021" data-block="51" data-start="0" data-end="2" tabindex="0">量纲</span>：</b>\(e^{4}B^{2}\gamma^{2}/(m^{2}c^{3})\) 为 \(\mathrm{(erg^{2}cm^{2})\cdot G^{2}/(g^{2}\cdot cm^{3}/s^{3})}\)，用 \(\mathrm{G^{2}=erg^{2}/cm^{4}}\) 化简得 \(\mathrm{erg/s}\)；\(\rho=\gamma mc^{2}/(eB)\) 为 \(\mathrm{erg/dyn=cm}\)。<b>特例检查：</b>\(B\to2B\)，\(\rho\) 减半、\(P\) 升四倍、\(\Delta E\propto P\rho\) 升两倍；能量加倍，\(\gamma^{2}\) 升四倍、\(P\) 升四倍、\(\rho\) 加倍、\(\Delta E\) 升八倍（\(\Delta E\propto\gamma^{3}\)，与工程经验一致）。<b>适用条件：</b>\(\beta\approx1\)、\(\mathbf B\perp\mathbf v\)、量子修正可忽略（\(\hbar\omega_{c}\ll E\)：\(0.67\ \mathrm{keV}\ll1\ \mathrm{GeV}\)）。<b>要点：</b>\(1\ \mathrm{GeV}\)、\(1\ \mathrm T\) 的机器每圈只丢约 \(27\ \mathrm{keV}\)（相对损失 \(2.7\times10^{-5}\)），这正是“低能环机”可行的原因；能量升到 \(10\ \mathrm{GeV}\)，同样磁场下损失升到约 \(27\ \mathrm{MeV}/\)圈，就必须造大半径环。</p>
 
@@ -243,7 +243,7 @@
    =1.13\times10^{8}\ \mathrm{statA}=\frac{1.13\times10^{8}}{2.998\times10^{9}}\ \mathrm A=3.8\times10^{-2}\ \mathrm A. \]
 </div>
 
-<p><b>角分布对比：</b>\(\theta=0\) 与 \(\theta=1/\gamma\) 的 \(\mathrm dP/\mathrm d\Omega\) 之比为 \((1-\beta\cos(1/\gamma))^{5}/(1-\beta)^{5}\approx2^{5}=32\)。</p>
+<p><b>角分布对比：</b>仅比较增强分母，轴上约比 \(\theta=1/\gamma\) 大 32 倍；完整轨道平面角分布还乘 \((\cos\theta-\beta)^2\)，因此 \(\theta=\arccos\beta\) 处是节点。</p>
 
 <p><b>量纲：</b>\(Ne/T\) 为 \(\mathrm{statC/s=statA}\)；\(1\ \mathrm A=2.998\times10^{9}\ \mathrm{statA}\)。<b>特例检查：</b>\(N\) 加倍，\(I\) 与总功率都加倍；若改为 \(100\ \mathrm{mA}\)，总辐射约 \(2.6\ \mathrm{kW}\)。<b>适用条件：</b>忽略束团内电子之间的相干增强。相干同步辐射要求束团长度小于波长，这里 \(\lambda_{c}=2\pi c/\omega_{c}\approx1.9\times10^{-7}\ \mathrm{cm}\)，普通束团远长于此，故各电子辐射不相干、功率可<span class="term" data-cat="C" data-term="t-vol06-0013" data-block="55" data-start="303" data-end="305" tabindex="0">线性</span>相加。<b>要点：</b>几十毫安的束流就能产生千瓦级同步辐射，这正是同步辐射光源“亮度极高”的来源；也说明存储环必须用射频腔不断补回 \(\Delta E\)，否则电子在毫秒内就损失掉全部能量。</p>
 
@@ -268,10 +268,10 @@
 <div class="ex">
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(\mathrm dP/\mathrm d\Omega\) 的<span class="term" data-cat="C" data-term="t-vol06-0240" data-block="65" data-start="37" data-end="41" tabindex="0">聚束因子</span>出发，证明 \(\beta\to1\) 时辐射集中在 \(\theta\lesssim1/\gamma\) 的锥内，并估计锥外（大角度区）的衰减幂次。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>角分布 \(\propto(1-\beta\cos\theta)^{-5}\)。小角展开 \(\cos\theta\approx1-\theta^{2}/2\)，得 \(1-\beta\cos\theta\approx(1-\beta)+\beta\theta^{2}/2\approx\frac{1}{2\gamma^{2}}+\frac{\theta^{2}}{2}\)。</p>
-    <p><b>锥内：</b>\(\theta\ll1/\gamma\) 时该量与 \(\theta\) 无关，都是 \(\sim1/(2\gamma^{2})\)，角分布近似“平顶”。</p>
-    <p><b>锥外：</b>\(\theta\gg1/\gamma\) 时 \(1-\beta\cos\theta\approx\theta^{2}/2\)，角分布 \(\propto(2/\theta^{2})^{5}\propto\theta^{-10}\)。若同时把分子里的 \(\mathbf n-\boldsymbol\beta\) 近似成 \(\mathbf n\)，就进一步退化成经典的 \(\sin^{2}\theta\) 型；但锥外快速衰减的主因是这个 \(\theta^{-10}\) 的分母。</p>
-    <p><b>强度降到峰值 \(1/32\) 的角：</b>令 \(1-\beta\cos\theta=2(1-\beta)\)，得 \(\cos\theta=2-1/\beta\)，小角下 \(\theta\approx1/\gamma\)。</p>
+    <p>以下先比较角分布的分母因子 \((1-\beta\cos\theta)^{-5}\)，不是完整强度。小角展开 \(\cos\theta\approx1-\theta^{2}/2\)，得 \(1-\beta\cos\theta\approx(1-\beta)+\beta\theta^{2}/2\approx\frac{1}{2\gamma^{2}}+\frac{\theta^{2}}{2}\)。</p>
+    <p><b>锥内：</b>\(\theta\ll1/\gamma\) 时该量与 \(\theta\) 无关，都是 \(\sim1/(2\gamma^{2})\)，分母因子近似常量，但真实强度还取决于分子与截面。</p>
+    <p><b>锥外：</b>\(\theta\gg1/\gamma\) 时 \(1-\beta\cos\theta\approx\theta^{2}/2\)，分母的倒数在 \(1/\gamma\ll\theta\ll1\) 时按 \(\theta^{-10}\) 变化；真实幂次还要乘分子的角依赖，不能把这一幂次当所有方向的强度。</p>
+    <p><b>分母增强因子降到轴上 \(1/32\) 的角：</b>令 \(1-\beta\cos\theta=2(1-\beta)\)，得 \(\cos\theta=2-1/\beta\)，小角下 \(\theta\approx1/\gamma\)。</p>
   </div></details>
 </div>
 
@@ -998,22 +998,31 @@
     el('text', {x:CX+RM+4, y:CY-16, 'font-size':'9.5', fill:'#7c7566', text:'θ=0'}, gBase);
 
     function v(th, b){
-      var c = Math.cos(th);
-      var d = 1 - b*c;
-      return (c-b)*(c-b)/(d*d*d*d*d);
+      var a = 2 * Math.sin(th/2)**2;
+      var d = (1-b) + b*a;
+      var numerator = (1-b)-a;
+      return numerator*numerator / d**5;
     }
     function rmap(val, vmax){
       var q = 1 + lg(Math.max(val, 1e-12)/vmax)/DEC;
       return RM*Math.max(0, Math.min(1.001, q));
     }
     function path(b, stroke, dash, op){
-      var vmax = v(0, b), d = '', i, th, rr;
-      for(i=0;i<=360;i++){
-        th = 2*Math.PI*i/360;
-        rr = rmap(v(th, b), vmax);
-        d += (i ? 'L' : 'M') + (CX+rr*Math.cos(th)).toFixed(1) + ' ' + (CY-rr*Math.sin(th)).toFixed(1);
+      var vmax = v(0,b), d='', i;
+      var angles = Array.from({length:721}, (_,j)=>2*Math.PI*j/720);
+      var gam = 1/Math.sqrt((1-b)*(1+b));
+      var edge = Math.min(Math.PI, 8/gam), node = Math.acos(b);
+      for(i=1;i<=240;i++){
+        var a = edge*i/240;
+        angles.push(a,2*Math.PI-a);
       }
-      return d + 'Z';
+      angles.push(node,2*Math.PI-node);
+      angles.sort((a,b)=>a-b);
+      angles.forEach(function(th,j){
+        var rr = rmap(v(th,b),vmax);
+        d += (j ? 'L' : 'M') + (CX+rr*Math.cos(th)).toFixed(2) + ' ' + (CY-rr*Math.sin(th)).toFixed(2);
+      });
+      return d+'Z';
     }
 
     function draw(){
@@ -1047,7 +1056,8 @@
       document.getElementById('beam-read').innerHTML =
         'γ = <b>' + num(gam,3) + '</b>　β = <b>' + num(b,6) + '</b>' +
         '　1/γ = <b>' + sci(1/gam,2) + '</b> rad = ' + num((1/gam)*180/Math.PI,3) + '°' +
-        '　强度降至峰值 1/32 的角 1/γ = ' + sci(1/gam,2) + ' rad' +
+        '　轨道面节点 acos(β) = ' + sci(Math.acos(b),2) + ' rad' +
+        '　I(1/γ)/I(0) = <b>' + sci(vh/vmax,2) + '</b>' +
         '　轴上/侧向 = <b>' + sci(vmax/v90,2) + '</b>';
     }
     L.bind('s-gam', draw);

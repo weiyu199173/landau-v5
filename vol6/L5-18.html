@@ -50,14 +50,14 @@
 
 <h2 id="s-L5-18-01">\(1/r\) 从<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="4" data-start="9" data-end="11" tabindex="0">推迟</span>的时刻里掉出来</h2>
 
-<p>取一个尺寸远小于波长 \(\lambda\) 的源，观测点很远，\(r\gg\lambda\)。把<span class="term" data-cat="C" data-term="t-vol06-0154" data-block="5" data-start="49" data-end="52" tabindex="0">推迟势</span>按 \(1/r\) 展开。标势的第一项带<span class="term" data-cat="C" data-term="t-vol06-0045" data-block="5" data-start="72" data-end="75" tabindex="0">偶极矩</span>在推迟时刻的投影，矢量势的第一项带偶极矩的一阶时间导数：</p>
+<p>取一个尺寸 \(L\) 远小于波长 \(\lambda\) 的源，观测点很远，\(kr\gg1\)（\(k=\omega/c\)）且 \(r\gg L\)。把<span class="term" data-cat="C" data-term="t-vol06-0154" data-block="5" data-start="49" data-end="52" tabindex="0">推迟势</span>按 \(1/r\) 展开。标势的第一项带<span class="term" data-cat="C" data-term="t-vol06-0045" data-block="5" data-start="72" data-end="75" tabindex="0">偶极矩</span>在推迟时刻的投影，矢量势的第一项带偶极矩的一阶时间导数：</p>
 
 <div class="eq" id="eq-6-3-18-02">
-  \[ \varphi\approx\frac{\mathbf p(t-r/c)\cdot\hat{\mathbf n}}{r^{2}}+\cdots,\qquad
+  \[ \varphi\approx\left[\frac{\mathbf p\cdot\hat{\mathbf n}}{r^{2}}+\frac{\dot{\mathbf p}\cdot\hat{\mathbf n}}{c\,r}\right]_{t-r/c}+\cdots,\qquad
      \mathbf A\approx\frac{\dot{\mathbf p}(t-r/c)}{c\,r}+\cdots. \]
 </div>
 
-<p>注意两件的幂次不一样：\(\varphi\) 领头是 \(1/r^{2}\)，\(\mathbf A\) 领头是 \(1/r\)。这不是笔误。标势的偶极项来自正负<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="6" data-start="81" data-end="83" tabindex="0">电荷</span>的零点抵消，剩下的就是 \(1/r^{2}\)；矢量势没有这种抵消，<span class="term" data-cat="C" data-term="t-vol06-0214" data-block="6" data-start="117" data-end="120" tabindex="0">电流元</span>直接给 \(1/r\)。</p>
+<p>注意推迟时间和距离分母都要展开。就振荡的电偶极部分而言，\(\varphi\) 与 \(\mathbf A\) 均含 \(1/r\) 项。正负<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="6" data-start="81" data-end="83" tabindex="0">电荷</span>的总量相消，并没有令推迟修正 \(\hat{\mathbf n}\cdot\dot{\mathbf p}/(cr)\) 消失；标势还有一个近区项 \(1/r^{2}\)；矢量势没有这种抵消，<span class="term" data-cat="C" data-term="t-vol06-0214" data-block="6" data-start="117" data-end="120" tabindex="0">电流元</span>直接给 \(1/r\)。</p>
 
 <p><span class="term" data-cat="C" data-term="t-vol06-0004" data-block="7" data-start="0" data-end="2" tabindex="0">电场</span>是</p>
 
@@ -65,7 +65,7 @@
   \[ \mathbf E=-\nabla\varphi-\frac{1}{c}\frac{\partial\mathbf A}{\partial t}. \]
 </div>
 
-<p>求导时有两件事发生。时间导数作用在 \(\mathbf A\) 上，不改变 \(1/r\)；梯度作用在推迟变量 \(t-r/c\) 上，会额外吐出一个 \(-(\hat{\mathbf n}/c)\partial_{t}\)。于是 \(\nabla\varphi\) 里的 \(1/r^{2}\) 项与 \(\partial_{t}\mathbf A\) 里的 \(1/r^{2}\) 项部分抵消，剩下的领头项来自“对推迟时刻求两次时间导”：</p>
+<p>求导时有两件事发生。时间导数作用在 \(\mathbf A\) 上，不改变 \(1/r\)；梯度作用在推迟变量 \(t-r/c\) 上，会额外吐出一个 \(-(\hat{\mathbf n}/c)\partial_{t}\)。于是 \(-\nabla\varphi\) 的辐射阶是 \(\hat{\mathbf n}(\hat{\mathbf n}\cdot\ddot{\mathbf p})/(c^2r)\)，它恰抵掉 \(-\partial_t\mathbf A/c\) 的纵向分量，留下横向辐射场：</p>
 
 <div class="eq" id="eq-6-3-18-04">
   \[ \mathbf E_{\mathrm{rad}}=\frac{\hat{\mathbf n}\times(\hat{\mathbf n}\times\ddot{\mathbf p})}{c^{2}r},\qquad
@@ -94,7 +94,7 @@
 
 <h2 id="s-L5-18-02">横向：\(\mathbf E\)、\(\mathbf B\)、\(\hat{\mathbf n}\) 两两垂直</h2>
 
-<p>式 (6.3.15) 的结构决定了三件事。第一，\(\mathbf E_{\mathrm{rad}}\) 是 \(\ddot{\mathbf p}\) 在垂直于 \(\hat{\mathbf n}\) 的平面上的投影再转 \(90^{\circ}\)，所以它垂直于传播方向。第二，\(\mathbf B_{\mathrm{rad}}=\hat{\mathbf n}\times\mathbf E_{\mathrm{rad}}\) 自动垂直于两者。第三，\(|\mathbf E|=|\mathbf B|\)。</p>
+<p>式 (6.3.15) 的结构决定了三件事。第一，\(\mathbf E_{\mathrm{rad}}\) 是 \(\ddot{\mathbf p}\) 在垂直于 \(\hat{\mathbf n}\) 的平面上的投影再取负号，所以它垂直于传播方向。第二，\(\mathbf B_{\mathrm{rad}}=\hat{\mathbf n}\times\mathbf E_{\mathrm{rad}}\) 自动垂直于两者。第三，\(|\mathbf E|=|\mathbf B|\)。</p>
 
 <p>这三条与<span class="term" data-cat="C" data-term="t-vol06-0030" data-block="15" data-start="4" data-end="7" tabindex="0">平面波</span>完全一样：\(\mathbf E\perp\mathbf B\perp\mathbf k\)、\(E=B\)、\(\mathbf S=(c/4\pi)\mathbf E\times\mathbf B\) 沿 \(\hat{\mathbf n}\)。所以<span class="term" data-cat="C" data-term="t-vol06-0183" data-block="15" data-start="133" data-end="135" tabindex="0">远场</span>在局部看起来就是一列平面波，只是振幅随方向变、按 \(1/r\) 衰减。天线近处那些复杂的<span class="term" data-cat="C" data-term="t-vol06-0025" data-block="15" data-start="180" data-end="182" tabindex="0">场线</span>，走到远处都退化成一束<span class="term" data-cat="C" data-term="t-vol06-0164" data-block="15" data-start="193" data-end="195" tabindex="0">横波</span>。</p>
 
@@ -142,7 +142,7 @@
 
 <p>近场里场不像<span class="term" data-cat="C" data-term="t-vol06-0030" data-block="27" data-start="6" data-end="9" tabindex="0">平面波</span>，\(\mathbf E\) 与 \(\mathbf B\) 不再严格相等，也不严格垂直；天线附近的<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="27" data-start="59" data-end="61" tabindex="0">电场</span>可以比<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="27" data-start="64" data-end="66" tabindex="0">磁场</span>强很多。拿远场公式去算近场，会得到“功率随 \(r\) 变”的荒唐结果。另一条边界是源尺寸 \(l\ll\lambda\)：源一大，各部分<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="27" data-start="135" data-end="137" tabindex="0">推迟</span>相位不同，必须做积分或阵列叠加，单个偶极的公式失效。</p>
 
-<p>还有非相对论条件 \(v\ll c\)。电子在高速运动时要用<span class="term" data-cat="T" data-term="t-vol06-0221" data-block="28" data-start="30" data-end="37" tabindex="0">李纳–维谢尔场</span>的完整形式，辐射会向运动方向<span class="term" data-cat="C" data-term="t-vol06-0241" data-block="28" data-start="51" data-end="53" tabindex="0">聚束</span>，角分布不再是简单的 \(\sin^{2}\theta\)。<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="28" data-start="83" data-end="85" tabindex="0">介质</span>中则要把 \(c\) 换成 \(c/n\)，并考虑<span class="term" data-cat="T" data-term="t-vol06-0244" data-block="28" data-start="110" data-end="116" tabindex="0">切伦科夫辐射</span>这类新机制。再往上，当单个光子的能量 \(\hbar\omega\) 与辐射功率可比时，经典公式失效，需要<span class="term" data-cat="C" data-term="t-vol06-0065" data-block="28" data-start="169" data-end="175" tabindex="0">量子电动力学</span>；日常天线离这条线远得很。</p>
+<p>还有非相对论条件 \(v\ll c\)。电子在高速运动时要用<span class="term" data-cat="T" data-term="t-vol06-0221" data-block="28" data-start="30" data-end="37" tabindex="0">李纳–维谢尔场</span>的完整形式，辐射会向运动方向<span class="term" data-cat="C" data-term="t-vol06-0241" data-block="28" data-start="51" data-end="53" tabindex="0">聚束</span>，角分布不再是简单的 \(\sin^{2}\theta\)。<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="28" data-start="83" data-end="85" tabindex="0">介质</span>中须重新用介质的响应、色散和边界条件求场，不能在真空功率公式中只换 \(c/n\)。满足阈值时还可能出现<span class="term" data-cat="T" data-term="t-vol06-0244" data-block="28" data-start="110" data-end="116" tabindex="0">切伦科夫辐射</span>这类新机制。再往上，当单个光子的能量 \(\hbar\omega\) 与粒子的能量或相关跃迁能标可比、量子反冲或离散跃迁不可忽略时，经典公式失效，需要<span class="term" data-cat="C" data-term="t-vol06-0065" data-block="28" data-start="169" data-end="175" tabindex="0">量子电动力学</span>；日常天线离这条线远得很。</p>
 
 <figure class="lab" id="fig-decay">
   <div class="lab-head"><span class="fig-no">图 3-18</span><h3>\(1/r\) 与 \(1/r^{2}\)：谁能逃到无穷远</h3></div>

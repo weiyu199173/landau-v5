@@ -130,7 +130,7 @@
 <p>对 \(T\) 取<span class="term" data-cat="C" data-term="t-vol06-0077" data-block="29" data-start="9" data-end="11" tabindex="0">散度</span>，用<span class="term" data-cat="T" data-term="t-vol06-0042" data-block="29" data-start="13" data-end="19" tabindex="0">麦克斯韦方程</span>，得到</p>
 
 <div class="eq" id="eq-6-4-21-05">
-  \[ \partial_{\mu}T^{\mu\nu}=-f^{\nu},\qquad f^{0}=\rho\,\mathbf E\cdot\mathbf v,\quad \mathbf f=\rho\mathbf E+\mathbf J\times\mathbf B\quad(c=1). \]
+  \[ \partial_{\mu}T^{\mu\nu}=-f^{\nu},\qquad f^{0}=\mathbf E\cdot\mathbf J,\quad \mathbf f=\rho\mathbf E+\mathbf J\times\mathbf B\quad(c=1). \]
   <span class="no">(6.4.12)</span>
 </div>
 
@@ -149,7 +149,7 @@
     <div class="ctrl"><label for="s-refl">反射率（0 全吸收，1 全反射） <output id="o-refl">1.0</output></label><input id="s-refl" type="range" min="0" max="1" step="0.05" value="1" data-dp="2"></div>
     <div class="readout" id="balance-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>青色箭头是入射光，粗细随<span class="term" data-cat="C" data-term="t-vol06-0167" data-block="34" data-start="12" data-end="14" tabindex="0">光强</span>变；朱红箭头是被反射回去的那部分，长度与深浅随反射率变；金色竖条是圆盘，金色箭头标出它受到的水平推力。动量流在图上就是“每秒有多少动量过这条线”：入射是 \(S/c\)，反射是 \(RS/c\)，两者相减（\(S/c\) 进、\(RS/c\) 反出）才是净交给圆盘的 \((1+R)S/c\)。拖反射率到 0，朱红箭头消失，净动量流等于入射；拖到 1，动量原路弹回，圆盘拿到双份——这就是全反射压强是吸收压强两倍的全部理由。</p></figcaption>
+  <figcaption class="lab-foot"><p>青色箭头是入射光，粗细随<span class="term" data-cat="C" data-term="t-vol06-0167" data-block="34" data-start="12" data-end="14" tabindex="0">光强</span>变；朱红箭头是被反射回去的那部分，长度与深浅随反射率变；金色竖条是圆盘，金色箭头标出它受到的水平推力。动量流在图上就是“每秒有多少动量过这条线”：取入射方向为正，入射光携带 \(+S/c\)，反射光携带 \(-RS/c\)。入射减去反射的有向动量，圆盘才得到 \(S/c-(-RS/c)=(1+R)S/c\)。拖反射率到 0，朱红箭头消失，净动量流等于入射；拖到 1，动量原路弹回，圆盘拿到双份——这就是全反射压强是吸收压强两倍的全部理由。</p></figcaption>
 </figure>
 
 <p>三条边界要说清。<b>符号</b>：本节取 \(T^{00}\gt0\)；若换度规 \((-,+,+,+)\)，负号要搬家，唯一可靠的检查是 \(T^{00}=u\gt0\)。<b>恢复 \(c\)</b>：\(T^{0i}=S_{i}/c\)、\(T^{ij}\) 不变，守恒律形式不变，但力密度四矢量换成 \(f^{0}=\mathbf J\cdot\mathbf E/c\)、\(f^{i}=\rho E_{i}+(\mathbf J\times\mathbf B)_{i}/c\)，因为 \(\partial_{0}=\partial_{t}/c\) 已经吸收了一个 \(1/c\)，不要再额外乘一次。<b><span class="term" data-cat="C" data-term="t-vol06-0033" data-block="35" data-start="291" data-end="293" tabindex="0">介质</span></b>：要区分场的与物质的<span class="term" data-cat="C" data-term="t-vol06-0050" data-block="35" data-start="303" data-end="307" tabindex="0">能动张量</span>，还有 <span class="term" data-cat="C" data-term="t-vol06-0270" data-block="35" data-start="311" data-end="333" tabindex="0">Minkowski 与 Abraham 之争</span>；本卷只做<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="35" data-start="338" data-end="340" tabindex="0">真空</span>。</p>

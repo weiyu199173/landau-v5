@@ -163,7 +163,7 @@
 
 <p><b>\(c=1\) 只在本节成立。</b>一出现伏每米、高斯、特斯拉，就必须把 \(c\) 放回，否则<span class="term" data-cat="C" data-term="t-vol06-0021" data-block="33" data-start="45" data-end="47" tabindex="0">量纲</span>对不上。把本节的 \(\nabla\times\mathbf B=4\pi\mathbf J+\partial_{t}\mathbf E\) 直接拿去算安培数，会差 \(1/c\) 的幂次。</p>
 
-<p><b>度规与指标位置要一次定死。</b>用 \((+,-,-,-)\) 与 \(A^{\mu}=(\varphi,\mathbf A)\) 时，\(F^{0i}=-E_i\)；换成 \((-,+,+,+)\)，或者把 \(A^{\mu}\) 定义成 \((\varphi,-\mathbf A)\)，负号就会搬家。两套约定混用，算出的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="34" data-start="160" data-end="161" tabindex="0">场</span>变换会差一个整体符号，而且<span class="term" data-cat="C" data-term="t-vol06-0177" data-block="34" data-start="174" data-end="177" tabindex="0">不变量</span>对不上。</p>
+<p><b>度规与指标位置要一次定死。</b>用 \((+,-,-,-)\) 与 \(A^{\mu}=(\varphi,\mathbf A)\) 时，\(F^{0i}=-E_i\)；换约定时应同时写清 \(A^\mu\)、\(F_{\mu\nu}\) 的定义和升降指标规则；若固定同一个 \(F_{\mu\nu}\)，整体反转度规再升两个指标不会单独翻转 \(F^{0i}\)。混用定义会破坏分量关系；可以用张量收缩所得的两个不变量做交叉检查。</p>
 
 <p><b>反对称是本质。</b>\(F^{\mu\nu}=-F^{\nu\mu}\) 对应 \(F=\mathrm dA\)。若有人给你一个不对称的“场张量”，那一定写错了，因为对称部分在 \(\partial^{\mu}A^{\nu}-\partial^{\nu}A^{\mu}\) 里根本留不下。</p>
 
@@ -200,7 +200,7 @@
 
 <div class="wrong">
   <span class="tag">度规与指标位置混用</span>
-  <p>一半用 \(F^{0i}=-E_i\)，一半用 \(F^{0i}=+E_i\)。先写定度规 \((+,-,-,-)\) 与 \(A^{\mu}=(\varphi,\mathbf A)\)，全节不改。混用的后果是变换公式整体变号，不变量也对不上。</p>
+  <p>一半用 \(F^{0i}=-E_i\)，一半用 \(F^{0i}=+E_i\)。先写定度规 \((+,-,-,-)\) 与 \(A^{\mu}=(\varphi,\mathbf A)\)，全节不改。混用的后果是可能破坏分量关系或方程的一致性，不能仅凭一个整体负号修补。</p>
 </div>
 
 <div class="wrong">

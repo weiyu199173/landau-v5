@@ -160,7 +160,7 @@
     <div class="ctrl"><label for="s-rl">观测点距离 r <output id="o-rl">60</output> cm</label><input id="s-rl" type="range" min="5" max="300" step="1" value="60" data-dp="0"></div>
     <div class="readout" id="ret-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>源在原点，\(t=0\) 时<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="30" data-start="14" data-end="16" tabindex="0">电荷</span>分布突然改变，取 \(q_0=1\ \mathrm{<span class="term" data-cat="C" data-term="t-vol06-0007" data-block="30" data-start="42" data-end="45" tabindex="0">esu</span>}\)、源速度 \(v=0.1c\)，于是 \(\phi=q_0/r\)、\(A\approx(v/c)\phi\)（图中 \(A\) 放大 5 倍画，金色虚线）。青色曲线是 \(\phi\)，赭金虚线是 \(5A\)。波前位置 \(r=ct\) 用竖直虚线标出：波前之内两个势都已建立，之外仍是零。拖时间：波前以 \(c\) 扩张，两条曲线同步推进；拖距离：读数判断该点“到了没有”，并给出 \(\phi\) 与 \(A\) 的数值。两者共享同一个 \(r/c\)，这就是洛伦兹规范把延迟写进每个分量的结果。</p></figcaption>
+  <figcaption class="lab-foot"><p>图只示意满足电流连续性条件的局域源产生的扰动，在波前以外尚未到达。为清楚显示延迟，示意读数在到达后取 \(q_0/r\) 和 \((v/c)q_0/r\) 幅形（矢势曲线另放大 5 倍），并非突然产生净电荷的完整 Maxwell 解。比较的是相对于旧背景的变化，单个读数不能独立解释为物理信号。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-12-04">两种规范并排看</h2>
@@ -177,7 +177,7 @@
   </tbody>
 </table>
 
-<p>选择的逻辑很朴素。要“\(\phi\) 最快算出来、辐射单独处理”，选库仑；要“相对论好看、四个分量平权、直接上<span class="term" data-cat="C" data-term="t-vol06-0192" data-block="32" data-start="56" data-end="59" tabindex="0">推迟解</span>”，选洛伦兹。两者由一个<span class="term" data-cat="C" data-term="t-vol06-0176" data-block="32" data-start="71" data-end="75" tabindex="0">规范变换</span>相连，\(\chi\) 由 \(\nabla^2\chi=-(\nabla\cdot\mathbf A+\frac1c\partial_t\phi)\) 这类方程定出。</p>
+<p>选择的逻辑很朴素。要“\(\phi\) 最快算出来、辐射单独处理”，选库仑；要“相对论好看、四个分量平权、直接上<span class="term" data-cat="C" data-term="t-vol06-0192" data-block="32" data-start="56" data-end="59" tabindex="0">推迟解</span>”，选洛伦兹。两者由一个<span class="term" data-cat="C" data-term="t-vol06-0176" data-block="32" data-start="71" data-end="75" tabindex="0">规范变换</span>相连，要变到库仑规范，解 \(\nabla^2\chi=-\nabla\cdot\mathbf A\)；要变到洛伦兹规范，解 \((\nabla^2-c^{-2}\partial_t^2)\chi=-(\nabla\cdot\mathbf A+c^{-1}\partial_t\phi)\)，另选与问题相容的边界和初值。</p>
 
 <p>还有别的规范。轴向规范 \(A_z=0\)，某些柱对称问题里省事；特曼规范同时要求 \(\nabla\cdot\mathbf A=0\) 与 \(\phi=0\)，只适用于纯<span class="term" data-cat="C" data-term="t-vol06-0188" data-block="33" data-start="87" data-end="90" tabindex="0">辐射场</span>，因为一旦有<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="33" data-start="96" data-end="98" tabindex="0">电荷</span>，\(\phi=0\) 与<span class="term" data-cat="T" data-term="t-vol06-0186" data-block="33" data-start="111" data-end="115" tabindex="0">泊松方程</span>冲突。<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="33" data-start="118" data-end="120" tabindex="0">介质</span>里的规范还要把 \(\mathbf D=\varepsilon\mathbf E\) 的响应算进去。本卷只要求掌握库仑与洛伦兹两种，其余知道名字即可。</p>
 

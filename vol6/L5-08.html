@@ -186,13 +186,13 @@
 
 <p>不是。两个<span class="term" data-cat="C" data-term="t-vol06-0077" data-block="38" data-start="5" data-end="7" tabindex="0">散度</span>方程不含时间导数，它们只约束初值；真正推动演化的是两条旋度方程，共 6 个分量方程，正好给出 6 个分量的一阶时间导数。6 个<span class="term" data-cat="C" data-term="t-vol06-0133" data-block="38" data-start="70" data-end="74" tabindex="0">演化方程</span>定未来，2 个约束削初值，再加<span class="term" data-cat="C" data-term="t-vol06-0066" data-block="38" data-start="89" data-end="93" tabindex="0">边界条件</span>（例如无穷远处<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="38" data-start="100" data-end="101" tabindex="0">场</span>为零），解唯一。</p>
 
-<p>约束削掉的两个<span class="term" data-cat="C" data-term="t-vol06-0098" data-block="39" data-start="7" data-end="10" tabindex="0">自由度</span>没有消失，它们变成了<span class="term" data-cat="C" data-term="t-vol06-0028" data-block="39" data-start="20" data-end="23" tabindex="0">电磁波</span>的两种<span class="term" data-cat="C" data-term="t-vol06-0137" data-block="39" data-start="26" data-end="28" tabindex="0">偏振</span>。给定传播方向，<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="39" data-start="36" data-end="38" tabindex="0">电场</span>可以在垂直于方向的平面内取任意方向；那个平面是二维的，只有两个独立方向，其余都是二者的<span class="term" data-cat="C" data-term="t-vol06-0013" data-block="39" data-start="81" data-end="83" tabindex="0">线性</span>组合。L5-09 会把这两个方向画出来。无质量、<span class="term" data-cat="C" data-term="t-vol06-0138" data-block="39" data-start="107" data-end="109" tabindex="0">自旋</span> 1 的场在四维里恰好有两个物理偏振，这不是巧合。</p>
+<p>在无源真空平面波中，散度约束使 \(\mathbf E\) 与 \(\mathbf B\) 都垂直于波矢。任取两个相互垂直的横向<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="39" data-start="36" data-end="38" tabindex="0">电场</span>方向便能表示两种独立<span class="term" data-cat="C" data-term="t-vol06-0137" data-block="39" data-start="26" data-end="28" tabindex="0">偏振</span>；一旦给出其中任一极化组合，旋度方程就定下对应的磁场。两种偏振不是被约束删掉的纵向分量。</p>
 
 <p>不要把“8 个方程解 6 个未知数”当成超定。多出的两个是约束，不是重复方程；它们与演化方程相容，前面的两次取散度已经证明。</p>
 
 <h2 id="s-L5-08-05">边界两侧怎么接</h2>
 
-<p>方程在均匀<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="42" data-start="5" data-end="7" tabindex="0">真空</span>里成立；遇到两种<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="42" data-start="15" data-end="17" tabindex="0">介质</span>的分界面，<span class="term" data-cat="C" data-term="t-vol06-0069" data-block="42" data-start="22" data-end="26" tabindex="0">微分形式</span>在面上失效，要换成跳变条件。做法只有两个：把方程装进一个扁盒子，或者装进一个窄回路。</p>
+<p>有界场在界面两侧的单侧极限可能不同。对总电荷、总电流使用 \(\mathbf E,\mathbf B\) 方程，把面源理解为分布，或等价地用跨界面的扁盒、窄回路求跳变。若只写<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="42" data-start="15" data-end="17" tabindex="0">介质</span>中的自由源，更适合使用 \(\mathbf D,\mathbf H\) 的对应形式。</p>
 
 <p>对<span class="term" data-cat="T" data-term="t-vol06-0027" data-block="43" data-start="1" data-end="5" tabindex="0">高斯定律</span>用扁盒：盒的上下底面平行于界面，面积 \(A\)，厚度趋于零。侧壁<span class="term" data-cat="C" data-term="t-vol06-0008" data-block="43" data-start="38" data-end="40" tabindex="0">通量</span>可忽略，剩下 \(E_{2n}A-E_{1n}A=4\pi\sigma A\)，即</p>
 
@@ -215,12 +215,12 @@
 <p>对安培–麦克斯韦用同样的回路，环量由<span class="term" data-cat="C" data-term="t-vol06-0139" data-block="46" data-start="18" data-end="21" tabindex="0">面电流</span>与<span class="term" data-cat="C" data-term="t-vol06-0102" data-block="46" data-start="22" data-end="26" tabindex="0">位移电流</span>共同给出；厚度趋于零时位移电流项消失，剩下</p>
 
 <div class="eq" id="eq-6-2-8-11">
-  \[ B_{2t}-B_{1t}=\frac{4\pi}{c}K. \]
+  \[ \mathbf B_{2t}-\mathbf B_{1t}=\frac{4\pi}{c}\,\mathbf K\times\hat{\mathbf n}. \]
 </div>
 
-<p>这里 \(\sigma\) 是<span class="term" data-cat="C" data-term="t-vol06-0070" data-block="47" data-start="15" data-end="20" tabindex="0">面电荷密度</span>（\(\mathrm{statC/cm^2}\)），\(K\) 是<span class="term" data-cat="C" data-term="t-vol06-0140" data-block="47" data-start="53" data-end="58" tabindex="0">面电流密度</span>（\(\mathrm{statA/cm}\)），方向按 \(\mathbf K\times\hat{\mathbf n}\) 取；\(\hat{\mathbf n}\) 从介质 1 指向介质 2。切向 \(B\) 的跳变带 \(4\pi/c\)——<span class="term" data-cat="C" data-term="t-vol06-0089" data-block="47" data-start="182" data-end="184" tabindex="0">电流</span>是“单位时间流过单位长度的<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="47" data-start="197" data-end="199" tabindex="0">电荷</span>”，<span class="term" data-cat="C" data-term="t-vol06-0003" data-block="47" data-start="201" data-end="204" tabindex="0">高斯制</span>里要多除一个 \(c\)。</p>
+<p>这里 \(\sigma\) 和 \(\mathbf K\) 是总<span class="term" data-cat="C" data-term="t-vol06-0070" data-block="47" data-start="15" data-end="20" tabindex="0">面电荷密度</span>（\(\mathrm{statC/cm^2}\)）与总<span class="term" data-cat="C" data-term="t-vol06-0140" data-block="47" data-start="53" data-end="58" tabindex="0">面电流密度</span>（\(\mathrm{statA/cm}\)），都包含相应的束缚源。\(\hat{\mathbf n}\) 从区 1 指向区 2；下图中取向上为正法向，\(\mathbf K\) 垂直纸面向里，所以 \(\Delta\mathbf B_t\) 向右。</p>
 
-<p>这四条不是新假设，是把微分方程在界面两侧积分的结果。它们也解释了为什么导体表面可以有面电荷、面电流：<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="48" data-start="50" data-end="51" tabindex="0">场</span>在导体内部为零，跳变全部落在面上。</p>
+<p>这四条是跨界面积分的结果，不是新假设。静电平衡的导体内部 \(\mathbf E=0\)，但不能据此认为一般导体内部 \(\mathbf B=0\)。</p>
 
 <figure class="lab" id="fig-boundary">
   <div class="lab-head"><span class="fig-no">图 2-06</span><h3>界面上的四个跳变条件</h3></div>
@@ -230,7 +230,7 @@
     <div class="ctrl"><label for="s-k">面电流 K（10⁹ statA/cm） <output id="o-k">0.5</output></label><input id="s-k" type="range" min="0" max="2" step="0.05" value="0.5" data-dp="2"></div>
     <div class="readout" id="boundary-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>拖 σ：只改法向<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="50" data-start="8" data-end="10" tabindex="0">电场</span>，界面上下两根青色箭头的长度差等于 \(4πσ\)。拖 K：只改切向<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="50" data-start="44" data-end="46" tabindex="0">磁场</span>，两根朱红箭头的长度差等于 \((4π/c)K\)。右侧金色的一对箭头分居界面两侧、长度始终相等，代表切向 E 与法向 B 的连续。把 σ 拖成负值，上方箭头会翻向。</p></figcaption>
+  <figcaption class="lab-foot"><p>拖 \(\sigma\)：青色箭头对应的法向<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="50" data-start="8" data-end="10" tabindex="0">电场</span>分量之差为 \(4\pi\sigma\)。拖 \(K\)：红色箭头对应的切向<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="50" data-start="44" data-end="46" tabindex="0">磁场</span>分量差为 \((4\pi/c)K\)。右侧金色箭头以同一法向示意 \(B_n\) 相同，以同一切向示意 \(E_t\) 相同；负 \(\sigma\) 足够大时上侧法向电场翻向。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-08-06">数值算例</h2>
@@ -1439,7 +1439,7 @@
       arrow(440, 115, 510, 115, '#a9853f', 2);
       arrow(440, 245, 510, 245, '#a9853f', 2);
       arrow(565, 150, 565, 100, '#a9853f', 2);
-      arrow(565, 210, 565, 260, '#a9853f', 2);
+      arrow(565, 260, 565, 210, '#a9853f', 2);
 
       el('text', {x:102, y:270, 'font-size':'10.5', fill:'#1f5c5f', text:'E₁ₙ'}, gDyn);
       el('text', {x:102, y:100, 'font-size':'10.5', fill:'#1f5c5f', text:'E₂ₙ'}, gDyn);
@@ -1447,6 +1447,7 @@
       el('text', {x:280, y:100, 'font-size':'10.5', fill:'#a8442c', text:'B₂ₜ'}, gDyn);
       el('text', {x:432, y:100, 'font-size':'10.5', fill:'#a9853f', text:'Eₜ 连续'}, gDyn);
       el('text', {x:578, y:100, 'font-size':'10.5', fill:'#a9853f', text:'Bₙ 连续'}, gDyn);
+      el('text', {x:280, y:301, 'font-size':'10.5', fill:'#a8442c', text:'K ⊗ 入纸面，n ↑'}, gDyn);
 
       var dE = 4*Math.PI*sig, dB = 4*Math.PI*(K*1e9)/C;
       document.getElementById('boundary-read').innerHTML =

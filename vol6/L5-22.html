@@ -54,11 +54,11 @@
   <span class="no">(6.4.13a)</span>
 </div>
 
-<p>三条前提必须同时成立，缺一条就换公式。<b>非相对论</b>：\(v\ll c\)。否则要用<span class="term" data-cat="T" data-term="t-vol06-0221" data-block="6" data-start="39" data-end="46" tabindex="0">李纳–维谢尔场</span>的辐射项，把 \(a^{2}\) 换成 \(a^{2}-\|\mathbf v\times\mathbf a\|^{2}/c^{2}\) 的组合，L5-23 给完整形式。<b>点状</b>：<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="6" data-start="134" data-end="136" tabindex="0">电荷</span>尺寸远小于波长 \(c/\omega\)，否则各部分<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="6" data-start="162" data-end="164" tabindex="0">推迟</span>相位不同，得按延展源积分。<b><span class="term" data-cat="C" data-term="t-vol06-0001" data-block="6" data-start="177" data-end="179" tabindex="0">真空</span></b>：<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="6" data-start="180" data-end="182" tabindex="0">介质</span>里把 \(c\) 换成 \(c/n\)，同时多出<span class="term" data-cat="T" data-term="t-vol06-0244" data-block="6" data-start="206" data-end="212" tabindex="0">切伦科夫辐射</span>这条新通道。</p>
+<p>三条前提必须同时成立，缺一条就换公式。<b>非相对论</b>：\(v\ll c\)。否则要用<span class="term" data-cat="T" data-term="t-vol06-0221" data-block="6" data-start="39" data-end="46" tabindex="0">李纳–维谢尔场</span>的辐射项，把 \(a^{2}\) 换成 \(\gamma^{6}(a^{2}-\|\mathbf v\times\mathbf a\|^{2}/c^{2})\)，L5-23 给完整形式。<b>点状</b>：<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="6" data-start="134" data-end="136" tabindex="0">电荷</span>尺寸远小于波长 \(c/\omega\)，否则各部分<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="6" data-start="162" data-end="164" tabindex="0">推迟</span>相位不同，得按延展源积分。<b><span class="term" data-cat="C" data-term="t-vol06-0001" data-block="6" data-start="177" data-end="179" tabindex="0">真空</span></b>：<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="6" data-start="180" data-end="182" tabindex="0">介质</span>里须用相应介质的场和能流，不能直接换 \(c/n\)。只有满足传播阈值才可能开启<span class="term" data-cat="T" data-term="t-vol06-0244" data-block="6" data-start="206" data-end="212" tabindex="0">切伦科夫辐射</span>这条新通道。</p>
 
 <p>公式里只有 \(a\)，没有 \(v\)。这不是疏忽：匀速运动的电荷不辐射。它的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="7" data-start="40" data-end="41" tabindex="0">场</span>跟着它整体平移，能量分布不变，没有“净流出”。只有加速度让<span class="term" data-cat="C" data-term="t-vol06-0025" data-block="7" data-start="70" data-end="72" tabindex="0">场线</span>重新排队，才会甩出一层脱离电荷的波。直觉上可以这么记账：电荷周围的场像一件贴着身体的外套，匀速走时外套跟着走；一加速，外套被扯了一下，褶皱以 \(c\) 向外传开。</p>
 
-<p>量级感：电子在原子尺度的加速度约 \(10^{24}\ \mathrm{cm/s^{2}}\) 时，辐射功率约 \(10^{-3}\ \mathrm{erg/s}\)（算例 22.1 给出 \(2.85\times10^{-3}\ \mathrm{erg/s}\)）。而天线里电子的加速度远小于此，所以宏观电路的辐射可以忽略——这也是为什么电路理论里从来不需要写“<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="8" data-start="182" data-end="186" tabindex="0">辐射阻尼</span>”这一项。反过来，储存环里的电子被磁铁强行转弯，加速度大得离谱，辐射就成了设计机器时必须先算的头号账。</p>
+<p>量级感：电子在原子尺度的加速度约 \(10^{24}\ \mathrm{cm/s^{2}}\) 时，辐射功率约 \(10^{-3}\ \mathrm{erg/s}\)（振子算例 22.1 给出峰值 \(5.70\times10^{-3}\ \mathrm{erg/s}\)、周期平均 \(2.85\times10^{-3}\ \mathrm{erg/s}\)）。而天线里电子的加速度远小于此，所以宏观电路的辐射可以忽略——这也是为什么电路理论里从来不需要写“<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="8" data-start="182" data-end="186" tabindex="0">辐射阻尼</span>”这一项。反过来，储存环里的电子被磁铁强行转弯，加速度大得离谱，辐射就成了设计机器时必须先算的头号账。</p>
 
 <figure class="lab" id="fig-larmor">
   <div class="lab-head"><span class="fig-no">图 4-10</span><h3>功率只认加速度的平方</h3></div>
@@ -67,7 +67,7 @@
     <div class="ctrl"><label for="s-la">加速度 a 的指数（单位 cm/s²） <output id="o-la">24.00</output></label><input id="s-la" type="range" min="22" max="26" step="0.05" value="24" data-dp="2"></div>
     <div class="readout" id="larmor-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>双对数坐标下 \(P\propto a^{2}\) 是一条斜率 2 的直线。拖滑块把加速度从一个量级挪到下一个量级：读数里的 \(P\) 每挪一个量级就涨两个量级，这就是“平方”的样子。金色横线是算例 22.1 的 \(2.85\times10^{-3}\ \mathrm{erg/s}\)，滑块落在 \(a\approx10^{24}\ \mathrm{cm/s^{2}}\) 时曲线正好穿过它。注意纵轴跨度很大——从 \(10^{-7}\) 到 \(10^{3}\ \mathrm{erg/s}\)，这就是加速器与天线的差别。</p></figcaption>
+  <figcaption class="lab-foot"><p>双对数坐标下 \(P\propto a^{2}\) 是一条斜率 2 的直线。拖滑块把加速度从一个量级挪到下一个量级：读数里的 \(P\) 每挪一个量级就涨两个量级，这就是“平方”的样子。金色横线是算例 22.1 的周期平均 \(2.85\times10^{-3}\ \mathrm{erg/s}\)。取振子峰值加速度 \(a_0=10^{24}\ \mathrm{cm/s^{2}}\) 时，青线的瞬时功率是 \(5.70\times10^{-3}\ \mathrm{erg/s}\)；青线与金线在 \(a_0/\sqrt{2}\approx7.07\times10^{23}\ \mathrm{cm/s^{2}}\) 相交。注意纵轴跨度很大——从 \(10^{-7}\) 到 \(10^{3}\ \mathrm{erg/s}\)，这就是加速器与天线的差别。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-22-02">反作用力：能量守恒一行定出</h2>
@@ -75,7 +75,7 @@
 <p>辐射带走能量，<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="12" data-start="7" data-end="9" tabindex="0">电荷</span>自己必须少掉同样的能量。要求这个账在<b>任意</b>一段运动中都能平，而不只是在一个周期里平：</p>
 
 <div class="eq" id="eq-6-4-22-02">
-  \[ \int_{t_{1}}^{t_{2}}\mathbf F_{\mathrm{rad}}\cdot\mathbf v\,\mathrm dt=-\int_{t_{1}}^{t_{2}}\frac{2e^{2}a^{2}}{3c^{3}}\,\mathrm dt. \]
+  \[ \int_{t_{1}}^{t_{2}}\mathbf F_{\mathrm{rad}}\cdot\mathbf v\,\mathrm dt=-\int_{t_{1}}^{t_{2}}\frac{2e^{2}a^{2}}{3c^{3}}\,\mathrm dt+\left[\frac{2e^{2}}{3c^{3}}\mathbf a\cdot\mathbf v\right]_{t_1}^{t_2}. \]
 </div>
 
 <p>右边是 \(a^{2}\)，左边要凑出 \(a^{2}\)。试设 \(\mathbf F_{\mathrm{rad}}=A\dot{\mathbf a}\)（“急加速度”），<span class="term" data-cat="C" data-term="t-vol06-0258" data-block="13" data-start="87" data-end="91" tabindex="0">分部积分</span>一次：</p>
@@ -84,16 +84,16 @@
   \[ \int A\dot{\mathbf a}\cdot\mathbf v\,\mathrm dt=-\int A\,\mathbf a\cdot\dot{\mathbf v}\,\mathrm dt+\left[A\,\mathbf a\cdot\mathbf v\right]_{t_{1}}^{t_{2}}. \]
 </div>
 
-<p>用 \(\dot{\mathbf v}=\mathbf a\)，右边第一项变成 \(-\int A a^{2}\,\mathrm dt\)。要它与 \(-\int\frac{2e^{2}}{3c^{3}}a^{2}\,\mathrm dt\) 在任意区间相等，只能取</p>
+<p>用 \(\dot{\mathbf v}=\mathbf a\)，右边第一项变成 \(-\int A a^{2}\,\mathrm dt\)。对于端点 \(\mathbf a\cdot\mathbf v\) 相同的过程，可以比较真正的辐射积分并定出系数。任意区间则须保留近场能量的端点项。代入</p>
 
 <div class="eq" id="eq-6-4-22-04">
   \[ A=\frac{2e^{2}}{3c^{3}},\qquad \mathbf F_{\mathrm{rad}}=\frac{2e^{2}}{3c^{3}}\,\dot{\mathbf a}. \]
   <span class="no">(6.4.13)</span>
 </div>
 
-<p>这就是<span class="term" data-cat="T" data-term="t-vol06-0273" data-block="15" data-start="3" data-end="12" tabindex="0">亚伯拉罕–洛伦兹力</span>。它依赖加速度的时间导数，不依赖速度，也不依赖加速度本身。物理上说得通：只有“加速度在变”，电荷的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="15" data-start="61" data-end="62" tabindex="0">场</span>才被扯出不对称的形状，才有净动量往外带。</p>
+<p>这就是<span class="term" data-cat="T" data-term="t-vol06-0273" data-block="15" data-start="3" data-end="12" tabindex="0">亚伯拉罕–洛伦兹力</span>。它依赖加速度的时间导数，不依赖速度，也不依赖加速度本身。这只是低速自力项对急加速度的依赖；电荷<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="15" data-start="61" data-end="62" tabindex="0">场</span>的近区能量和远区辐射要分别记账：匀加速仍辐射，尽管低速自力项在加速度恒定时为零。</p>
 
-<p>那个<span class="term" data-cat="C" data-term="t-vol06-0259" data-block="16" data-start="2" data-end="5" tabindex="0">边界项</span> \(\left[A\mathbf a\cdot\mathbf v\right]\) 不能对任意运动都消掉。周期性运动可以；端点恰好 \(\mathbf a\cdot\mathbf v=0\) 的运动也可以；但一般的加速运动不行。这一条不是技术细节，它预告了整个理论的地位：这个力只在“平均意义”或“长时标”上成立，逐瞬间的账并不严丝合缝。</p>
+<p>那个<span class="term" data-cat="C" data-term="t-vol06-0259" data-block="16" data-start="2" data-end="5" tabindex="0">边界项</span> \(\left[A\mathbf a\cdot\mathbf v\right]\) 不能对任意运动都消掉。周期性运动可以；端点恰好 \(\mathbf a\cdot\mathbf v=0\) 的运动也可以；但一般的加速运动不行。这一条不是技术细节，它预告了整个理论的地位：这不改变自力的定义；它说明一般时刻远区功率与自力功率相差近场能量全导数，保留后才闭合。</p>
 
 <p>把力搬进运动方程：</p>
 
@@ -123,11 +123,11 @@
 
 <p>没有外力，加速度却指数增长，能量凭空产生。这在物理上不能接受：<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="23" data-start="31" data-end="33" tabindex="0">真空</span>中一个静止的电子不会突然自己窜出去。</p>
 
-<p><b>（ii）<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="24" data-start="4" data-end="7" tabindex="0">预加速</span>，还没推就先动。</b>设外力在 \(t=0\) 突然加上，是一个台阶。<span class="term" data-cat="C" data-term="t-vol06-0274" data-block="24" data-start="39" data-end="43" tabindex="0">三阶方程</span>的解在 \(t\lt0\) 就有非零速度，衰减的尺度也是 \(\tau\)——<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="24" data-start="82" data-end="84" tabindex="0">电荷</span>“提前知道”自己要受力。<span class="term" data-cat="C" data-term="t-vol06-0235" data-block="24" data-start="96" data-end="99" tabindex="0">因果性</span>被冒犯了。</p>
+<p><b>（ii）<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="24" data-start="4" data-end="7" tabindex="0">预加速</span>，还没推就先动。</b>设外力在 \(t=0\) 突然加上，是一个台阶。<span class="term" data-cat="C" data-term="t-vol06-0274" data-block="24" data-start="39" data-end="43" tabindex="0">三阶方程</span>中选取无狂奔的未来边界条件后，某些解在 \(t\lt0\) 就出现非零加速度，衰减的尺度也是 \(\tau\)——<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="24" data-start="82" data-end="84" tabindex="0">电荷</span>“提前知道”自己要受力。<span class="term" data-cat="C" data-term="t-vol06-0235" data-block="24" data-start="96" data-end="99" tabindex="0">因果性</span>被冒犯了。</p>
 
 <p>两种病态都发生在同一个尺度 \(\tau\) 上，这不是巧合。把电荷当成一个没有内部结构的点，而<span class="term" data-cat="C" data-term="t-vol06-0101" data-block="25" data-start="48" data-end="53" tabindex="0">辐射反作用</span>本质上是“电荷各部分对自己<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="25" data-start="66" data-end="67" tabindex="0">场</span>的延迟作用”。这个自作用在 \(\tau\) 尺度上无法解析，三阶方程在那里失效。病态不是数学技巧的问题，是理论适用范围的问题：你问了一个理论没有资格回答的问题。</p>
 
-<p>标准处置有两条。第一条：只保留“物理的”解，把指数增长的 runaway 分支丢掉——它对应的能量没有来源。第二条：改用朗道–栗弗席兹形式，让病态根本不出现。两条处置在 \(t\gg\tau\) 时给同一答案。</p>
+<p>标准处置有两条。第一条：只保留“物理的”解，把指数增长的 runaway 分支丢掉——它对应的能量没有来源。第二条：改用朗道–栗弗席兹形式，让病态根本不出现。当外力在远大于阻尼时标的尺度上平滑变化时，两种处置在一阶约化精度内相符。</p>
 
 <figure class="lab" id="fig-tau">
   <div class="lab-head"><span class="fig-no">图 4-12</span><h3>τ 有多小：换成更重的粒子，它还会更小</h3></div>
@@ -136,7 +136,7 @@
     <div class="ctrl"><label for="s-lm">质量倍数的指数（0 就是电子） <output id="o-lm">0.00</output></label><input id="s-lm" type="range" min="0" max="3.3" step="0.02" value="0" data-dp="2"></div>
     <div class="readout" id="tau-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>横轴是时间，对数刻度从 \(10^{-27}\) 到 \(10^{-12}\ \mathrm s\)。青色圆点是当前粒子的 \(\tau=2e^{2}/(3mc^{3})\)，金色竖线是几条参照尺度：强子过程 \(10^{-23}\ \mathrm s\)、康普顿周期 \(1.29\times10^{-21}\ \mathrm s\)、原子 \(10^{-16}\ \mathrm s\)。拖质量倍数：\(\tau\propto1/m\)，圆点向左跑，很快就跑到所有参照线的左边。这就是“预加速与 runaway 在实验里从不出现”的全部理由——它们的时间尺度比任何可观测过程短十个数量级以上。</p></figcaption>
+  <figcaption class="lab-foot"><p>横轴是时间，对数刻度从 \(10^{-27}\) 到 \(10^{-12}\ \mathrm s\)。青色圆点是当前粒子的 \(\tau=2e^{2}/(3mc^{3})\)，金色竖线是几条参照尺度：强子过程 \(10^{-23}\ \mathrm s\)、康普顿周期 \(1.29\times10^{-21}\ \mathrm s\)、原子 \(10^{-16}\ \mathrm s\)。拖质量倍数：\(\tau\propto1/m\)，圆点向左跑，很快就跑到所有参照线的左边。这几条线只是尺度对比：在电子质量时，阻尼时标比强子参照值小约 1.6 倍，与原子参照值相差约七个数量级。不能据此断言任意实验都不可见；约化的条件需由该问题自身的时标和有效理论决定。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-22-04"><span class="term" data-cat="C" data-term="t-vol06-0277" data-block="29" data-start="0" data-end="9" tabindex="0">朗道–栗弗席兹约化</span></h2>
@@ -148,23 +148,23 @@
   <span class="no">(6.4.14)</span>
 </div>
 
-<p>代价与收益要一起算。代价是丢掉 \(\tau\) 尺度的细节——那些细节本来也不可信。收益是方程降回二阶：不再 runaway，不再<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="31" data-start="66" data-end="69" tabindex="0">预加速</span>，给定位置与速度就能定未来。它与实验符合得很好，电子在储存环里的<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="31" data-start="101" data-end="105" tabindex="0">辐射阻尼</span>、激光冷却的平衡温度，都靠这个形式算。</p>
+<p>代价与收益要一起算。代价是丢掉 \(\tau\) 尺度的细节——那些细节本来也不可信。收益是方程降回二阶：不再 runaway，不再<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="31" data-start="66" data-end="69" tabindex="0">预加速</span>，给定位置与速度就能定未来。它与实验符合得很好，电子在储存环里的<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="31" data-start="101" data-end="105" tabindex="0">辐射阻尼</span>可用相应的相对论约化模型做经典估算；激光冷却温度并不由这个低速自力公式单独决定。</p>
 
 <p>适用判据三条同时满足：<b>①</b> \(v\ll c\)（否则用相对论形式）；<b>②</b> \(\|\mathbf F_{\mathrm{rad}}\|\ll\|\mathbf F_{\mathrm{ext}}\|\)，即 \(\tau\|\dot{\mathbf a}\|\ll\|\mathbf a\|\)；<b>③</b> 观察时标 \(T\gg\tau\)。三条里任何一条不满足，这个约化就只是把误差藏起来，而不是消掉。</p>
 
-<p>相对论情形用四维写法：</p>
+<p>相对论的 Lorentz–Dirac 自力在约化前可写成四维形式：</p>
 
 <div class="eq" id="eq-6-4-22-08">
   \[ f^{\mu}_{\mathrm{rad}}=\frac{2e^{2}}{3mc^{3}}\left(\frac{\mathrm d^{2}p^{\mu}}{\mathrm d\tau^{2}}+\frac{p^{\mu}}{m^{2}c^{2}}\frac{\mathrm d p_{\nu}}{\mathrm d\tau}\frac{\mathrm d p^{\nu}}{\mathrm d\tau}\right), \]
 </div>
 
-<p>\(\tau\) 在这里是固有时，不是上面那个阻尼时标——同一个字母两个意思，读文献时要看清上下文。<span class="term" data-cat="C" data-term="t-vol06-0242" data-block="34" data-start="50" data-end="54" tabindex="0">同步辐射</span>的阻尼就靠这个式子算，L5-23 会给量级。</p>
+<p>式中的 \(\tau\) 是固有时，系数 \(2e^2/(3mc^3)\) 才是阻尼时标。上式尚含 \(\mathrm d^2p^\mu/\mathrm d\tau^2\)，不是已约化的 LL 方程；一致保留到阻尼时标一阶时，右端的 \(\mathrm dp^\mu/\mathrm d\tau\) 与它的导数须用零阶外部洛伦兹力及其沿零阶轨道的导数替换。<span class="term" data-cat="C" data-term="t-vol06-0242" data-block="34" data-start="50" data-end="54" tabindex="0">同步辐射</span>的阻尼就靠这个式子算，L5-23 会给量级。</p>
 
 <h2 id="s-L5-22-05">什么时候必须换理论</h2>
 
-<p><b>分辨 \(\tau\) 尺度的物理。</b>任何要求看清 \(10^{-24}\ \mathrm s\) 的问题，经典电动力学已经失效，必须用<span class="term" data-cat="C" data-term="t-vol06-0065" data-block="36" data-start="67" data-end="73" tabindex="0">量子电动力学</span>。这不是“精度不够”，是理论的前提被拆了。</p>
+<p><b>分辨 \(\tau\) 尺度的物理。</b>对电子，若试图在 \(10^{-24}\ \mathrm s\) 上直接解释经典点电荷模型的解，应先检查量子尺度和外力模型；若量子效应显著，要用<span class="term" data-cat="C" data-term="t-vol06-0065" data-block="36" data-start="67" data-end="73" tabindex="0">量子电动力学</span>。这不是“精度不够”，是理论的前提被拆了。</p>
 
-<p><b>强<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="37" data-start="1" data-end="2" tabindex="0">场</span>。</b><span class="term" data-cat="C" data-term="t-vol06-0101" data-block="37" data-start="3" data-end="8" tabindex="0">辐射反作用</span>与外力同量级时（极端激光场、脉冲星附近的强场），连<span class="term" data-cat="C" data-term="t-vol06-0277" data-block="37" data-start="33" data-end="42" tabindex="0">朗道–栗弗席兹约化</span>也不够，要用完整的量子电动力学处理。</p>
+<p><b>强<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="37" data-start="1" data-end="2" tabindex="0">场</span>。</b><span class="term" data-cat="C" data-term="t-vol06-0101" data-block="37" data-start="3" data-end="8" tabindex="0">辐射反作用</span>与外力同量级时（极端激光场、脉冲星附近的强场），连<span class="term" data-cat="C" data-term="t-vol06-0277" data-block="37" data-start="33" data-end="42" tabindex="0">朗道–栗弗席兹约化</span>的适用性需另查，不能只凭反作用大小判断是否量子化；量子反冲、离散跃迁或强量子参数显著时才需量子描述。</p>
 
 <p><b>束缚态。</b>原子里的电子不能用“<span class="term" data-cat="C" data-term="t-vol06-0012" data-block="38" data-start="14" data-end="17" tabindex="0">点电荷</span> + 拉莫尔”描述。虽然 \(\omega\tau\ll1\)（条件②满足），但量子效应主导，经典模型只能给量级。算例 22.1 会看到：经典估算给出 \(\mathrm{ns}\) 量级的寿命，恰好落在实验值的范围里，但精确值必须用量子力学，因为经典模型没有离散能级。</p>
 
@@ -213,7 +213,7 @@
   <li><b>忽略<span class="term" data-cat="C" data-term="t-vol06-0274" data-block="56" data-start="2" data-end="6" tabindex="0">三阶方程</span>的病态。</b>表现：直接数值积分亚伯拉罕–洛伦兹方程，得到指数增长。纠正：要么丢掉 runaway 分支，要么改用朗道–栗弗席兹形式。</li>
   <li><b>以为<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="57" data-start="2" data-end="5" tabindex="0">预加速</span>“证明<span class="term" data-cat="C" data-term="t-vol06-0235" data-block="57" data-start="8" data-end="11" tabindex="0">因果性</span>被破坏”。</b>表现：宣布相对论错了。纠正：预加速发生在 \(\tau\sim10^{-24}\ \mathrm s\) 尺度，是<span class="term" data-cat="C" data-term="t-vol06-0012" data-block="57" data-start="73" data-end="76" tabindex="0">点电荷</span>有效理论失效的信号，不是自然界的因果性失效。</li>
   <li><b>把 \(\tau\) 当成“电子的大小”。</b>表现：说“电子半径是 \(c\tau\)”。纠正：\(c\tau=\tfrac23r_{e}\) 只是一个特征长度；电子在标准模型里是点粒子，\(r_{e}\) 也只是经典记号。</li>
-  <li><b>在<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="59" data-start="1" data-end="3" tabindex="0">介质</span>中使用<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="59" data-start="6" data-end="8" tabindex="0">真空</span>的 \(c\)。</b>表现：算介质中的辐射阻尼仍用 \(c\)。纠正：要换 \(c/n\)，并考虑<span class="term" data-cat="T" data-term="t-vol06-0244" data-block="59" data-start="54" data-end="60" tabindex="0">切伦科夫辐射</span>等新通道。</li>
+  <li><b>在<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="59" data-start="1" data-end="3" tabindex="0">介质</span>中使用<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="59" data-start="6" data-end="8" tabindex="0">真空</span>的 \(c\)。</b>表现：算介质中的辐射阻尼仍用 \(c\)。纠正：介质的响应和色散要另算，不能只把 \(c\) 换成 \(c/n\)；还可能有<span class="term" data-cat="T" data-term="t-vol06-0244" data-block="59" data-start="54" data-end="60" tabindex="0">切伦科夫辐射</span>等新通道。</li>
 </ul>
 
 <div class="wrong">
@@ -839,7 +839,7 @@
     }
     var pk = 2*E2/(3*CC*CC*CC);
     el('line', {x1:X0, y1:py(2.85e-3), x2:X1, y2:py(2.85e-3), stroke:'#a9853f', 'stroke-width':'1.1', 'stroke-dasharray':'6 5'}, gBase);
-    el('text', {x:X1-6, y:py(2.85e-3)-6, 'text-anchor':'end', 'font-size':'9.5', fill:'#a9853f', text:'算例 22.1：2.85×10⁻³ erg/s'}, gBase);
+    el('text', {x:X1-6, y:py(2.85e-3)-6, 'text-anchor':'end', 'font-size':'9.5', fill:'#a9853f', text:'周期平均：2.85×10⁻³ erg/s'}, gBase);
 
     function draw(){
       var ex = parseFloat(document.getElementById('s-la').value);

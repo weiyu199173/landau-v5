@@ -91,7 +91,7 @@
       <text x="60" y="330" class="lbl">青色圆弧扫过 q₂ 的那一刻，它才开始按新的场受力。</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>红色虚线是“直接作用”的说法：不管多远，同一时刻改。青色弧是场的说法：改变以 \(c\) 向外铺，半径 \(ct\)。这里取 \(t=12\ \mathrm{ns}\)，弧已经越过 \(q_2\)；若把时间倒回 \(8\ \mathrm{ns}\)，弧还没碰到它，\(q_2\) 仍在按旧场受力。</p></figcaption>
+  <figcaption class="lab-foot"><p>红色虚线代表假想的瞬时作用；青色弧代表以光速传播的变化前沿。图画的是约 10 ns、前沿抵达 3 m 探测点的一刻。8 ns 时半径约 2.4 m，接收器仍受旧场作用；12 ns 时半径约 3.6 m，前沿已经过去。</p></figcaption>
 </figure>
 
 <div class="wrong">
@@ -115,7 +115,7 @@
   \[ \mathbf E(\mathbf r)=\frac{q}{r^{2}}\,\hat{\mathbf r},\qquad \hat{\mathbf r}=\frac{\mathbf r-\mathbf r_q}{|\mathbf r-\mathbf r_q|}. \]
 </div>
 
-<p>这个式子里的 \(r\) 是“<span class="term" data-cat="C" data-term="t-vol06-0022" data-block="21" data-start="15" data-end="17" tabindex="0">场点</span>到现在这个电荷位置”的距离。源一动，整张 \(\mathbf E(\mathbf r)\) 的图样就要跟着重画；而重画的消息只能以 \(c\) 传播。场的语言把“谁搬力”换成了一个可以局部测量的对象，代价是必须处理传播时间。</p>
+<p>这里的 \(r\) 是<span class="term" data-cat="C" data-term="t-vol06-0022" data-block="21" data-start="15" data-end="17" tabindex="0">场点</span>到静止源的距离。源运动后，不能在静电式里简单换成源在当前时刻的位置；变化以 \(c\) 传播，动态场还取决于源的运动状态。</p>
 
 <p class="sym-line">先认符号：<button type="button" class="sym-hit" data-sym="E" data-vol="6"><b>E</b></button> 是<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="22" data-start="8" data-end="10" tabindex="0">电场</span>，单位电荷受的力；<button type="button" class="sym-hit" data-sym="B" data-vol="6"><b>B</b></button> 是<span class="term" data-cat="C" data-term="t-vol06-0023" data-block="22" data-start="22" data-end="27" tabindex="0">磁感应强度</span>。点一下看卡片。</p>
 
@@ -161,7 +161,7 @@
   <p>写 \(F=E\)，或者把 \(\mathrm{statV/cm}\) 和 \(\mathrm{dyn}\) 混着用。电场是单位电荷受的力，\(\mathbf E=\mathbf F/q_0\)。同一个场，检验电荷加倍，力就加倍，但场一点没变——这正是场值得单独命名的理由。</p>
 </div>
 
-<h2 id="s-L5-01-03"><span class="term" data-cat="C" data-term="t-vol06-0015" data-block="27" data-start="0" data-end="1" tabindex="0">场</span>带电，也带能量</h2>
+<h2 id="s-L5-01-03"><span class="term" data-cat="C" data-term="t-vol06-0015" data-block="27" data-start="0" data-end="1" tabindex="0">场</span>携带能量与动量</h2>
 
 <p>承认场存在，就要给它记账。<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="28" data-start="13" data-end="15" tabindex="0">真空</span>中静<span class="term" data-cat="C" data-term="t-vol06-0004" data-block="28" data-start="17" data-end="19" tabindex="0">电场</span>的<span class="term" data-cat="C" data-term="t-vol06-0005" data-block="28" data-start="20" data-end="24" tabindex="0">能量密度</span>是</p>
 
@@ -177,7 +177,7 @@
 
 <p class="sym-line">能流用 <button type="button" class="sym-hit" data-sym="S" data-vol="6"><b>S</b></button> 表示，单位是 \(\mathrm{erg/(cm^2\cdot s)}\)，读作“每秒穿过单位面积的能量”。</p>
 
-<p>对<span class="term" data-cat="C" data-term="t-vol06-0030" data-block="31" data-start="1" data-end="4" tabindex="0">平面波</span>，\(E=B\)、\(\mathbf E\perp\mathbf B\)，于是 \(S=cu\)：能量整体以光速搬运。能量不在<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="31" data-start="67" data-end="69" tabindex="0">电荷</span>身上，也不贴着电荷走，它就在场里，按场自己的速度前进。场还带动量，<span class="term" data-cat="C" data-term="t-vol06-0031" data-block="31" data-start="102" data-end="106" tabindex="0">动量密度</span> \(\mathbf g=\mathbf S/c^2\)；<span class="term" data-cat="C" data-term="t-vol06-0032" data-block="31" data-start="135" data-end="137" tabindex="0">光压</span>、电磁炮的反冲都靠这一项记账。若把场只当数学工具，这些可测的反冲就没有户头。</p>
+<p>对真空<span class="term" data-cat="C" data-term="t-vol06-0030" data-block="31" data-start="1" data-end="4" tabindex="0">平面波</span>，高斯制中 \(E=B\)、\(\mathbf E\perp\mathbf B\)，于是 \(|\mathbf S|=cu\)，能量沿波的传播方向输运。真空中的场<span class="term" data-cat="C" data-term="t-vol06-0031" data-block="31" data-start="102" data-end="106" tabindex="0">动量密度</span>为 \(\mathbf g=\mathbf S/c^2\)，能够在<span class="term" data-cat="C" data-term="t-vol06-0032" data-block="31" data-start="135" data-end="137" tabindex="0">光压</span>实验中通过物质获取的动量来检验。</p>
 
 <figure class="lab" id="fig-energy">
   <div class="lab-head"><span class="fig-no">图 1-03</span><h3>能量密度按场强的平方涨</h3></div>
@@ -203,10 +203,10 @@
       <text x="120" y="330" class="lbl">单位：statV/cm 与 erg/cm³；换成 SI 再乘 0.1 得 J/m³。</text>
     </svg>
   </div>
-  <figcaption class="lab-foot"><p>左边柱是 \(E=1\ \mathrm{<span class="term" data-cat="C" data-term="t-vol06-0010" data-block="33" data-start="20" data-end="28" tabindex="0">statV/cm</span>}\) 时的 \(u=E^2/(8\pi)\)，右边把场强加到 \(2E\)。高度不是二倍，是四倍。读数按 \(u(2E)/u(E)=4\) 走，与 \(E\) 从哪来无关；这条平方关系在<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="33" data-start="122" data-end="124" tabindex="0">介质</span>、在波里都不变。</p></figcaption>
+  <figcaption class="lab-foot"><p>这张图比较真空电场的能量贡献：左为 \(E=1\ \mathrm{<span class="term" data-cat="C" data-term="t-vol06-0010" data-block="33" data-start="20" data-end="28" tabindex="0">statV/cm</span>}\)，右为 \(2E\)。由 \(u_E=E^2/(8\pi)\) 得右柱为左柱四倍。整个真空电磁场还含磁场项，<span class="term" data-cat="C" data-term="t-vol06-0033" data-block="33" data-start="122" data-end="124" tabindex="0">介质</span>中不能照搬这条固定系数。</p></figcaption>
 </figure>
 
-<p>这里有一个容易忽略的性质：能量是二次量，场可以<span class="term" data-cat="C" data-term="t-vol06-0013" data-block="34" data-start="23" data-end="25" tabindex="0">线性</span>叠加，能量不能。两个场各自为 \(E_1,E_2\)，合场能量是 \((E_1+E_2)^2/8\pi\)，比两项之和多出交叉项 \(E_1E_2/4\pi\)。这一项不是代数手滑，它对应两束光叠加后的<span class="term" data-cat="C" data-term="t-vol06-0034" data-block="34" data-start="126" data-end="128" tabindex="0">干涉</span>能量分布：亮的条纹更亮，暗的条纹把能量挪走。</p>
+<p>真空电场能量密度是二次量。两电场叠加时用 \(u_E=|\mathbf E_1+\mathbf E_2|^2/(8\pi)\)，相对于各自能量密度之和多了 \(\mathbf E_1\cdot\mathbf E_2/(4\pi)\)。同向增强、正交无交叉项、反向可抵消。电磁波<span class="term" data-cat="C" data-term="t-vol06-0034" data-block="34" data-start="126" data-end="128" tabindex="0">干涉</span>计算还须包括磁场贡献。</p>
 
 <h2 id="s-L5-01-04"><span class="term" data-cat="T" data-term="t-vol06-0002" data-block="35" data-start="0" data-end="4" tabindex="0">库仑定律</span>没有被废掉，只是退了位</h2>
 
@@ -253,7 +253,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>两个<span class="term" data-cat="C" data-term="t-vol06-0012" data-block="51" data-start="5" data-end="8" tabindex="0">点电荷</span>固定。有人说“两力等大反向，所以中间不需要场”。用场的语言重述这条牛顿第三定律，并指出它在什么情况下失效。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>场的重述：</b>\(q_1\) 在 \(q_2\) 处造场 \(\mathbf E_1\)，\(q_2\) 受力 \(q_2\mathbf E_1\)；反过来 \(q_1\) 受力 \(q_1\mathbf E_2\)。静态时两力等大反向。</p>
-    <p><b>失效情形：</b>电荷加速运动时，场的变化要<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="53" data-start="18" data-end="20" tabindex="0">推迟</span>传播，两力不再严格等大反向；差额由场带走的动量补上。这时牛顿第三定律对电荷单独不成立，对“电荷 + 场”整体成立。</p>
+    <p>失效情形：源的运动使场随时间变化时，两电荷受到的电磁力不必在同一时刻等大反向。计算总动量时要计入场的动量变化和穿过边界的动量通量；孤立的「电荷 + 场」系统满足总动量守恒。</p>
     <p><b>要点：</b>场把第三定律从“两个电荷的直接关系”改成“电荷与场的局域交换”。</p>
   </div></details>
 </div>
@@ -286,7 +286,7 @@
 <li class="gloss-occ" data-block="7" data-start="50" data-end="52" data-snippet="真空"><button type="button" class="gloss-jump" data-block="7" data-start="50" data-end="52" data-snippet="真空">本节开头 · 真空</button></li>
 <li class="gloss-occ" data-block="8" data-start="146" data-end="148" data-snippet="真空"><button type="button" class="gloss-jump" data-block="8" data-start="146" data-end="148" data-snippet="真空">本节开头 · 真空</button></li>
 <li class="gloss-occ" data-block="8" data-start="153" data-end="155" data-snippet="真空"><button type="button" class="gloss-jump" data-block="8" data-start="153" data-end="155" data-snippet="真空">本节开头 · 真空</button></li>
-<li class="gloss-occ" data-block="28" data-start="13" data-end="15" data-snippet="真空"><button type="button" class="gloss-jump" data-block="28" data-start="13" data-end="15" data-snippet="真空">场带电，也带能量 · 真空</button></li>
+<li class="gloss-occ" data-block="28" data-start="13" data-end="15" data-snippet="真空"><button type="button" class="gloss-jump" data-block="28" data-start="13" data-end="15" data-snippet="真空">场携带能量与动量 · 真空</button></li>
 <li class="gloss-occ" data-block="40" data-start="44" data-end="46" data-snippet="真空"><button type="button" class="gloss-jump" data-block="40" data-start="44" data-end="46" data-snippet="真空">把数字代进去 · 真空</button></li>
 <li class="gloss-occ" data-block="43" data-start="148" data-end="150" data-snippet="真空"><button type="button" class="gloss-jump" data-block="43" data-start="148" data-end="150" data-snippet="真空">把数字代进去 · 真空</button></li>
 </ul>
@@ -348,7 +348,7 @@
 <li class="gloss-occ" data-block="2" data-start="57" data-end="59" data-snippet="电场"><button type="button" class="gloss-jump" data-block="2" data-start="57" data-end="59" data-snippet="电场">本节开头 · 电场</button></li>
 <li class="gloss-occ" data-block="22" data-start="8" data-end="10" data-snippet="电场"><button type="button" class="gloss-jump" data-block="22" data-start="8" data-end="10" data-snippet="电场">把力除以电荷，剩下的就是场 · 电场</button></li>
 <li class="gloss-occ" data-block="26" data-start="59" data-end="61" data-snippet="电场"><button type="button" class="gloss-jump" data-block="26" data-start="59" data-end="61" data-snippet="电场">把力除以电荷，剩下的就是场 · 电场</button></li>
-<li class="gloss-occ" data-block="28" data-start="17" data-end="19" data-snippet="电场"><button type="button" class="gloss-jump" data-block="28" data-start="17" data-end="19" data-snippet="电场">场带电，也带能量 · 电场</button></li>
+<li class="gloss-occ" data-block="28" data-start="17" data-end="19" data-snippet="电场"><button type="button" class="gloss-jump" data-block="28" data-start="17" data-end="19" data-snippet="电场">场携带能量与动量 · 电场</button></li>
 <li class="gloss-occ" data-block="36" data-start="15" data-end="17" data-snippet="电场"><button type="button" class="gloss-jump" data-block="36" data-start="15" data-end="17" data-snippet="电场">库仑定律没有被废掉，只是退了位 · 电场</button></li>
 <li class="gloss-occ" data-block="40" data-start="51" data-end="53" data-snippet="电场"><button type="button" class="gloss-jump" data-block="40" data-start="51" data-end="53" data-snippet="电场">把数字代进去 · 电场</button></li>
 <li class="gloss-occ" data-block="47" data-start="6" data-end="8" data-snippet="电场"><button type="button" class="gloss-jump" data-block="47" data-start="6" data-end="8" data-snippet="电场">练习 · 电场</button></li>
@@ -366,9 +366,9 @@
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="2" data-start="59" data-end="63" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="2" data-start="59" data-end="63" data-snippet="能量密度">本节开头 · 能量密度</button></li>
-<li class="gloss-occ" data-block="28" data-start="20" data-end="24" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="28" data-start="20" data-end="24" data-snippet="能量密度">场带电，也带能量 · 能量密度</button></li>
-<li class="gloss-occ" data-block="29" data-start="35" data-end="39" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="29" data-start="35" data-end="39" data-snippet="能量密度">场带电，也带能量 · 能量密度</button></li>
-<li class="gloss-occ" data-block="32" data-start="0" data-end="4" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="32" data-start="0" data-end="4" data-snippet="能量密度">场带电，也带能量 · 能量密度</button></li>
+<li class="gloss-occ" data-block="28" data-start="20" data-end="24" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="28" data-start="20" data-end="24" data-snippet="能量密度">场携带能量与动量 · 能量密度</button></li>
+<li class="gloss-occ" data-block="29" data-start="35" data-end="39" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="29" data-start="35" data-end="39" data-snippet="能量密度">场携带能量与动量 · 能量密度</button></li>
+<li class="gloss-occ" data-block="32" data-start="0" data-end="4" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="32" data-start="0" data-end="4" data-snippet="能量密度">场携带能量与动量 · 能量密度</button></li>
 <li class="gloss-occ" data-block="40" data-start="85" data-end="89" data-snippet="能量密度"><button type="button" class="gloss-jump" data-block="40" data-start="85" data-end="89" data-snippet="能量密度">把数字代进去 · 能量密度</button></li>
 </ul>
 </div></details>
@@ -394,8 +394,8 @@
 <li class="gloss-occ" data-block="23" data-start="51" data-end="53" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="23" data-start="51" data-end="53" data-snippet="电荷">把力除以电荷，剩下的就是场 · 电荷</button></li>
 <li class="gloss-occ" data-block="23" data-start="80" data-end="82" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="23" data-start="80" data-end="82" data-snippet="电荷">把力除以电荷，剩下的就是场 · 电荷</button></li>
 <li class="gloss-occ" data-block="26" data-start="64" data-end="66" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="26" data-start="64" data-end="66" data-snippet="电荷">把力除以电荷，剩下的就是场 · 电荷</button></li>
-<li class="gloss-occ" data-block="31" data-start="67" data-end="69" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="31" data-start="67" data-end="69" data-snippet="电荷">场带电，也带能量 · 电荷</button></li>
-<li class="gloss-occ" data-block="31" data-start="76" data-end="78" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="31" data-start="76" data-end="78" data-snippet="电荷">场带电，也带能量 · 电荷</button></li>
+<li class="gloss-occ" data-block="31" data-start="67" data-end="69" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="31" data-start="67" data-end="69" data-snippet="电荷">场携带能量与动量 · 电荷</button></li>
+<li class="gloss-occ" data-block="31" data-start="76" data-end="78" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="31" data-start="76" data-end="78" data-snippet="电荷">场携带能量与动量 · 电荷</button></li>
 <li class="gloss-occ" data-block="48" data-start="84" data-end="86" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="48" data-start="84" data-end="86" data-snippet="电荷">练习 · 电荷</button></li>
 <li class="gloss-occ" data-block="53" data-start="5" data-end="7" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="53" data-start="5" data-end="7" data-snippet="电荷">练习 · 电荷</button></li>
 <li class="gloss-occ" data-block="53" data-start="55" data-end="57" data-snippet="电荷"><button type="button" class="gloss-jump" data-block="53" data-start="55" data-end="57" data-snippet="电荷">练习 · 电荷</button></li>
@@ -466,7 +466,7 @@
 <li class="gloss-occ" data-block="3" data-start="21" data-end="29" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="3" data-start="21" data-end="29" data-snippet="statV/cm">本节开头 · statV/cm</button></li>
 <li class="gloss-occ" data-block="19" data-start="111" data-end="119" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="19" data-start="111" data-end="119" data-snippet="statV/cm">把力除以电荷，剩下的就是场 · statV/cm</button></li>
 <li class="gloss-occ" data-block="26" data-start="24" data-end="32" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="26" data-start="24" data-end="32" data-snippet="statV/cm">把力除以电荷，剩下的就是场 · statV/cm</button></li>
-<li class="gloss-occ" data-block="33" data-start="20" data-end="28" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="33" data-start="20" data-end="28" data-snippet="statV/cm">场带电，也带能量 · statV/cm</button></li>
+<li class="gloss-occ" data-block="33" data-start="20" data-end="28" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="33" data-start="20" data-end="28" data-snippet="statV/cm">场携带能量与动量 · statV/cm</button></li>
 <li class="gloss-occ" data-block="40" data-start="22" data-end="30" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="40" data-start="22" data-end="30" data-snippet="statV/cm">把数字代进去 · statV/cm</button></li>
 <li class="gloss-occ" data-block="40" data-start="72" data-end="80" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="40" data-start="72" data-end="80" data-snippet="statV/cm">把数字代进去 · statV/cm</button></li>
 <li class="gloss-occ" data-block="42" data-start="29" data-end="37" data-snippet="statV/cm"><button type="button" class="gloss-jump" data-block="42" data-start="29" data-end="37" data-snippet="statV/cm">把数字代进去 · statV/cm</button></li>
@@ -514,7 +514,7 @@
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="5" data-start="34" data-end="36" data-snippet="线性"><button type="button" class="gloss-jump" data-block="5" data-start="34" data-end="36" data-snippet="线性">本节开头 · 线性</button></li>
-<li class="gloss-occ" data-block="34" data-start="23" data-end="25" data-snippet="线性"><button type="button" class="gloss-jump" data-block="34" data-start="23" data-end="25" data-snippet="线性">场带电，也带能量 · 线性</button></li>
+<li class="gloss-occ" data-block="34" data-start="23" data-end="25" data-snippet="线性"><button type="button" class="gloss-jump" data-block="34" data-start="23" data-end="25" data-snippet="线性">场携带能量与动量 · 线性</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0014" data-cat="C" data-name="超距作用" data-status="pending">
@@ -559,17 +559,17 @@
 <li class="gloss-occ" data-block="26" data-start="101" data-end="102" data-snippet="场"><button type="button" class="gloss-jump" data-block="26" data-start="101" data-end="102" data-snippet="场">把力除以电荷，剩下的就是场 · 场</button></li>
 <li class="gloss-occ" data-block="26" data-start="116" data-end="117" data-snippet="场"><button type="button" class="gloss-jump" data-block="26" data-start="116" data-end="117" data-snippet="场">把力除以电荷，剩下的就是场 · 场</button></li>
 <li class="gloss-occ" data-block="26" data-start="126" data-end="127" data-snippet="场"><button type="button" class="gloss-jump" data-block="26" data-start="126" data-end="127" data-snippet="场">把力除以电荷，剩下的就是场 · 场</button></li>
-<li class="gloss-occ" data-block="27" data-start="0" data-end="1" data-snippet="场"><button type="button" class="gloss-jump" data-block="27" data-start="0" data-end="1" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="28" data-start="2" data-end="3" data-snippet="场"><button type="button" class="gloss-jump" data-block="28" data-start="2" data-end="3" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="31" data-start="83" data-end="84" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="83" data-end="84" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="31" data-start="87" data-end="88" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="87" data-end="88" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="31" data-start="96" data-end="97" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="96" data-end="97" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="31" data-start="154" data-end="155" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="154" data-end="155" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="32" data-start="5" data-end="6" data-snippet="场"><button type="button" class="gloss-jump" data-block="32" data-start="5" data-end="6" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="33" data-start="55" data-end="56" data-snippet="场"><button type="button" class="gloss-jump" data-block="33" data-start="55" data-end="56" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="34" data-start="20" data-end="21" data-snippet="场"><button type="button" class="gloss-jump" data-block="34" data-start="20" data-end="21" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="34" data-start="35" data-end="36" data-snippet="场"><button type="button" class="gloss-jump" data-block="34" data-start="35" data-end="36" data-snippet="场">场带电，也带能量 · 场</button></li>
-<li class="gloss-occ" data-block="34" data-start="53" data-end="54" data-snippet="场"><button type="button" class="gloss-jump" data-block="34" data-start="53" data-end="54" data-snippet="场">场带电，也带能量 · 场</button></li>
+<li class="gloss-occ" data-block="27" data-start="0" data-end="1" data-snippet="场"><button type="button" class="gloss-jump" data-block="27" data-start="0" data-end="1" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="28" data-start="2" data-end="3" data-snippet="场"><button type="button" class="gloss-jump" data-block="28" data-start="2" data-end="3" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="31" data-start="83" data-end="84" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="83" data-end="84" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="31" data-start="87" data-end="88" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="87" data-end="88" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="31" data-start="96" data-end="97" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="96" data-end="97" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="31" data-start="154" data-end="155" data-snippet="场"><button type="button" class="gloss-jump" data-block="31" data-start="154" data-end="155" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="32" data-start="5" data-end="6" data-snippet="场"><button type="button" class="gloss-jump" data-block="32" data-start="5" data-end="6" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="33" data-start="55" data-end="56" data-snippet="场"><button type="button" class="gloss-jump" data-block="33" data-start="55" data-end="56" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="34" data-start="20" data-end="21" data-snippet="场"><button type="button" class="gloss-jump" data-block="34" data-start="20" data-end="21" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="34" data-start="35" data-end="36" data-snippet="场"><button type="button" class="gloss-jump" data-block="34" data-start="35" data-end="36" data-snippet="场">场携带能量与动量 · 场</button></li>
+<li class="gloss-occ" data-block="34" data-start="53" data-end="54" data-snippet="场"><button type="button" class="gloss-jump" data-block="34" data-start="53" data-end="54" data-snippet="场">场携带能量与动量 · 场</button></li>
 <li class="gloss-occ" data-block="36" data-start="2" data-end="3" data-snippet="场"><button type="button" class="gloss-jump" data-block="36" data-start="2" data-end="3" data-snippet="场">库仑定律没有被废掉，只是退了位 · 场</button></li>
 <li class="gloss-occ" data-block="36" data-start="96" data-end="97" data-snippet="场"><button type="button" class="gloss-jump" data-block="36" data-start="96" data-end="97" data-snippet="场">库仑定律没有被废掉，只是退了位 · 场</button></li>
 <li class="gloss-occ" data-block="36" data-start="110" data-end="111" data-snippet="场"><button type="button" class="gloss-jump" data-block="36" data-start="110" data-end="111" data-snippet="场">库仑定律没有被废掉，只是退了位 · 场</button></li>
@@ -726,7 +726,7 @@
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
 <li class="gloss-occ" data-block="22" data-start="22" data-end="27" data-snippet="磁感应强度"><button type="button" class="gloss-jump" data-block="22" data-start="22" data-end="27" data-snippet="磁感应强度">把力除以电荷，剩下的就是场 · 磁感应强度</button></li>
-<li class="gloss-occ" data-block="29" data-start="0" data-end="2" data-snippet="磁场"><button type="button" class="gloss-jump" data-block="29" data-start="0" data-end="2" data-snippet="磁场">场带电，也带能量 · 磁场</button></li>
+<li class="gloss-occ" data-block="29" data-start="0" data-end="2" data-snippet="磁场"><button type="button" class="gloss-jump" data-block="29" data-start="0" data-end="2" data-snippet="磁场">场携带能量与动量 · 磁场</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0024" data-cat="C" data-name="电感" data-status="pending">
@@ -801,7 +801,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="29" data-start="25" data-end="28" data-snippet="电磁波"><button type="button" class="gloss-jump" data-block="29" data-start="25" data-end="28" data-snippet="电磁波">场带电，也带能量 · 电磁波</button></li>
+<li class="gloss-occ" data-block="29" data-start="25" data-end="28" data-snippet="电磁波"><button type="button" class="gloss-jump" data-block="29" data-start="25" data-end="28" data-snippet="电磁波">场携带能量与动量 · 电磁波</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0029" data-cat="C" data-name="坡印廷矢量" data-status="pending">
@@ -815,8 +815,8 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="29" data-start="63" data-end="67" data-snippet="能流密度"><button type="button" class="gloss-jump" data-block="29" data-start="63" data-end="67" data-snippet="能流密度">场带电，也带能量 · 能流密度</button></li>
-<li class="gloss-occ" data-block="29" data-start="68" data-end="73" data-snippet="坡印廷矢量"><button type="button" class="gloss-jump" data-block="29" data-start="68" data-end="73" data-snippet="坡印廷矢量">场带电，也带能量 · 坡印廷矢量</button></li>
+<li class="gloss-occ" data-block="29" data-start="63" data-end="67" data-snippet="能流密度"><button type="button" class="gloss-jump" data-block="29" data-start="63" data-end="67" data-snippet="能流密度">场携带能量与动量 · 能流密度</button></li>
+<li class="gloss-occ" data-block="29" data-start="68" data-end="73" data-snippet="坡印廷矢量"><button type="button" class="gloss-jump" data-block="29" data-start="68" data-end="73" data-snippet="坡印廷矢量">场携带能量与动量 · 坡印廷矢量</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0030" data-cat="C" data-name="平面波" data-status="pending">
@@ -830,7 +830,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="31" data-start="1" data-end="4" data-snippet="平面波"><button type="button" class="gloss-jump" data-block="31" data-start="1" data-end="4" data-snippet="平面波">场带电，也带能量 · 平面波</button></li>
+<li class="gloss-occ" data-block="31" data-start="1" data-end="4" data-snippet="平面波"><button type="button" class="gloss-jump" data-block="31" data-start="1" data-end="4" data-snippet="平面波">场携带能量与动量 · 平面波</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0031" data-cat="C" data-name="动量密度" data-status="pending">
@@ -844,7 +844,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="31" data-start="102" data-end="106" data-snippet="动量密度"><button type="button" class="gloss-jump" data-block="31" data-start="102" data-end="106" data-snippet="动量密度">场带电，也带能量 · 动量密度</button></li>
+<li class="gloss-occ" data-block="31" data-start="102" data-end="106" data-snippet="动量密度"><button type="button" class="gloss-jump" data-block="31" data-start="102" data-end="106" data-snippet="动量密度">场携带能量与动量 · 动量密度</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0032" data-cat="C" data-name="光压" data-status="pending">
@@ -858,7 +858,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="31" data-start="135" data-end="137" data-snippet="光压"><button type="button" class="gloss-jump" data-block="31" data-start="135" data-end="137" data-snippet="光压">场带电，也带能量 · 光压</button></li>
+<li class="gloss-occ" data-block="31" data-start="135" data-end="137" data-snippet="光压"><button type="button" class="gloss-jump" data-block="31" data-start="135" data-end="137" data-snippet="光压">场携带能量与动量 · 光压</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0033" data-cat="C" data-name="介质" data-status="pending">
@@ -872,7 +872,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="33" data-start="122" data-end="124" data-snippet="介质"><button type="button" class="gloss-jump" data-block="33" data-start="122" data-end="124" data-snippet="介质">场带电，也带能量 · 介质</button></li>
+<li class="gloss-occ" data-block="33" data-start="122" data-end="124" data-snippet="介质"><button type="button" class="gloss-jump" data-block="33" data-start="122" data-end="124" data-snippet="介质">场携带能量与动量 · 介质</button></li>
 <li class="gloss-occ" data-block="43" data-start="154" data-end="156" data-snippet="介质"><button type="button" class="gloss-jump" data-block="43" data-start="154" data-end="156" data-snippet="介质">把数字代进去 · 介质</button></li>
 </ul>
 </div></details>
@@ -887,7 +887,7 @@
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
-<li class="gloss-occ" data-block="34" data-start="126" data-end="128" data-snippet="干涉"><button type="button" class="gloss-jump" data-block="34" data-start="126" data-end="128" data-snippet="干涉">场带电，也带能量 · 干涉</button></li>
+<li class="gloss-occ" data-block="34" data-start="126" data-end="128" data-snippet="干涉"><button type="button" class="gloss-jump" data-block="34" data-start="126" data-end="128" data-snippet="干涉">场携带能量与动量 · 干涉</button></li>
 </ul>
 </div></details>
 <details class="gloss-item" data-term="t-vol06-0035" data-cat="C" data-name="经典场" data-status="pending">

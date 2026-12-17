@@ -100,7 +100,7 @@
 
 <p>反过来也常用：给定光强，振幅是 \(E_0=\sqrt{8\pi\langle S\rangle/c}\)。<span class="term" data-cat="C" data-term="t-vol06-0168" data-block="20" data-start="54" data-end="58" tabindex="0">太阳常数</span>代进去，\(E_0\approx0.034\ \mathrm{<span class="term" data-cat="C" data-term="t-vol06-0010" data-block="20" data-start="89" data-end="97" tabindex="0">statV/cm</span>}\)，约 \(1.0\times10^3\ \mathrm{V/m}\)——一个不算大的场，却撑起了 1.36 kW/m² 的能流。空气的<span class="term" data-cat="C" data-term="t-vol06-0169" data-block="20" data-start="167" data-end="169" tabindex="0">击穿</span>场约 \(3\times10^6\ \mathrm{V/m}\)，比这高三个量级，所以阳光不会把空气电离。</p>
 
-<p>一个容易误解的点：\(\mathbf S\) 的瞬时方向严格沿 \(\mathbf k\)，但若波是多个平面波叠加（如<span class="term" data-cat="C" data-term="t-vol06-0170" data-block="21" data-start="59" data-end="61" tabindex="0">驻波</span>），\(\mathbf S\) 的时间平均可以为零——能量在原地来回倒，不净流动。所以“有能量密度”不等于“有净能流”。两列反向传播的等幅波叠加，\(u\) 处处加倍，\(\mathbf S\) 却时正时负、平均为零。</p>
+<p>一个容易误解的点：\(\mathbf S\) 的瞬时方向严格沿 \(\mathbf k\)，但若波是多个平面波叠加（如<span class="term" data-cat="C" data-term="t-vol06-0170" data-block="21" data-start="59" data-end="61" tabindex="0">驻波</span>），\(\mathbf S\) 的时间平均可以为零——能量在原地来回倒，不净流动。所以“有能量密度”不等于“有净能流”。两列反向等幅同偏振波叠成的理想驻波中，\(u\) 的时间平均为一束波平均值的两倍，瞬时值则可随位置及时间变化；平均净能流为零。</p>
 
 <figure class="lab" id="fig-poynting">
   <div class="lab-head"><span class="fig-no">图 2-11</span><h3>E、B、S 随相位一起变，S 始终指向 k</h3></div>
@@ -119,7 +119,7 @@
     <div class="ctrl"><label for="s-e">电场振幅 E₀（statV/cm） <output id="o-e">1.0</output></label><input id="s-e" type="range" min="0.2" max="3" step="0.1" value="1" data-dp="1"></div>
     <div class="readout" id="energy-read"></div>
   </div>
-  <figcaption class="lab-foot"><p>拖场强：左边两根柱子是 \(u_E\) 与 \(u_B\)，始终一样高；右边是总和。三个数都按 \(E₀^2\) 涨，场强加倍，能量密度变四倍。读数同时给出峰值与时间平均，并算出 \(S=cu\)——注意这是峰值，探测器读到的是平均值的一半。</p></figcaption>
+  <figcaption class="lab-foot"><p>拖场强：左边两根柱子是 \(u_E\) 与 \(u_B\)，始终一样高；右边是总和。三个数都按 \(E₀^2\) 涨，场强加倍，能量密度变四倍。读数同时给出峰值与时间平均，并算出 \(S=cu\)——注意这是峰值，对正弦波，探测器的周期平均值是峰值的一半。</p></figcaption>
 </figure>
 
 <h2 id="s-L5-10-04">动量与<span class="term" data-cat="C" data-term="t-vol06-0165" data-block="26" data-start="3" data-end="6" tabindex="0">辐射压</span></h2>
@@ -210,7 +210,7 @@
 
 <p><b>对比：</b>若微粒质量 \(m=5\times10^{-13}\ \mathrm{kg}\)，加速度 \(a=F/m=3.3\times10^{-6}/(5\times10^{-13})=6.7\times10^{6}\ \mathrm{m/s^2}\approx6.8\times10^{5}g\)——比重力大约 \(7\times10^{5}\) 倍，这正是光镊能“抓住”微粒的原因（还需梯度力配合）。</p>
 
-<p><b>量纲：</b>\(I/c\) 为 \(\mathrm{(W/m^2)/(m/s)=J/m^3=Pa}\)；\(F=PA\) 为 \(\mathrm{Pa\cdot m^2=N}\)。<b>特例检查：</b>功率加倍则强度、压强、力加倍；光斑半径加倍则面积四倍、强度四分之一、力四分之一（功率固定时）。<b>适用条件：</b>光斑内强度均匀（实际为高斯分布，峰值是平均值的 2 倍）、完全吸收、忽略散射与热对流。<b>要点：</b>\(3.3\ \mathrm{\mu N}\) 看似极小，但对微米级物体足以主导运动；同一公式在太阳帆上是 \(9\ \mathrm N\)，差别只在面积与功率。</p>
+<p><b>量纲：</b>\(I/c\) 为 \(\mathrm{(W/m^2)/(m/s)=J/m^3=Pa}\)；\(F=PA\) 为 \(\mathrm{Pa\cdot m^2=N}\)。<b>特例检查：</b>功率加倍则强度、压强、力加倍；若总功率固定且吸收靶仍完整接收光斑，半径加倍使局部均匀强度和压力各为四分之一，但总力不变。若只接收固定面积，截获的功率可能降低，应重新积分。<b>适用条件：</b>光斑内强度均匀（实际为高斯分布，峰值是平均值的 2 倍）、完全吸收、忽略散射与热对流。<b>要点：</b>\(3.3\ \mathrm{\mu N}\) 看似极小，但对微米级物体足以主导运动；同一公式在太阳帆上是 \(9\ \mathrm N\)，差别只在面积与功率。</p>
 
 <h2 id="s-L5-10-07">常见错误清单</h2>
 
