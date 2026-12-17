@@ -204,7 +204,7 @@
 <div class="ex">
   <p class="q"><span class="n">3</span><span class="tag">极端</span><span>对 \(F(t)=\int_0^\infty\frac{\sin(tx)}{x}\mathrm dx\)，能否用积分号下求导？正确做法是什么？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>不能。形式求导给 \(\int_0^\infty\cos(tx)\mathrm dx\)，它对任何 \(t\) 都不<span class="term" data-cat="C" data-term="t-vol02-0011" data-block="54" data-start="58" data-end="60" tabindex="0">收敛</span>，被积函数连趋于 0 都做不到。</p>
+    <p>不能直接换序。若 \(t\ne0\)，形式求导得到的截断积分为 \(\int_0^R\cos(tx)\,\mathrm dx=\sin(tR)/t\)，随 R 振荡、无极限；\(t=0\) 时截断值为 R，也不<span class="term" data-cat="C" data-term="t-vol02-0011" data-block="54" data-start="58" data-end="60" tabindex="0">收敛</span>。这才是此处不定端积分发散的依据。</p>
     <p>真实情况：\(t&gt;0\) 时 \(F(t)=\pi/2\)，故 \(F'(t)=0\)；\(t=0\) 时 \(F(0)=0\)，<span class="term" data-cat="C" data-term="t-vol02-0022" data-block="55" data-start="65" data-end="67" tabindex="0">函数</span>在 0 处不<span class="term" data-cat="C" data-term="t-vol02-0026" data-block="55" data-start="73" data-end="75" tabindex="0">连续</span>。</p>
     <p>原因：<span class="term" data-cat="C" data-term="t-vol02-0048" data-block="56" data-start="3" data-end="5" tabindex="0">区间</span>无穷，\(|\cos(tx)|\le1\) 而常数 1 在 \([0,\infty)\) 上不<span class="term" data-cat="C" data-term="t-vol02-0131" data-block="56" data-start="52" data-end="54" tabindex="0">可积</span>，没有可积的控制函数，交换失效。正确做法是先由<span class="term" data-cat="P" data-term="t-vol02-0207" data-block="56" data-start="77" data-end="81" tabindex="0">狄利克雷</span><span class="term" data-cat="C" data-term="t-vol02-0035" data-block="56" data-start="81" data-end="83" tabindex="0">积分</span>写出 \(F(t)\) 的表达式，再在 \(t&gt;0\) 内直接求导，\(t=0\) 单独讨论。</p>
   </div></details>
@@ -277,7 +277,7 @@
 <summary><span class="gloss-entry-name">连续</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">图像一笔画下来不断开。中间没有洞、没有跳跃，可以逐条检查三件事。</dd>
+<dt>这是什么</dt><dd class="gloss-what">函数在 a 连续，表示定义域内 x→a 时 f(x)→f(a)。图像“一笔画”不是严格定义。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">连续函数求极限可以直接代入。</dd>
@@ -427,7 +427,7 @@
 <dt>这是什么</dt><dd class="gloss-what">不管在区间哪一点，只要自变量差得够小，函数值就差得小，而且这个标准不随位置变。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
-<dt>用在哪里</dt><dd class="gloss-where">连续不够时，用它保证极限和积分能交换。</dd>
+<dt>用在哪里</dt><dd class="gloss-where">在紧区间为黎曼和提供统一误差控制。若要对函数列交换取极限和积分，还须另查一致收敛、支配等条件。</dd>
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">
@@ -653,7 +653,7 @@
 <summary><span class="gloss-entry-name">导数</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">变化率的精确版本：让时间间隔趋于零时，平均变化率趋近的那个值，记作 f′。</dd>
+<dt>这是什么</dt><dd class="gloss-what">能由极限取得时，导数是函数增量对自变量增量的差商极限；不要求自变量是时间。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">求瞬时速度、切线斜率、函数增减。</dd>

@@ -18720,7 +18720,7 @@
       "speed of sound"
     ],
     "category": "concept",
-    "explanation": "声音在材料里传开的速度，比光慢得多；推杆一端，消息就是靠它传到另一端的。",
+    "explanation": "给定平衡态的小振幅压力扰动传播速度。相对论流体取绝热斜率 c_s²=c²(∂p/∂ε)_s；因果模型要求 c_s≤c。",
     "inventor": null,
     "time": null,
     "usage": "说明真实杆有弹性；证明“绝对刚体”会要求超光速。",
@@ -21163,7 +21163,7 @@
       "transverse velocity"
     ],
     "category": "concept",
-    "explanation": "垂直于运动方向的那一份速度；换参考系后它会变小，因为时间被拖慢了。",
+    "explanation": "对沿 x 以 v 的 boost，横向分量为 u′_⊥=u_⊥/[γ(1−vu_x/c²)]。只有 u_x=0 等特殊条件才单除 γ；一般横向速度可以变小也可以变大。",
     "inventor": null,
     "time": null,
     "usage": "算斜着飞的粒子换系后的速度；解释星光为什么会偏。",
@@ -24520,7 +24520,7 @@
       "inertial worldline"
     ],
     "category": "concept",
-    "explanation": "不加速的东西在时空图上留下的直线；在所有连接同样两端的线里，它让钟走出的时间最长。",
+    "explanation": "在平直时空，不加速的粒子描出惯性直线；对同一对类时端点，与所有未来向的类时曲线相比，连接二点的惯性直线固有时最长。",
     "inventor": null,
     "time": null,
     "usage": "比较双生子两条世界线；说明留在地球的人为什么更老。",
@@ -32178,7 +32178,7 @@
       "elastic collision"
     ],
     "category": "concept",
-    "explanation": "撞完以后两个粒子还是原来的粒子、质量也没变，只是方向换了；动能没有变成别的东西。",
+    "explanation": "弹性碰撞保留原有粒子及其内部能态，并守恒总动能和总动量。单个粒子的方向、速率都可能改变；在质心系的二体弹性散射中，每个粒子碰前碰后的速率相同。",
     "inventor": null,
     "time": null,
     "usage": "判断碰撞前后静能是否不变；和牛顿的弹性碰撞对照。",
@@ -32482,7 +32482,7 @@
       "monoenergetic"
     ],
     "category": "concept",
-    "explanation": "所有产物都带着同一个固定能量，画出来是一根尖尖的线，不是一片。",
+    "explanation": "单能谱表示特定粒子种类或所选样本的能量集中于一个固定值。母粒子静止系的二体衰变中，各产物分别有固定能量，但质量不同时彼此的能量一般不同。",
     "inventor": null,
     "time": null,
     "usage": "判断末态是不是两体；在能谱上认出两体衰变。",
@@ -34059,7 +34059,7 @@
       "radiation field"
     ],
     "category": "concept",
-    "explanation": "电场和磁场一样大、又互相垂直，换哪个视角都消不掉任何一方。光波就是这种场。",
+    "explanation": "真空平面波是非零零型电磁场的一例：在 SI 中 |E|=c|B| 且 E·B=0；在高斯制中才写 |E|=|B|。两种场不能在任一有限惯性 boost 中消失。",
     "inventor": null,
     "time": null,
     "usage": "识别平面波；判断 E=cB 的场。",
@@ -35121,7 +35121,7 @@
     "name": "体电荷密度",
     "aliases": [],
     "category": "concept",
-    "explanation": "按体积算的电荷密度。只要物体在动，体积总有一个方向被压短，所以它一定比静止时大一个固定倍数。",
+    "explanation": "某系中单位体积的电荷。一般 boost 有 ρ′=γ(ρ−vJ_∥/c²)；仅在单一共动流的静止系 J₀=0 时，转到运动系有 ρ=γρ₀。",
     "inventor": null,
     "time": null,
     "usage": "区分体、面、线三种密度；算运动带电体的电荷。",
@@ -35291,7 +35291,7 @@
       "null vector"
     ],
     "category": "concept",
-    "explanation": "一种特殊的四维箭头，长度几乎为零：时间那一格和空间三格差不多互相抵消。光走的就是这种路线。",
+    "explanation": "类光矢量是非零矢量，而且其闵可夫斯基平方范数恰好为零，不是“接近为零”。",
     "inventor": null,
     "time": null,
     "usage": "描述近光速束流；判断四维矢量的类型。",
@@ -36360,7 +36360,7 @@
       "residual gauge freedom"
     ],
     "category": "concept",
-    "explanation": "用了洛伦茨规范后还没锁死的最后一点选择自由，正好对应光波仅有的两种振动方向。",
+    "explanation": "选了 Lorenz 规范后，满足 □χ=0 的变换仍可改变势的表示。它们是对同一场的冗余，不是物理的偏振自由度。",
     "inventor": null,
     "time": null,
     "usage": "数偏振自由度；说明规范条件并不唯一。",
@@ -37906,7 +37906,7 @@
       "磁荷"
     ],
     "category": "concept",
-    "explanation": "只有北或只有南的“磁荷”，像单独一个电荷那样。至今没找到，所以磁感线总是闭合的。",
+    "explanation": "磁单极是孤立磁荷的假说，目前没有公认实验证实。标准麦克斯韦场无磁源，∇·B=0；这不要求每条磁场线是闭合回路，均匀磁场的直线是反例。",
     "inventor": null,
     "time": null,
     "usage": "讨论麦克斯韦方程怎么改；解释 ∇·B=0。",
@@ -38170,7 +38170,7 @@
       "Bianchi identity"
     ],
     "category": "concept",
-    "explanation": "对一张反对称表连续求两次导、再按轮换相加，结果必然为零。不是新定律，是算术上的必然。",
+    "explanation": "对由光滑势生成的电磁张量 F=dA，三个指标循环的第一导数和 ∂_[λ F_{μν]}=0，因 d²=0。任意反对称张量不自动满足这一式子。",
     "inventor": "L. 比安基",
     "time": null,
     "usage": "推出齐次方程；说明磁单极若存在会破坏它。",
@@ -39274,7 +39274,7 @@
       "Poynting theorem"
     ],
     "category": "theorem",
-    "explanation": "能量不会凭空出现：某处能量变少，必然是它从边界流了出去。",
+    "explanation": "坡印廷定理同时计入场能储存、穿过边界的坡印廷能流和场对电流所做的功：∂_t u+∇·S=−J·E。有源时场能减少不一定全是从边界流走。",
     "inventor": "坡印廷（Poynting）",
     "time": "1884",
     "usage": "核对能量账；算场对物体的加热。",
@@ -40422,7 +40422,7 @@
       "radiation reaction"
     ],
     "category": "concept",
-    "explanation": "电荷往外发光，自己会被“拽”一下。发出去的能量要从自己身上扣。",
+    "explanation": "加速电荷的自场产生的反作用；有限时段的机械能收支还包括束缚近场能量变化，不能一般逐时等同于远场辐射功率。",
     "inventor": null,
     "time": null,
     "usage": "算粒子的能量损失；判断能否忽略。",

@@ -360,7 +360,7 @@
 <summary><span class="gloss-entry-name">单位脉冲</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只在一点、一瞬间给出的大小为 1 的冲击。像用锤子轻轻敲一下。</dd>
+<dt>这是什么</dt><dd class="gloss-what">单位冲激是积分权重为 1 的 Dirac 分布，不是峰高为 1，也没有普通函数意义下的点值。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">测系统的回应；把任意源拆成许多小冲击。</dd>
@@ -416,7 +416,7 @@
 <summary><span class="gloss-entry-name">拉普拉斯算子</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一个“看这里比周围平均高还是低”的测量器。它等于零，说明这一点的值正好是邻居的平均值。</dd>
+<dt>这是什么</dt><dd class="gloss-what">拉普拉斯算子是各坐标方向二阶导数的和；它刻画邻域平均与中心值之差的首个二阶项。若一个函数在邻域处处满足 Δu=0，它才在该邻域内具有精确的平均值性质；仅一点 Δu=0 不够。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写静电势方程；检查一个函数是不是调和函数。</dd>
@@ -430,7 +430,7 @@
 <summary><span class="gloss-entry-name">跳跃条件</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">在源点两侧，格林函数的斜率必须突然差一格，差值正好是 1。</dd>
+<dt>这是什么</dt><dd class="gloss-what">把点源方程跨源积分得到导数通量的跳跃。例如本课使用的 −(pG′)′+qG=δ 给 [pG′]_{左→右}=−1；若最高阶算子号差相反，跳跃号也相反。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">定格林函数里的常数；核对帐篷形曲线对不对。</dd>
@@ -543,7 +543,7 @@
 <summary><span class="gloss-entry-name">Sturm–Liouville</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一套统一说法：把各种二阶方程都写成“先求导再乘权”的样子，于是那些特殊数全是实数，对应的波形两两正好相抵，可以一次证完。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自伴边界条件下，Sturm–Liouville 算子可写成带正权的二阶标准形。满足相应正则性时，本征值为实数，不同本征值对应的本征函数在该权重下正交；微分表达式的形式本身并不保证这些结论。</dd>
 <dt>谁提出</dt><dd class="gloss-who">施图姆（Sturm）与刘维尔（Liouville）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">统一处理正弦、Legendre、Bessel 的展开；判断边界条件能不能用。</dd>
@@ -586,7 +586,7 @@
 <summary><span class="gloss-entry-name">正交性</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">两个函数相乘后在一个周期上积分为零。不同频率的正弦、余弦彼此都正交。</dd>
+<dt>这是什么</dt><dd class="gloss-what">两个函数在指定的内积下内积为零，就称正交。复函数通常需要对其中一个取共轭，带权问题还要乘权函数；不同整数频率的三角函数在整周期积分下是常见例子。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">求傅里叶系数；把函数看成无穷维向量。</dd>
@@ -752,7 +752,7 @@
 <summary><span class="gloss-entry-name">零本征值</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">等于零的那个特殊数，对应一个永不衰减的常数形状。它让方程没法倒过来解。</dd>
+<dt>这是什么</dt><dd class="gloss-what">存在非零本征函数 φ，使 Lφ=0。对应模在由 L 控制的扩散中不衰减；齐次 Neumann Laplace 的常数是一个例子，一般零模不一定为常数。逆问题需检查相容条件并固定零模。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">解释绝热棒为什么不冷却到零；判断能不能直接算格林函数。</dd>
@@ -826,7 +826,7 @@
 <summary><span class="gloss-entry-name">Neumann 边界</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一种边界规定：边上不许热量流出，也就是温度沿垂直边界的方向不再变化。</dd>
+<dt>这是什么</dt><dd class="gloss-what">Neumann 边界条件指定函数的法向导数；对导热，这等价于指定法向热通量。零法向导数才是绝热边界，非零值可描述固定的流入或流出。</dd>
 <dt>谁提出</dt><dd class="gloss-who">诺伊曼（Neumann）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算保温杯里的温度；说明总热量为什么不减少。</dd>

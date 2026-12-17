@@ -242,7 +242,7 @@
 
 <div class="wrong">
   <span class="tag">δS=0 就宣布最小</span>
-  <p><span class="term" data-cat="C" data-term="t-vol03-0135" data-block="51" data-start="0" data-end="4" tabindex="0">一阶变分</span>为零只说明“斜率”为零。到底是谷底、山顶还是鞍点，要看第二变分。长周期谐振子就是反例：\(\delta S=0\) 成立，真实路径却沿第一阶模是极大。</p>
+  <p><span class="term" data-cat="C" data-term="t-vol03-0135" data-block="51" data-start="0" data-end="4" tabindex="0">一阶变分</span>为零只说明“斜率”为零。到底是谷底、山顶还是鞍点，要看第二变分。长时间间隔的谐振子就是反例：\(\delta S=0\) 成立，真实路径却沿第一阶模是极大。</p>
   <p>另一种误判是在 \(T=\pi/\omega\) 处看到二阶变分为零，就说“二阶为零，所以是极小”。二阶为零是判据退化，不是结论；这里的真实问题是零模导致解不唯一。</p>
 </div>
 
@@ -272,20 +272,20 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">2</span><span class="tag">变形</span><span><span class="term" data-cat="C" data-term="t-vol03-0075" data-block="64" data-start="3" data-end="6" tabindex="0">谐振子</span> \(L=\frac12\dot q^2-\frac12\omega^2q^2\)，<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="64" data-start="48" data-end="50" tabindex="0">端点</span> \(q(0)=q(T)=0\)。取<span class="term" data-cat="C" data-term="t-vol03-0155" data-block="64" data-start="68" data-end="71" tabindex="0">试路径</span> \(q=A\sin(2\pi t/T)\)，求 \(S_{\text{trial}}\)，并判断它比真实路径大还是小。</span></p>
+  <p class="q"><span class="n">2</span><span class="tag">变形</span><span><span class="term" data-cat="C" data-term="t-vol03-0075" data-block="64" data-start="3" data-end="6" tabindex="0">谐振子</span> \(L=\frac12\dot q^2-\frac12\omega^2q^2\)，<span class="term" data-cat="C" data-term="t-vol03-0042" data-block="64" data-start="48" data-end="50" tabindex="0">端点</span> \(q(0)=q(T)=0\)。取<span class="term" data-cat="C" data-term="t-vol03-0155" data-block="64" data-start="68" data-end="71" tabindex="0">试路径</span> \(q=A\sin(2\pi t/T)\)，求 \(S_{\text{trial}}\)，并与同时满足端点条件的静止解 \(q=0\) 比较。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(\dot q=A(2\pi/T)\cos(2\pi t/T)\)；\(\int\cos^2=\int\sin^2=T/2\)。故</p>
     <p>\(S_{\text{trial}}=\frac12A^2\left(\frac{2\pi}{T}\right)^2\frac T2-\frac12\omega^2A^2\frac T2=\frac{A^2}{4}\left(\frac{4\pi^2}{T}-\omega^2T\right)\)。</p>
-    <p>与第一阶模相比，动能系数大了 4 倍。只要 \(4\pi^2/T&gt;\omega^2T\)，即 \(T&lt;2\pi/\omega\)，它就是正的；更长的 \(T\) 仍可转负。取 \(A=0.10\ \mathrm{m}\)、\(\omega=1.0\ \mathrm{rad/s}\)、\(T=4.0\ \mathrm{s}\)，方括号是 \(9.8696-4.0=5.8696\)，\(S=0.0025\times5.8696=0.01467\ \mathrm{J\cdot s}&gt;0\)；换成 \(T=10.0\ \mathrm{s}\)，方括号是 \(3.9478-10.0=-6.0522\)，\(S=-0.01513\ \mathrm{J\cdot s}&lt;0\)。</p>
+    <p>和静止解 \(S[0]=0\) 比，\(T&lt;2\pi/\omega\) 时试路径作用量为正，等于该阈值时为零，大于阈值时为负（\(A\ne0\)）。当 \(T=n\pi/\omega\) 时，端值 \(q(0)=q(T)=0\) 并不唯一选出静止解；尤其 \(T=2\pi/\omega\) 时本题的试路径本身也是解。</p>
     <p>要点：极值类型依赖试路径的<span class="term" data-cat="C" data-term="t-vol03-0121" data-block="68" data-start="13" data-end="15" tabindex="0">频率</span>。真实路径是否<span class="term" data-cat="C" data-term="t-vol03-0144" data-block="68" data-start="22" data-end="24" tabindex="0">极小</span>，要看所有方向，不能只拿一条试路径下结论。</p>
   </div></details>
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例/极端</span><span>若把“最小作用量”理解为“\(S\) 越小越好”，于是断言“真实路径会尽量走低<span class="term" data-cat="C" data-term="t-vol03-0072" data-block="69" data-start="45" data-end="47" tabindex="0">势能</span>区”。用长<span class="term" data-cat="C" data-term="t-vol03-0076" data-block="69" data-start="52" data-end="54" tabindex="0">周期</span>谐振子说明这句话为什么错。</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例/极端</span><span>若把“最小作用量”理解为“\(S\) 越小越好”，于是断言“真实路径会尽量走低<span class="term" data-cat="C" data-term="t-vol03-0072" data-block="69" data-start="45" data-end="47" tabindex="0">势能</span>区”。用长时间间隔的<span class="term" data-cat="C" data-term="t-vol03-0076" data-block="69" data-start="52" data-end="54" tabindex="0">周期</span>谐振子说明这句话为什么错。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>长周期谐振子的真实路径是 \(q=0\)，它确实待在势能最低点，但它的作用量 \(S=0\) 比 \(q=A\sin(\pi t/T)\) 的 \(S&lt;0\) 更大（\(T&gt;\pi/\omega\) 时）。</p>
-    <p>若真按“\(S\) 越小越好”选路径，就会选到 \(q=A\sin\) 那条，而它不是真实运动。真实运动只要求 \(\delta S=0\)，不要求<span class="term" data-cat="C" data-term="t-vol03-0150" data-block="71" data-start="74" data-end="78" tabindex="0">全局最小</span>。</p>
+    <p>若只按 \(S\) 的大小选路径，便会错误地偏向 \(q=A\sin\) 那条，而它不是真实运动。真实运动只要求 \(\delta S=0\)，不要求<span class="term" data-cat="C" data-term="t-vol03-0150" data-block="71" data-start="74" data-end="78" tabindex="0">全局最小</span>。</p>
     <p>结论：“走低势能区”是物理直觉，不是<span class="term" data-cat="T" data-term="t-vol03-0146" data-block="72" data-start="18" data-end="23" tabindex="0">作用量原理</span>的推论；把两者混为一谈，会选出错误路径。</p>
   </div></details>
 </div>

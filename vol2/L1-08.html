@@ -199,10 +199,10 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">极端</span><span>要求 \(\sin\theta\approx\theta\) 的<span class="term" data-cat="C" data-term="t-vol02-0117" data-block="52" data-start="35" data-end="39" tabindex="0">相对误差</span>低于 \(0.5\%\)，\(\theta\) 最大取多少？</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">极端</span><span>在 \(0&lt;\theta&lt;\pi/2\) 内以弧度数 \(\theta\) 近似 \(\sin\theta\)，并以 \(\theta\) 为相对误差分母。要求误差严格低于 0.5%，求允许角度的上界。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>相对误差约为 \(\dfrac{\theta^{2}}{6}\)。令 \(\dfrac{\theta^{2}}{6}&lt;0.005\)，得 \(\theta&lt;\sqrt{0.03}\approx0.173\ \mathrm{rad}\approx9.9^{\circ}\)。</p>
-    <p>检验：\(\theta=0.173\) 时 \(\sin\theta=0.17214\)，相对误差 \((0.173-0.17214)/0.173\approx0.50\%\)，正好卡线。若要求 \(1\%\)，放宽到 \(0.245\ \mathrm{rad}\approx14^{\circ}\)。</p>
+    <p>本题用 \(E(\theta)=(\theta-\sin\theta)/\theta\)。它在 \(0&lt;\theta&lt;\pi/2\) 单调递增：\(E^{\prime}(\theta)=(\sin\theta-\theta\cos\theta)/\theta^2&gt;0\)，因为分子的导数为 \(\theta\sin\theta&gt;0\) 且在 0 处等于 0。置 \(E=0.005\) 求得边界约 \(0.173335\ \mathrm{rad}\)（9.93°）；严格「低于」不包含边界。</p>
+    <p>泰勒项 \(\theta^2/6\) 给实用估计 \(\sqrt{0.03}\approx0.1732\ \mathrm{rad}\)。若改以真值 \(\sin\theta\) 为分母，阈值会略有不同，使用相对误差前先写清分母。</p>
   </div></details>
 </div>
 

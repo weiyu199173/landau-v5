@@ -148,7 +148,7 @@
   <span class="no">(6.4.14)</span>
 </div>
 
-<p>代价与收益要一起算。代价是丢掉 \(\tau\) 尺度的细节——那些细节本来也不可信。收益是方程降回二阶：不再 runaway，不再<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="31" data-start="66" data-end="69" tabindex="0">预加速</span>，给定位置与速度就能定未来。它与实验符合得很好，电子在储存环里的<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="31" data-start="101" data-end="105" tabindex="0">辐射阻尼</span>可用相应的相对论约化模型做经典估算；激光冷却温度并不由这个低速自力公式单独决定。</p>
+<p>代价与收益要一起算。代价是丢掉 \(\tau\) 尺度的细节——那些细节本来也不可信。收益是方程降回二阶：不再 runaway，不再<span class="term" data-cat="C" data-term="t-vol06-0276" data-block="31" data-start="66" data-end="69" tabindex="0">预加速</span>，给定位置与速度就能定未来。它与实验符合得很好，经典储存环的<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="31" data-start="101" data-end="105" tabindex="0">辐射阻尼</span>可用相应的相对论约化模型做经典估算；激光冷却温度并不由这个低速自力公式单独决定。</p>
 
 <p>适用判据三条同时满足：<b>①</b> \(v\ll c\)（否则用相对论形式）；<b>②</b> \(\|\mathbf F_{\mathrm{rad}}\|\ll\|\mathbf F_{\mathrm{ext}}\|\)，即 \(\tau\|\dot{\mathbf a}\|\ll\|\mathbf a\|\)；<b>③</b> 观察时标 \(T\gg\tau\)。三条里任何一条不满足，这个约化就只是把误差藏起来，而不是消掉。</p>
 
@@ -229,11 +229,11 @@
 <h2 id="s-L5-22-08">练习</h2>
 
 <div class="ex">
-  <p class="q"><span class="n">1</span><span class="tag">基础</span><span>由 \(P=2e^{2}a^{2}/(3c^{3})\) 与能量守恒条件 \(\int\mathbf F_{\mathrm{rad}}\cdot\mathbf v\,\mathrm dt=-\int P\,\mathrm dt\)，推出 \(\mathbf F_{\mathrm{rad}}=(2e^{2}/3c^{3})\dot{\mathbf a}\)。</span></p>
+  <p class="q">1 基础：在低速点电荷模型中给定 \(\mathbf F_{\rm rad}=A\dot{\mathbf a}\) 的试设，用拉莫尔功率与完整周期的能量账核定 \(A\)，并说明一般时段为什么要保留端点项。</p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>设 \(\mathbf F_{\mathrm{rad}}=A\dot{\mathbf a}\)，<span class="term" data-cat="C" data-term="t-vol06-0258" data-block="64" data-start="48" data-end="52" tabindex="0">分部积分</span>：\(\int A\dot{\mathbf a}\cdot\mathbf v\,\mathrm dt=-\int A\mathbf a\cdot\dot{\mathbf v}\,\mathrm dt+[A\mathbf a\cdot\mathbf v]\)。</p>
-    <p>因 \(\dot{\mathbf v}=\mathbf a\)，得 \(-\int A a^{2}\,\mathrm dt+[A\mathbf a\cdot\mathbf v]\)。要它与 \(-\int\frac{2e^{2}}{3c^{3}}a^{2}\,\mathrm dt\) 在任意区间相等，需 \(A=2e^{2}/(3c^{3})\)，且<span class="term" data-cat="C" data-term="t-vol06-0259" data-block="65" data-start="176" data-end="179" tabindex="0">边界项</span>在“周期性或端点处 \(\mathbf a\cdot\mathbf v=0\)”时为零。</p>
-    <p><b>注意：</b>边界项不能对任意运动都消掉，这正是<span class="term" data-cat="T" data-term="t-vol06-0273" data-block="66" data-start="20" data-end="29" tabindex="0">亚伯拉罕–洛伦兹力</span>只在“平均意义/长时标”上成立的原因。</p>
+    <p>分部积分给 \(-A\int a^2\,dt+[A\mathbf a\cdot\mathbf v]_{t_1}^{t_2}\)。在完整周期或两端 \(\mathbf a\cdot\mathbf v\) 相同的时段，端点项为零，比较非零的 \(a^2\) 积分得 \(A=2e^2/(3c^3)\)。</p>
+    <p><b>注意：</b>一般时段自力功与负的远区辐射能量差一个近场端点项；这不等于亚伯拉罕–洛伦兹自力只能定义平均值，也不表示拉莫尔功率由急加速度决定。</p>
   </div></details>
 </div>
 
@@ -241,7 +241,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>质子的 \(m_{p}/m_{e}=1836\)，求质子的 \(\tau_{p}\)，并与电子比较。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(\tau=2e^{2}/(3mc^{3})\propto1/m\)，故 \(\tau_{p}=\tau_{e}/1836=6.27\times10^{-24}/1836=3.41\times10^{-27}\ \mathrm s\)。</p>
-    <p><b>含义：</b>质子<span class="term" data-cat="C" data-term="t-vol06-0272" data-block="69" data-start="5" data-end="9" tabindex="0">辐射阻尼</span>时标更短（同样<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="69" data-start="16" data-end="18" tabindex="0">电荷</span>下质量大、加速度小，辐射弱，反作用相对更小）。\(\tau_{p}\) 远小于强相互作用时标 \(10^{-23}\ \mathrm s\)，说明对质子谈“经典<span class="term" data-cat="C" data-term="t-vol06-0101" data-block="69" data-start="98" data-end="103" tabindex="0">辐射反作用</span>”已完全超出适用范围。</p>
+    <p><b>含义：</b>该点粒子阻尼时标随质量增大而减小，是低阶自力展开的小尺度。其短于一般强相互作用的时标，并不禁止在外力变化慢、可忽略结构和量子效应时，对质子作经典辐射估计。</p>
   </div></details>
 </div>
 
@@ -249,7 +249,7 @@
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span>“把亚伯拉罕–洛伦兹方程精确积分，得到电荷在无外力时自行加速，所以能量守恒被破坏。”如何回应？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>那个解是方程<b>多出来的</b>一个分支，不是物理预测。<span class="term" data-cat="C" data-term="t-vol06-0274" data-block="71" data-start="22" data-end="26" tabindex="0">三阶方程</span>比牛顿方程多一个<span class="term" data-cat="C" data-term="t-vol06-0136" data-block="71" data-start="34" data-end="38" tabindex="0">初始条件</span>，数学上允许 \(a\propto e^{t/\tau}\)；物理上必须通过“未来不发散”的<span class="term" data-cat="C" data-term="t-vol06-0066" data-block="71" data-start="84" data-end="88" tabindex="0">边界条件</span>把它剔除。</p>
-    <p><b>能量账：</b>被剔除的分支需要无限多的能量来源，而物理分支满足 \(\int\mathbf F_{\mathrm{rad}}\cdot\mathbf v\,\mathrm dt=-\int P\,\mathrm dt\)，能量守恒成立。</p>
+    <p><b>能量账：</b>只比较机械能和远区辐射不足以排除狂奔解，等式还含近场的 Schott 项。模型可以形式上保持完整能量平衡，代价是近场项出现无界的非物理解读。剔除这支用未来有界条件，或在适用域使用低阶有效方程，而不是先删掉端点项再宣告能量不守恒。</p>
     <p><b>更彻底的做法：</b>用<span class="term" data-cat="C" data-term="t-vol06-0277" data-block="73" data-start="8" data-end="17" tabindex="0">朗道–栗弗席兹约化</span>，方程降回二阶，病态根本不出现；它与实验（储存环辐射阻尼、激光冷却）符合。所以“能量守恒被破坏”是误用了错误分支，不是理论的失败。</p>
   </div></details>
 </div>
@@ -435,7 +435,7 @@
 <summary><span class="gloss-entry-name">切伦科夫辐射</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">带电粒子在介质里跑得比光在介质里的速度还快时发出的蓝光。</dd>
+<dt>这是什么</dt><dd class="gloss-what">带电粒子的速度超过介质在某频率的光相速度时可产生切伦科夫辐射。粒子仍低于真空光速；辐射可跨不同频带，不必是蓝光。</dd>
 <dt>谁提出</dt><dd class="gloss-who">帕维尔·切伦科夫</dd>
 <dt>什么时候</dt><dd class="gloss-when">1934 年</dd>
 <dt>用在哪里</dt><dd class="gloss-where">核反应堆的蓝光、粒子探测器。</dd>
@@ -602,7 +602,7 @@
 <summary><span class="gloss-entry-name">预加速</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">电荷在受力之前就开始运动的反常解。它违反因果性，是点电荷模型的病态。</dd>
+<dt>这是什么</dt><dd class="gloss-what">经典辐射反作用方程中的预加速指外力作用前出现非零加速度；仅在外力前已有匀速运动不叫预加速。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">说明经典辐射反作用理论在哪里失效。</dd>
@@ -637,7 +637,7 @@
 <summary><span class="gloss-entry-name">辐射反作用</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">电荷发出辐射后，自己受到的反冲力。它让振动的电荷慢慢损失能量。</dd>
+<dt>这是什么</dt><dd class="gloss-what">加速电荷自场产生的反作用。有限时段要同时计远场辐射与近场储能变化；两端近场项等量时，净能量收支才可只留辐射项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算辐射阻尼、激光冷却和储存环束流。</dd>

@@ -29,7 +29,8 @@ function generate(read){
  };
  const normalized=home.replace(meta,'').replace(resource,visit);
  const hierarchy=indexes.map(p=>[p,baseRefs(sceneRefs(read(p).toString())).replace(theme,'').replace(/\r\n/g,'\n').replace(/\n{2,}/g,'\n')]);
- const tools=utilities.map(p=>[p,sceneRefs(read(p).toString().replace(meta,''))]);
+ const tools=utilities.map(p=>[p,sceneRefs(read(p).toString().replace(meta,'')).replace(/(data\/search-index\.js|store\.js)(?:\?release=[a-f0-9]{12})?(?=")/g,'$1')]);
+ for(const p of ['data/search-index.js','notes/store.js'])paths.add(p);
  const assets=Object.fromEntries([...paths].sort().map(p=>[p,hash(read(p))]));
  const release=hash(JSON.stringify([normalized,hierarchy,tools,assets])).slice(0,12);
  const updated=normalized.replace(resource,(all,prefix,url,suffix)=>{
@@ -46,7 +47,7 @@ function generate(read){
   out[p]=baseRefs(sceneRefs(theme.test(html)?html.replace(theme,themeTag):html.replace(symbols,themeTag+'\n'+symbols),release),release);
  }
  for(const [p,html] of tools){
-  out[p]=sceneRefs(html,release).replace('</head>',manifestTag+'</head>');
+  out[p]=sceneRefs(html,release).replace(/(data\/search-index\.js|store\.js)(?=")/g,'$1?release='+release).replace('</head>',manifestTag+'</head>');
  }
  out['v5/release.json']=JSON.stringify({format:'landau-v5-release',version:1,release,volumes:indexes,assets},null,2)+'\n';
  return {release,out};

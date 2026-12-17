@@ -334,16 +334,16 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><span class="term" data-cat="C" data-term="t-vol08-0060" data-block="67" data-start="0" data-end="2" tabindex="0">波矢</span>：\(k_\mu=(\omega,-\omega\hat{\mathbf r})\)、\(k^\mu=(\omega,\omega\hat{\mathbf r})\)，故 \(k^2=\omega^2-\omega^2=0\)。散度：\(k^i=\omega x_i/r\)，\(\partial_ik^i=\omega(3/r-x_ix_i/r^3)=\omega(3/r-1/r)=2\omega/r\)。</p>
     <p>输运：\(\partial_\mu(a^2k^\mu)=\partial_t(a^2\omega)+\nabla\cdot(a^2\omega\hat{\mathbf r})=\omega[(a^2)_{,t}+r^{-2}(r^2a^2)_{,r}]=0\)。稳态给 \((r^2a^2)'=0\)，故 \(a^2=C/r^2\)、\(a\propto1/r\)，强度 \(a^2\propto1/r^2\)。</p>
-    <p>若 \(a\) 不随 \(r\) 变，输运方程给 \(\omega\cdot2a^2/r=0\)，迫使 \(a=0\)。球面波的<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="69" data-start="64" data-end="66" tabindex="0">能量</span>要摊到 \(4\pi r^2\) 上，振幅必须按 \(1/r\) 衰减；\(a=const\) 违反能量守恒，只有零解自洽。输运方程就是<span class="term" data-cat="C" data-term="t-vol08-0165" data-block="69" data-start="134" data-end="138" tabindex="0">几何光学</span>版的能量守恒，\(a^2k^\mu\) 是<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="69" data-start="159" data-end="161" tabindex="0">能流</span>四<span class="term" data-cat="C" data-term="t-vol08-0035" data-block="69" data-start="162" data-end="164" tabindex="0">矢量</span>。</p>
+    <p>若 \(a\) 不随 \(r\) 变，输运方程给 \(\omega\cdot2a^2/r=0\)，迫使 \(a=0\)。球面波的<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="69" data-start="64" data-end="66" tabindex="0">能量</span>要摊到 \(4\pi r^2\) 上，振幅必须按 \(1/r\) 衰减；\(a=const\) 违反能量守恒，只有零解自洽。对于定频的这里，输运方程就对应<span class="term" data-cat="C" data-term="t-vol08-0165" data-block="69" data-start="134" data-end="138" tabindex="0">几何光学</span>版的能量守恒，\(a^2k^\mu\) 是<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="69" data-start="159" data-end="161" tabindex="0">能流</span>四<span class="term" data-cat="C" data-term="t-vol08-0035" data-block="69" data-start="162" data-end="164" tabindex="0">矢量</span>。</p>
   </div></details>
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>固定 \(\theta=10^\circ\)，令 \(\beta\to1\)。求 \(\beta_{\rm app}\) 的极限，并解释为什么视速度可以任意大而真实速度不能。再算 \(\beta=0.999\) 的数值，与极限比较。</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>固定 \(\theta=10^\circ\)，令 \(\beta\to1\)。求 \(\beta_{\rm app}\) 的极限，并区分固定视角的有限极限与同时放开视角后的联合极限。再算 \(\beta=0.999\) 的数值，与极限比较。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>极限：\(\beta_{\rm app}=\beta\sin\theta/(1-\beta\cos\theta)\to\sin\theta/(1-\cos\theta)=\cot(\theta/2)\)。代入 \(\theta=10^\circ\) 得 \(\cot5^\circ=11.43\)。</p>
     <p>数值：\(\beta=0.999\)、\(\gamma=22.37\)，\(\beta\sin10^\circ=0.999\times0.17365=0.17347\)，\(1-\beta\cos10^\circ=1-0.999\times0.98481=0.01618\)，\(\beta_{\rm app}=10.72\)，已接近极限 \(11.43\)。</p>
-    <p>为什么能任意大：分母 \(1-\beta\cos\theta\) 是到达时间差与源时差的比。\(\theta\) 很小时，后发的光几乎沿着前发的光的路走，少走的距离 \(v\Delta t\cos\theta\) 几乎抵消 \(v\Delta t\)，分母趋零，<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="73" data-start="131" data-end="133" tabindex="0">横向</span>位移与极小的到达时间差之比就发散。真实速度 \(\beta\lt1\) 没有变，能量与信息仍沿<span class="term" data-cat="C" data-term="t-vol08-0073" data-block="73" data-start="180" data-end="182" tabindex="0">类时</span>或<span class="term" data-cat="C" data-term="t-vol08-0075" data-block="73" data-start="183" data-end="185" tabindex="0">类光</span>路径传播，没有因果违反。</p>
+    <p>固定 \(\theta=10^\circ\) 时上界是 11.43。只有允许 \(\theta\to0\) 并同时令 \(\beta\to1\)（例如沿 \(\cos\theta=\beta\)）才可能无界。到达时间差中近乎抵消的是 \(c\Delta t\) 与 \(v\Delta t\cos\theta\)；这里放大的是表观横向速度，不是物体或信息的真实速度。</p>
     <p>对照最大点：固定 \(\beta\) 时最大视速度在 \(\cos\theta=\beta\)，为 \(\beta\gamma\)；\(\beta=0.999\) 时最大 \(22.34\)，但本情形 \(\theta=10^\circ\) 已偏离最大点（\(\arccos0.999=2.56^\circ\)），所以只有 \(10.72\)。<span class="term" data-cat="C" data-term="t-vol08-0175" data-block="74" data-start="172" data-end="176" tabindex="0">视超光速</span>的倍数强烈依赖视角，不能只用一个数判断喷流能量。</p>
   </div></details>
 </div>
@@ -521,7 +521,7 @@
 <summary><span class="gloss-entry-name">几何光学</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">把光当成沿直线传播的射线，忽略衍射和干涉的近似。波长远小于物体尺寸时好用。</dd>
+<dt>这是什么</dt><dd class="gloss-what">波长远小于相关介质变化、边界或几何尺度时的光线近似。均匀平直介质中光线为直线，非均匀介质或曲时空中可弯曲；焦散附近须另处理。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">设计透镜、画光路图。</dd>
@@ -1558,7 +1558,7 @@
 <summary><span class="gloss-entry-name">引力波</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">时空的弯曲像涟漪一样传播出去的波。它由加速的大质量物体发出。</dd>
+<dt>这是什么</dt><dd class="gloss-what">传播中的时空曲率扰动；孤立慢动源的领先辐射由时变质量四极矩决定，辐射区波形随该矩的二阶时间导数变化。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">探测双黑洞并合，验证广义相对论。</dd>

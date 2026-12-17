@@ -49,7 +49,7 @@ const labs={
   slider(ctr,'边界净流出（十分之一功率单位）',-40,40,-20,u=>{p=u/10;paint()});slider(ctr,'场做功（十分之一功率单位）',-30,30,10,u=>{w=u/10;paint()});paint();
  },
  'L7-06':host=>{
-  const {ctr,svg,out}=panel(host,'沿偶极轴移动尺子，直接看首项误差','正负单位电荷置于轴上 ±a；金色观测点只在正轴 r>a。图中下半部分横坐标是 r/a，比较蓝绿精确势与紫色近似势。');
+  const {ctr,svg,out}=panel(host,'沿偶极轴移动尺子，直接看首项误差','正负单位电荷置于轴上 ±a；金色观测点只在正轴 r>a。图中下半部分横坐标是 r/a，势以 q/(4πa) 为单位；比较蓝绿精确势与紫色近似势。');
   let r=4;
   function paint(){
    const X=t=>56+38*t,Y=v=>196-Math.min(v,3)*37, V=dipole(r),Q=X(r);

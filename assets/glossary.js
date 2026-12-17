@@ -20,7 +20,7 @@
 
   var html = document.documentElement;
   var panel = null, scrim = null, closeBtn = null, titleEl = null, bodyEl = null;
-  var open = false, lastFocus = null;
+  var open = false, lastFocus = null, previousHash = '';
   var savedScroll = 0;
   var mq = window.matchMedia ? window.matchMedia('(max-width:899px)') : { matches: false };
 
@@ -157,6 +157,7 @@
   function openTerm(trigger) {
     if (!trigger) return;
     buildPanel();
+    if (!open) previousHash = location.hash.indexOf('#t-') === 0 ? '' : location.hash;
     lastFocus = trigger;
     fillPanel(findItem(trigger.getAttribute('data-term')), trigger);
     panel.setAttribute('aria-hidden', 'false');
@@ -189,6 +190,7 @@
       window.scrollTo(0, savedScroll);
     }
     clearHash();
+    previousHash = '';
     if (restoreFocus && lastFocus && document.contains(lastFocus)) {
       try { lastFocus.focus({ preventScroll: true }); } catch (e) { lastFocus.focus(); }
     }
@@ -202,7 +204,7 @@
 
   function clearHash() {
     if (location.hash.indexOf('#t-') !== 0) return;
-    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    try { history.replaceState(null, '', location.pathname + location.search + previousHash); } catch (e) {}
   }
 
   function onPanelClick(e) {

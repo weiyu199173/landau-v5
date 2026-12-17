@@ -908,7 +908,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>
@@ -1145,15 +1145,11 @@
         el('circle', {cx:px(rm), cy:py(V(rm,h)), r:4, fill:'var(--red)'}, gDyn);
         circ='r- = '+num(rm,2)+'M，r+ = '+num(rp,2)+'M';
       }
-      var tag;
-      if(roots.length===0) tag=(E>1?'无转折点，可到无穷远':'无转折点，直接落入');
-      else if(roots.length===1) tag='一个转折点，外侧被禁止';
-      else if(roots.length===2) tag=(E<1?'两个转折点，束缚轨道':'两个转折点，双曲轨道');
-      else tag='三个转折点，两个允许区';
+      var tag='只统计图框内的交点；框外转折和相切点需另判。';
       document.getElementById('vmass-read').innerHTML =
-        'h/M = '+num(h,2)+'　E = '+num(E,3)+'　转折点：'+
+        'h/M = '+num(h,2)+'　E = '+num(E,3)+'　图框内交点：'+
         (roots.length?roots.map(function(r){return num(r,2);}).join(' / ')+' M':'无')+
-        '　'+tag+'　圆轨道：'+circ;
+        '　'+tag+'　等效势极值（圆轨道候选）：'+circ;
     }
     L.bind('s-h', draw);
     L.onTheme(draw);

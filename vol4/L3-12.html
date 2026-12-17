@@ -94,7 +94,7 @@
 
 <p>为什么偏偏是 sinc：它在 \(t=nT\) 处取 \(1\)，在其他所有样本点 \(mT\)（\(m\ne n\)）处取 \(0\)。这条<span class="term" data-cat="C" data-term="t-vol04-0184" data-block="15" data-start="71" data-end="73" tabindex="0">插值</span>性质保证了重建在采样点上精确复现。每个样本配一把这样的“帽子”，帽子之间互不干扰，加起来就是原信号。sinc 的尾巴衰减很慢（按 \(1/t\)），所以重建对样本的微小误差敏感——这也是实际系统宁可在采样前多滤一道的原因。</p>
 
-<p>工程上的数字都贴着这条定理。音频上限 \(20\ \mathrm{kHz}\)，理论<span class="term" data-cat="C" data-term="t-vol04-0181" data-block="16" data-start="42" data-end="45" tabindex="0">采样率</span>须高于 \(40\ \mathrm{kHz}\)；CD 取 \(44.1\ \mathrm{kHz}\)，多出的 \(4.1\ \mathrm{kHz}\) 是给<span class="term" data-cat="C" data-term="t-vol04-0185" data-block="16" data-start="126" data-end="132" tabindex="0">抗混叠滤波器</span>的过渡带。电话语音<span class="term" data-cat="C" data-term="t-vol04-0186" data-block="16" data-start="141" data-end="143" tabindex="0">带限</span> \(3.4\ \mathrm{kHz}\)，采样 \(8\ \mathrm{kHz}\)，同样留了余量。定理给的是下限，工程给的是下限加余量。</p>
+<p>对最高音频 \(20\,\mathrm{kHz}\)，安全的理想采样率需高于 \(40\,\mathrm{kHz}\)。CD 的 \(44.1\,\mathrm{kHz}\) 对应奈奎斯特频率 \(22.05\,\mathrm{kHz}\)。若滤波器按该频率作阻带起点，则从 \(20\) 至 \(22.05\,\mathrm{kHz}\) 有 \(2.05\,\mathrm{kHz}\) 的过渡区；采样率差 \(4.1\,\mathrm{kHz}\) 不是滤波器频率轴上的过渡宽度。</p>
 
 <h2 id="s-L3-12-03"><span class="term" data-cat="C" data-term="t-vol04-0187" data-block="17" data-start="0" data-end="2" tabindex="0">折叠</span>：<span class="term" data-cat="C" data-term="t-vol04-0182" data-block="17" data-start="3" data-end="5" tabindex="0">混叠</span>为什么修不回来</h2>
 
@@ -211,7 +211,7 @@
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>要数字化最高频率 \(20\ \mathrm{kHz}\) 的音频，最低<span class="term" data-cat="C" data-term="t-vol04-0181" data-block="50" data-start="39" data-end="42" tabindex="0">采样率</span>是多少？为什么 CD 用 \(44.1\ \mathrm{kHz}\) 而不是 \(40\ \mathrm{kHz}\)？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>最低：</b>条件是 \(f_s\gt2\times20=40\ \mathrm{kHz}\)，严格大于，所以最低值只是“略高于 \(40\ \mathrm{kHz}\)”，\(40\ \mathrm{kHz}\) 本身不合格。</p>
-    <p><b>为什么 44.1：</b><span class="term" data-cat="C" data-term="t-vol04-0185" data-block="52" data-start="9" data-end="15" tabindex="0">抗混叠滤波器</span>不是理想矩形，从通带到阻带需要一个过渡带，\(40\) 到 \(44.1\ \mathrm{kHz}\) 之间的 \(4.1\ \mathrm{kHz}\) 就是留给它的；此外这个数与早期视频场频等历史标准兼容，略高于理论值也能容忍时钟抖动。</p>
+    <p><b>为什么 44.1：</b>真实滤波器有过渡带。以奈奎斯特频率为计划的阻带起点，过渡宽度为 \(f_s/2-20=2.05\,\mathrm{kHz}\)，不是 \(f_s-40=4.1\,\mathrm{kHz}\)。具体设计还需规定可接受的通带纹波与折叠带泄漏。</p>
     <p><b>要点：</b>Nyquist 是数学下限，工程要在下限之上留余量；余量的大小由滤波器的阶数与成本决定。</p>
   </div></details>
 </div>
@@ -546,7 +546,7 @@
 <summary><span class="gloss-entry-name">采样定理</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只要每秒取的样比信号最高频率的两倍还多，就能用这些样把原来的连续信号完整还原。</dd>
+<dt>这是什么</dt><dd class="gloss-what">理想的等间隔采样中，若信号严格带限、采样率高于最高频率的两倍，并拥有完整的无限采样序列，就可用 sinc 插值精确重建。有限片段或量化样本不保证在任意时间精确重建。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">定 CD、电话的采样率；设计数据采集卡。</dd>
@@ -604,7 +604,7 @@
 <summary><span class="gloss-entry-name">高斯波包</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">形状是钟形的一小团波；它在位置和动量上的宽度乘积刚好压到下限。</dd>
+<dt>这是什么</dt><dd class="gloss-what">高斯包络的波包。无二次相位的变换极限高斯达到 ΔxΔp=ℏ/2；带啁啾或经过自由展宽的高斯一般不再由这两个边际标准差达到等号。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">量子力学里描写接近经典的粒子；激光脉冲。</dd>

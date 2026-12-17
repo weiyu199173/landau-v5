@@ -247,7 +247,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>一根长直<span class="term" data-cat="C" data-term="t-vol06-0094" data-block="62" data-start="7" data-end="10" tabindex="0">螺线管</span>内部 \(B=100\ \mathrm{G}\)，截面积 \(2\ \mathrm{cm^2}\)。求通过截面的磁通量；若把螺线管弯成闭合环，环内总磁通是多少？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>截面：\(\Phi=BA=100\times2=200\ \mathrm{G\cdot cm^2}=2\times10^{-6}\ \mathrm{Wb}\)。</p>
-    <p>闭合环：<span class="term" data-cat="C" data-term="t-vol06-0087" data-block="64" data-start="4" data-end="7" tabindex="0">磁力线</span>在环内闭合，穿过“环所围曲面”的净<span class="term" data-cat="C" data-term="t-vol06-0008" data-block="64" data-start="24" data-end="26" tabindex="0">通量</span>为零（进入等于穿出）；但若取环的某个截面，局部通量仍是 \(200\ \mathrm{G\cdot cm^2}\)。</p>
+    <p>若把它理想化为紧密绕制的环形螺线管，在截面大小和磁场近似不变的条件下，环芯的单个横截面磁通约 \(200\,\mathrm{G\,cm^2}\)。囊括整个环的任何闭合曲面净磁通为零；不能用此结论断言一个开曲面上的通量也为零。</p>
     <p><b>要点：</b>“闭合面净通量为零”与“某个截面有通量”不矛盾，前者是代数和，后者是一张开放面上的积分。</p>
   </div></details>
 </div>
@@ -355,7 +355,7 @@
 <summary><span class="gloss-entry-name">磁通量</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">磁场穿过一块面的「根数」，等于磁场乘面积再乘夹角余弦。单位是高斯·平方厘米。</dd>
+<dt>这是什么</dt><dd class="gloss-what">磁通是穿过指定有向面的积分 Φ=∫B·dA。只有平面上 B 均匀，才简化为 BA cosθ；它不是磁感线根数。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算变压器、发电机里磁通变化产生的电动势。</dd>
@@ -641,7 +641,7 @@
 <summary><span class="gloss-entry-name">涡旋电场</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">力线闭合、绕成一圈一圈的电场。它由变化的磁场产生，沿闭合回路做功不为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">有旋电场的旋度不恒为零，因而可以存在环量非零的闭路；不能推出任意闭路环量都非零或每条电场线闭合。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">解释感应电流、变压器和电磁波里的电场。</dd>
@@ -655,7 +655,7 @@
 <summary><span class="gloss-entry-name">磁力线</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">画出来表示磁场方向的闭合曲线，从 N 极附近出来、绕回 S 极，永不中断。</dd>
+<dt>这是什么</dt><dd class="gloss-what">无净源的场散度为零；磁场的这一规律不要求每条场线闭合，例如理想均匀磁场有开放的直线。</dd>
 <dt>谁提出</dt><dd class="gloss-who">迈克尔·法拉第</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">看磁铁周围场图，判断磁极和磁场方向。</dd>
@@ -756,7 +756,7 @@
 <summary><span class="gloss-entry-name">磁单极</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只有 N 极或只有 S 极、单独存在的磁荷。未得到可重复的检出证据；无磁单极对应磁场无净通量源，并不要求所有磁力线闭合。</dd>
+<dt>这是什么</dt><dd class="gloss-what">独立磁荷的假说，目前无公认实验证实。在标准无磁源电动力学中 ∇·B=0，不能由此断言磁场线一定闭合。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">检验磁学与电学的对称性，讨论大统一理论。</dd>
@@ -1091,7 +1091,7 @@
 <summary><span class="gloss-entry-name">辐射反作用</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">电荷发出辐射后，自己受到的反冲力。它让振动的电荷慢慢损失能量。</dd>
+<dt>这是什么</dt><dd class="gloss-what">加速电荷自场产生的反作用。有限时段要同时计远场辐射与近场储能变化；两端近场项等量时，净能量收支才可只留辐射项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算辐射阻尼、激光冷却和储存环束流。</dd>

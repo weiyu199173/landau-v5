@@ -130,11 +130,11 @@
 
 <p>看见没有：\(\delta\sqrt{-g}\) 贡献的 \(-\tfrac12Rg_{\mu\nu}\) 与 \(\delta R\) 贡献的 \(R_{\mu\nu}\) 自动凑成了<span class="term" data-cat="C" data-term="t-vol07-0129" data-block="21" data-start="93" data-end="99" tabindex="0">爱因斯坦张量</span>。这就是“为什么左端必须是那个组合”的作用量版答案——不是凑的，是体积元也依赖度规，它替我们补上了那一半。</p>
 
-<p><b>（d）物质一侧。</b>能动张量定义为作用量对度规的响应：</p>
+<p><b>（d）物质一侧。</b>能动张量定义为作用量对度规的响应（此处 c=1）。按第八卷约定，若 ℒₘ 取常见正动能形式，写入总作用量的物质项带整体负号：</p>
 
 <div class="eq" id="eq-7-2-10-09">
   \[
-  T_{\mu\nu}=-\frac{2}{\sqrt{-g}}\frac{\delta(\sqrt{-g}\mathcal L_{\rm m})}{\delta g^{\mu\nu}},
+  S_{\rm m}=-\int\sqrt{-g}\,\mathcal L_{\rm m}\,\mathrm d^4x,\quad T_{\mu\nu}=-\frac{2}{\sqrt{-g}}\frac{\delta S_{\rm m}}{\delta g^{\mu\nu}},
   \]
 </div>
 
@@ -347,7 +347,7 @@
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(S_{\rm H}=\int R\sqrt{-g}/(16\pi G)\) 出发，写出 \(\delta S_{\rm H}\) 的三项来源，并说明哪一项是<span class="term" data-cat="C" data-term="t-vol07-0105" data-block="80" data-start="85" data-end="88" tabindex="0">边界项</span>、为什么可以扔掉。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>三项：</b>第一，\(\delta R\sqrt{-g}\) 中的 \(R_{\mu\nu}\delta g^{\mu\nu}\sqrt{-g}\)；第二，同一项中的 \(g^{\mu\nu}\delta R_{\mu\nu}\sqrt{-g}\)，用帕拉蒂尼变成 \(\nabla_{\lambda}v^{\lambda}\sqrt{-g}\)；第三，\(R\,\delta\sqrt{-g}=-\tfrac12Rg_{\mu\nu}\delta g^{\mu\nu}\sqrt{-g}\)。</p>
-    <p><b>边界项：</b>第二项。\(\int\sqrt{-g}\nabla_{\lambda}v^{\lambda}\,\mathrm d^{4}x=\int\partial_{\lambda}(\sqrt{-g}v^{\lambda})\,\mathrm d^{4}x\)，由<span class="term" data-cat="T" data-term="t-vol07-0158" data-block="82" data-start="131" data-end="135" tabindex="0">高斯定理</span>化成边界上的面积分。固定边界时 \(\delta g=0\)，\(v^{\lambda}\) 在边界为零，故为零。</p>
+    <p><b>边界项：</b>第二项。\(\int\sqrt{-g}\nabla_{\lambda}v^{\lambda}\,\mathrm d^{4}x=\int\partial_{\lambda}(\sqrt{-g}v^{\lambda})\,\mathrm d^{4}x\)，由<span class="term" data-cat="T" data-term="t-vol07-0158" data-block="82" data-start="131" data-end="135" tabindex="0">高斯定理</span>化成边界上的面积分。推体场方程时取内部紧支撑的变分，\(v^{\lambda}\) 在边界附近为零；若只固定边界上的度规，变分的法向导数未必为零，不能直接扔掉此项。</p>
     <p><b>留下的：</b>第一项与第三项合并给出 \(\left(R_{\mu\nu}-\tfrac12Rg_{\mu\nu}\right)\delta g^{\mu\nu}\)。严格做法还要补吉本–<span class="term" data-cat="P" data-term="t-vol07-0159" data-block="83" data-start="91" data-end="93" tabindex="0">霍金</span>–约克项让边界上的变分也干净，但<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="83" data-start="109" data-end="112" tabindex="0">场方程</span>不受影响。</p>
   </div></details>
 </div>
@@ -581,7 +581,7 @@
 <summary><span class="gloss-entry-name">作用量</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一条路线的“总代价”；把所有可能路线的作用量比较，取极值的那条就是真实路线。</dd>
+<dt>这是什么</dt><dd class="gloss-what">拉格朗日量沿路径的时间积分（场论中积分拉格朗日密度）。运动方程来自允许变分下一阶变化为零，不一定取最小。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 S=∫L dλ。</dd>
@@ -634,7 +634,7 @@
 <summary><span class="gloss-entry-name">边界项</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">变分时只出现在积分边界上的一项；固定边界时它为零，可以扔掉。</dd>
+<dt>这是什么</dt><dd class="gloss-what">分部积分后留在边界的项；是否消失取决于变分及其导数。标量一阶作用量固定场值常已足够，爱因斯坦–希尔伯特作用量仅固定诱导度规仍须配 GHY 项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">希尔伯特作用量要加边界项。</dd>
@@ -798,7 +798,7 @@
 <summary><span class="gloss-entry-name">帕拉蒂尼恒等式</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">度规变分时，里奇张量的变分可以写成一个全散度；在边界上扔掉它。</dd>
+<dt>这是什么</dt><dd class="gloss-what">度规兼容联络下，里奇变分与逆度规缩并后是全散度。能否略去须依据所取变分和边界项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 δR=Rᵤᵥδgᵘᵛ+∇ᵤ(…)。</dd>
@@ -918,7 +918,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>
@@ -989,7 +989,7 @@
 <summary><span class="gloss-entry-name">曲率标尺</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">1/√R，表示弯曲开始明显、不能再拿平面近似的长度；曲率越大，这个长度越短。</dd>
+<dt>这是什么</dt><dd class="gloss-what">由曲率构造的特征长度。如 R≠0 时可用 1/√|R|；史瓦西真空 R=0，要看潮汐分量，或用 Kretschmann 标量的 −1/4 次方。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空在 r 接近 2M 时曲率标尺变短。</dd>

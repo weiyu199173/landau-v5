@@ -256,9 +256,9 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">辨析</span><span>给定角速度 \(\boldsymbol\omega=(0,0,\omega_0)\) 的体轴分量恒定（\(\omega_0\) 为<span class="term" data-cat="C" data-term="t-vol03-0091" data-block="59" data-start="68" data-end="70" tabindex="0">常数</span>），是否一定对应“刚体绕固定轴匀速转”？</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">辨析</span><span>刚体角速度的体轴分量恒定为 \((0,0,\omega_0)\)，能断定它的取向绕一个固定空间方向匀速变化吗？能否仅由此推出刚体在空间中绕一条固定位置的直线运动？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>一定。由 (3.3.12)，\(\dot{\boldsymbol\omega}_{\text{space}}=\dot{\boldsymbol\omega}_{\text{body}}=0\)，所以 \(\boldsymbol\omega\) 在空间中也恒定。瞬时转轴的方向不随<span class="term" data-cat="C" data-term="t-vol03-0026" data-block="60" data-start="139" data-end="141" tabindex="0">时间</span>变，刚体绕这根固定轴匀速转。</p>
+    <p>由旋转基求导关系 \(\dot{\boldsymbol\omega}_\mathrm{space}=(\dot{\boldsymbol\omega}_\mathrm{body})_\mathrm{space}+\boldsymbol\omega\times\boldsymbol\omega\)，两项均为零，故转动的空间方向和速率固定。但质心还可以平移，单凭角速度不能确定一条固定的空间直线作为转轴。</p>
     <p>体轴分量恒定是一个很强的条件。<span class="term" data-cat="C" data-term="t-vol03-0215" data-block="61" data-start="15" data-end="19" tabindex="0">自由陀螺</span>常见的“轴在空间中画锥”，对应的是 \(\boldsymbol\omega\) 的体分量在随时间变，不是恒定。误以为“体轴分量恒定”只说明体<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="61" data-start="89" data-end="91" tabindex="0">坐标</span>里的方向固定，其实两个变化率相等，空间里的方向也固定。</p>
     <p>判断“定轴”要看<span class="term" data-cat="C" data-term="t-vol03-0209" data-block="62" data-start="8" data-end="11" tabindex="0">空间系</span>里的 \(\boldsymbol\omega\) 是否恒定；对 \(\boldsymbol\omega\) 来说，这与体轴分量恒定是等价的。</p>
   </div></details>
@@ -326,7 +326,7 @@
 <summary><span class="gloss-entry-name">自由度</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">系统能独立改变的坐标个数，等于坐标总数减去独立约束数。</dd>
+<dt>这是什么</dt><dd class="gloss-what">描述独立位形变化的参数个数。正则且独立的完整约束可按坐标数减约束数计；不规则点或非完整约束须另判。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">数清自由度，才知道要选几个广义坐标。</dd>
@@ -586,7 +586,7 @@
 <dt>这是什么</dt><dd class="gloss-what">向两个方向无限铺开的平坦面。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
-<dt>用在哪里</dt><dd class="gloss-where">双摆的位形空间是一张平面。</dd>
+<dt>用在哪里</dt><dd class="gloss-where">选取振子、刚体或双摆的位形坐标。平面双摆的角坐标图不能与全局位形空间 S¹×S¹ 混同。</dd>
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">

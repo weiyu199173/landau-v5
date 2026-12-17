@@ -7,7 +7,7 @@
    "origin": "由伽利略速度叠加推广；爱因斯坦 1905 年改成非线性合成。",
    "history": "他在狭义相对论论文中让分母出现 1−uv/c²，结果封顶于 c。",
    "misconception": "常以为相加必超光速，分母那项正保证不会。",
-   "further": "改用快度，合成就变成普通加法。",
+   "further": "对一维共线 boost，以快度代替速度后可直接相加；非共线 boost 的组合通常还产生 Wigner 转动。",
    "sources": [
     "Einstein, A. 1905. Zur Elektrodynamik bewegter Körper. Annalen der Physik 17: 891–921.",
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed., Ch. 1–4."
@@ -1057,7 +1057,7 @@
    "term": "横向速度",
    "origin": "垂直于相对运动方向的那一份速度分量，换系时须单独换算。",
    "history": "横向速度分量的变换含 γ 因子，爱因斯坦 1905 年已给出。",
-   "misconception": "误以为横向速度换系不变；它要除以 γ 而变小。",
+   "misconception": "不能把横向速度一律除以 γ；还要计洛伦兹变换对分母 dt 的影响。",
    "further": "与光行差同源：都是时间标度改变，横向分量被压低。",
    "sources": [
     "Einstein, A. 1905. Zur Elektrodynamik bewegter Körper. Annalen der Physik 17: 891–921.",
@@ -1248,7 +1248,7 @@
    "origin": "不变量指变换下保持不变的量，源自 19 世纪的不变量理论。",
    "history": "闵可夫斯基指出时空间隔在洛伦兹变换下不变。",
    "misconception": "以为 E 与 B 各自大小不变；不变的是 E²−c²B² 与 E·B 两个组合。",
-   "further": "找出使磁场消失的参考系，看磁型场如何变成电型。",
+   "further": "判别电型和磁型的洛伦兹不变量；若 E·B=0 且 B²−E²/c²>0，可选纯磁参考系，不能换成电型。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields (Course of Theoretical Physics, Vol. 2), 4th rev. ed. Butterworth-Heinemann, Ch. 1–4."
    ],
@@ -1805,7 +1805,7 @@
    "term": "瞬时静止系",
    "origin": "又称随动系，用于逐点观察粒子的局部物理。",
    "history": "瞬时静止系随物体加速而变，用于定义固有加速度。",
-   "misconception": "以为它是惯性系；它只在某一瞬间与粒子同速，一般带有加速度。",
+   "misconception": "可在粒子某时刻选择与它速度相同的惯性系。粒子加速时，相邻时刻通常对应不同的瞬时静止惯性系；将这些参考系沿整个轨迹拼在一起才是加速描述。",
    "further": "用它把四维加速度化为纯空间矢量。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields (Course of Theoretical Physics, Vol. 2), 4th rev. ed. Butterworth-Heinemann, Ch. 1–4."
@@ -2473,7 +2473,7 @@
    "origin": "“场强张量”译自德文 Feldstärketensor。",
    "history": "闵可夫斯基 1908 年把 E 与 B 合成一个反对称张量。",
    "misconception": "以为电场和磁场各自独立。换参考系时二者按张量法则互相混合。",
-   "further": "写下 FμνF^μν 与 Fμν j^ν 两类不变量。",
+   "further": "F^{μν}jν 是四维力密度，按四矢量变换；另一个场不变量用场张量与其对偶缩并。",
    "sources": [
     "Minkowski, H. 1908. Raum und Zeit. Physikalische Zeitschrift 10: 104–111.",
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9."
@@ -2571,7 +2571,7 @@
    "term": "纯电场",
    "origin": "“纯电场”指某惯性系中磁感应强度为零的场。",
    "history": "纯电场指磁场为零的参考系中的场，可由场不变量判定。",
-   "misconception": "以为静止电荷的场永远是纯电场。观察者一运动就测到磁场。",
+   "misconception": "纯电场能因换系出现磁场，但不是所有运动观者都测到磁场；沿电场方向的 boost 仍保持纯电。",
    "further": "属电型场，可求出使 B′=0 的参考系速度。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9."
@@ -2645,7 +2645,7 @@
    "term": "辐射型",
    "origin": "“辐射型”又称零型，因两个不变量同时为零而得名。",
    "history": "辐射型场的两个不变量均为零，对应以光速传播的场。",
-   "misconception": "以为 E=cB 的场总能找到某系消去一方。此时两不变量皆零，无解。",
+   "misconception": "只知道 |E|=c|B| 还不能判为辐射型；还须 E·B=0 且场非零。满足全部条件的零型场不能通过换系消去任一分量。",
    "further": "用 E²−c²B² 与 E·B 两个不变量给任意电磁场分类。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9."
@@ -2690,7 +2690,7 @@
    "term": "体电荷密度",
    "origin": "“体电荷密度”是 volume charge density 的直译，记作 ρ。",
    "history": "体电荷密度随体积收缩而增大，是四维电流的时间分量。",
-   "misconception": "以为运动时电荷密度不变。电荷不变而体积收缩，ρ 必增大 γ 倍。",
+   "misconception": "复合电流中的各载流组分未必共动；通式须用四维电流变换，而不是一律 ρ=γρ₀。",
    "further": "它与电流密度合为四维矢量 (cρ, j)。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9."
@@ -2705,7 +2705,7 @@
    "term": "面电荷密度",
    "origin": "“面电荷密度”指单位面积上的电荷，记作 σ。",
    "history": "面电荷密度随面积收缩而增大，其数值与运动方向有关。",
-   "misconception": "以为面密度总是增大 γ 倍。只有垂直于运动方向的面才如此。",
+   "misconception": "对同一共动薄片的纯切向 boost，洛伦兹收缩使同一片电荷的面积减小，表面密度增大；法向 boost 不会直接收缩片内面积。",
    "further": "对照线密度与体密度，归纳三种源的变换规则。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9."
@@ -2883,7 +2883,7 @@
    "origin": "“剩余规范自由”指洛伦茨规范条件下仍保留的 χ 选择。",
    "history": "洛伦茨规范下仍可作满足波动方程的变换，即剩余规范自由。",
    "misconception": "以为规范条件能把势完全定死。χ 满足 □χ=0 时条件仍成立。",
-   "further": "这两个剩余自由度正对应光波的两个偏振态。",
+   "further": "区别残余规范与物理偏振；残余规范关联的是同一场的等价描述。",
    "sources": [
     "Jackson, J. D. 1999. Classical Electrodynamics, 3rd ed. Wiley, Ch. 1–9."
    ],
@@ -3336,7 +3336,7 @@
    "origin": "“动量密度”指单位体积内的动量，即 T^0i/c。",
    "history": "动量密度是能量动量张量的分量，可由拉格朗日密度导出。",
    "misconception": "以为真空中没有动量。电磁场本身携带动量，可产生光压。",
-   "further": "与能流同量纲，g=S/c²，体现能量与动量的等价。",
+   "further": "电磁动量密度为 g=S/c²。在 SI 两者量纲不同；取 c=1 后数值才可以直接对照。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9.",
     "Poynting, J. H. 1884. On the transfer of energy in the electromagnetic field. Philosophical Transactions 175: 343–361."
@@ -3351,7 +3351,7 @@
    "term": "动量流",
    "origin": "“动量流”指单位时间通过单位面积的动量，即 T^ij。",
    "history": "动量流描述动量穿越面的输送，构成应力张量的空间部分。",
-   "misconception": "以为动量流与力无关。动量流密度的散度正是单位体积所受的力。",
+   "misconception": "动量流能输运力；有时间依赖时，力密度还涉及场动量密度的变化率。按 Maxwell 力应力 σ 的符号，f=∇·σ−∂_t g。",
    "further": "对电磁场它就是麦克斯韦应力张量。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed. Butterworth-Heinemann, Ch. 3–9."
@@ -3398,7 +3398,7 @@
    "term": "麦克斯韦应力张量",
    "origin": "以 J. C. 麦克斯韦命名，源于他对以太张力的设想。",
    "history": "麦克斯韦应力张量由麦克斯韦 1865 年引入，用于计算电磁力。",
-   "misconception": "以为它只是数学记账。对闭合面积分即得场对内部电荷的净力。",
+   "misconception": "静态时闭合面积分给内部物质的受力；时变场还须减去区域内场动量变化率，不能只看应力通量。",
    "further": "它与坡印廷矢量合为电磁能动张量的空间与混合分量。",
    "sources": [
     "Maxwell, J. C. 1865. A dynamical theory of the electromagnetic field. Philosophical Transactions 155: 459–512.",
@@ -3456,7 +3456,7 @@
    "origin": "欧拉 1757 年给出无黏流体的运动方程。",
    "history": "相对论欧拉方程由经典欧拉方程协变化得到，用于描述理想流体。",
    "misconception": "以为惯性只由能量密度决定。相对论中 ε+p 共同充当惯性。",
-   "further": "由能动张量沿流线投影得到，是流体力学与相对论的接口。",
+   "further": "垂直于四速度投影给相对论 Euler 方程；沿四速度投影给能量方程。",
    "sources": [
     "Euler, L. 1757. Principes généraux du mouvement des fluides. Mémoires de l’Académie des Sciences de Berlin 11: 274–315.",
     "Landau, L. D.; Lifshitz, E. M. Fluid Mechanics, 2nd ed. Pergamon, Ch. 1–2."
@@ -3487,8 +3487,8 @@
    "term": "辐射功率",
    "origin": "“辐射功率”指单位时间辐射出去的能量，记作 P。",
    "history": "相对论下辐射功率由拉莫尔公式协变化，得李纳的结果。",
-   "misconception": "以为加速器里辐射损失只与能量有关。同步辐射按 γ⁴ 增长。",
-   "further": "用拉莫尔公式估计，再乘 γ⁴ 得同步辐射功率。",
+   "misconception": "横向加速时功率式有 γ⁴ a⊥²；若固定垂直磁场，a⊥ 本身随 γ 变，超相对论 P 随 γ²B²。",
+   "further": "使用 Liénard 公式区分平行与垂直加速度，再代入实际轨道半径或磁场；不把固定 a 的系数直接当作机器的能量标度。",
    "sources": [
     "Larmor, J. 1897. On a dynamical theory of the electric and luminiferous medium. Philosophical Transactions A 190: 205–300.",
     "Jackson, J. D. 1999. Classical Electrodynamics, 3rd ed. Wiley, Ch. 11–16."
@@ -3533,7 +3533,7 @@
    "origin": "“同步辐射”因首先在同步加速器上被观测而得名。",
    "history": "1947 年在同步加速器上首次观测到这种辐射。",
    "misconception": "以为它只是加速器的麻烦。它已成为可调的强光源。",
-   "further": "功率按 γ⁴ 增长，谱在临界频率 ωc∝γ³ 处截断。",
+   "further": "临界频率 ωc≈3γ³c/(2ρ)；固定弯转磁场时标度为 γ²B。高频侧是指数尾，不是硬截止。",
    "sources": [
     "Elder, F. R. et al. 1947. Radiation from electrons in a synchrotron. Physical Review 71: 829–830.",
     "Jackson, J. D. 1999. Classical Electrodynamics, 3rd ed. Wiley, Ch. 11–16."
@@ -3779,7 +3779,7 @@
    "origin": "有效惯性密度指能量密度除以光速平方，体现能量的惯性。",
    "history": "这一等价由爱因斯坦 1905 年质能关系给出。",
    "misconception": "以为惯性只由能量密度决定；相对论里压强也带惯性，要一并加进去。",
-   "further": "代入欧拉方程，可看压强如何拖慢加速，并抬高声速。硬物质里它等于两倍能量密度。",
+   "further": "把 ε+p 代入 Euler 方程看惯性项；声速由等熵斜率 ∂p/∂ε 决定，不是压力值或惯性密度单独决定。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed., Ch. 3-9."
    ],
@@ -4360,7 +4360,7 @@
    "origin": "第一个不变量由场张量自身的平方缩并而成。",
    "history": "它等于磁场平方与电场平方之差，随张量表述确立。",
    "misconception": "以为 E 与 B 的大小各自不变；只有这个组合不变，单看一个会变。",
-   "further": "符号定类型：正为磁型、负为电型、恰为零是辐射型。换系只改大小，不改符号。",
+   "further": "判断非零零型电磁场须两项不变量都为零且 F≠0；I₁=0 单独不足以判断。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed., Ch. 3-9.",
     "Jackson, J. D. 1999. Classical Electrodynamics, 3rd ed., Ch. 11-16."
@@ -4376,7 +4376,7 @@
    "term": "第二个不变量",
    "origin": "第二个不变量由场张量与对偶张量缩并而成。",
    "history": "它正比于电场与磁场的点积，反映两者的夹角。",
-   "misconception": "以为内积为零只是凑巧；它为零说明存在一个系使两场平行。",
+   "misconception": "E·B=0 并不能保证非零的一对电磁场能经有限 boost 变成平行；非零零型平面波就是反例。",
    "further": "两个不变量同时为零，才对应无法消去的辐射场。平面电磁波即其例。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields, 4th rev. ed., Ch. 3-9."

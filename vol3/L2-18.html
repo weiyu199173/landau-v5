@@ -386,10 +386,10 @@
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span><span class="term" data-cat="C" data-term="t-vol03-0101" data-block="91" data-start="3" data-end="7" tabindex="0">阻尼振子</span>满足 \(m\ddot q=-\gamma\dot q-kq\)，能否定义<span class="term" data-cat="T" data-term="t-vol03-0183" data-block="91" data-start="44" data-end="48" tabindex="0">泊松括号</span>并仍用 \(\mathrm df/\mathrm dt=\{f,H\}\)？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>括号可以定义，但公式不成立。</b>取 \(H=p^2/2m+\frac12kq^2\)，<span class="term" data-cat="T" data-term="t-vol03-0231" data-block="92" data-start="41" data-end="45" tabindex="0">正则方程</span>会给 \(\dot p=-kq\)，缺 \(-\gamma\dot q\) 项。</p>
-    <p>实际<span class="term" data-cat="C" data-term="t-vol03-0010" data-block="93" data-start="2" data-end="4" tabindex="0">方程</span>是 \(\dot q=p/m\)、\(\dot p=-kq-(\gamma/m)p\)。对任意 \(f\)，</p>
-    <p>\(\mathrm df/\mathrm dt-\{f,H\}=-\frac{\gamma}{m}p\,\frac{\partial f}{\partial p}\ne0\)。</p>
+    <p>实际<span class="term" data-cat="C" data-term="t-vol03-0010" data-block="93" data-start="2" data-end="4" tabindex="0">方程</span>是 \(\dot q=p/m\)、\(\dot p=-kq-(\gamma/m)p\)。令 \(H=p^2/(2m)+kq^2/2\)，对任意光滑函数 \(f(q,p,t)\) 比较两种变化率：</p>
+    <p>\(\mathrm df/\mathrm dt-\partial f/\partial t-\{f,H\}=-\frac{\gamma}{m}p\,\frac{\partial f}{\partial p}\)。</p>
     <p>所以“\(\mathrm df/\mathrm dt=\{f,H\}\)”不是普适的运动学，而是<span class="term" data-cat="P" data-term="t-vol03-0166" data-block="95" data-start="48" data-end="51" tabindex="0">哈密顿</span>方程的等价表述；阻尼系统不在这个框架内。</p>
-    <p><b>补救：</b>把阻尼写成“与环境耦合”的高维哈密顿系统，或引入非正则括号（Dirac 括号）；单<span class="term" data-cat="C" data-term="t-vol03-0031" data-block="96" data-start="44" data-end="47" tabindex="0">自由度</span>正则描述做不到。</p>
+    <p><b>改变量的定义可以另作描述。</b>否定结论针对 \((q,p=m\dot q)\) 的标准正则结构。若改用显含时的正则动量 \(P=m e^{\gamma t/m}\dot q\)，并取 \(H_\mathrm{CK}=e^{-\gamma t/m}P^2/(2m)+e^{\gamma t/m}kq^2/2\)，两条正则方程合起来仍给阻尼方程；这并不让机械动量平面的相流重新变成保面积。</p>
   </div></details>
 </div>
 
@@ -1223,7 +1223,7 @@
 <summary><span class="gloss-entry-name">自由度</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">系统能独立改变的坐标个数，等于坐标总数减去独立约束数。</dd>
+<dt>这是什么</dt><dd class="gloss-what">描述独立位形变化的参数个数。正则且独立的完整约束可按坐标数减约束数计；不规则点或非完整约束须另判。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">数清自由度，才知道要选几个广义坐标。</dd>

@@ -211,7 +211,7 @@
   <p><b>符号只取一套。</b>本卷统一取 \(S_{\rm m}=-\int\mathcal L_{\rm m}\sqrt{-g}\,\mathrm d^4x\)、\(T_{\mu\nu}=-\frac{2}{\sqrt{-g}}\frac{\delta S_{\rm m}}{\delta g^{\mu\nu}}\)。把 \(\mathcal L_{\rm em}=-\frac14F^2\) 代进去，得到 \(T^{\mu\nu}=-F^{\mu\alpha}F^\nu{}_\alpha+\frac14g^{\mu\nu}F^2\)。第一项带负号不是笔误：本卷取 \(F^{0i}=-E_i\)，<span class="term" data-cat="C" data-term="t-vol08-0003" data-block="39" data-start="293" data-end="296" tabindex="0">作用量</span>又带负号，两条合起来才给出正的<span class="term" data-cat="C" data-term="t-vol08-0070" data-block="39" data-start="311" data-end="315" tabindex="0">能量密度</span> \(T^{00}=+\frac12(E^2+B^2)\)。别的书常写 \(F^{\mu\alpha}F^\nu{}_\alpha-\frac14g^{\mu\nu}F^2\)，那是另一套 \(F\) 符号或另一套作用量符号；直接抄过来会得到 \(T^{00}=-\frac12(E^2+B^2)\)。全书只用这一套，检查办法是算完看 \(T^{00}\) 是否为正。</p>
 </div>
 
-<p>改进前后差的是分布，不是物理。总能量相同，局部能量密度不同；而局部能量密度本身并不是可观测量——能测量的是总能量、以及能量在什么地方交给了电荷。后者由 \(\partial_\mu T^{\mu\nu}\) 与源的<span class="term" data-cat="C" data-term="t-vol08-0088" data-block="40" data-start="107" data-end="109" tabindex="0">耦合</span>决定，改进项的全散度在积分后消失，所以交换率不变。两张表给出同一套实验预言，只有“能量此刻堆在哪一点”这种没有操作定义的说法会不同。</p>
+<p>在边界通量可忽略时，改进前后积分总能量一致。正则张量的局部密度依赖规范，不能当作观者读数；给定观者的四速度 \(u^\mu\)，由规范不变的 Maxwell 张量得到的局部能量密度是 \(T_{\mu\nu}u^\mu u^\nu\)。</p>
 
 <h2 id="s-L7-05-04">逐格读数：<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="41" data-start="5" data-end="7" tabindex="0">能量</span>、<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="41" data-start="8" data-end="10" tabindex="0">能流</span>、<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="41" data-start="11" data-end="13" tabindex="0">动量</span>、<span class="term" data-cat="C" data-term="t-vol08-0103" data-block="41" data-start="14" data-end="16" tabindex="0">应力</span></h2>
 
@@ -409,15 +409,15 @@
 <p>给<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="81" data-start="1" data-end="2" tabindex="0">场</span>加一个<span class="term" data-cat="C" data-term="t-vol08-0041" data-block="81" data-start="5" data-end="8" tabindex="0">质量项</span> \(\frac12m^2A^2\)（Proca 形式），能动张量多出 \(m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹变成 \(m^2A^2-\frac12\cdot4m^2A^2=-m^2A^2\)。三件事同时发生：<span class="term" data-cat="C" data-term="t-vol08-0105" data-block="81" data-start="142" data-end="146" tabindex="0">规范变换</span>改变作用量，纵向<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="81" data-start="154" data-end="156" tabindex="0">极化</span>不再退耦（<span class="term" data-cat="C" data-term="t-vol08-0022" data-block="81" data-start="161" data-end="164" tabindex="0">自由度</span>由 2 变 3），标度不变被破坏。这不是三个独立事实，而是“\(m\ne0\)”的三张面孔。第四张面孔在 L7-07：<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="81" data-start="223" data-end="226" tabindex="0">平面波</span>的 \(T^{\mu\nu}=u\hat k^\mu\hat k^\nu\)，无迹等价于 \(\hat k^2=0\)，即 \(k^2=0\)。</p>
 
 <div class="eq" id="eq-8-2-5-18">
-  \[ T^\mu{}_\mu=m^2A^2\ne0. \]
+  \[ T^\mu{}_\mu=-m^2A^2\quad\text{（通常不为零）}. \]
 </div>
 
 <div class="wrong">
-  <p><b>把无迹读成“所有分量都为零”。</b>无迹只是 \(g_{\mu\nu}T^{\mu\nu}=T^{00}-T^{ii}=0\)，即能量密度等于三个主应力之和；\(T^{00}=\frac12(E^2+B^2)>0\) 一点不减。无迹说的是“有<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="82" data-start="118" data-end="120" tabindex="0">能量</span>、但压不出体积变化”的极端相对论状态，不是“没有能量”。</p>
+  <p><b>把无迹读成“所有分量都为零”。</b>无迹只要求 \(T^{00}=\sum_iT^{ii}\)，并不排除能量或压力。例如各向同性辐射满足 \(p=u/3\)，可以做压强功。</p>
   <p><b>把 \(F^{\mu\lambda}F_\lambda{}^\nu\) 的第二个因子写成 \(F_{\lambda\nu}\)。</b>两个指标都降，空间块会整体差号，算出 \(T^{0i}=-(\mathbf E\times\mathbf B)_i\)：<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="83" data-start="124" data-end="126" tabindex="0">能流</span>与<span class="term" data-cat="C" data-term="t-vol08-0114" data-block="83" data-start="127" data-end="131" tabindex="0">动量密度</span>反号，<span class="term" data-cat="T" data-term="t-vol08-0142" data-block="83" data-start="134" data-end="139" tabindex="0">坡印廷定理</span>立刻不平。正确的读法是 \(F_\lambda{}^\nu=g^{\nu\sigma}F_{\lambda\sigma}\)，空间分量抬指标各带一个负号，两个负号正回来。</p>
 </div>
 
-<p>回到第 2 节那个岔口。诺特定理直接给出的 \(\Theta^{\mu\nu}\) 也守恒，也能<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="84" data-start="48" data-end="50" tabindex="0">积分</span>出正确的总能量与总<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="84" data-start="59" data-end="61" tabindex="0">动量</span>——它不是“错的”。它缺的是两件事：不对称，因而无法直接读“应力”；依赖 \(A_\mu\)，因而换<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="84" data-start="111" data-end="113" tabindex="0">规范</span>就换数。物理上真正要紧的是：能量密度在空间里怎么分布，并不是可观测量；可观测的是总荷、以及局部能量与动量交换的<span class="term" data-cat="C" data-term="t-vol08-0082" data-block="84" data-start="168" data-end="171" tabindex="0">守恒律</span>。</p>
+<p>回到第 2 节那个岔口。诺特定理直接给出的 \(\Theta^{\mu\nu}\) 也守恒，也能<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="84" data-start="48" data-end="50" tabindex="0">积分</span>出正确的总能量与总<span class="term" data-cat="C" data-term="t-vol08-0080" data-block="84" data-start="59" data-end="61" tabindex="0">动量</span>——它不是“错的”。它缺的是两件事：不对称，因而无法直接读“应力”；依赖 \(A_\mu\)，因而换<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="84" data-start="111" data-end="113" tabindex="0">规范</span>就换数。真正要紧的是：正则表的规范依赖分布不能作为局部读数；给定观者测得的 Maxwell 局部能量密度可以定义。总荷与局部能量和动量交换也有明确的<span class="term" data-cat="C" data-term="t-vol08-0082" data-block="84" data-start="168" data-end="171" tabindex="0">守恒律</span>。</p>
 
 <p><span class="term" data-cat="C" data-term="t-vol08-0140" data-block="85" data-start="0" data-end="13" tabindex="0">Belinfante 改进</span>补的正是那块<span class="term" data-cat="C" data-term="t-vol08-0139" data-block="85" data-start="19" data-end="22" tabindex="0">全散度</span> \(\partial_\rho(F^{\mu\rho}A^\nu)\)。它有两个性质：\(\Psi^{\mu\rho\nu}=F^{\mu\rho}A^\nu\) 对 \(\mu,\rho\) 反对称，所以再取一次散度恒为零，守恒律自动保住；它在空间无穷远衰减，所以空间全散度积分为零，四维动量一个都不变。改的是分布，不是总账。这与 L7-03 对<span class="term" data-cat="C" data-term="t-vol08-0040" data-block="85" data-start="197" data-end="200" tabindex="0">标量场</span>见过的“<span class="term" data-cat="C" data-term="t-vol08-0116" data-block="85" data-start="204" data-end="206" tabindex="0">超势</span>自由”是同一件事：加一个全散度，守恒流不变，密度分布可变。所以“正则 T 与对称 T 谁对”这个问题问错了；正确的问法是“用哪一张表读哪一个量”。</p>
 
@@ -482,7 +482,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>用缩并与分量两条路证明 \(T^\mu{}_\mu=0\)；再加 Proca <span class="term" data-cat="C" data-term="t-vol08-0041" data-block="100" data-start="42" data-end="45" tabindex="0">质量项</span> \(\frac12m^2A^2\)，证明迹变成 \(-m^2A^2\)（一般不恒为零），并说明这与<span class="term" data-cat="C" data-term="t-vol08-0123" data-block="100" data-start="86" data-end="90" tabindex="0">规范不变</span>、<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="100" data-start="91" data-end="93" tabindex="0">极化</span><span class="term" data-cat="C" data-term="t-vol08-0022" data-block="100" data-start="93" data-end="96" tabindex="0">自由度</span>的关系。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>缩并路：\(T^\mu{}_\mu=-F^{\mu\lambda}F_{\mu\lambda}+\frac14\cdot4F^2\)，而 \(F^{\mu\lambda}F_{\mu\lambda}=F^2\)，故迹为零。分量路：\(T^{ii}\) 求和 \(=-(E^2+B^2)+\frac32(E^2+B^2)=\frac12(E^2+B^2)=T^{00}\)，故 \(T^{00}-\sum_iT^{ii}=0\)。</p>
-    <p>Proca：张量多出 \(m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹为 \(m^2A^2-\frac12\cdot4m^2A^2=-m^2A^2\)。于是<span class="term" data-cat="C" data-term="t-vol08-0147" data-block="102" data-start="102" data-end="106" tabindex="0">标度不变</span>被破坏；同时 \(m^2A^2\) 在 \(A_\mu\to A_\mu+\partial_\mu\chi\) 下变，规范不变也破。规范不变要求光子只有两个<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="102" data-start="184" data-end="186" tabindex="0">横向</span>极化，纵向模之所以退耦，靠的正是 \(k^2=0\)。所以“<span class="term" data-cat="C" data-term="t-vol08-0146" data-block="102" data-start="216" data-end="218" tabindex="0">无迹</span> / 规范不变 / 两个极化 / \(m=0\)”是同一事实的四个投影。</p>
+    <p>Proca：张量多出 \(m^2(A^\mu A^\nu-\frac12g^{\mu\nu}A^2)\)，迹为 \(m^2A^2-\frac12\cdot4m^2A^2=-m^2A^2\)。于是<span class="term" data-cat="C" data-term="t-vol08-0147" data-block="102" data-start="102" data-end="106" tabindex="0">标度不变</span>被破坏；同时 \(m^2A^2\) 在 \(A_\mu\to A_\mu+\partial_\mu\chi\) 下变，规范不变也破。真空 Maxwell 理论的两个物理横向极化，来自场方程的约束和规范等价；不是仅凭 \(k^2=0\) 就能推出。有质量的四维 Proca 场有三个物理极化。无迹、规范不变等在本例相联系，但不是任意场论中的等价命题。</p>
   </div></details>
 </div>
 
@@ -491,7 +491,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>欧姆定律 \(j=\sigma_cE\) 给 \(E=j/\sigma_c=1.0/1.0\times10^{-2}=100\ \mathrm{V/m}\)。焦耳热功率密度 \(P_V=\mathbf E\cdot\mathbf j=100\times1.0=100\ \mathrm{W/m^3}\)，整块 \(1.0\times10^{-6}\ \mathrm{m^3}\) 上是 \(1.0\times10^{-4}\ \mathrm W\)。</p>
     <p>记账：\(\partial_tu+\nabla\cdot\mathbf S=-\mathbf E\cdot\mathbf j=-100\ \mathrm{W/m^3}\)。<span class="term" data-cat="C" data-term="t-vol08-0150" data-block="105" data-start="86" data-end="89" tabindex="0">恒定场</span>里 \(u\) 不随时间变，故 \(\nabla\cdot\mathbf S=-100\ \mathrm{W/m^3}\)，即体积内<span class="term" data-cat="C" data-term="t-vol08-0102" data-block="105" data-start="155" data-end="157" tabindex="0">能流</span>被“消耗”，等价于 \(\oint\mathbf S\cdot\mathrm d\mathbf A=-100V\)：净流入 \(1.0\times10^{-4}\ \mathrm W\)。电池的能量是经导线外的<span class="term" data-cat="P" data-term="t-vol08-0145" data-block="105" data-start="262" data-end="265" tabindex="0">坡印廷</span>流进入电阻的，不是“沿导线里的电子带进去的”。</p>
-    <p>极限：\(\sigma_c\to0\)（绝缘）时维持同样 \(j\) 需要 \(E\to\infty\)，物理上改为 \(j\to0\)；\(\sigma_c\to\infty\)（理想导体）时 \(E\to0\)、\(P_V\to0\)，能量不再耗散为热，而是被<span class="term" data-cat="C" data-term="t-vol08-0007" data-block="106" data-start="132" data-end="134" tabindex="0">磁场</span>存储。两个极限都让 \(-\mathbf E\cdot\mathbf j\to0\)，但原因相反：一个是没电流，一个是没<span class="term" data-cat="C" data-term="t-vol08-0097" data-block="106" data-start="194" data-end="196" tabindex="0">电场</span>。</p>
+    <p>极限取决于控制条件。令 \(\sigma_c\to0\) 时，若电场有界，则 \(j=\sigma_c E\to0\)，耗散 \(\sigma_c E^2\to0\)；若外电源强制固定非零 \(j\)，该模型给出 \(j^2/\sigma_c\to\infty\)，不是同一种极限。固定有限 \(j\) 而令 \(\sigma_c\to\infty\)，则 \(E\to0\)，焦耳耗散也趋于零；能量是输运还是存储，还要看整个场和回路。</p>
   </div></details>
 </div>
 
@@ -1767,7 +1767,7 @@
 <summary><span class="gloss-entry-name">标度不变</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">把所有长度同时放大或缩小，物理规律不变的性质。无质量的场才有它。</dd>
+<dt>这是什么</dt><dd class="gloss-what">在给定尺度变换下规律保持相应形式。场无质量不保证无尺度；边界长度和有量纲耦合仍可引入尺度。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断一个理论里有没有固定的长度尺度。</dd>
@@ -1886,7 +1886,7 @@
 <summary><span class="gloss-entry-name">边界项</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">分部积分后留在区域边界上的那一项。变分在边界固定为零时，它就消失。</dd>
+<dt>这是什么</dt><dd class="gloss-what">分部积分后留下的边界项。一阶标量理论固定边界场值常已足够；爱因斯坦–希尔伯特作用量仅固定诱导度规时仍需 GHY 项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断场方程是否只由内部决定，处理引力理论的边界修正。</dd>

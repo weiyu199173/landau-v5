@@ -209,21 +209,21 @@
 <h2 id="s-L5-17-07">练习</h2>
 
 <div class="ex">
-  <p class="q"><span class="n">1</span><span class="tag">基础</span><span>说明为什么 \(\varphi=e/r\) 不能描述运动<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="52" data-start="31" data-end="33" tabindex="0">电荷</span>，而 \(\varphi=e/R|_{\mathrm{ret}}\) 可以；并写出 \(v\ll c\) 时的近似。</span></p>
+<p class="q">1 基础：写出运动点电荷在洛伦兹规范下的标势，并说明何时可以用 \(e/R_{\rm ret}\) 或同一时刻的库仑势近似。</p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(e/r\) 是静态解，隐含“源的位置与<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="53" data-start="21" data-end="22" tabindex="0">场</span>同步更新”，即信息以无限速度传播。电荷一加速，全空间的场被要求同时改指新位置，违反<span class="term" data-cat="C" data-term="t-vol06-0235" data-block="53" data-start="63" data-end="66" tabindex="0">因果性</span>。</p>
-    <p>\(e/R|_{\mathrm{ret}}\) 用的是<span class="term" data-cat="C" data-term="t-vol06-0016" data-block="54" data-start="27" data-end="29" tabindex="0">推迟</span>位置与推迟距离，信息以 \(c\) 传播，因而满足因果性。当 \(v\ll c\) 且 \(R/c\) 远小于源变化的时间尺度时，\(R\approx r\)，\(e/R|_{\mathrm{ret}}\approx e/r\)，退化为库仑势。</p>
-    <p><b>关键区别：</b>库仑势的等势面始终以电荷“现在”的位置为中心；<span class="term" data-cat="C" data-term="t-vol06-0154" data-block="55" data-start="28" data-end="31" tabindex="0">推迟势</span>的等势面以“它 \(r/c\) 之前的位置”为中心。电荷运动时，两个中心明显不重合。</p>
+    <p>真空中以洛伦兹规范写运动点电荷的标势是 \(\varphi=[e/(R(1-\mathbf n\cdot\mathbf v/c))]_{\rm ret}\)。推迟时刻由 \(t-t_r=R(t_r)/c\) 隐式确定；\(1-\mathbf n\cdot\mathbf v/c\) 来自点源的推迟时间 Jacobian。</p>
+    <p>若 \(|\mathbf v|/c\ll1\)，可忽略该方向修正得到 \(e/R_{\rm ret}\)；若传播时间也远小于相关源变化时标，位置变化在所问精度下可忽略，才进一步近似为瞬时库仑势。</p>
+    <p><b>关键区别：</b>不同场点有不同的推迟时刻及方向因子，运动电荷的等势面一般不是围绕同一个推迟位置的一组球面。</p>
   </div></details>
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">2</span><span class="tag">变形</span><span>一个电荷原本静止，\(t=0\) 时被瞬间平移一小段距离后停住。描述 \(t=T\) 时刻空间的<span class="term" data-cat="C" data-term="t-vol06-0025" data-block="56" data-start="51" data-end="53" tabindex="0">场线</span>结构，并指出<span class="term" data-cat="C" data-term="t-vol06-0188" data-block="56" data-start="59" data-end="62" tabindex="0">辐射场</span>在哪里。</span></p>
+  <p class="q"><span class="n">2</span><span class="tag">变形</span><span>一个电荷原本静止，\(t=0\) 时开始用很短但非零的时间移动一小段后停住。描述 \(t=T\) 时刻空间的<span class="term" data-cat="C" data-term="t-vol06-0025" data-block="56" data-start="51" data-end="53" tabindex="0">场线</span>结构，并指出<span class="term" data-cat="C" data-term="t-vol06-0188" data-block="56" data-start="59" data-end="62" tabindex="0">辐射场</span>在哪里。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>以电荷旧位置为原点、新位置为 \(\delta\)。在 \(t=T\) 时刻：</p>
     <p>（i）\(r\lt cT\)：场线从新位置径向发散，已收到消息；</p>
     <p>（ii）\(r\gt cT\)：场线从旧位置径向发散，未收到消息；</p>
-    <p>（iii）\(r=cT\)：一层薄球壳，场线在此拐折连接两侧。拐折段的场含<span class="term" data-cat="C" data-term="t-vol06-0190" data-block="60" data-start="37" data-end="41" tabindex="0">横向分量</span>，正比于 \(\ddot{\mathbf p}\)、按 \(1/r\) 衰减，这就是辐射场。</p>
+    <p>理想图把过渡近似成以旧位置为中心的薄壳。有限移动时用开始和结束两事件的光锥围出有限厚度变化区；远处快变的横向辐射项按 \(1/r\) 衰减，不把场线当作有速度的实体。</p>
     <p><b>能量：</b>壳层内单位面积的能量<span class="term" data-cat="C" data-term="t-vol06-0008" data-block="61" data-start="13" data-end="15" tabindex="0">通量</span>按 \(1/r^{2}\) 衰减，对半径 \(r\) 的球面积分后总功率不变——能量被真的带走了，不会回到电荷。</p>
   </div></details>
 </div>
@@ -233,7 +233,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>错在因果方向。移动电荷产生的扰动以 \(c\) 传播，接收者只有在 \(t\ge r/c\) 之后才能察觉；在此之前，他那里的场仍指向电荷的旧位置。“移动电荷”不能用来超光速通信，恰恰是推迟势限制了通信速度不超过 \(c\)。</p>
     <p><b>定量：</b>\(r=1\ \mathrm{km}\) 时至少等 \(3.34\ \mathrm{\mu s}\)；\(r=1\ \mathrm{AU}\) 要等 \(8.32\ \mathrm{min}\)。任何“立刻”的方案都违反式 (6.3.13) 的时间结构。</p>
-    <p><b>补充：</b>要发出信号还必须让电荷加速；匀速运动的电荷场线不拐折，远处根本收不到变化，也就无所谓“发出”。</p>
+    <p><b>补充：</b>在整个历史中匀速运动的单个电荷没有远区辐射，但固定地点的速度场仍可随电荷经过而变。既有场的变化与人为改变源所产生、受光锥限制的新信息不是同一件事。</p>
   </div></details>
 </div>
 

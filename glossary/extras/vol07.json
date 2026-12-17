@@ -449,7 +449,7 @@
    "term": "能量",
    "origin": "能量一词由杨 1807 年在《自然哲学讲义》中从希腊 energeia（活动）引入物理学。",
    "history": "1843 年焦耳测定热功当量，能量守恒从哲学猜测变成定量定律。",
-   "misconception": "以为能量是物质；能量是守恒的标量，可转化形式。",
+   "misconception": "能量依赖观察者，是四动量在其时间方向的投影；给定观察者的读数不因换坐标而变。守恒还取决于对称性和系统边界。",
    "further": "能量–动量张量",
    "sources": [
     "Young, T. A Course of Lectures on Natural Philosophy and the Mechanical Arts. London: Johnson (1807).",
@@ -749,7 +749,7 @@
    "term": "固有时",
    "origin": "固有时由闵可夫斯基 1908 年引入，指随运动钟读出的时间。",
    "history": "1915 年广义相对论把它写成世界线积分，成为时空中的长度。",
-   "misconception": "以为固有时等于坐标时；只有静止于该坐标系的钟才与坐标时一致。",
+   "misconception": "坐标静止只给 dxⁱ=0。在 x⁰=ct 的静态坐标中 dτ=√g₀₀ dt，未必等于 dt。",
    "further": "钟慢效应与双生子佯谬",
    "sources": [
     "Minkowski, H. Raum und Zeit. 80. Versammlung Deutscher Naturforscher und Ärzte, Köln (1908); Physikalische Zeitschrift 10 (1909), 75–88.",
@@ -986,7 +986,7 @@
    "id": "t-vol07-0071",
    "term": "曲率奇点",
    "origin": "曲率奇点指曲率不变量发散处，史瓦西解的 r=0 是最早例子。",
-   "history": "1965 年彭罗斯奇点定理证明塌缩中奇点不可避免，而非对称性偶然。",
+   "history": "在相应的能量、俘获面与因果假设下，彭罗斯定理推出零测地线不完备。定理并不直接断言曲率不变量发散。",
    "misconception": "以为奇点只是坐标问题；曲率标量发散换坐标也救不了。",
    "further": "奇点定理与宇宙监督",
    "sources": [
@@ -1463,8 +1463,8 @@
    "term": "边界项",
    "origin": "边界项是变分法术语，18 世纪欧拉与拉格朗日已处理固定端点条件。",
    "history": "1915 年希尔伯特作用量需要吉布斯–霍金边界项才能得到良定变分。",
-   "misconception": "以为边界项总可丢弃；固定边界时为零，但定义热力学量时必须保留。",
-   "further": "吉布斯–霍金边界项",
+   "misconception": "一阶标量场固定边界场值常可去掉边界变分；爱因斯坦–希尔伯特作用量仅固定诱导度规一般不够，需加 GHY 或推体方程时采用紧支撑变分。",
+   "further": "吉本斯–霍金–约克边界项（GHY）",
    "sources": [
     "Hilbert, D. Die Grundlagen der Physik. Nachrichten der Königlichen Gesellschaft der Wissenschaften zu Göttingen (1915), 395–407.",
     "Gibbons, G. W. & Hawking, S. W. Action integrals and partition functions in quantum gravity. Physical Review D 15 (1977), 2752–2756."
@@ -1492,7 +1492,7 @@
    "term": "守恒量",
    "origin": "守恒量概念由 18 世纪分析力学发展，诺特 1918 年给出对称性对应。",
    "history": "1918 年诺特定理证明每种连续对称性对应一个守恒量。",
-   "misconception": "以为守恒量一定全局守恒；在弯曲时空中只有协变守恒。",
+   "misconception": "∇μT^{μν}=0 是局部关系；合适的 Killing 对称和无净边界通量可给出全局守恒荷。一般时空没有唯一的全局能量。",
    "further": "诺特定理与 Killing 矢量",
    "sources": [
     "Noether, E. Invariante Variationsprobleme. Nachrichten der Königlichen Gesellschaft der Wissenschaften zu Göttingen (1918), 235–257."
@@ -1601,7 +1601,7 @@
    "term": "和乐",
    "origin": "和乐由希腊语 holos（整体）与 nomos（规律）构成，是 20 世纪微分几何术语。",
    "history": "1917 年列维-奇维塔用平行移动绕回路的转角解释曲率，即和乐。",
-   "misconception": "以为和乐只在闭合回路有定义；开路径也可定义，但依赖路径。",
+   "misconception": "开路径给起点与终点不同切空间间的平行输运；holonomy 比较同一基点切空间上的输运，路径闭合。",
    "further": "曲率与和乐",
    "sources": [
     "Levi-Civita, T. Nozione di parallelismo in una varietà qualunque e conseguente specificazione geometrica della curvatura riemanniana. Rendiconti del Circolo Matematico di Palermo 42 (1917), 173–205.",
@@ -1686,7 +1686,7 @@
    "term": "外尔张量",
    "origin": "外尔 1918 年在《纯无穷小几何》中把黎曼张量分解为里奇部分与无迹部分。",
    "history": "1918 年该分解表明真空中仍可有曲率传播，后来成为引力波的数学基础。",
-   "misconception": "以为真空里曲率为零；真空只令里奇张量为零，外尔张量可非零。",
+   "misconception": "Λ=0 真空的 Ricci 为零，外尔仍可非零。本书约定 Λ≠0 的真空 Ricci=−Λg，仍不能由 Ricci 决定外尔。",
    "further": "黎曼张量的里奇分解",
    "sources": [
     "Weyl, H. Reine Infinitesimalgeometrie. Mathematische Zeitschrift 2 (1918), 384–411."
@@ -1712,8 +1712,8 @@
   {
    "id": "t-vol07-0123",
    "term": "曲率标尺",
-   "origin": "曲率标尺 1/√R 是由曲率构造的长度量纲组合，20 世纪广义相对论中使用。",
-   "history": "20 世纪 60 年代奇点定理用曲率标尺判断几何何时失效。",
+   "origin": "例如用非零 |R|⁻¹ᐟ² 或 Kretschmann 标量绝对值的 −1/4 次方。R=0 不代表没有潮汐。",
+   "history": "曲率尺度与测地线不完备是不同判据，不能用其中一个自动推出另一个。",
    "misconception": "以为曲率标尺是坐标长度；它是局部几何的内蕴尺度。",
    "further": "曲率奇点与普朗克长度",
    "sources": [
@@ -1960,7 +1960,7 @@
    "term": "协变守恒",
    "origin": "协变守恒是广义相对论术语，指能动张量的协变散度为零。",
    "history": "1915 年爱因斯坦由第二比安基恒等式推出能动张量协变守恒。",
-   "misconception": "以为协变守恒就是普通能量守恒；弯曲时空中能量需含引力贡献才全局守恒。",
+   "misconception": "∇μT^{μν}=0 是局部关系；合适的 Killing 对称和无净边界通量可给出全局守恒荷。一般时空没有唯一的全局能量。",
    "further": "第二比安基恒等式",
    "sources": [
     "Einstein, A. Die Feldgleichungen der Gravitation. Sitzungsberichte der Preußischen Akademie der Wissenschaften (1915), 844–847.",
@@ -2143,7 +2143,7 @@
    "term": "加速膨胀",
    "origin": "加速膨胀由 1998 年 Riess 与 Perlmutter 两个超新星团队独立发现。",
    "history": "1998 年 Ia 型超新星数据显示宇宙膨胀在加速，暗能量由此进入标准模型。",
-   "misconception": "以为加速膨胀说明哈勃常数在变大；H 本身随时间是减小的。",
+   "misconception": "加速膨胀不等于 H 增大，也不意味着 H 一定减小：H 的变化还取决于膨胀历史。常数 Λ 支配的德西特模型中 H 为常数。",
    "further": "暗能量与状态方程参数",
    "sources": [
     "Riess, A. G., et al. Observational evidence from supernovae for an accelerating universe and a cosmological constant. Astronomical Journal 116 (1998), 1009–1038.",
@@ -2442,7 +2442,7 @@
    "term": "史瓦西半径",
    "origin": "史瓦西半径 r_s=2GM/c² 由史瓦西 1916 年解中视界位置给出。",
    "history": "1916 年该半径被识别为光线无法逃出的临界尺度；1960 年代后称视界。",
-   "misconception": "以为史瓦西半径是黑洞物质半径；它是视界半径，物质集中在中心。",
+   "misconception": "史瓦西黑洞视界面积半径为 r_s。普通星的真空外部同样可定义 r_s；内部是否有视界不能由外部解外推。",
    "further": "事件视界与克尔黑洞",
    "sources": [
     "Schwarzschild, K. Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. Sitzungsberichte der Preußischen Akademie der Wissenschaften (1916), 189–196."
@@ -2513,7 +2513,7 @@
    "id": "t-vol07-0179",
    "term": "Kruskal 坐标",
    "origin": "克鲁斯卡尔 1960 年独立于塞凯赖什给出史瓦西时空的最大延拓坐标。",
-   "history": "1960 年该坐标把 r=2M 与 r=0 都变成正则点，画出完整彭罗斯图。",
+   "history": "Kruskal–Szekeres 坐标穿过 r=2M 视界且正则；r=0 仍是曲率奇点。再对无穷远作共形紧致化可画 Penrose 图。",
    "misconception": "以为 Kruskal 坐标只是另一种坐标；它揭示史瓦西时空的四区域结构。",
    "further": "最大延拓与彭罗斯图",
    "sources": [
@@ -2673,7 +2673,7 @@
    "term": "Shapiro 延迟",
    "origin": "夏皮罗 1964 年预言光经过太阳附近会多花时间，称第四检验。",
    "history": "1964 年后雷达回波实验测到数十微秒延迟，验证广义相对论。",
-   "misconception": "以为延迟来自光速变慢；它来自光线路径在弯曲时空中变长。",
+   "misconception": "与无引力参照比，往返信号的传播时长受零测地线及钟的计时关系影响。局部测得光速仍是 c，不只是欧氏路程变长。",
    "further": "零测地线与光线偏折",
    "sources": [
     "Shapiro, I. I. Fourth test of general relativity. Physical Review Letters 13 (1964), 789–791."
@@ -2837,7 +2837,7 @@
    "term": "圆轨道",
    "origin": "圆轨道是 17 世纪开普勒与牛顿轨道理论的基本解。",
    "history": "1915 年史瓦西解给出圆轨道存在条件 r>3M。",
-   "misconception": "以为任何半径都有圆轨道；史瓦西时空中 r≤3M 不存在。",
+   "misconception": "类时圆轨道要求 r>3M，稳定类时圆轨道要求 r>6M（6M 为边界）；r=3M 有不稳定的零测地线圆轨道。",
    "further": "最内稳定圆轨道",
    "sources": [
     "Schwarzschild, K. Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. Sitzungsberichte der Preußischen Akademie der Wissenschaften (1916), 189–196.",
@@ -2910,7 +2910,7 @@
   {
    "id": "t-vol07-0207",
    "term": "零曲面",
-   "origin": "零曲面是 20 世纪微分几何与广义相对论术语，指法矢量为零矢量的曲面。",
+   "origin": "零超曲面的法向量非零，但它的度规范数为零；它的法方向也切于该面。",
    "history": "1960 年代彭罗斯与霍金用零曲面定义事件视界与因果结构。",
    "misconception": "以为零曲面就是光锥；光锥是零超曲面，但零曲面不一定是光锥。",
    "further": "事件视界与因果结构",
@@ -2928,7 +2928,7 @@
    "term": "面积定理",
    "origin": "面积定理由霍金 1971 年证明，指经典过程中视界总面积只增不减。",
    "history": "1971 年霍金用该定理类比热力学第二定律，推动黑洞热力学建立。",
-   "misconception": "以为面积定理依赖具体黑洞；它对所有经典黑洞过程成立。",
+   "misconception": "经典事件视界面积不减需要相应正能量与全局因果条件；不能直接用于半经典黑洞蒸发。",
    "further": "黑洞热力学与贝肯斯坦熵",
    "sources": [
     "Hawking, S. W. Gravitational radiation from colliding black holes. Physical Review Letters 26 (1971), 1344–1346."
@@ -3450,9 +3450,9 @@
   {
    "id": "t-vol07-0245",
    "term": "共动距离",
-   "origin": "共动距离是 20 世纪宇宙学中随膨胀一起伸展的网格距离。",
+   "origin": "共动坐标随理想均匀膨胀的物质一起标记位置。",
    "history": "1920–30 年代 FRW 度规把共动距离与物理距离区分开。",
-   "misconception": "以为共动距离不随膨胀变；物理距离才随 a(t) 变。",
+   "misconception": "两个共动点的共动距离不变；同一宇宙时刻切片的固有距离随 a(t) 缩放。",
    "further": "光度距离与角直径距离",
    "sources": [
     "Friedmann, A. Über die Krümmung des Raumes. Zeitschrift für Physik 10 (1922), 377–386.",

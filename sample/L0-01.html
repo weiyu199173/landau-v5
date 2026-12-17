@@ -344,14 +344,14 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>负指数先取倒数再乘方：\((1/2)^{-2}=1/(1/2)^2=1/(1/4)=4\)。</p>
     <p><span class="term" data-cat="C" data-term="t-vol01-0008" data-block="60" data-start="0" data-end="4" tabindex="0">分数指数</span>化根式：\(27^{1/3}=\sqrt[3]{27}=3\)，\(16^{1/2}=\sqrt{16}=4\)。</p>
-    <p>合计 \(4+3-4=3\)。检查：<span class="term" data-cat="C" data-term="t-vol01-0004" data-block="61" data-start="18" data-end="20" tabindex="0">底数</span>小于 1 时，负指数应把结果翻到 1 以上，4 符合。</p>
+    <p>合计 \(4+3-4=3\)。检查：<span class="term" data-cat="C" data-term="t-vol01-0004" data-block="61" data-start="18" data-end="20" tabindex="0">底数</span>在 0 与 1 之间时，负指数应把结果翻到 1 以上，4 符合。</p>
   </div></details>
 </div>
 
 <div class="ex">
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span>\(a^0=1\) 对 \(a=0\) 成立吗？再判断 \(\sqrt{a+b}=\sqrt a+\sqrt b\) 是否恒成立。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(a^0=1\) 的推导用了 \(a^n/a^n\)，分母不能为零，所以 \(a=0\) 被排除；\(0^0\) 不定义。</p>
+    <p>\(a^0=1\) 的推导用了 \(a^n/a^n\)，分母不能为零，这条实数指数规则只适用于 \(a\ne0\)，这里不定义 \(0^0\)；组合计数等其他语境可以另作约定。</p>
     <p>取 \(a=b=9\)：左边 \(\sqrt{18}\approx4.243\)，右边 \(6\)，不相等。恒等式不成立。能拆的只有乘法：\(\sqrt{ab}=\sqrt a\sqrt b\)（\(a,b\ge0\)）。</p>
   </div></details>
 </div>
@@ -545,7 +545,7 @@
 <summary><span class="gloss-entry-name">复利</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">利息也生利息的算法。一年结几次账结果就不一样，结得越密越接近 e 倍。</dd>
+<dt>这是什么</dt><dd class="gloss-what">固定本金 P 和名义年利率 r（以小数表示）。一年计息 n 次时余额为 P(1+r/n)ⁿ，连续复利的一年余额为 Peʳ；只有 r=100% 时才翻到原本金的 e 倍。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">存款贷款、细菌繁殖都用“每次乘一个倍数”的同一套想法。</dd>

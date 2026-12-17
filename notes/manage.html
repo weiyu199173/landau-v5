@@ -29,9 +29,9 @@
 .nm-log{font-family:var(--mono);font-size:12px;color:var(--teal);min-height:1.5em}
 </style>
 <script src="../assets/paper.js"></script>
-<link rel="stylesheet" href="../v5/scene-system.css?release=61d00e37e6c0">
-<link rel="stylesheet" href="../v5/observatory.css?release=61d00e37e6c0">
-<meta name="landau-release" content="61d00e37e6c0">
+<link rel="stylesheet" href="../v5/scene-system.css?release=1b60cff3417b">
+<link rel="stylesheet" href="../v5/observatory.css?release=1b60cff3417b">
+<meta name="landau-release" content="1b60cff3417b">
 </head>
 <body data-v5-observatory="notes">
 <header class="topbar">
@@ -60,7 +60,7 @@
   <div id="nm-list"></div>
 </main>
 
-<script src="store.js"></script>
+<script src="store.js?release=1b60cff3417b"></script>
 <script>
 (function(){
   NoteStore.base = '../notes/';
@@ -74,10 +74,10 @@
 
   function render(){
     Promise.all([NoteStore.all(), NoteStore.local()]).then(function(pair){
-      var all = pair[0], loc = pair[1], byVol = {}, localIds = {};
+      var all = pair[0], loc = pair[1], byVol = {}, localIds = Object.create(null);
       loc.forEach(function(e){ localIds[e.id] = true; });
       all.forEach(function(e){
-        var v = parseInt((e.lesson.match(/^L(\d)/)||[,'0'])[1],10);
+        var v = Number(e.lesson.charAt(1)) + 1;
         byVol[v] = (byVol[v]||0)+1;
       });
       stats.innerHTML = '';
@@ -94,9 +94,12 @@
         var d=document.createElement('div'); d.className='nm-note';
         var q=(e.anchor&&(e.anchor.quote||e.anchor.text))||'';
         var b=(e.body&&e.body.understanding)||e.note||'';
-        d.innerHTML='<div class="id">'+e.lesson+' · '+e.id+(localIds[e.id]?' · 本地':'')+'</div>'+
-          '<div class="q">'+q.replace(/[<>&]/g,'')+'</div>'+
-          '<div class="b">'+b.replace(/[<>&]/g,'').slice(0,90)+'</div>';
+        [['id',e.lesson+' · '+e.id+(localIds[e.id]?' · 本地':'')],['q',q],['b',String(b).slice(0,90)]].forEach(function(field){
+          var node=document.createElement('div');
+          node.className=field[0];
+          node.textContent=field[1];
+          d.appendChild(node);
+        });
         list.appendChild(d);
       });
     }).catch(function(err){ say('读取失败：'+err.message); });
@@ -138,6 +141,6 @@
 })();
 </script>
 <script src="../assets/landau-pack.js"></script>
-<script src="../v5/scene-system.js?release=61d00e37e6c0" defer></script>
+<script src="../v5/scene-system.js?release=1b60cff3417b" defer></script>
 </body>
 </html>

@@ -288,7 +288,7 @@
 <div class="ex">
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>对半径 \(a\) 的<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="71" data-start="14" data-end="16" tabindex="0">球面</span>，验证 \(R_{\theta\theta}=1\) 与 \(R_{\phi\phi}=\sin^{2}\theta\) 在 \(a\ne1\) 时仍成立，并说明量纲去了哪里。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p><b><span class="term" data-cat="C" data-term="t-vol07-0091" data-block="72" data-start="0" data-end="2" tabindex="0">联络</span>与 \(a\) 无关：</b>\(\Gamma^{\theta}{}_{\phi\phi}=-\sin\theta\cos\theta\)、\(\Gamma^{\phi}{}_{\theta\phi}=\cot\theta\)，都不含 \(a\)。原因是 \(\theta,\phi\) 是无量纲的角度<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="72" data-start="149" data-end="151" tabindex="0">坐标</span>，度规里 \(a^{2}\) 只乘在 \(\mathrm d\phi^{2}\) 前面，而 \(\mathrm d\phi\) 本身无量纲——比值 \(g_{\phi\phi,\theta}/g_{\phi\phi}\) 里的 \(a^{2}\) 上下相消。</p>
+    <p><b><span class="term" data-cat="C" data-term="t-vol07-0091" data-block="72" data-start="0" data-end="2" tabindex="0">联络</span>与 \(a\) 无关：</b>\(\Gamma^{\theta}{}_{\phi\phi}=-\sin\theta\cos\theta\)、\(\Gamma^{\phi}{}_{\theta\phi}=\cot\theta\)，都不含 \(a\)。原因是 \(\theta,\phi\) 是无量纲的角度<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="72" data-start="149" data-end="151" tabindex="0">坐标</span>，度规里 \(a^2\) 是整个球面度规的常数因子——比值 \(g_{\phi\phi,\theta}/g_{\phi\phi}\) 里的 \(a^{2}\) 上下相消。</p>
     <p><b>分量不变：</b>于是 \(R^{\theta}{}_{\phi\theta\phi}=\sin^{2}\theta\)、\(R^{\phi}{}_{\theta\phi\theta}=1\)，与 \(a=1\) 时完全一样。按定义缩并，\(R_{\theta\theta}=R^{\phi}{}_{\theta\phi\theta}=1\)、\(R_{\phi\phi}=R^{\theta}{}_{\phi\theta\phi}=\sin^{2}\theta\)。</p>
     <p><b>量纲的去处：</b>缩成<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="74" data-start="8" data-end="10" tabindex="0">标量</span>时，\(g^{\theta\theta}=1/a^{2}\)、\(g^{\phi\phi}=1/(a^{2}\sin^{2}\theta)\)，两个因子各带一个 \(1/a^{2}\)，所以 \(R=(1/a^{2})+(1/a^{2})=2/a^{2}\)，量纲 \(\mathrm m^{-2}\) \(\checkmark\)。里奇分量本身无量纲，因为它用的是角度坐标；一旦换成固有长度坐标，量纲就搬进度规里了。</p>
   </div></details>
@@ -299,7 +299,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>正比于度规：</b>二维里 \(R_{\mu\nu}\) 是对称二阶张量，形式上三个分量；但二维黎曼只有一个独立分量，里奇的两个独立分量全由它决定。二维没有第三个独立方向能让里奇“偏离”度规，所以必有 \(R_{\mu\nu}=c\,g_{\mu\nu}\)，\(c\) 是标量函数。</p>
     <p><b>定出系数：</b>缩并得 \(R=g^{\mu\nu}R_{\mu\nu}=c\,g^{\mu\nu}g_{\mu\nu}=2c\)，因为二维 \(g^{\mu\nu}g_{\mu\nu}=\delta^{\mu}{}_{\mu}=2\)。于是 \(c=R/2\)，即 \(R_{\mu\nu}=\tfrac12Rg_{\mu\nu}\)。</p>
-    <p><b><span class="term" data-cat="C" data-term="t-vol07-0129" data-block="78" data-start="0" data-end="6" tabindex="0">爱因斯坦张量</span>为零：</b>\(G_{\mu\nu}=\tfrac12Rg_{\mu\nu}-\tfrac12Rg_{\mu\nu}=0\)。二维里场方程左边恒为零，<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="78" data-start="78" data-end="80" tabindex="0">物质</span>只能也为零，没有传播自由度。</p>
+    <p><b><span class="term" data-cat="C" data-term="t-vol07-0129" data-block="78" data-start="0" data-end="6" tabindex="0">爱因斯坦张量</span>为零：</b>\(G_{\mu\nu}=\tfrac12Rg_{\mu\nu}-\tfrac12Rg_{\mu\nu}=0\)。在二维中若只使用不含宇宙学常数的爱因斯坦方程，则左边恒为零，<span class="term" data-cat="C" data-term="t-vol07-0076" data-block="78" data-start="78" data-end="80" tabindex="0">物质</span>的能动张量也只能为零；不能推广到所有二维引力理论。</p>
     <p><b>错在哪：</b>错在把“独立分量只有一个”这个二维事实带进四维。四维里 \(R_{\mu\nu}\) 有 10 个独立分量，黎曼有 20 个，里奇远不足以决定度规，更不可能正比于度规。真空中四维的 \(R_{\mu\nu}=0\) 与 \(R=0\) 并不等价于平直，<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="79" data-start="130" data-end="132" tabindex="0">外尔</span>部分还在。</p>
   </div></details>
 </div>
@@ -790,7 +790,7 @@
 <summary><span class="gloss-entry-name">曲率标尺</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">1/√R，表示弯曲开始明显、不能再拿平面近似的长度；曲率越大，这个长度越短。</dd>
+<dt>这是什么</dt><dd class="gloss-what">由曲率构造的特征长度。如 R≠0 时可用 1/√|R|；史瓦西真空 R=0，要看潮汐分量，或用 Kretschmann 标量的 −1/4 次方。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空在 r 接近 2M 时曲率标尺变短。</dd>
@@ -837,7 +837,7 @@
 <summary><span class="gloss-entry-name">逆度规</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">度规矩阵的逆矩阵，用来把下标指标升成上标，或者把上标降成下标。</dd>
+<dt>这是什么</dt><dd class="gloss-what">度规 gμν 用于降低指标，逆度规 g^{μν} 用于升高指标；两者互逆。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 gᵘᵛgᵥᵨ=δᵘᵨ。</dd>
@@ -990,7 +990,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>

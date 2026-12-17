@@ -210,7 +210,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>代入：</b>\(\tilde F^{\mu\nu}=\frac12\epsilon^{\mu\nu\rho\sigma}(\partial_\rho A_\sigma-\partial_\sigma A_\rho)=\epsilon^{\mu\nu\rho\sigma}\partial_\rho A_\sigma\)，因为两项在 \(\rho\leftrightarrow\sigma\) 下相同。</p>
     <p><b>求导：</b>\(\partial_\mu\tilde F^{\mu\nu}=\epsilon^{\mu\nu\rho\sigma}\partial_\mu\partial_\rho A_\sigma\)。\(\partial_\mu\partial_\rho\) 对 \(\mu,\rho\) 对称，\(\epsilon\) 反对称，<span class="term" data-cat="C" data-term="t-vol05-0109" data-block="54" data-start="164" data-end="166" tabindex="0">缩并</span>为零。</p>
-    <p><b>结论：</b>“场来自势”直接给出<span class="term" data-cat="C" data-term="t-vol05-0209" data-block="55" data-start="13" data-end="17" tabindex="0">齐次方程</span>；反过来，在<span class="term" data-cat="C" data-term="t-vol05-0214" data-block="55" data-start="23" data-end="26" tabindex="0">单连通</span>的空域里 \(\mathrm dF=0\) 也保证局部存在势（<span class="term" data-cat="C" data-term="t-vol05-0216" data-block="55" data-start="57" data-end="62" tabindex="0">庞加莱引理</span>）。这不是“<span class="term" data-cat="C" data-term="t-vol05-0210" data-block="55" data-start="68" data-end="71" tabindex="0">磁单极</span>不存在”的动力学结论，而是定义加拓扑的结果；空间有洞时，势要分段定义。</p>
+    <p><b>结论：</b>\(F=\mathrm dA\) 自动给 \(\mathrm dF=0\)。反之，庞加莱引理只需取可缩小邻域即可构造局部势；全局是否存在同一个势取决于 \(F\) 的二阶上同调类。单连通不够，例如 \(\mathbb R^3\setminus\{0\}\) 单连通，但包住原点的球面若有非零磁通就无法用一个全局势覆盖。</p>
   </div></details>
 </div>
 
@@ -219,8 +219,8 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>改法：</b>\(\partial_\mu\tilde F^{\mu\nu}=j^\nu_{\mathrm m}\)，其中 \(j^\nu_{\mathrm m}=(\rho_{\mathrm m},\mathbf j_{\mathrm m})\) 是磁荷–磁流四矢量；对应 \(\nabla\cdot\mathbf B=\rho_{\mathrm m}\) 与 \(\nabla\times\mathbf E+\partial_t\mathbf B=-\mathbf j_{\mathrm m}\)。</p>
     <p><b>哪一行坏掉：</b>齐次行不再自动成立，因为 \(F\) 不能再写成全局的 \(\mathrm dA\)——势在磁单极处有奇点。源行仍可写，但<span class="term" data-cat="C" data-term="t-vol05-0181" data-block="58" data-start="67" data-end="71" tabindex="0">电荷守恒</span>与磁荷守恒要各自成立。</p>
-    <p><b>实验现状：</b>磁单极未被发现，\(j_{\mathrm m}=0\)，所以本卷用齐次行；但“能不能写势”与“有没有磁单极”是同一个问题的两面。</p>
-    <p><b>要点：</b>“齐次行自动成立”依赖拓扑平凡；一旦允许磁单极，它就从恒等式降级为一条真正的动力学方程。</p>
+    <p><b>实验与拓扑是两回事：</b>通常取磁源为零，对应闭形式 \(\mathrm dF=0\)。即便所讨论的区域内无磁源，区域外的被挖去点或非平凡拓扑仍可能阻碍单一全局势。</p>
+    <p><b>要点：</b>对每个补丁选 \(F=\mathrm dA\) 时，齐次关系在该补丁自动成立；若区域内有非零磁电流，就不能在穿过磁源的光滑补丁中继续令 \(F=\mathrm dA\)。</p>
   </div></details>
 </div>
 
@@ -479,7 +479,7 @@
 <summary><span class="gloss-entry-name">磁单极</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只有北或只有南的“磁荷”，像单独一个电荷那样。至今没找到，所以磁感线总是闭合的。</dd>
+<dt>这是什么</dt><dd class="gloss-what">磁单极是孤立磁荷的假说，目前没有公认实验证实。标准麦克斯韦场无磁源，∇·B=0；这不要求每条磁场线是闭合回路，均匀磁场的直线是反例。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">讨论麦克斯韦方程怎么改；解释 ∇·B=0。</dd>
@@ -521,7 +521,7 @@
 <summary><span class="gloss-entry-name">比安基恒等式</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">对一张反对称表连续求两次导、再按轮换相加，结果必然为零。不是新定律，是算术上的必然。</dd>
+<dt>这是什么</dt><dd class="gloss-what">对由光滑势生成的电磁张量 F=dA，三个指标循环的第一导数和 ∂_[λ F_{μν]}=0，因 d²=0。任意反对称张量不自动满足这一式子。</dd>
 <dt>谁提出</dt><dd class="gloss-who">L. 比安基</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">推出齐次方程；说明磁单极若存在会破坏它。</dd>

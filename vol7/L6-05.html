@@ -33,7 +33,7 @@
 <header class="lesson-head">
   <div class="kicker"><span>第 7 卷 · 第 1 章 · L6-05</span></div>
   <h1>测地线：自由落体的“最直”路径</h1>
-  <p class="standfirst">一架北京飞纽约的客机，在座椅屏幕上画出一条向北拱到北极圈附近的弧线。地图是平的，两点之间画直线最短；机长偏偏把航线往北推，看起来绕了半个地球。落地时航程比沿<span class="term" data-cat="C" data-term="t-vol07-0069" data-block="1" data-start="78" data-end="80" tabindex="0">纬线</span>飞行少了五千多公里。乘客看到的“绕远”，才是<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="1" data-start="102" data-end="104" tabindex="0">球面</span>上真正的近路。</p>
+  <p class="standfirst">一架北京飞纽约的客机，在座椅屏幕上画出一条向北拱到北极圈附近的弧线。地图是平的，两点之间画直线最短；机长偏偏把航线往北推，看起来绕了半个地球。落地时航程比沿<span class="term" data-cat="C" data-term="t-vol07-0069" data-block="1" data-start="78" data-end="80" tabindex="0">纬线</span>飞行（把两城近似投到北纬 40°，取较短弧）少约 3,450 公里。乘客看到的“绕远”，才是<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="1" data-start="102" data-end="104" tabindex="0">球面</span>上真正的近路。</p>
   <div class="byline">
     <span><b>朱纯</b> 著</span>
     <span>建议 3 学时</span>
@@ -234,9 +234,9 @@
 
 <p>故 \(\Theta=98.84^{\circ}=1.725\ \mathrm{rad}\)，大圆距离 \(s=a\Theta=6371\times1.725=1.099\times10^{4}\ \mathrm{km}=1.099\times10^{7}\ \mathrm m\)。</p>
 
-<p><b>沿北纬 \(40^{\circ}\)：</b>纬线半径 \(a\cos40^{\circ}=6371\times0.7660=4880\ \mathrm{km}\)；经度差换成弧度 \(190.4^{\circ}=3.323\ \mathrm{rad}\)，长度 \(s_{\parallel}=4880\times3.323=1.622\times10^{4}\ \mathrm{km}\)。</p>
+<p><b>沿北纬 \(40^{\circ}\)：</b>把两城的纬度近似投到同一平行圈。半径 \(a\cos40^{\circ}\approx4880\ \mathrm{km}\)；这里取较短弧 \(360^{\circ}-190.4^{\circ}=169.6^{\circ}\approx2.960\ \mathrm{rad}\)，得 \(s_{\parallel}\approx14447\ \mathrm{km}\)。</p>
 
-<p><b>差：</b>\(1.622\times10^{4}-1.099\times10^{4}=5.23\times10^{3}\ \mathrm{km}\)，约多走 \(48\%\)。</p>
+<p><b>差：</b>以刚才用两城市坐标得到的大圆距离 \(10991\ \mathrm{km}\) 比较，近似纬线短弧仍多约 \(3455\ \mathrm{km}\)，即 \(31\%\)。这是球面理想比较，不是实际航班里程。</p>
 
 <p><b>量纲：</b>\(a\Theta\) 是 \(\mathrm{km\cdot rad=km}\)。<b>特例检查：</b>两点同经度时 \(\Delta\phi=0\)，\(\cos\Theta=\cos(\theta_{1}-\theta_{2})\)，\(s=a|\theta_{1}-\theta_{2}|\)，与经线弧长一致；两点都在赤道时纬线就是大圆，两条路等长。<b>适用条件：</b>地球当正球，真实椭球会让结果差 \(0.3\%\) 左右，比“纬线绕远 \(48\%\)”小两个量级。</p>
 
@@ -284,7 +284,7 @@
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span>取单位球面上的<span class="term" data-cat="C" data-term="t-vol07-0069" data-block="78" data-start="10" data-end="12" tabindex="0">纬线</span> \(\theta=45^{\circ}\)、\(\phi=t\)（\(t\) 为<span class="term" data-cat="C" data-term="t-vol07-0102" data-block="78" data-start="53" data-end="57" tabindex="0">仿射参数</span>）。算出 \(\theta\) 方程的残差，解释它为什么不是测地线；再说明为什么两极点处残差也为零，却不能算作测地线。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>\(\theta\) 方程 \(\ddot\theta-\sin\theta\cos\theta\,\dot\phi^{2}=0\)。此处 \(\ddot\theta=0\)、\(\dot\phi=1\)，残差 \(-\sin45^{\circ}\cos45^{\circ}=-0.500\neq0\)，所以纬线不是测地线。</p>
-    <p>物理上，要维持这条纬线，必须有一个指向赤道的侧向力；自由粒子没有这个力，会沿<span class="term" data-cat="C" data-term="t-vol07-0097" data-block="80" data-start="38" data-end="40" tabindex="0">大圆</span>滑向赤道。赤道 \(\theta=\pi/2\) 处 \(\cos\theta=0\)，残差为零，所以赤道是测地线。</p>
+    <p>物理上，要维持这条纬线，必须有一个指向北极（余纬减小方向）的侧向力；自由粒子没有这个力，会沿<span class="term" data-cat="C" data-term="t-vol07-0097" data-block="80" data-start="38" data-end="40" tabindex="0">大圆</span>滑向赤道。赤道 \(\theta=\pi/2\) 处 \(\cos\theta=0\)，残差为零，所以赤道是测地线。</p>
     <p>两极点处 \(\sin\theta=0\)，残差同样为零，但那里的 \(\phi\) <span class="term" data-cat="C" data-term="t-vol07-0005" data-block="81" data-start="43" data-end="45" tabindex="0">坐标</span>失效（所有经度指向同一点），\(\dot\phi\) 没有意义，这个“零”是坐标假象，不能说极点那条曲线是测地线。判断前先把坐标选好。</p>
   </div></details>
 </div>
@@ -659,7 +659,7 @@
 <summary><span class="gloss-entry-name">作用量</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一条路线的“总代价”；把所有可能路线的作用量比较，取极值的那条就是真实路线。</dd>
+<dt>这是什么</dt><dd class="gloss-what">拉格朗日量沿路径的时间积分（场论中积分拉格朗日密度）。运动方程来自允许变分下一阶变化为零，不一定取最小。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 S=∫L dλ。</dd>
@@ -674,7 +674,7 @@
 <summary><span class="gloss-entry-name">边界项</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">变分时只出现在积分边界上的一项；固定边界时它为零，可以扔掉。</dd>
+<dt>这是什么</dt><dd class="gloss-what">分部积分后留在边界的项；是否消失取决于变分及其导数。标量一阶作用量固定场值常已足够，爱因斯坦–希尔伯特作用量仅固定诱导度规仍须配 GHY 项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">希尔伯特作用量要加边界项。</dd>
@@ -688,7 +688,7 @@
 <summary><span class="gloss-entry-name">欧拉–拉格朗日方程</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">作用量取极值时，被积函数必须满足的方程；它是变分法的核心公式。</dd>
+<dt>这是什么</dt><dd class="gloss-what">固定端点的一阶变分给出 d(∂L/∂q̇)/dt−∂L/∂q=0；它要求作用量驻值，不保证最小。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 d/dλ(∂L/∂ẋᵘ)-∂L/∂xᵘ=0。</dd>
@@ -719,7 +719,7 @@
 <summary><span class="gloss-entry-name">逆度规</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">度规矩阵的逆矩阵，用来把下标指标升成上标，或者把上标降成下标。</dd>
+<dt>这是什么</dt><dd class="gloss-what">度规 gμν 用于降低指标，逆度规 g^{μν} 用于升高指标；两者互逆。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 gᵘᵛgᵥᵨ=δᵘᵨ。</dd>
@@ -795,7 +795,7 @@
 <summary><span class="gloss-entry-name">坐标时</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">坐标里标出的时间读数，等于无穷远处静止钟的走时，不是每个人手上手表的读数。</dd>
+<dt>这是什么</dt><dd class="gloss-what">所选坐标系的时间标签，不一定是任一局部钟的读数。标准渐近平直静态坐标可按无穷远静止钟来归一。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西坐标的 t 就是坐标时。</dd>

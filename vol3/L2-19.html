@@ -424,11 +424,11 @@
 <h2 id="s-L2-19-08">练习</h2>
 
 <div class="ex">
-  <p class="q"><span class="n">1</span><span class="tag">基础</span><span>取 \(F_2(q,P)=qP+\frac12P^2\)，写出新<span class="term" data-cat="C" data-term="t-vol03-0137" data-block="83" data-start="35" data-end="37" tabindex="0">变量</span> \((Q,P)\) 与旧变量 \((q,p)\) 的关系，验证 \(\{Q,P\}=1\)。</span></p>
+  <p class="q"><span class="n">1</span><span class="tag">基础</span><span>取 \(F_2(q,P)=qP+\frac12\kappa P^2\)，其中 \(\kappa\) 的单位是长度/动量。写出新<span class="term" data-cat="C" data-term="t-vol03-0137" data-block="83" data-start="35" data-end="37" tabindex="0">变量</span> \((Q,P)\) 与旧变量 \((q,p)\) 的关系，验证 \(\{Q,P\}=1\)。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(p=\partial F_2/\partial q=P\)；\(Q=\partial F_2/\partial P=q+P\)。</p>
+    <p>\(p=\partial F_2/\partial q=P\)；\(Q=\partial F_2/\partial P=q+\kappa P\)。</p>
     <p><b>验证：</b>\(\{Q,P\}=\frac{\partial Q}{\partial q}\frac{\partial P}{\partial p}-\frac{\partial Q}{\partial p}\frac{\partial P}{\partial q}=1\times1-0=1\)。合法。</p>
-    <p><b>读法：</b>这是“把<span class="term" data-cat="C" data-term="t-vol03-0163" data-block="86" data-start="7" data-end="9" tabindex="0">动量</span>当成新<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="86" data-start="12" data-end="14" tabindex="0">坐标</span>、把坐标平移 \(p\) 当成新动量”的变换。<span class="term" data-cat="C" data-term="t-vol03-0271" data-block="86" data-start="37" data-end="41" tabindex="0">生成函数</span>不含<span class="term" data-cat="C" data-term="t-vol03-0026" data-block="86" data-start="43" data-end="45" tabindex="0">时间</span>，故 \(K=H\)（只换元）。</p>
+    <p><b>读法：</b>新旧<span class="term" data-cat="C" data-term="t-vol03-0163" data-block="86" data-start="7" data-end="9" tabindex="0">动量</span>相同；新<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="86" data-start="12" data-end="14" tabindex="0">坐标</span>是旧坐标加上与动量成正比的位移 \(\kappa p\)。这是相空间剪切，不是交换坐标与动量。<span class="term" data-cat="C" data-term="t-vol03-0271" data-block="86" data-start="37" data-end="41" tabindex="0">生成函数</span>不显含<span class="term" data-cat="C" data-term="t-vol03-0026" data-block="86" data-start="43" data-end="45" tabindex="0">时间</span>，\(K(Q,P,t)=H(Q-\kappa P,P,t)\)。</p>
   </div></details>
 </div>
 
@@ -1330,7 +1330,7 @@
 <summary><span class="gloss-entry-name">自由度</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">系统能独立改变的坐标个数，等于坐标总数减去独立约束数。</dd>
+<dt>这是什么</dt><dd class="gloss-what">描述独立位形变化的参数个数。正则且独立的完整约束可按坐标数减约束数计；不规则点或非完整约束须另判。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">数清自由度，才知道要选几个广义坐标。</dd>
@@ -1362,7 +1362,7 @@
 <dt>这是什么</dt><dd class="gloss-what">向两个方向无限铺开的平坦面。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
-<dt>用在哪里</dt><dd class="gloss-where">双摆的位形空间是一张平面。</dd>
+<dt>用在哪里</dt><dd class="gloss-where">选取振子、刚体或双摆的位形坐标。平面双摆的角坐标图不能与全局位形空间 S¹×S¹ 混同。</dd>
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">

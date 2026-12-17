@@ -152,13 +152,19 @@
       var vols = [1, 2, 3, 4, 5, 6, 7, 8];
       vols.forEach(function (v) {
         var t = buildTable(v, query);
-        if (!t.querySelector('tbody tr')) return;
+        if (t.querySelector('.sym-empty')) return;
         var h = document.createElement('h2');
         h.className = 'sym-vol-title';
         h.textContent = VOL_NAME[v];
         container.appendChild(h);
         container.appendChild(t);
       });
+      if (!container.firstChild) {
+        var empty = document.createElement('p');
+        empty.className = 'sym-empty';
+        empty.textContent = '没有匹配的符号。试试读法或更短的关键词。';
+        container.appendChild(empty);
+      }
     },
     open: function (key, el) {
       var entry = findEntry(key);

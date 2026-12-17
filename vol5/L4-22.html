@@ -215,9 +215,9 @@
 <div class="ex">
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>从 \(T^{\mu\nu}=(\rho+p)u^\mu u^\nu-pg^{\mu\nu}\) 出发，取 \(u^\mu=(1,\mathbf v)\)（\(v\ll1\)），推出牛顿欧拉方程与能量方程的首阶形式。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p><b>欧拉：</b>\(\partial_\nu T^{i\nu}=0\) 给 \(\partial_t[(\rho+p)v^i]+\partial_j[(\rho+p)v^iv^j+p\delta^{ij}]=0\)。丢掉 \(v^2\) 项，并用 \(\partial_t\rho+\nabla\cdot(\rho\mathbf v)=0\) 消去密度的时间导数，得 \(\rho\,\mathrm dv^i/\mathrm dt=-\partial_ip\)。首阶上 \(p\) 对惯性项的修正为 \(O(v^2)\)，可以丢。</p>
-    <p><b>能量：</b>\(\partial_\nu T^{0\nu}=0\) 给 \(\partial_t\rho+\nabla\cdot[(\rho+p)\mathbf v]=0\)，等价于 \(\mathrm d\rho/\mathrm dt=-(\rho+p)\nabla\cdot\mathbf v\)。</p>
-    <p><b>要点：</b>低速下 \(p\) 对惯性项的修正是高阶的，但在能量方程里 \(p\) 做功 \(p\nabla\cdot\mathbf v\) 是首阶效应，不能丢。两条方程的“首阶”地位不同，这是最容易漏的地方。</p>
+    <p><b>欧拉：</b>先投影到与 \(u^\mu\) 正交的方向，再取牛顿标度（恢复单位为 \(|\mathbf v|\ll c\)、\(p\ll\rho\) 且 \(\rho\) 为静系能量密度）。令 \(\rho_{\rm m}\) 为牛顿质量密度，保留物质导数 \(D_t=\partial_t+\mathbf v\cdot\nabla\)，得 \(\rho_{\rm m}D_t\mathbf v=-\nabla p\)。不能只因 \(v^2\) 小就把经典对流加速度整体删去。</p>
+    <p><b>能量：</b>沿 \(u^\mu\) 投影，精确得 \(u^\mu\partial_\mu\rho+(\rho+p)\partial_\mu u^\mu=0\)。在一致的牛顿展开中，另由粒子数或静质量连续性减去静能部分，得到内能压力功一项。不要把只截取实验室 \(T^{0\mu}\) 的一部分当成同一式；直接展开 \(\nabla\cdot[(\rho+p)\mathbf v]\) 还含 \(\mathbf v\cdot\nabla p\)。</p>
+    <p><b>要点：</b>只假设 \(v\ll c\) 不必然有 \(p\ll\rho\)；后一条是从相对论流体回到普通物质的另一个标度条件。压力功可在内能账里保留。</p>
   </div></details>
 </div>
 
@@ -226,7 +226,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>例子：</b>取常数状态方程 \(p=2\rho\)，则 \(c_s^2=\mathrm dp/\mathrm d\rho=2>1\)，\(c_s=1.41\)。</p>
     <p><b>荒谬：</b>声波扰动沿 \(x=1.41t\) 传播，整条<span class="term" data-cat="C" data-term="t-vol05-0019" data-block="59" data-start="26" data-end="29" tabindex="0">世界线</span>跑到<span class="term" data-cat="C" data-term="t-vol05-0070" data-block="59" data-start="31" data-end="33" tabindex="0">光锥</span>外。总能找到一个<span class="term" data-cat="C" data-term="t-vol05-0006" data-block="59" data-start="41" data-end="44" tabindex="0">惯性系</span>，使扰动“先到后发”；把两条这样的信号首尾接起来，就能构造闭合<span class="term" data-cat="C" data-term="t-vol05-0258" data-block="59" data-start="75" data-end="78" tabindex="0">因果环</span>。这不是“技术难题”，是逻辑上不允许。</p>
-    <p><b>物理约束：</b>真实状态方程必须满足 \(p\le\rho\)（零内力条件），以及更细的<span class="term" data-cat="C" data-term="t-vol05-0043" data-block="60" data-start="41" data-end="43" tabindex="0">因果</span>与稳定性不等式；\(p=\rho\) 是<span class="term" data-cat="C" data-term="t-vol05-0063" data-block="60" data-start="63" data-end="65" tabindex="0">声速</span>恰好为 1 的极限。再往上，模型必须被截断或替换。</p>
+    <p><b>物理约束：</b>对这里的简单等熵流体，稳定且因果的声模须 \(0\le(\partial p/\partial\rho)_s\le1\)（\(c=1\)）。\(p\le\rho\) 是另一个针对能量动量的条件，不等价于斜率约束；只有 \(p=\rho\) 在一段上成立才给 \(c_s=1\)，不能从某单点相等就推出。</p>
     <p><b>要点：</b>“状态方程自由选择”是错觉；<span class="term" data-cat="C" data-term="t-vol05-0090" data-block="61" data-start="17" data-end="20" tabindex="0">因果性</span>、稳定性、正能量条件共同把它限制在一个窄区间里。</p>
   </div></details>
 </div>
@@ -680,7 +680,7 @@
 <summary><span class="gloss-entry-name">声速</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">声音在材料里传开的速度，比光慢得多；推杆一端，消息就是靠它传到另一端的。</dd>
+<dt>这是什么</dt><dd class="gloss-what">给定平衡态的小振幅压力扰动传播速度。相对论流体取绝热斜率 c_s²=c²(∂p/∂ε)_s；因果模型要求 c_s≤c。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">说明真实杆有弹性；证明“绝对刚体”会要求超光速。</dd>

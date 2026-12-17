@@ -6628,7 +6628,7 @@
    "C-R 条件"
   ],
   "category": "theorem",
-  "explanation": "复函数可导必须满足的两条偏导等式：u_x=v_y，u_y=−v_x。只满足它还不够，偏导还要连续。",
+  "explanation": "复可微推出 u_x=v_y、u_y=−v_x。如果实部和虚部作为实函数在该点可微，这两条关系也足以推出复可微。偏导在邻域连续是一种常见的充分条件，不是必要条件。",
   "inventor": null,
   "time": null,
   "usage": "判断函数是否解析；把复分析接到拉普拉斯方程。",
@@ -10131,7 +10131,7 @@
    "∇²"
   ],
   "category": "concept",
-  "explanation": "一个“看这里比周围平均高还是低”的测量器。它等于零，说明这一点的值正好是邻居的平均值。",
+  "explanation": "拉普拉斯算子是各坐标方向二阶导数的和；它刻画邻域平均与中心值之差的首个二阶项。若一个函数在邻域处处满足 Δu=0，它才在该邻域内具有精确的平均值性质；仅一点 Δu=0 不够。",
   "inventor": null,
   "time": null,
   "usage": "写静电势方程；检查一个函数是不是调和函数。",
@@ -10778,7 +10778,7 @@
    "正交关系"
   ],
   "category": "concept",
-  "explanation": "两个函数相乘后在一个周期上积分为零。不同频率的正弦、余弦彼此都正交。",
+  "explanation": "两个函数在指定的内积下内积为零，就称正交。复函数通常需要对其中一个取共轭，带权问题还要乘权函数；不同整数频率的三角函数在整周期积分下是常见例子。",
   "inventor": null,
   "time": null,
   "usage": "求傅里叶系数；把函数看成无穷维向量。",
@@ -23578,7 +23578,7 @@
    "Sturm-Liouville"
   ],
   "category": "theorem",
-  "explanation": "一套统一说法：把各种二阶方程都写成“先求导再乘权”的样子，于是那些特殊数全是实数，对应的波形两两正好相抵，可以一次证完。",
+  "explanation": "自伴边界条件下，Sturm–Liouville 算子可写成带正权的二阶标准形。满足相应正则性时，本征值为实数，不同本征值对应的本征函数在该权重下正交；微分表达式的形式本身并不保证这些结论。",
   "inventor": "施图姆（Sturm）与刘维尔（Liouville）",
   "time": null,
   "usage": "统一处理正弦、Legendre、Bessel 的展开；判断边界条件能不能用。",
@@ -27338,7 +27338,7 @@
    "square-integrable"
   ],
   "category": "concept",
-  "explanation": "函数平方以后在整个区间上积分得到有限数。物理上就是“总概率能算成一个正常数”。",
+  "explanation": "若 ∫|f(x)|² dx 有限，称函数平方可积。复波函数应积分模平方，不是直接积分 f²；归一化后总概率为 1。",
   "inventor": null,
   "time": null,
   "usage": "判断波函数能不能用；筛掉会爆掉的解。",
@@ -33658,7 +33658,7 @@
    "sampling theorem"
   ],
   "category": "theorem",
-  "explanation": "只要每秒取的样比信号最高频率的两倍还多，就能用这些样把原来的连续信号完整还原。",
+  "explanation": "理想的等间隔采样中，若信号严格带限、采样率高于最高频率的两倍，并拥有完整的无限采样序列，就可用 sinc 插值精确重建。有限片段或量化样本不保证在任意时间精确重建。",
   "inventor": null,
   "time": null,
   "usage": "定 CD、电话的采样率；设计数据采集卡。",
@@ -33866,7 +33866,7 @@
    "Gaussian wave packet"
   ],
   "category": "concept",
-  "explanation": "形状是钟形的一小团波；它在位置和动量上的宽度乘积刚好压到下限。",
+  "explanation": "高斯包络的波包。无二次相位的变换极限高斯达到 ΔxΔp=ℏ/2；带啁啾或经过自由展宽的高斯一般不再由这两个边际标准差达到等号。",
   "inventor": null,
   "time": null,
   "usage": "量子力学里描写接近经典的粒子；激光脉冲。",
@@ -36595,7 +36595,7 @@
    "heat flux"
   ],
   "category": "concept",
-  "explanation": "每秒钟穿过一平方米面积的热量。方向上规定从热往冷流为负。",
+  "explanation": "热流密度是单位面积、单位时间的热量通量矢量。对普通导热，q=−k∇T；负号表示逆着温度梯度，不是“从热往冷一律定义为负”。穿过某面的正负由 q 与该面的有向法线决定。",
   "inventor": null,
   "time": null,
   "usage": "算通过某个截面的热功率；定出边界散热条件。",
@@ -36984,7 +36984,7 @@
    "第二类边界条件"
   ],
   "category": "concept",
-  "explanation": "一种边界规定：边上不许热量流出，也就是温度沿垂直边界的方向不再变化。",
+  "explanation": "Neumann 边界条件指定函数的法向导数；对导热，这等价于指定法向热通量。零法向导数才是绝热边界，非零值可描述固定的流入或流出。",
   "inventor": "诺伊曼（Neumann）",
   "time": null,
   "usage": "算保温杯里的温度；说明总热量为什么不减少。",
@@ -37032,7 +37032,7 @@
    "zero eigenvalue"
   ],
   "category": "concept",
-  "explanation": "等于零的那个特殊数，对应一个永不衰减的常数形状。它让方程没法倒过来解。",
+  "explanation": "存在非零本征函数 φ，使 Lφ=0。对应模在由 L 控制的扩散中不衰减；齐次 Neumann Laplace 的常数是一个例子，一般零模不一定为常数。逆问题需检查相容条件并固定零模。",
   "inventor": null,
   "time": null,
   "usage": "解释绝热棒为什么不冷却到零；判断能不能直接算格林函数。",
@@ -38129,7 +38129,7 @@
    "Rayleigh identity"
   ],
   "category": "theorem",
-  "explanation": "把那些特殊数写成一个能量比的等式。它只说大小，不说明它们一定是实数。",
+  "explanation": "对自伴边界下的 Sturm–Liouville 本征函数，把方程乘上共轭再分部积分，得到含边界贡献的 Rayleigh 恒等式。对实系数和正权 w，分子为实、分母严格为正，因此本征值为实。",
   "inventor": "瑞利（Rayleigh）",
   "time": null,
   "usage": "证明特殊数不会为负；估能量怎么分配。",
@@ -38198,7 +38198,7 @@
    "瑞利商"
   ],
   "category": "concept",
-  "explanation": "一个分数：分子是斜率平方的总和，分母是函数本身平方的总和。用它估特殊数的值。",
+  "explanation": "把算子的二次型与函数的带权模方作比。最简单的 Dirichlet 问题分子是斜率平方积分；一般还包含势项、权重及必要的 Robin 边界项。",
   "inventor": "瑞利（Rayleigh）",
   "time": null,
   "usage": "估算最低的振动频率；用试探函数给答案一个上界。",
@@ -38407,7 +38407,7 @@
    "natural boundary condition"
   ],
   "category": "concept",
-  "explanation": "在端点只要求解有界、不发散，不硬加具体数值，让方程自己挑答案。",
+  "explanation": "自然边界条件来自分部积分后的端点变分项。例如端点位置 x 固定而 y 的值自由，常得到 F_{y′}=0；它不是单纯要求解保持有界。",
   "inventor": null,
   "time": null,
   "usage": "处理端点上的奇性；避免把合法的多项式解删掉。",
@@ -38922,7 +38922,7 @@
    "unit impulse"
   ],
   "category": "concept",
-  "explanation": "只在一点、一瞬间给出的大小为 1 的冲击。像用锤子轻轻敲一下。",
+  "explanation": "单位冲激是积分权重为 1 的 Dirac 分布，不是峰高为 1，也没有普通函数意义下的点值。",
   "inventor": null,
   "time": null,
   "usage": "测系统的回应；把任意源拆成许多小冲击。",
@@ -38956,7 +38956,7 @@
    "jump condition"
   ],
   "category": "concept",
-  "explanation": "在源点两侧，格林函数的斜率必须突然差一格，差值正好是 1。",
+  "explanation": "把点源方程跨源积分得到导数通量的跳跃。例如本课使用的 −(pG′)′+qG=δ 给 [pG′]_{左→右}=−1；若最高阶算子号差相反，跳跃号也相反。",
   "inventor": null,
   "time": null,
   "usage": "定格林函数里的常数；核对帐篷形曲线对不对。",
@@ -40501,7 +40501,7 @@
    "singular Sturm–Liouville problem"
   ],
   "category": "concept",
-  "explanation": "区间无限长，或端点处方程的系数变成零的那类 Sturm–Liouville 问题。边界条件换成“平方可积”。",
+  "explanation": "无限区间或端点不满足正则条件时出现奇异 Sturm–Liouville 问题。平方可积不一定唯一选出解；在 limit-circle 端点两枝都可能平方可积，仍需合适的自伴边界条件。",
   "inventor": null,
   "time": null,
   "usage": "处理谐振子、氢原子这种无界区间的问题。",
@@ -42016,7 +42016,7 @@
    "伽马积分"
   ],
   "category": "concept",
-  "explanation": "把阶乘推广到任意数的积分 ∫t^{z−1}e^{−t}dt；在整数处算出来正好是阶乘。",
+  "explanation": "Gamma 函数的欧拉积分 Γ(z)=∫₀∞ t^{z−1}e^{−t}dt 在 Re z>0 收敛，可解析延拓。正整数 n 有 Γ(n)=(n−1)!，等价地 Γ(n+1)=n!。",
   "inventor": null,
   "time": null,
   "usage": "推 Stirling 公式；算概率分布。",
@@ -43257,7 +43257,7 @@
    "Legendre condition"
   ],
   "category": "concept",
-  "explanation": "判断驻值是极小还是极大的检查：被积函数对 y′ 的二阶导要非负，而且每一点都要成立。",
+  "explanation": "固定端的光滑弱极小需要满足 Legendre 必要条件 F_{y′y′}≥0（极大时反号）。它不单独决定极值类型，仍须检查完整二阶变分等条件。",
   "inventor": null,
   "time": null,
   "usage": "分辨极小与极大；避免把马鞍当成最小值。",
@@ -43540,10 +43540,10 @@
    "group velocity"
   ],
   "category": "concept",
-  "explanation": "一整包波（包络）前进的速度，等于 ω 对 k 的导数。信息和能量按这个速度走。",
+  "explanation": "一整包波（包络）前进的速度，等于 ω 对 k 的导数。窄带弱失真时它近似描述包络峰速度，不能一般性地当成信号前沿的速度。",
   "inventor": null,
   "time": null,
-  "usage": "算信号速度；分析波包扩散。",
+  "usage": "估计窄带包络传播；分析波包扩散。",
   "source": null,
   "status": "pending",
   "positions": [
@@ -66765,7 +66765,7 @@
    "wave function"
   ],
   "category": "symbol",
-  "explanation": "一条随位置起伏的曲线，它的平方告诉我们粒子最可能出现在哪里。",
+  "explanation": "量子态在位置表象中的概率幅 ψ。找到粒子的位置概率密度是 |ψ|²，而不是复数 ψ 的平方。",
   "inventor": null,
   "time": null,
   "usage": "写薛定谔方程的解；算概率密度。",

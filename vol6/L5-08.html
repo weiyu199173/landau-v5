@@ -293,10 +293,10 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>假设某时刻在某处测得 \(\nabla\cdot\mathbf B=10^{-3}\ \mathrm{G/cm}\)。若麦克斯韦方程成立，这个量以后会怎样变？这对“寻找<span class="term" data-cat="C" data-term="t-vol06-0090" data-block="78" data-start="87" data-end="90" tabindex="0">磁单极</span>”意味着什么？</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>假设某时刻在某处测得 \(\nabla\cdot\mathbf B=10^{-3}\ \mathrm{G/cm}\)。若只用麦克斯韦的两条旋度方程演化，这个量以后会怎样变？这对“寻找<span class="term" data-cat="C" data-term="t-vol06-0090" data-block="78" data-start="87" data-end="90" tabindex="0">磁单极</span>”意味着什么？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>由 \(\nabla\cdot(\nabla\times\mathbf E)=0\) 得 \(\partial_t(\nabla\cdot\mathbf B)=0\)，故该值保持不变，不会自发衰减。</p>
-    <p><b>含义：</b>若真测到非零值，要么存在<span class="term" data-cat="C" data-term="t-vol06-0091" data-block="80" data-start="15" data-end="17" tabindex="0">磁荷</span>（方程要改），要么测量有系统误差；它不会因其他三条方程而被“抹平”。这正是无磁单极必须作为实验事实输入的原因。</p>
+    <p><b>含义：</b>两条演化方程只保证已有的散度约束被保存，不能把错误初值消除。标准无磁源麦克斯韦方程本身不允许非零初始散度；实验中若有显著偏差，先排查测量和建模，若真实可重复才需重新考虑无磁源假设。</p>
   </div></details>
 </div>
 
@@ -657,7 +657,7 @@
 <summary><span class="gloss-entry-name">磁单极</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只有 N 极或只有 S 极、单独存在的磁荷。实验一直没找到，所以磁力线必须闭合。</dd>
+<dt>这是什么</dt><dd class="gloss-what">独立磁荷的假说，目前无公认实验证实。在标准无磁源电动力学中 ∇·B=0，不能由此断言磁场线一定闭合。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">检验磁学与电学的对称性，讨论大统一理论。</dd>
@@ -709,7 +709,7 @@
 <summary><span class="gloss-entry-name">磁力线</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">画出来表示磁场方向的闭合曲线，从 N 极附近出来、绕回 S 极，永不中断。</dd>
+<dt>这是什么</dt><dd class="gloss-what">无净源的场散度为零；磁场的这一规律不要求每条场线闭合，例如理想均匀磁场有开放的直线。</dd>
 <dt>谁提出</dt><dd class="gloss-who">迈克尔·法拉第</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">看磁铁周围场图，判断磁极和磁场方向。</dd>
@@ -739,7 +739,7 @@
 <summary><span class="gloss-entry-name">涡旋电场</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">力线闭合、绕成一圈一圈的电场。它由变化的磁场产生，沿闭合回路做功不为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">有旋电场的旋度不恒为零，因而可以存在环量非零的闭路；不能推出任意闭路环量都非零或每条电场线闭合。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">解释感应电流、变压器和电磁波里的电场。</dd>
@@ -1105,7 +1105,7 @@
 <summary><span class="gloss-entry-name">磁通量</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">磁场穿过一块面的「根数」，等于磁场乘面积再乘夹角余弦。单位是高斯·平方厘米。</dd>
+<dt>这是什么</dt><dd class="gloss-what">磁通是穿过指定有向面的积分 Φ=∫B·dA。只有平面上 B 均匀，才简化为 BA cosθ；它不是磁感线根数。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算变压器、发电机里磁通变化产生的电动势。</dd>

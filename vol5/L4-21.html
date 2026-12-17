@@ -197,7 +197,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>证明圆轨道的相对论功率可写成 \(P=q^2\gamma^4a^2/(6\pi\varepsilon_0c^3)\)，并说明 \(\gamma\) 的幂次为什么比直线加速低两次。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>代数：</b>\(\mathbf a\perp\mathbf v\)，故 \(|\mathbf v\times\mathbf a|=va\)，括号为 \(a^2-(va)^2/c^2=a^2(1-v^2/c^2)=a^2/\gamma^2\)。乘以外面的 \(\gamma^6\)，得 \(\gamma^4a^2\)。</p>
-    <p><b>为什么低两次：</b>圆轨道的三维加速度 \(a=v^2/r\)。同样半径下 \(v\to1\) 使 \(a\) 有界，但动量增大使半径也随能量增大，于是几何因子 \(1/\gamma^2\) 抵掉两次幂。具体机器要连同 \(r(E)\) 一起算，不能只背幂次。</p>
+    <p><b>为什么低两次：</b>垂直加速使括号 \(a^2-|\mathbf v\times\mathbf a|^2/c^2=a^2(1-\beta^2)=a^2/\gamma^2\)。这是运动学投影，与轨道半径是否随能量变无关。只有在比较固定磁场的不同能量时，还须把实际的 \(a(E)\) 代入。</p>
     <p><b>要点：</b>“直线 \(\gamma^6\)、回旋 \(\gamma^4\)”是同一公式的两种投影，不是两条独立定律。</p>
   </div></details>
 </div>
@@ -207,7 +207,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>错在“匀速”不等于“无加速度”。</b>圆周运动的速度方向一直在变，\(a=v^2/r\neq0\)，经典电动力学预言持续辐射。按<span class="term" data-cat="T" data-term="t-vol05-0234" data-block="56" data-start="61" data-end="66" tabindex="0">拉莫尔公式</span>估算，电子应在约 \(10^{-11}\ \mathrm s\) 内螺旋落入核——经典原子根本活不过一瞬。</p>
     <p><b>为什么原子稳定：</b>这是经典电动力学的失效点，不是相对论能补的漏洞。需要量子力学：定态不辐射，跃迁才辐射。本卷只负责把经典结论算对，并标明它在哪里停住。</p>
-    <p><b>要点：</b>“加速电荷辐射”在经典层面无条件成立；原子稳定性是量子前提，不能用经典模型解释，也不能反过来否定经典公式在其适用域内的正确性。</p>
+    <p><b>要点：</b>对于真空中的单个经典点电荷，该近似下远区辐射由加速度决定；不能直接推广到整个扩展源；原子稳定性是量子前提，不能用经典模型解释，也不能反过来否定经典公式在其适用域内的正确性。</p>
   </div></details>
 </div>
 
@@ -314,7 +314,7 @@
 <summary><span class="gloss-entry-name">纯辐射场</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">电场和磁场一样大、又互相垂直，换哪个视角都消不掉任何一方。光波就是这种场。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空平面波是非零零型电磁场的一例：在 SI 中 |E|=c|B| 且 E·B=0；在高斯制中才写 |E|=|B|。两种场不能在任一有限惯性 boost 中消失。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">识别平面波；判断 E=cB 的场。</dd>
@@ -511,7 +511,7 @@
 <summary><span class="gloss-entry-name">辐射反作用</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">电荷往外发光，自己会被“拽”一下。发出去的能量要从自己身上扣。</dd>
+<dt>这是什么</dt><dd class="gloss-what">加速电荷的自场产生的反作用；有限时段的机械能收支还包括束缚近场能量变化，不能一般逐时等同于远场辐射功率。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算粒子的能量损失；判断能否忽略。</dd>

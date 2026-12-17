@@ -87,19 +87,19 @@
 
 <p>先沿 \(\mu\) 搬一小步再沿 \(\nu\) 搬，与反过来搬，结果不一样。这个“不一样”可以精确算出来：连续作用两次<span class="term" data-cat="C" data-term="t-vol07-0089" data-block="17" data-start="61" data-end="65" tabindex="0">协变导数</span>，相减。</p>
 
-<p>第一次：\(\nabla_{\nu}V^{\rho}=\partial_{\nu}V^{\rho}+\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}\)。把它视作沿坐标方向求出的向量，再作用一次 \(\nabla_{\mu}\)，注意它对 \(V\) 的部分加 \(\Gamma^{\rho}{}_{\mu\lambda}\)，对 \(\Gamma\) 这个“<span class="term" data-cat="C" data-term="t-vol07-0064" data-block="18" data-start="178" data-end="180" tabindex="0">标量</span>系数”只加普通偏导：</p>
+<p>第一次：\(\nabla_{\nu}V^{\rho}=\partial_{\nu}V^{\rho}+\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}\)。把它记作混合张量 \(W^\rho{}_{\nu}\)，第二次协变求导既作用于上指标 \(\rho\)，也作用于下指标 \(\nu\)：</p>
 
 <div class="eq wide" id="eq-7-1-6-03">
   \[
   \begin{aligned}
   \nabla_{\mu}\nabla_{\nu}V^{\rho}
   &=\partial_{\mu}\bigl(\partial_{\nu}V^{\rho}+\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}\bigr)
-  +\Gamma^{\rho}{}_{\mu\lambda}\bigl(\partial_{\nu}V^{\lambda}+\Gamma^{\lambda}{}_{\nu\sigma}V^{\sigma}\bigr)\\
+  +\Gamma^{\rho}{}_{\mu\lambda}\bigl(\partial_{\nu}V^{\lambda}+\Gamma^{\lambda}{}_{\nu\sigma}V^{\sigma}\bigr)-\Gamma^\lambda{}_{\mu\nu}\nabla_\lambda V^\rho\\
   &=\partial_{\mu}\partial_{\nu}V^{\rho}
   +\partial_{\mu}\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}
   +\Gamma^{\rho}{}_{\nu\sigma}\partial_{\mu}V^{\sigma}
   +\Gamma^{\rho}{}_{\mu\lambda}\partial_{\nu}V^{\lambda}
-  +\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}V^{\sigma}.
+  +\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}V^{\sigma}-\Gamma^\lambda{}_{\mu\nu}\nabla_\lambda V^\rho.
   \end{aligned}
   \]
 </div>
@@ -108,7 +108,7 @@
 
 <p><b>纯二阶偏导。</b>\(\partial_{\mu}\partial_{\nu}V^{\rho}-\partial_{\nu}\partial_{\mu}V^{\rho}=0\)。偏导可交换，这一项一定走。</p>
 
-<p><b>含一阶导的两项。</b>交换后得到 \(\Gamma^{\rho}{}_{\mu\sigma}\partial_{\nu}V^{\sigma}+\Gamma^{\rho}{}_{\nu\sigma}\partial_{\mu}V^{\sigma}\)，它对 \(\mu,\nu\) 对称，相减也为零。</p>
+<p><b>含一阶导的两项。</b>交换后得到 \(\Gamma^{\rho}{}_{\mu\sigma}\partial_{\nu}V^{\sigma}+\Gamma^{\rho}{}_{\nu\sigma}\partial_{\mu}V^{\sigma}\)，它对 \(\mu,\nu\) 对称，相减也为零。下指标产生的联络项同样因 Levi-Civita 联络无挠而抵消。</p>
 
 <p><b>含 \(\partial\Gamma\) 与 \(\Gamma\Gamma\) 的两组。</b>它们不对称，留下来：</p>
 
@@ -261,8 +261,8 @@
 <div class="ex">
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(\nabla_{\nu}V^{\rho}=\partial_{\nu}V^{\rho}+\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}\) 出发，完整写出 \(\nabla_{\mu}\nabla_{\nu}V^{\rho}\) 的展开式，并指出哪两项在反对易时抵消、哪两项留下来。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>展开为 \(\partial_{\mu}\partial_{\nu}V^{\rho}+\partial_{\mu}\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}+\Gamma^{\rho}{}_{\nu\sigma}\partial_{\mu}V^{\sigma}+\Gamma^{\rho}{}_{\mu\lambda}\partial_{\nu}V^{\lambda}+\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}V^{\sigma}\)。</p>
-    <p>交换 \(\mu,\nu\) 后：纯二阶导项因偏导可交换而抵消；两个含一阶导的项交换后仍彼此，二者之和对称，抵消。留下 \(\partial_{\mu}\Gamma^{\rho}{}_{\nu\sigma}-\partial_{\nu}\Gamma^{\rho}{}_{\mu\sigma}\) 与 \(\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\mu\sigma}\)，即 \(R^{\rho}{}_{\sigma\mu\nu}\)。</p>
+    <p>展开为 \(\partial_{\mu}\partial_{\nu}V^{\rho}+\partial_{\mu}\Gamma^{\rho}{}_{\nu\sigma}V^{\sigma}+\Gamma^{\rho}{}_{\nu\sigma}\partial_{\mu}V^{\sigma}+\Gamma^{\rho}{}_{\mu\lambda}\partial_{\nu}V^{\lambda}+\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}V^{\sigma}-\Gamma^{\lambda}{}_{\mu\nu}\nabla_{\lambda}V^{\rho}\)。</p>
+    <p>交换 \(\mu,\nu\) 后：纯二阶导项因偏导可交换而抵消；两个含一阶偏导的项交换后彼此对应，二者之和对称，抵消。最末项由无挠性 \(\Gamma^\lambda{}_{\mu\nu}=\Gamma^\lambda{}_{\nu\mu}\) 也抵消。留下 \(\partial_{\mu}\Gamma^{\rho}{}_{\nu\sigma}-\partial_{\nu}\Gamma^{\rho}{}_{\mu\sigma}\) 与 \(\Gamma^{\rho}{}_{\mu\lambda}\Gamma^{\lambda}{}_{\nu\sigma}-\Gamma^{\rho}{}_{\nu\lambda}\Gamma^{\lambda}{}_{\mu\sigma}\)，即 \(R^{\rho}{}_{\sigma\mu\nu}\)。</p>
   </div></details>
 </div>
 
@@ -544,7 +544,7 @@
 <summary><span class="gloss-entry-name">坐标时</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">坐标里标出的时间读数，等于无穷远处静止钟的走时，不是每个人手上手表的读数。</dd>
+<dt>这是什么</dt><dd class="gloss-what">所选坐标系的时间标签，不一定是任一局部钟的读数。标准渐近平直静态坐标可按无穷远静止钟来归一。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西坐标的 t 就是坐标时。</dd>
@@ -847,7 +847,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>
@@ -963,7 +963,7 @@
 <summary><span class="gloss-entry-name">曲率标尺</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">1/√R，表示弯曲开始明显、不能再拿平面近似的长度；曲率越大，这个长度越短。</dd>
+<dt>这是什么</dt><dd class="gloss-what">由曲率构造的特征长度。如 R≠0 时可用 1/√|R|；史瓦西真空 R=0，要看潮汐分量，或用 Kretschmann 标量的 −1/4 次方。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空在 r 接近 2M 时曲率标尺变短。</dd>

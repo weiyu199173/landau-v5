@@ -215,16 +215,16 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>直接算：</b>\(\partial_\mu(A^\mu+\partial^\mu\chi)=\partial_\mu A^\mu+\Box\chi\)。</p>
     <p><b>条件：</b>原式 \(\partial_\mu A^\mu=0\)，故新式的四维散度等于 \(\Box\chi\)；它为零当且仅当 \(\Box\chi=0\)。</p>
-    <p><b>物理读法：</b><span class="term" data-cat="C" data-term="t-vol05-0195" data-block="56" data-start="5" data-end="11" tabindex="0">剩余规范自由</span>由"无源<span class="term" data-cat="C" data-term="t-vol05-0191" data-block="56" data-start="15" data-end="19" tabindex="0">波动方程</span>的解"参数化，正是两个偏振<span class="term" data-cat="C" data-term="t-vol05-0122" data-block="56" data-start="32" data-end="35" tabindex="0">自由度</span>。若不加这个限制，一次<span class="term" data-cat="C" data-term="t-vol05-0192" data-block="56" data-start="46" data-end="50" tabindex="0">规范变换</span>就会破坏洛伦茨条件，波动方程也就不再是四个<span class="term" data-cat="C" data-term="t-vol05-0193" data-block="56" data-start="71" data-end="73" tabindex="0">解耦</span>的<span class="term" data-cat="C" data-term="t-vol05-0106" data-block="56" data-start="74" data-end="76" tabindex="0">标量</span>方程。</p>
+    <p><b>物理读法：</b>剩余规范函数满足 \(\Box\chi=0\)，但它表示同一物理场的多种势，不是两种物理偏振本身。无源波的两个横向偏振要在约束与规范冗余去除之后识别。</p>
   </div></details>
 </div>
 
 <div class="ex">
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span>有人主张"取 φ=0 总可以"，因为电场可由 \(\mathbf A\) 全权承担。这个主张在什么条件下成立？举一个不成立的例子。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p><b>成立的条件：</b>只要 \(\mathbf E\) 能写成 \(-\partial_t\mathbf A\)，即 \(\nabla\times\mathbf E=-\partial_t\mathbf B\) 与 \(\nabla\cdot\mathbf E=0\) <span class="term" data-cat="C" data-term="t-vol05-0011" data-block="58" data-start="130" data-end="132" tabindex="0">同时</span>满足（无源区域）。此时取 \(\varphi=0\) 是合法的规范。</p>
-    <p><b>不成立的例子：</b>区域内有一个静止点电荷，\(\mathbf E=q\hat r/(4\pi\varepsilon_0r^2)\)，\(\partial_t\mathbf E=0\)。若强行取 \(\varphi=0\)，则需要 \(\partial_t\mathbf A=-\mathbf E\)，于是 \(\mathbf A=-\mathbf E t\) 随时间<span class="term" data-cat="C" data-term="t-vol05-0024" data-block="59" data-start="181" data-end="183" tabindex="0">线性</span>增长、无界，且 \(\nabla\cdot\mathbf A=-(\nabla\cdot\mathbf E)t=-(\rho/\varepsilon_0)t\ne0\)，洛伦茨条件被破坏。</p>
-    <p><b>结论：</b>\(\varphi=0\) 的规范只在特定场配置下可用；有源时不能全局取零。要点：<span class="term" data-cat="C" data-term="t-vol05-0188" data-block="60" data-start="44" data-end="48" tabindex="0">规范自由</span>是"加梯度"，不是"随便设某个分量为零"。</p>
+    <p><b>先分两种要求：</b>在通常的闵氏时空区域，若不同时要求洛伦兹规范等附加条件，可以沿时间积分选择规范参数消去 \(\varphi\)。这叫时间规范；\(\nabla\cdot\mathbf E\) 可以非零。</p>
+    <p><b>何时不能同时满足：</b>若 \(\varphi=0\) 且仍要求洛伦兹规范，就要 \(\nabla\cdot\mathbf A=0\) 在整个时段成立。于是 \(\mathbf E=-\partial_t\mathbf A\) 给 \(\nabla\cdot\mathbf E=0\)，与有电荷密度的高斯定律冲突。静电荷的 \(\mathbf A=-t\mathbf E\) 可保持物理场，但不满足洛伦兹规范。</p>
+    <p><b>结论：</b>有源时不能一般地把时间规范和洛伦兹规范同时强加；这不等于时间规范本身不合法。若还固定端点、边界或全局拓扑条件，须一并检查。</p>
   </div></details>
 </div>
 
@@ -489,7 +489,7 @@
 <summary><span class="gloss-entry-name">剩余规范自由</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">用了洛伦茨规范后还没锁死的最后一点选择自由，正好对应光波仅有的两种振动方向。</dd>
+<dt>这是什么</dt><dd class="gloss-what">选了 Lorenz 规范后，满足 □χ=0 的变换仍可改变势的表示。它们是对同一场的冗余，不是物理的偏振自由度。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">数偏振自由度；说明规范条件并不唯一。</dd>

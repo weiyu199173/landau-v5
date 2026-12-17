@@ -303,11 +303,11 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>假设<span class="term" data-cat="C" data-term="t-vol06-0001" data-block="87" data-start="5" data-end="7" tabindex="0">真空</span>光速服从<span class="term" data-cat="C" data-term="t-vol06-0156" data-block="87" data-start="11" data-end="16" tabindex="0">伽利略叠加</span>。地球以 \(v=30\ \mathrm{km/s}\) 绕日运动。估算沿运动方向与垂直方向的光速差，并与<span class="term" data-cat="T" data-term="t-vol06-0158" data-block="87" data-start="69" data-end="78" tabindex="0">迈克尔逊–莫雷实验</span>的灵敏度（约 \(10^{-3}\) 条纹，对应 \(\Delta c/c\sim10^{-3}\) 量级）比较。</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>假设存在一个光速为 \(c\) 的优先介质系，地球以 \(v=30\,\mathrm{km/s}\) 穿过它，并按伽利略运动学计算。两条等长正交光臂的往返时间差是多少？若单程等效臂长 \(L=10\,\mathrm m\)，波长 \(500\,\mathrm{nm}\)，把装置旋转 \(90^\circ\) 会产生约多少条纹位移？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>伽利略预期 \(\Delta c\approx2v=60\ \mathrm{km/s}\)，相对差 \(\Delta c/c=6.0\times10^{4}/3.0\times10^{8}=2.0\times10^{-4}\)。</p>
-    <p>迈克尔逊–莫雷的灵敏度足以看到 \(10^{-3}\) 量级的条纹移动，因此 \(2\times10^{-4}\) 的效应本该可见；实测为零。</p>
-    <p><b>结论：</b>“<span class="term" data-cat="C" data-term="t-vol06-0157" data-block="90" data-start="4" data-end="6" tabindex="0">以太</span>风”不存在；要么光速不随源运动改变，要么地球恰好永远静止在以太中（后者被一年四季的零结果排除）。爱因斯坦选了前者。</p>
+    <p>平行臂往返 \(t_\parallel=L/(c-v)+L/(c+v)\)；垂直臂要补偿横移，\(t_\perp=2L/\sqrt{c^2-v^2}\)。低速展开给 \(t_\parallel-t_\perp\simeq(L/c)(v/c)^2\)，一阶项在往返时抵消。</p>
+    <p>旋转后两臂互换，时间差反号，条纹变化约为 \(2L(v/c)^2/\lambda\)。代入 \(v/c\simeq10^{-4}\) 得约 \(0.4\) 条纹；这才是可和条纹灵敏度比较的量，不是把单程速率差直接拿来比较。</p>
+    <p><b>结论：</b>此类干涉实验的空结果约束的是往返光速各向异性。这不能单独等同于测定任意同步方式下的单程光速，也不能与“光速是否跟随光源”的实验混为一谈。</p>
   </div></details>
 </div>
 

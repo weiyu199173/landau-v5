@@ -58,7 +58,7 @@
           displayMode: !!display,
           throwOnError: true,
           strict: false,
-          macros: { '\\d': '\\mathrm{d}', '\\e': '\\mathrm{e}' }
+          macros: { '\\d': '\\mathrm{d}', '\\e': '\\mathrm{e}', '\\dddot': '\\overset{\\scriptscriptstyle\\cdots}{#1}' }
         });
         return box;
       } catch (e) {
@@ -398,8 +398,25 @@
     var p = card.position || {};
     var blocks = articleBlocks();
     var block = blocks[(p.block || 0) - 1];
-    if (!block || !p.snippet) return null;
-    return locateInline(block, p.start, p.end, p.snippet);
+    if (!p.snippet) return null;
+    // Inserted teaching blocks can shift the offsets in inherited metadata.
+    // Restrict the semantic fallback to the named section and an exact TeX match.
+    var section = null, matches = [];
+    for (var i = 0; i < blocks.length; i++) {
+      var el = blocks[i];
+      if (el.matches('h2[id^="s-"]')) section = el.id;
+      if (el.matches('.glossary-block, .lesson-nav, .notes-fallback')) break;
+      if (section !== (p.section_id || null)) continue;
+      if (el === block) {
+        var direct = locateInline(el, p.start, p.end, p.snippet);
+        if (direct) return direct;
+      }
+      sourceUnits(el).forEach(function (u) {
+        if (!u.katex || u.display || !u.node) return;
+        if (inlineTex(u).replace(/\s+/g, '') === p.snippet.replace(/\s+/g, '')) matches.push(u.node);
+      });
+    }
+    return matches.length === 1 ? matches[0] : null;
   }
 
   function markAll() {

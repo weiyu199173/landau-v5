@@ -459,7 +459,7 @@
 <div class="ex">
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(\mathcal L=-\frac14F^{2}-j\cdot A\) 出发，写出 \(\partial\mathcal L/\partial A_{\nu}\) 与 \(\partial\mathcal L/\partial(\partial_{\mu}A_{\nu})\)，推出 \(\partial_{\mu}F^{\mu\nu}=j^{\nu}\)，并写出 \(\nu=0\) 与 \(\nu=j\) 的分量形式。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(\partial\mathcal L/\partial A_{\nu}=-j^{\nu}\)；\(\partial\mathcal L/\partial(\partial_{\mu}A_{\nu})=-F^{\mu\nu}\)（由 \(-\frac14\cdot4F^{\nu\mu}\) 的反对称性）。<span class="term" data-cat="C" data-term="t-vol08-0042" data-block="78" data-start="154" data-end="157" tabindex="0">场方程</span>给 \(-j^{\nu}+\partial_{\mu}F^{\mu\nu}=0\)，即 \(\partial_{\mu}F^{\mu\nu}=j^{\nu}\)。</p>
+    <p>\(\partial\mathcal L/\partial A_{\nu}=-j^{\nu}\)；\(\partial\mathcal L/\partial(\partial_{\mu}A_{\nu})=-F^{\mu\nu}\)（由 \(-\frac14\cdot4F^{\mu\nu}\) 的反对称性）。<span class="term" data-cat="C" data-term="t-vol08-0042" data-block="78" data-start="154" data-end="157" tabindex="0">场方程</span>给 \(-j^{\nu}+\partial_{\mu}F^{\mu\nu}=0\)，即 \(\partial_{\mu}F^{\mu\nu}=j^{\nu}\)。</p>
     <p>\(\nu=0\)：\(\partial_{i}F^{i0}=\partial_{i}E_{i}=\rho\)，即 \(\nabla\cdot\mathbf E=\rho\)。\(\nu=j\)：\(\partial_{0}F^{0j}+\partial_{i}F^{ij}=j_{j}\)，用 \(F^{0j}=-E_{j}\)、\(\partial_{i}F^{ij}=+(\nabla\times\mathbf B)_{j}\)，得 \(-\partial_{t}E_{j}+(\nabla\times\mathbf B)_{j}=j_{j}\)，即 \(\nabla\times\mathbf B-\partial_{t}\mathbf E=\mathbf j\)。</p>
     <p>注意 \(\partial_{i}F^{ij}\) 的符号：\(-\epsilon_{ijk}\partial_{i}B_{k}\) 里 \(\epsilon_{ijk}\partial_{i}B_{k}=-(\nabla\times\mathbf B)_{j}\)，两个负号相消。</p>
   </div></details>
@@ -475,11 +475,11 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>证明<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="85" data-start="5" data-end="8" tabindex="0">平面波</span> \(A_{\mu}=\varepsilon_{\mu}\cos(k\cdot x)\) 满足 \(\partial_{\nu}F^{\nu\mu}=0\) 的条件是 \(k^{2}=0\) 与 \(k_{\mu}\varepsilon^{\mu}=0\)，并说明这两个条件的物理含义。若有人只保留 \(k^{2}=0\) 而丢掉<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="85" data-start="173" data-end="175" tabindex="0">横向</span>条件，会多出什么？</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>证明<span class="term" data-cat="C" data-term="t-vol08-0083" data-block="85" data-start="5" data-end="8" tabindex="0">平面波</span> \(A_{\mu}=\varepsilon_{\mu}\cos(k\cdot x)\) 在产生非零电磁场的前提下满足 \(\partial_{\nu}F^{\nu\mu}=0\) 的条件是 \(k^{2}=0\) 与 \(k_{\mu}\varepsilon^{\mu}=0\)，并说明这两个条件的物理含义。若有人只保留 \(k^{2}=0\) 而丢掉<span class="term" data-cat="C" data-term="t-vol08-0137" data-block="85" data-start="173" data-end="175" tabindex="0">横向</span>条件，会多出什么？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(F_{\mu\nu}=-(k_{\mu}\varepsilon_{\nu}-k_{\nu}\varepsilon_{\mu})\sin(k\cdot x)\)，故 \(\partial_{\nu}F^{\nu\mu}=-[k^{2}\varepsilon^{\mu}-(k\cdot\varepsilon)k^{\mu}]\sin(k\cdot x)\)。要对任意 \(x\) 为零，需 \(k^{2}\varepsilon^{\mu}=(k\cdot\varepsilon)k^{\mu}\)。由于 \(\varepsilon^{\mu}\) 与 \(k^{\mu}\) 一般不平行的两个方向，两个独立条件是 \(k^{2}=0\) 与 \(k\cdot\varepsilon=0\)。</p>
-    <p>物理含义：\(k^{2}=0\) 即 \(\omega^{2}=\mathbf k^{2}\)，<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="87" data-start="48" data-end="49" tabindex="0">波</span>以<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="87" data-start="50" data-end="52" tabindex="0">光速</span>传播，光子无<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="87" data-start="58" data-end="60" tabindex="0">质量</span>；\(k\cdot\varepsilon=0\) 即横波条件，只有两个物理<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="87" data-start="97" data-end="99" tabindex="0">极化</span>。后者的来源是<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="87" data-start="106" data-end="110" tabindex="0">规范自由</span>度：\(\varepsilon^{\mu}\to\varepsilon^{\mu}+\lambda k^{\mu}\) 让 \(k\cdot\varepsilon\) 变，可把它调成零，于是纵向极化被删掉。</p>
-    <p>只留 \(k^{2}=0\) 会多出一个纵向极化，它携带负模（时间分量）或与实验不符的纵波，<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="88" data-start="46" data-end="48" tabindex="0">能量</span>没有下界。这正是“<span class="term" data-cat="C" data-term="t-vol08-0123" data-block="88" data-start="57" data-end="61" tabindex="0">规范不变</span>必须与电流守恒配套”的另一种说法：去掉横向条件就等于让<span class="term" data-cat="C" data-term="t-vol08-0120" data-block="88" data-start="88" data-end="92" tabindex="0">规范对称</span>失效。</p>
+    <p>\(F_{\mu\nu}=-(k_{\mu}\varepsilon_{\nu}-k_{\nu}\varepsilon_{\mu})\sin(k\cdot x)\)，故 \(\partial_{\nu}F^{\nu\mu}=-[k^{2}\varepsilon^{\mu}-(k\cdot\varepsilon)k^{\mu}]\cos(k\cdot x)\)。要对任意 \(x\) 为零，需 \(k^{2}\varepsilon^{\mu}=(k\cdot\varepsilon)k^{\mu}\)。由于非零场要求 \(\varepsilon^{\mu}\) 与 \(k^{\mu}\) 不平行，两个独立条件是 \(k^{2}=0\) 与 \(k\cdot\varepsilon=0\)。</p>
+    <p>物理含义：\(k^{2}=0\) 即 \(\omega^{2}=\mathbf k^{2}\)，<span class="term" data-cat="C" data-term="t-vol08-0018" data-block="87" data-start="48" data-end="49" tabindex="0">波</span>以<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="87" data-start="50" data-end="52" tabindex="0">光速</span>传播，光子无<span class="term" data-cat="C" data-term="t-vol08-0021" data-block="87" data-start="58" data-end="60" tabindex="0">质量</span>；\(k\cdot\varepsilon=0\) 即横波条件，只有两个物理<span class="term" data-cat="C" data-term="t-vol08-0094" data-block="87" data-start="97" data-end="99" tabindex="0">极化</span>。横向约束由场方程给出，残余<span class="term" data-cat="C" data-term="t-vol08-0100" data-block="87" data-start="106" data-end="110" tabindex="0">规范自由</span>度：\(\varepsilon^{\mu}\to\varepsilon^{\mu}+\lambda k^{\mu}\) 在 \(k^2=0\) 时不改变 \(k\cdot\varepsilon\)，但可令 \(\varepsilon^0=0\)，此时空间极化垂直于传播方向。</p>
+    <p>若误只留 \(k^{2}=0\) 会容许不满足完整场方程的假解，不能据此推出<span class="term" data-cat="C" data-term="t-vol08-0024" data-block="88" data-start="46" data-end="48" tabindex="0">能量</span>没有下界。<span class="term" data-cat="C" data-term="t-vol08-0123" data-block="88" data-start="57" data-end="61" tabindex="0">规范不变</span>和电流守恒仍按前文推导关联；这不是<span class="term" data-cat="C" data-term="t-vol08-0120" data-block="88" data-start="88" data-end="92" tabindex="0">规范对称</span>失效的例子。</p>
   </div></details>
 </div>
 
@@ -760,7 +760,7 @@
 <summary><span class="gloss-entry-name">边界项</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">分部积分后留在区域边界上的那一项。变分在边界固定为零时，它就消失。</dd>
+<dt>这是什么</dt><dd class="gloss-what">分部积分后留下的边界项。一阶标量理论固定边界场值常已足够；爱因斯坦–希尔伯特作用量仅固定诱导度规时仍需 GHY 项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断场方程是否只由内部决定，处理引力理论的边界修正。</dd>

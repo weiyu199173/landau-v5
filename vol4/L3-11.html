@@ -259,7 +259,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>两个问题。</b>其一，全空间变换要求函数在整个实轴上定义，有限域之外没有定义；强行补零会在 \(x=0\)、\(x=L\) 处造出人为跳变，变换后出现虚假的高频。其二，边界 \(u(0,t)=u(L,t)=0\) 在变换里没有位置，解出来的是无限长杆的答案，不满足有限域的边界。</p>
     <p><b>正确做法：</b><span class="term" data-cat="C" data-term="t-vol04-0176" data-block="65" data-start="5" data-end="9" tabindex="0">分离变量</span>或正弦变换。分离变量给出离散<span class="term" data-cat="C" data-term="t-vol04-0180" data-block="65" data-start="23" data-end="26" tabindex="0">本征值</span> \(k_n=n\pi/L\) 与级数解 \(\sum A_n\sin(k_nx)\mathrm e^{-ak_n^2t}\)，也就是有限域的<span class="term" data-cat="C" data-term="t-vol04-0109" data-block="65" data-start="97" data-end="102" tabindex="0">傅里叶级数</span>。</p>
-    <p><b>物理图像：</b>有限域的解会被边界反射回来，全空间解只会向外走、不回头。边界是物理信息，补零糊不过去。</p>
+    <p><b>物理图像：</b>热方程描述扩散，不存在一束热波以固定速度从边界反弹。固定温度与绝热边界分别约束函数值与热通量；某些规则边界可用奇偶延拓产生镜像热核，但直接补零通常得不到所需边界条件。</p>
   </div></details>
 </div>
 

@@ -5,3 +5,6 @@
 
 # 版本快照归档（体积大，只留本地）
 backups/
+
+# Python audit helpers
+__pycache__/

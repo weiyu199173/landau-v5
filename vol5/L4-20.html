@@ -184,7 +184,7 @@
 
 <p>这是<span class="term" data-cat="C" data-term="t-vol05-0233" data-block="38" data-start="2" data-end="9" tabindex="0">相对论欧拉方程</span>：压强梯度使流体加速，<span class="term" data-cat="C" data-term="t-vol05-0006" data-block="38" data-start="20" data-end="23" tabindex="0">惯性系</span>数是 \(\rho+p\) 而不是 \(\rho\)。低速下 \(p\ll\rho\)，退回 \( \rho\,\mathrm d\mathbf v/\mathrm dt=-\nabla p\)。两个方程都来自同一个张量方程，只是投影方向不同；这也是“能量守恒与动量守恒必须写在一起”的具体样子。</p>
 
-<p><span class="term" data-cat="C" data-term="t-vol05-0090" data-block="39" data-start="0" data-end="3" tabindex="0">因果性</span>给 \(p\) 与 \(\rho\) 加了一条约束。<span class="term" data-cat="C" data-term="t-vol05-0063" data-block="39" data-start="29" data-end="31" tabindex="0">声速</span> \(c_s^2=\mathrm dp/\mathrm d\rho\)，要求 \(c_s\le1\)（\(c=1\)）。若 \(p\gt\rho\)，声速会超过光速，流体模型自相矛盾。练习 3 会看到 \(v\to1\) 时 \(T^{00}\to\infty\)，那也是同一个信号：有限能量密度的<span class="term" data-cat="C" data-term="t-vol05-0231" data-block="39" data-start="180" data-end="184" tabindex="0">理想流体</span>不能整体达到光速。</p>
+<p>对等熵声模 \(c_s^2=(\partial p/\partial\rho)_s\)，要有 \(0\le c_s^2\le1\) 才兼顾线性稳定与因果速度上限。\(p\le\rho\) 是不同的能量条件，不能用来代替该斜率判据；\(\gamma\) 的高速发散则是整体运动的运动学结果，与声速限制无关。</p>
 
 <h2 id="s-L4-20-06">数值算例</h2>
 
@@ -239,8 +239,8 @@
   <p class="q"><span class="n">3</span><span class="tag">反例/极端</span><span>取 \(\rho=1\)、\(p=\rho/3\)、\(v=1\)（\(c=1\)）。\(T^{00}\) 还有定义吗？说明为什么 \(v\to1\) 时<span class="term" data-cat="C" data-term="t-vol05-0231" data-block="59" data-start="83" data-end="87" tabindex="0">理想流体</span>模型失效。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>发散：</b>\(\gamma\to\infty\)，\(T^{00}=\gamma^2(\rho+p)-p\to\infty\)；有限能量密度的流体不能整体达到光速。</p>
-    <p><b>物理：</b>\(v=1\) 要求 \(m=0\) 的组分，而理想流体假设有静止系、有 \(u^\mu\) 可归一；无质量流体（如辐射）要另写 \(T^{\mu\nu}=\rho u^\mu u^\nu-pg^{\mu\nu}\) 且 \(p=\rho/3\)，但 \(u^\mu\) 不能是“粒子速度”，要定义为能流方向。</p>
-    <p><b>要点：</b>“压强不超过能量密度”与“<span class="term" data-cat="C" data-term="t-vol05-0063" data-block="62" data-start="16" data-end="18" tabindex="0">声速</span>不超过光速”是同一类<span class="term" data-cat="C" data-term="t-vol05-0090" data-block="62" data-start="28" data-end="31" tabindex="0">因果性</span>条件；\(p\gt\rho\) 会导致声速<span class="term" data-cat="C" data-term="t-vol05-0065" data-block="62" data-start="52" data-end="55" tabindex="0">超光速</span>，模型在<span class="term" data-cat="C" data-term="t-vol05-0043" data-block="62" data-start="59" data-end="61" tabindex="0">因果</span>上坏掉。</p>
+    <p><b>物理：</b>辐射的单个光子以 \(c\) 运动，但各向同性的辐射气体有能量静止系，仍服从 \(T^{\mu\nu}=(\rho+p)u^\mu u^\nu-pg^{\mu\nu}\)、\(p=\rho/3\)，其中 \(u^\mu\) 类时。完美同向辐射束才用无静止系的模型，例如 \(T^{\mu\nu}=\mathcal E k^\mu k^\nu\)，\(k^2=0\)。</p>
+    <p><b>要点：</b>声速看斜率，能量条件看当点的 \(p,\rho\)。固定非零静止焓密度时，流速 \(v=1\) 不是合法的流体四速；不能因此宣称该模型在所有亚光速相对论运动中都失效。</p>
   </div></details>
 </div>
 
@@ -591,7 +591,7 @@
 <summary><span class="gloss-entry-name">坡印廷定理</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">能量不会凭空出现：某处能量变少，必然是它从边界流了出去。</dd>
+<dt>这是什么</dt><dd class="gloss-what">坡印廷定理同时计入场能储存、穿过边界的坡印廷能流和场对电流所做的功：∂_t u+∇·S=−J·E。有源时场能减少不一定全是从边界流走。</dd>
 <dt>谁提出</dt><dd class="gloss-who">坡印廷（Poynting）</dd>
 <dt>什么时候</dt><dd class="gloss-when">1884</dd>
 <dt>用在哪里</dt><dd class="gloss-where">核对能量账；算场对物体的加热。</dd>
@@ -758,7 +758,7 @@
 <summary><span class="gloss-entry-name">声速</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">声音在材料里传开的速度，比光慢得多；推杆一端，消息就是靠它传到另一端的。</dd>
+<dt>这是什么</dt><dd class="gloss-what">给定平衡态的小振幅压力扰动传播速度。相对论流体取绝热斜率 c_s²=c²(∂p/∂ε)_s；因果模型要求 c_s≤c。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">说明真实杆有弹性；证明“绝对刚体”会要求超光速。</dd>

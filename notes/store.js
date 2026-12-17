@@ -81,7 +81,7 @@
   }
 
   function byId(list) {
-    var m = {};
+    var m = Object.create(null);
     (list || []).forEach(function (e) { if (e && e.id) m[e.id] = e; });
     return m;
   }
@@ -99,7 +99,7 @@
   function allEffective() {
     var vols = [1, 2, 3, 4, 5, 6, 7, 8];
     return Promise.all([Promise.all(vols.map(seed)), local()]).then(function (pair) {
-      var map = {};
+      var map = Object.create(null);
       pair[0].forEach(function (d) { (d.entries || []).forEach(function (e) { map[e.id] = e; }); });
       pair[1].forEach(function (e) { map[e.id] = e; });
       return Object.keys(map).map(function (k) { return map[k]; });
@@ -119,7 +119,7 @@
     var ok = 0, skipped = 0;
     return obj.entries.reduce(function (p, e) {
       return p.then(function () {
-        if (!e || !e.id || !e.lesson || !e.anchor) { skipped++; return; }
+        if (!e || typeof e.id !== 'string' || !e.id.trim() || !/^L[0-7]-[0-9]{2}$/.test(e.lesson) || typeof e.lesson !== 'string' || !e.anchor || typeof e.anchor !== 'object' || Array.isArray(e.anchor)) { skipped++; return; }
         if (!e.body) e.body = { understanding: e.note || '', check: '' };
         return put(e).then(function () { ok++; });
       });
@@ -136,7 +136,7 @@
         tx.oncomplete = function () { resolve(true); };
         tx.onerror = function () { reject(tx.error); };
       });
-    }).catch(function () {
+    }).catch(function () { return true; }).then(function () {
       localStorage.removeItem(LS_KEY);
       return true;
     });

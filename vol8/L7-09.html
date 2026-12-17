@@ -428,7 +428,7 @@
 <div class="ex">
   <p class="q"><span class="n">3</span><span class="tag">综合</span><span>用严格式与弱<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="58" data-start="9" data-end="10" tabindex="0">场</span>式分别算 \(r=1.05r_{s}\) 处的红移，比较差别；再说明为什么这个 \(z\) 不能解释成“退行速度 \(cz\)”。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>严格式：\(1+z=1/\sqrt{1-1/1.05}=1/\sqrt{0.04762}=4.583\)，故 \(z=3.583\)。弱场式：\(1+z\approx1+\Phi_{o}-\Phi_{e}=1+0-(-GM/r)=1+r_{s}/(2r)=1+1/(2\times1.05)=1.476\)，给 \(z=0.476\)。两者差一个量级，因为 \(|\Phi|/c^{2}=0.476\) 根本不小，<span class="term" data-cat="C" data-term="t-vol08-0189" data-block="59" data-start="207" data-end="211" tabindex="0">弱场展开</span>的前提已破。“根号 vs 线性”不是精度问题，是适用域问题。</p>
+    <p>严格式：\(1+z=1/\sqrt{1-1/1.05}=1/\sqrt{0.04762}=4.583\)，故 \(z=3.583\)。弱场式：\(1+z\approx1+\Phi_{o}-\Phi_{e}=1+0-(-GM/r)=1+r_{s}/(2r)=1+1/(2\times1.05)=1.476\)，给 \(z=0.476\)。严格式的 z 约是弱场估计的 7.5 倍，因为 \(|\Phi|/c^{2}=0.476\) 根本不小，<span class="term" data-cat="C" data-term="t-vol08-0189" data-block="59" data-start="207" data-end="211" tabindex="0">弱场展开</span>的前提已破。“根号 vs 线性”不是精度问题，是适用域问题。</p>
     <p>把 \(z=3.583\) 代 \(v=cz\) 得 \(1.07\times10^{9}\ \mathrm{m/s}\)，超过<span class="term" data-cat="C" data-term="t-vol08-0066" data-block="60" data-start="64" data-end="66" tabindex="0">光速</span>。这不表示有东西超光速：\(z\) 是<span class="term" data-cat="C" data-term="t-vol08-0061" data-block="60" data-start="85" data-end="87" tabindex="0">频率</span>比的记账，静态观察者测到的局部光速仍是 \(c\)；\(cz\) 只在 \(z\ll1\) 时才近似速度。红移只说明发射点的 \(g_{00}\) 比接收点小。</p>
   </div></details>
 </div>
@@ -994,7 +994,7 @@
 <summary><span class="gloss-entry-name">四极辐射</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">电荷或质量分布的四极矩随时间变化时发出的辐射。单极和偶极被守恒律禁掉。</dd>
+<dt>这是什么</dt><dd class="gloss-what">时变四极矩可发出辐射。孤立慢动引力源的单极、质量偶极受守恒约束，前导是四极；电磁辐射则可由电偶极产生。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算双星并合发出的引力波功率。</dd>
@@ -1022,7 +1022,7 @@
 <summary><span class="gloss-entry-name">引力波</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">时空的弯曲像涟漪一样传播出去的波。它由加速的大质量物体发出。</dd>
+<dt>这是什么</dt><dd class="gloss-what">传播中的时空曲率扰动；孤立慢动源的领先辐射由时变质量四极矩决定，辐射区波形随该矩的二阶时间导数变化。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">探测双黑洞并合，验证广义相对论。</dd>
@@ -1147,7 +1147,7 @@
 <summary><span class="gloss-entry-name">四极</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">两个偶极再错开一点形成的分布，比如拉长的电荷云。场按 1/r³ 衰减。</dd>
+<dt>这是什么</dt><dd class="gloss-what">静态远区四极势典型正比于 r⁻³；相应电场典型正比于 r⁻⁴，个别方向的分量可为零。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算对称但不成球的电荷分布，也是引力波的主要来源。</dd>
@@ -1175,7 +1175,7 @@
 <summary><span class="gloss-entry-name">尺度因子</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">宇宙膨胀时，所有距离共同乘上的那个倍数，记作 a(t)。今天取 1。</dd>
+<dt>这是什么</dt><dd class="gloss-what">在同一 FLRW 宇宙时切片，共动点间的固有距离正比于 a(t)；今天常用 a₀=1 归一。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算星系距离怎样随时间变、波长怎样被拉长。</dd>

@@ -258,11 +258,11 @@
 </div>
 
 <div class="ex">
-  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>在加速系判据中，若<span class="term" data-cat="C" data-term="t-vol03-0078" data-block="63" data-start="12" data-end="15" tabindex="0">参考系</span>以 \(a=-g\) 向下加速（自由落体电梯），求等效 \(L\) 与<span class="term" data-cat="C" data-term="t-vol03-0083" data-block="63" data-start="50" data-end="53" tabindex="0">等效势</span>，并解释“自由粒子在电梯里向上加速”。</span></p>
+  <p class="q"><span class="n">3</span><span class="tag">反例</span><span>取一个向下加速 \(a=-g\) 的电梯坐标系，比较两种实验：（甲）地面惯性系中没有真实重力，粒子不受力；（乙）电梯与粒子一起在真正的均匀重力场中自由下落。两种情况下粒子相对电梯的加速度与有效势分别是什么？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>取<span class="term" data-cat="C" data-term="t-vol03-0079" data-block="64" data-start="1" data-end="4" tabindex="0">惯性系</span> \(z\) 向上，电梯<span class="term" data-cat="C" data-term="t-vol03-0008" data-block="64" data-start="16" data-end="18" tabindex="0">坐标</span> \(Z\)，\(z=Z-\frac12gt^2\)，\(\dot z=\dot Z-gt\)。于是 \(L=\frac12m(\dot Z-gt)^2\)。减去总导数 \(\mathrm d(-mgtZ)/\mathrm dt=-mgZ-mgt\dot Z\)，丢掉纯<span class="term" data-cat="C" data-term="t-vol03-0026" data-block="64" data-start="153" data-end="155" tabindex="0">时间</span>项，得</p>
+    <p>取<span class="term" data-cat="C" data-term="t-vol03-0079" data-block="64" data-start="1" data-end="4" tabindex="0">惯性系</span>的 z 轴向上，令 \(z=Z-gt^2/2\)、\(\dot z=\dot Z-gt\)。（甲）\(L=\tfrac12m(\dot Z-gt)^2\)。去掉交叉全导数及只依赖<span class="term" data-cat="C" data-term="t-vol03-0026" data-block="64" data-start="153" data-end="155" tabindex="0">时间</span>的项后，化为下一行的 \(L_\mathrm{eff}\)。</p>
     <p>\(L_{\mathrm{eff}}=\frac12m\dot Z^2+mgZ\)，等效势 \(V_{\mathrm{eff}}=-mgZ\)，方程给 \(m\ddot Z=+mg\)。</p>
-    <p><b>解释：</b>电梯自己向下掉，里面的自由粒子相对电梯就向上加速。\(V_{\mathrm{eff}}=-mgZ\) 随 \(Z\) 增大而降低，力指向 \(+Z\)，方向正确。等效势的符号由参考系<span class="term" data-cat="C" data-term="t-vol03-0017" data-block="66" data-start="94" data-end="97" tabindex="0">加速度</span>决定，减号保证“力与加速度反向”。</p>
+    <p><b>（乙）</b>真实重力另给 \(-mgz\)。写成 Z 后，它抵消（甲）的 \(+mgZ\)，只余自由拉氏量 \(\tfrac12m\dot Z^2\) 与无关的只含时间项；因此有效势为常数、\(\ddot Z=0\)。真正共同自由下落时，没有（甲）的向上相对<span class="term" data-cat="C" data-term="t-vol03-0017" data-block="66" data-start="94" data-end="97" tabindex="0">加速度</span>。</p>
   </div></details>
 </div>
 

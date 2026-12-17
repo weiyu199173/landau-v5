@@ -294,7 +294,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>固定 \(t,r\) 时 \(\mathrm dt=\mathrm dr=0\)，诱导<span class="term" data-cat="C" data-term="t-vol07-0001" data-block="67" data-start="43" data-end="45" tabindex="0">度规</span>是 \(r^{2}(\mathrm d\theta^{2}+\sin^{2}\theta\,\mathrm d\phi^{2})\)，即半径 \(r\) 的二维<span class="term" data-cat="C" data-term="t-vol07-0012" data-block="67" data-start="125" data-end="127" tabindex="0">球面</span>，面积 \(4\pi r^{2}\)。这就是“<span class="term" data-cat="C" data-term="t-vol07-0175" data-block="67" data-start="150" data-end="154" tabindex="0">面积半径</span>”这个名字的来源。</p>
     <p>径向固有长度沿 \(\mathrm d\theta=\mathrm d\phi=0\) 的曲线，\(\mathrm ds^{2}=-(1-2M/r)^{-1}\mathrm dr^{2}\)，故 \(\mathrm d\ell=\mathrm dr/\sqrt{1-2M/r}>\mathrm dr\)。空间部分不是欧氏度规，<span class="term" data-cat="C" data-term="t-vol07-0005" data-block="68" data-start="163" data-end="165" tabindex="0">坐标</span>差 \(\Delta r\) 不是尺子量出的长度。</p>
-    <p>当 \(r\to2M\) 时被积函数发散，积分对数发散：坐标间隔再小，固有长度也可以任意长。这不是空间的边界，而是 \(r\) 这套坐标在<span class="term" data-cat="C" data-term="t-vol07-0041" data-block="69" data-start="69" data-end="71" tabindex="0">视界</span>处失去意义；换到跨视界光滑的坐标，长度仍然是有限的。</p>
+    <p>当 \(r\to2M\) 时，固有长度的被积函数按 \(\sqrt{2M/(r-2M)}\) 发散但仍可积。从<span class="term" data-cat="C" data-term="t-vol07-0041" data-block="69" data-start="69" data-end="71" tabindex="0">视界</span>到 \(2M+\epsilon\) 的外部常 \(t\) 切片长度近似 \(2\sqrt{2M\epsilon}\)，趋于零。对数发散的是乌龟坐标 \(r^*\) 的 \(\int\mathrm dr/(1-2M/r)\)，不是固有长度。</p>
   </div></details>
 </div>
 
@@ -351,7 +351,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>
@@ -949,7 +949,7 @@
 <summary><span class="gloss-entry-name">Kruskal 坐标</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">把视界和奇点都摊平的坐标，能画出史瓦西时空的完整延拓。</dd>
+<dt>这是什么</dt><dd class="gloss-what">Kruskal 坐标在 Schwarzschild 视界正则，可展示最大延拓；它不能消除 r=0 的曲率奇点。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">Kruskal 坐标的最大延拓含四个区域。</dd>
@@ -1067,10 +1067,10 @@
       bar(Rk, 135, 'var(--red)');
       var ratio = rs / Rk;
       var out = ratio >= 1;
-      el('text', {x:360, y:172, 'font-size':'12', fill:out ? 'var(--red)' : 'var(--accent)', 'text-anchor':'middle', text:out ? '视界在物体外部' : '视界藏在物体内部'}, gDyn);
+      el('text', {x:360, y:172, 'font-size':'12', fill:out ? 'var(--red)' : 'var(--accent)', 'text-anchor':'middle', text:out ? '表面达到或进入史瓦西半径' : '外部解的有效区域内没有视界'}, gDyn);
       setRead('rs-read',
         'M = ' + num(m, 1) + ' M☉　r_s = <b>' + num(rs, 3) + '</b> km　R = ' + sciText(Rk, 3) + ' km<br>' +
-        'r_s/R = ' + sciText(ratio, 3) + '　' + (out ? '黑洞' : '普通天体'));
+        'r_s/R = ' + sciText(ratio, 3) + '　' + (out ? '临界或非静态天体模型' : '内部不能用外部解判断'));
     }
     L.bind('s-mass', draw);
     L.bind('s-rad', draw);

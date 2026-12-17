@@ -253,7 +253,7 @@
     <p><b>系数：</b>偶函数，\(b_n=0\)；\(a_0=\frac1\pi\int x^2\mathrm dx=\frac{2\pi^2}{3}\)；\(a_n=\frac2\pi\int_0^\pi x^2\cos nx\,\mathrm dx=\frac{4(-1)^n}{n^2}\)。</p>
     <p><b>Parseval：</b>左边 \(\frac1\pi\int_{-\pi}^{\pi}x^4\mathrm dx=\frac{2\pi^4}{5}\)；右边 \(\frac{a_0^2}{2}+\sum a_n^2=\frac12\cdot\frac{4\pi^4}{9}+\sum\frac{16}{n^4}=\frac{2\pi^4}{9}+16\sum\frac1{n^4}\)。令两边相等：</p>
     <p>\[ \frac{2\pi^4}{5}=\frac{2\pi^4}{9}+16\sum_{n\ge1}\frac1{n^4}\ \Longrightarrow\ \sum_{n\ge1}\frac1{n^4}=\frac{\pi^4}{90}. \]</p>
-    <p><b>数值核对：</b>\(\pi^4/90\approx1.0823\)；前 10 项和约 \(1.0823\)，误差 \(O(1/10^3)\)。这是 Riemann \(\zeta(4)\) 的经典值，Parseval 是最短的推导路径之一。</p>
+    <p><b>数值核对：</b>\(\pi^4/90\approx1.0823\)；前 10 项和约 \(1.08204\)，误差 \(O(1/10^3)\)。这是 Riemann \(\zeta(4)\) 的经典值，Parseval 是最短的推导路径之一。</p>
   </div></details>
 </div>
 
@@ -262,8 +262,8 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>形式求导：</b>\(\frac{4}{\pi}\sum_{\text{奇}n}\frac{\sin nx}{n}\) 逐项求导得 \(\frac{4}{\pi}\sum_{\text{奇}n}\cos nx\)。通项 \(\cos nx\) 不趋于零，级数处处发散，一个数都算不出来。</p>
     <p><b>数值感受：</b>取 \(x=0\)，部分和是 \(\frac4\pi\cdot\frac{N+1}{2}\)（奇次项每个都贡献 1），\(N=99\) 时约 63.7；\(N=999\) 时约 637。加项越多，和越大，没有极限。</p>
-    <p><b>原因：</b>方波在 \(x=0\) 有跳变，其导数含 \(2\delta(x)\) 型奇性；用连续正弦逼近跳变，导数越来越大是必然的。逐项求导定理要求原级数<span class="term" data-cat="C" data-term="t-vol04-0064" data-block="73" data-start="75" data-end="79" tabindex="0">一致收敛</span>、导数级数也一致收敛，方波两条都不满足。</p>
-    <p><b>正确做法：</b>要么把方波当<span class="term" data-cat="C" data-term="t-vol04-0118" data-block="74" data-start="11" data-end="13" tabindex="0">分布</span>处理（用 L3-09 的 \(\delta\) 语言，在分布意义下求导），要么先积分一次得到三角波（连续），再逐项求导——三角波的系数按 \(1/n^2\) 衰减，求导后按 \(1/n\)，收敛性刚好够用，而它的导数正是方波。</p>
+    <p><b>原因：</b>周期方波在 \(x=0\) 向上跳、在 \(x=\pi\) 的周期接缝向下跳，分布导数是交替符号的 δ 列。连续的正弦部分和不能一致收敛到有跳变的方波；经典逐项求导的充分条件不适用。</p>
+    <p><b>正确做法：</b>可在分布意义下逐项求导。先积分得到三角波也有帮助：它在非拐点处的经典导数是方波；拐点处无经典导数，导数级数不能宣称全域一致收敛。</p>
   </div></details>
 </div>
 
@@ -368,7 +368,7 @@
 <summary><span class="gloss-entry-name">正交性</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">两个函数相乘后在一个周期上积分为零。不同频率的正弦、余弦彼此都正交。</dd>
+<dt>这是什么</dt><dd class="gloss-what">两个函数在指定的内积下内积为零，就称正交。复函数通常需要对其中一个取共轭，带权问题还要乘权函数；不同整数频率的三角函数在整周期积分下是常见例子。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">求傅里叶系数；把函数看成无穷维向量。</dd>
@@ -446,7 +446,7 @@
 <summary><span class="gloss-entry-name">Sturm–Liouville</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一套统一说法：把各种二阶方程都写成“先求导再乘权”的样子，于是那些特殊数全是实数，对应的波形两两正好相抵，可以一次证完。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自伴边界条件下，Sturm–Liouville 算子可写成带正权的二阶标准形。满足相应正则性时，本征值为实数，不同本征值对应的本征函数在该权重下正交；微分表达式的形式本身并不保证这些结论。</dd>
 <dt>谁提出</dt><dd class="gloss-who">施图姆（Sturm）与刘维尔（Liouville）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">统一处理正弦、Legendre、Bessel 的展开；判断边界条件能不能用。</dd>

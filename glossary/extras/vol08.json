@@ -75,7 +75,7 @@
    "term": "麦克斯韦方程",
    "origin": "麦克斯韦 1865 年在《电磁场的动力学理论》中统一电与磁的方程。",
    "history": "1865 年他加入位移电流，预言电磁波以光速传播。",
-   "misconception": "以为麦克斯韦方程只有四个；它们是四个矢量方程，含多个分量。",
+   "misconception": "三维 Maxwell 方程是两个标量散度式和两个矢量旋度式；协变形式可分为有源方程和齐次恒等式。",
    "further": "电磁波与规范势",
    "sources": [
     "Maxwell, J. C. A dynamical theory of the electromagnetic field. Philosophical Transactions of the Royal Society 155 (1865), 459–512."
@@ -337,7 +337,7 @@
    "term": "能量",
    "origin": "能量一词由杨 1807 年从希腊 energeia 引入物理学。",
    "history": "1843 年焦耳测定热功当量，能量守恒成为定量定律。",
-   "misconception": "以为能量是物质；它是守恒的标量。",
+   "misconception": "能量依赖观察者，是四动量在其时间方向的投影；给定观察者的读数不因换坐标而变。守恒还取决于对称性和系统边界。",
    "further": "能量–动量张量",
    "sources": [
     "Young, T. A Course of Lectures on Natural Philosophy and the Mechanical Arts. London: Johnson (1807).",
@@ -595,7 +595,7 @@
    "term": "质量项",
    "origin": "质量项是 20 世纪场论术语，指拉格朗日密度中正比于场平方的项。",
    "history": "1926 年克莱因–戈尔登方程用质量项描述有质量标量场。",
-   "misconception": "以为质量项总可随意加入；它会破坏规范对称性。",
+   "misconception": "裸 Proca 质量项破坏普通 Maxwell 对势的 U(1) 变换；不能泛称任何质量项都会破坏规范对称。",
    "further": "希格斯机制与质量",
    "sources": [
     "Klein, O. Quantentheorie und fünfdimensionale Relativitätstheorie. Zeitschrift für Physik 37 (1926), 895–906.",
@@ -714,8 +714,8 @@
    "term": "边界项",
    "origin": "边界项是变分法术语，指分部积分后留在边界上的项。",
    "history": "1915 年希尔伯特作用量需边界项才能良定变分。",
-   "misconception": "以为边界项总为零；只有固定边界时才消失。",
-   "further": "吉布斯–霍金边界项",
+   "misconception": "一阶标量场固定边界场值常可去掉边界变分；爱因斯坦–希尔伯特作用量仅固定诱导度规一般不够，需加 GHY 或推体方程时采用紧支撑变分。",
+   "further": "吉本斯–霍金–约克边界项（GHY）",
    "sources": [
     "Hilbert, D. Die Grundlagen der Physik. Nachrichten der Königlichen Gesellschaft der Wissenschaften zu Göttingen (1915), 395–407.",
     "Gibbons, G. W. & Hawking, S. W. Action integrals and partition functions in quantum gravity. Physical Review D 15 (1977), 2752–2756."
@@ -847,7 +847,7 @@
    "term": "群速度",
    "origin": "群速度由瑞利 1877 年在《声学理论》中系统讨论。",
    "history": "19 世纪波动理论把群速度认定为能量传播速度。",
-   "misconception": "以为群速度总等于相速度；色散介质中二者不同。",
+   "misconception": "群速度不是信号前沿速度。异常色散中群速度的大小甚至可超过 c 或取负，不能据此推断信息超光速。",
    "further": "波包与色散",
    "sources": [
     "Rayleigh, Lord. The Theory of Sound, Vol. 1. London: Macmillan (1877)."
@@ -1187,7 +1187,7 @@
    "term": "守恒律",
    "origin": "守恒律由 18 世纪分析力学发展，诺特 1918 年给出对称性对应。",
    "history": "1918 年诺特定理证明每种连续对称性对应一个守恒律。",
-   "misconception": "以为守恒律总是全局的；弯曲时空中只有协变守恒。",
+   "misconception": "∇μT^{μν}=0 是局部关系；合适的 Killing 对称和无净边界通量可给出全局守恒荷。一般时空没有唯一的全局能量。",
    "further": "诺特定理与能动张量",
    "sources": [
     "Noether, E. Invariante Variationsprobleme. Nachrichten der Königlichen Gesellschaft der Wissenschaften zu Göttingen (1918), 235–257."
@@ -1780,7 +1780,7 @@
    "term": "规范不变性",
    "origin": "规范不变性由外尔 1918 年提出，1929 年转为相位变换。",
    "history": "1929 年外尔把它用于电磁场，成为量子电动力学基础。",
-   "misconception": "以为规范不变性只是数学；它保证光子无质量。",
+   "misconception": "普通 Maxwell U(1) 变换不允许裸 Proca 质量项；保留规范描述的其他赋质量机制不能由此排除。",
    "further": "规范场与希格斯机制",
    "sources": [
     "Weyl, H. Gravitation und Elektrizität. Sitzungsberichte der Preußischen Akademie der Wissenschaften (1918), 465–480.",
@@ -1951,7 +1951,7 @@
    "term": "电位移",
    "origin": "电位移 D 由麦克斯韦 1865 年引入，描述介质中的电通量。",
    "history": "1865 年 D 使麦克斯韦方程在介质中保持简洁。",
-   "misconception": "以为 D 与 E 相同；介质中 D=εE。",
+   "misconception": "D=εE 限于简单线性各向同性介质。通式依单位制，SI 为 D=ε₀E+P，本章有理化自然单位为 D=E+P。",
    "further": "极化与介电常数",
    "sources": [
     "Maxwell, J. C. A dynamical theory of the electromagnetic field. Philosophical Transactions of the Royal Society 155 (1865), 459–512.",
@@ -2114,8 +2114,8 @@
    "term": "赝张量",
    "origin": "赝张量是 20 世纪张量分析术语，指换定向时多一个符号的张量。",
    "history": "20 世纪电磁学用赝张量描述手征量。",
-   "misconception": "以为赝张量不是张量；它在正常变换下按张量变。",
-   "further": "列维-奇维塔符号与手征",
+   "misconception": "这里是 Landau–Lifshitz 引力能量赝张量，一般坐标变换下不服从张量变换律；不要和取向反转时多一个符号的轴张量混同。",
+   "further": "Landau–Lifshitz 超势与 ADM 能量",
    "sources": [
     "Landau, L. D. & Lifshitz, E. M. The Classical Theory of Fields (Course of Theoretical Physics, Vol. 2), 4th ed. Pergamon (1975).",
     "Jackson, J. D. Classical Electrodynamics, 3rd ed. Wiley (1999)."
@@ -2242,9 +2242,9 @@
   {
    "id": "t-vol08-0156",
    "term": "四极",
-   "origin": "四极是 19 世纪多极展开的第二项，描述偏离球对称的形变。",
+   "origin": "多极展开中 ℓ=2 的项，位于单极 ℓ=0、偶极 ℓ=1 之后。",
    "history": "1918 年爱因斯坦用质量四极矩给出引力波辐射。",
-   "misconception": "以为四极矩只在电荷分布；质量分布也有四极矩。",
+   "misconception": "静电远区四极势按 r⁻³ 衰减，不是说电场也按 r⁻³ 衰减。质量分布也可以有四极矩。",
    "further": "四极辐射与引力波",
    "sources": [
     "Einstein, A. Über Gravitationswellen. Sitzungsberichte der Preußischen Akademie der Wissenschaften (1918), 154–167.",
@@ -2528,7 +2528,7 @@
    "term": "视超光速",
    "origin": "视超光速是 1970 年代射电天文学术语，指喷流表观速度超过 c。",
    "history": "1970 年代 VLBI 观测到类星体喷流视超光速，后由投影效应解释。",
-   "misconception": "以为视超光速违反相对论；它只是几何投影效应。",
+   "misconception": "表观超光速不仅有横向投影，还依赖两次发光的到达时间差；它不是物体或信息超光速。",
    "further": "喷流与相对论束射",
    "sources": [
     "Rees, M. J. Appearance of relativistically expanding radio sources. Nature 211 (1966), 468–470."
@@ -2581,7 +2581,7 @@
    "term": "史瓦西度规",
    "origin": "史瓦西 1916 年给出球对称真空度规。",
    "history": "1916 年该度规成为第一个精确黑洞解。",
-   "misconception": "以为史瓦西度规只在真空中；它也描述恒星外部。",
+   "misconception": "史瓦西解可描述恒星的球对称真空外部；含物质的内部一般不是该真空解。",
    "further": "伯克霍夫定理与视界",
    "sources": [
     "Schwarzschild, K. Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. Sitzungsberichte der Preußischen Akademie der Wissenschaften (1916), 189–196."

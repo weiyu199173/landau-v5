@@ -370,7 +370,7 @@
 <summary><span class="gloss-entry-name">柯西–黎曼条件</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">复函数可导必须满足的两条偏导等式：u_x=v_y，u_y=−v_x。只满足它还不够，偏导还要连续。</dd>
+<dt>这是什么</dt><dd class="gloss-what">复可微推出 u_x=v_y、u_y=−v_x。如果实部和虚部作为实函数在该点可微，这两条关系也足以推出复可微。偏导在邻域连续是一种常见的充分条件，不是必要条件。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断函数是否解析；把复分析接到拉普拉斯方程。</dd>
@@ -443,7 +443,7 @@
 <summary><span class="gloss-entry-name">拉普拉斯算子</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一个“看这里比周围平均高还是低”的测量器。它等于零，说明这一点的值正好是邻居的平均值。</dd>
+<dt>这是什么</dt><dd class="gloss-what">拉普拉斯算子是各坐标方向二阶导数的和；它刻画邻域平均与中心值之差的首个二阶项。若一个函数在邻域处处满足 Δu=0，它才在该邻域内具有精确的平均值性质；仅一点 Δu=0 不够。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写静电势方程；检查一个函数是不是调和函数。</dd>
@@ -662,7 +662,7 @@
 <summary><span class="gloss-entry-name">正交性</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">两个函数相乘后在一个周期上积分为零。不同频率的正弦、余弦彼此都正交。</dd>
+<dt>这是什么</dt><dd class="gloss-what">两个函数在指定的内积下内积为零，就称正交。复函数通常需要对其中一个取共轭，带权问题还要乘权函数；不同整数频率的三角函数在整周期积分下是常见例子。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">求傅里叶系数；把函数看成无穷维向量。</dd>
@@ -935,7 +935,7 @@
 <summary><span class="gloss-entry-name">零本征值</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">等于零的那个特殊数，对应一个永不衰减的常数形状。它让方程没法倒过来解。</dd>
+<dt>这是什么</dt><dd class="gloss-what">存在非零本征函数 φ，使 Lφ=0。对应模在由 L 控制的扩散中不衰减；齐次 Neumann Laplace 的常数是一个例子，一般零模不一定为常数。逆问题需检查相容条件并固定零模。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">解释绝热棒为什么不冷却到零；判断能不能直接算格林函数。</dd>

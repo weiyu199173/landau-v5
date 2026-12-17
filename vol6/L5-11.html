@@ -237,7 +237,7 @@
     <p><b>代入：</b>\(\nabla\times\mathbf E=-\frac1c\partial_t(\nabla\times\mathbf A)=-\frac1c\nabla\times\partial_t\mathbf A\)，这里用了时间与空间偏导可交换。</p>
     <p><b>移项：</b>\(\nabla\times(\mathbf E+\frac1c\partial_t\mathbf A)=0\)。旋度为零的<span class="term" data-cat="C" data-term="t-vol06-0015" data-block="59" data-start="65" data-end="66" tabindex="0">场</span>是某标量的梯度，故存在 \(\phi\) 使 \(\mathbf E+\frac1c\partial_t\mathbf A=-\nabla\phi\)。</p>
     <p><b>用到的恒等式：</b>（i）\(\nabla\times(\nabla\phi)=0\)；（ii）混合偏导可交换。两条都是矢量分析的恒等式，与<span class="term" data-cat="C" data-term="t-vol06-0006" data-block="60" data-start="67" data-end="69" tabindex="0">电荷</span>分布无关。</p>
-    <p><b>要点：</b>这一步只说明 \(\phi\) 存在，没规定它唯一；加常数仍是同一个 \(\mathbf E\)。</p>
+    <p><b>要点：</b>这一步先给出局部标势；在可缩区域可扩为单一标势，没规定它唯一；加常数仍是同一个 \(\mathbf E\)。</p>
   </div></details>
 </div>
 
@@ -256,7 +256,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>磁通：</b>\(\Phi_B=\oint\mathbf A\cdot\mathrm d\mathbf l\) 在 \(\chi\) 单值时规范不变，而且可测。它把 \(\mathbf A\) 的<span class="term" data-cat="C" data-term="t-vol06-0134" data-block="68" data-start="94" data-end="96" tabindex="0">环量</span>与一个直接可观测的磁通绑在一起，说明 \(\mathbf A\) 的积分有物理内容。</p>
     <p><b>A–B 效应：</b>电子双缝路径包围磁通，<span class="term" data-cat="C" data-term="t-vol06-0034" data-block="69" data-start="18" data-end="20" tabindex="0">干涉</span>条纹随磁通移动，<span class="term" data-cat="C" data-term="t-vol06-0144" data-block="69" data-start="28" data-end="31" tabindex="0">相位差</span>正比于 \(\oint\mathbf A\cdot\mathrm d\mathbf l\)，即使电子经过的区域 \(\mathbf B=0\)。这里 \(\mathbf A\) 是可观测量的载体，不是记账符号。</p>
-    <p><b>删掉的代价：</b>拉格朗日量无法写成<span class="term" data-cat="C" data-term="t-vol06-0020" data-block="70" data-start="15" data-end="17" tabindex="0">局域</span>的场形式；量子耦合 \(q\mathbf A\cdot\mathbf v/c\) 无处安放；<span class="term" data-cat="C" data-term="t-vol06-0154" data-block="70" data-start="63" data-end="66" tabindex="0">推迟势</span>与辐射的多极展开失去自然变量。规范<span class="term" data-cat="C" data-term="t-vol06-0172" data-block="70" data-start="83" data-end="85" tabindex="0">冗余</span>确实麻烦，但它是“用 4 个势描述 2 个<span class="term" data-cat="C" data-term="t-vol06-0137" data-block="70" data-start="106" data-end="108" tabindex="0">偏振</span>”必须付的费用，不是可以零成本取消的。</p>
+    <p><b>删掉的代价：</b>拉格朗日量无法写成<span class="term" data-cat="C" data-term="t-vol06-0020" data-block="70" data-start="15" data-end="17" tabindex="0">局域</span>的场形式；量子耦合 \(q\mathbf A\cdot\mathbf v/c\) 无处安放；<span class="term" data-cat="C" data-term="t-vol06-0154" data-block="70" data-start="63" data-end="66" tabindex="0">推迟势</span>与辐射的多极展开失去自然变量。规范<span class="term" data-cat="C" data-term="t-vol06-0172" data-block="70" data-start="83" data-end="85" tabindex="0">冗余</span>确实麻烦，但它是“用 4 个势描述 2 个<span class="term" data-cat="C" data-term="t-vol06-0137" data-block="70" data-start="106" data-end="108" tabindex="0">偏振</span>”势的一种局域协变描述；固定规范可以消除冗余，但边界和拓扑仍需处理。</p>
   </div></details>
 </div>
 
@@ -422,7 +422,7 @@
 <summary><span class="gloss-entry-name">磁力线</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">画出来表示磁场方向的闭合曲线，从 N 极附近出来、绕回 S 极，永不中断。</dd>
+<dt>这是什么</dt><dd class="gloss-what">无净源的场散度为零；磁场的这一规律不要求每条场线闭合，例如理想均匀磁场有开放的直线。</dd>
 <dt>谁提出</dt><dd class="gloss-who">迈克尔·法拉第</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">看磁铁周围场图，判断磁极和磁场方向。</dd>
@@ -464,7 +464,7 @@
 <summary><span class="gloss-entry-name">磁单极</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只有 N 极或只有 S 极、单独存在的磁荷。实验一直没找到，所以磁力线必须闭合。</dd>
+<dt>这是什么</dt><dd class="gloss-what">独立磁荷的假说，目前无公认实验证实。在标准无磁源电动力学中 ∇·B=0，不能由此断言磁场线一定闭合。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">检验磁学与电学的对称性，讨论大统一理论。</dd>

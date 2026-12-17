@@ -268,9 +268,9 @@
   \[ \partial_{k}\bigl[(-g)(T^{ik}+t^{ik})\bigr]=0 \]
 </div>
 
-<p>是一条<b>恒等式</b>，不依赖运动方程。这就是“守恒只对物质加引力整体成立”的数学形态：物质的 \(\partial_{k}(-gT^{ik})\) 一般不为零，差额被 \(t^{ik}\) 的散度吃掉。注意它用的是普通散度 \(\partial_{k}\)，不是<span class="term" data-cat="C" data-term="t-vol08-0084" data-block="45" data-start="127" data-end="129" tabindex="0">协变</span>散度；协变的那条是 \(\nabla^{\mu}T_{\mu\nu}=0\)，两者相差联络项，而联络项正好被 \(t^{ik}\) 吸收。\(t^{ik}\) 对称，由 \(\Gamma\) 的二次项组成，<span class="term" data-cat="C" data-term="t-vol08-0030" data-block="45" data-start="232" data-end="234" tabindex="0">量纲</span>与 \(T^{ik}\) 相同。</p>
+<p>若把 \(t^{ik}\) 定义成从超势扣去物质项的余项，其普通散度为零来自超势的反对称性。把它进一步认作由联络二次项写成的标准 Landau–Lifshitz 赝张量，并与物质能动张量并列时，要用场方程（此处取 \(\Lambda=0\)，或把 \(\Lambda\) 归入有效源）。这里是普通散度，不是物质能动张量的协变散度。</p>
 
-<p>“换坐标就变”必须说清楚。后面要算的 \(-2.28\times10^{41}\ \mathrm J\) 只在“弱<span class="term" data-cat="C" data-term="t-vol08-0016" data-block="46" data-start="57" data-end="58" tabindex="0">场</span>加渐近笛卡尔坐标”下成立。把径向坐标改成 \(r'=\lambda r\)，同一个物理点上的密度读数按 \(\lambda^{-2}\) 变，球内<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="46" data-start="131" data-end="133" tabindex="0">积分</span>按 \(\lambda\) 变；\(\lambda=2\) 时“场能”就是两倍。这不是物理被改变了，而是记账单位被改变了。凡引用“引力场能量”，必须同时说明坐标与渐近条件——这正是“赝”字的全部含义。反过来，ADM <span class="term" data-cat="C" data-term="t-vol08-0021" data-block="46" data-start="241" data-end="243" tabindex="0">质量</span>在固定的渐近条件下是确定的，所以“总能量”可以谈，“能量密度分布”不可以。</p>
+<p>这里只保持物理模型不变，重标径向坐标 \(r'=\lambda r\)。把坐标导数直接平方会得到原值的 \(\lambda^{-2}\)；若再用未经换元的体积元，会得到错误的积分。完整梯度范数与正确的体积测度给出的牛顿束缚能 \(W\) 不因改坐标而变。这不是 Landau–Lifshitz 赝张量的变换律。渐近平直时空的 ADM 量另有定义，依赖于正确的渐近条件。</p>
 
 <figure class="lab" id="fig-pseudo">
   <div class="lab-head"><span class="fig-no">图 3-03</span><h3>同一团物质，换个<span class="term" data-cat="C" data-term="t-vol08-0187" data-block="47" data-start="8" data-end="12" tabindex="0">坐标尺度</span>，只看导数分量会读出不同的数</h3></div>
@@ -307,7 +307,7 @@
       <text class="lbl" x="535" y="288">2.5</text>
       <text class="lbl" x="654" y="288">3</text>
       <text class="lbl" x="662" y="292">r / R</text>
-      <text class="lbl" x="84" y="60">−t⁰⁰（归一，对数轴）</text>
+      <text class="lbl" x="84" y="60">坐标导数平方代理量（归一 · 对数）</text>
       <path class="ghost" style="stroke:var(--warm);stroke-dasharray:5 4" d="M80.0 76.8 L89.7 83.6 L99.3 90.0 L109.0 96.0 L118.7 101.7 L128.3 107.1 L138.0 112.2 L147.7 117.1 L157.3 121.8 L167.0 126.3 L176.7 130.6 L186.3 134.7 L196.0 138.7 L205.7 142.5 L215.3 146.2 L225.0 149.8 L234.7 153.2 L244.3 156.6 L254.0 159.8 L263.7 163.0 L273.3 166.0 L283.0 169.0 L292.7 171.8 L302.3 174.7 L312.0 177.4 L321.7 180.1 L331.3 182.7 L341.0 185.2 L350.7 187.7 L360.3 190.1 L370.0 192.5 L379.7 194.8 L389.3 197.0 L399.0 199.2 L408.7 201.4 L418.3 203.5 L428.0 205.6 L437.7 207.7 L447.3 209.7 L457.0 211.6 L466.7 213.6 L476.3 215.5 L486.0 217.3 L495.7 219.2 L505.3 221.0 L515.0 222.7 L524.7 224.5 L534.3 226.2 L544.0 227.9 L553.7 229.5 L563.3 231.2 L573.0 232.8 L582.7 234.3 L592.3 235.9 L602.0 237.4 L611.7 239.0 L621.3 240.4 L631.0 241.9 L640.7 243.4 L650.3 244.8 L660.0 246.2"/>
       <path class="curve" d="M80.0 98.2 L89.7 105.0 L99.3 111.3 L109.0 117.3 L118.7 123.0 L128.3 128.4 L138.0 133.6 L147.7 138.5 L157.3 143.1 L167.0 147.6 L176.7 151.9 L186.3 156.1 L196.0 160.0 L205.7 163.9 L215.3 167.5 L225.0 171.1 L234.7 174.6 L244.3 177.9 L254.0 181.1 L263.7 184.3 L273.3 187.3 L283.0 190.3 L292.7 193.2 L302.3 196.0 L312.0 198.7 L321.7 201.4 L331.3 204.0 L341.0 206.5 L350.7 209.0 L360.3 211.4 L370.0 213.8 L379.7 216.1 L389.3 218.4 L399.0 220.6 L408.7 222.8 L418.3 224.9 L428.0 227.0 L437.7 229.0 L447.3 231.0 L457.0 233.0 L466.7 234.9 L476.3 236.8 L486.0 238.7 L495.7 240.5 L505.3 242.3 L515.0 244.1 L524.7 245.8 L534.3 247.5 L544.0 249.2 L553.7 250.9 L563.3 252.5 L573.0 254.1 L582.7 255.7 L592.3 257.2 L602.0 258.8 L611.7 260.3 L621.3 261.8 L631.0 263.3 L640.7 264.7 L650.3 266.1 L660.0 267.6"/>
       <line class="grid" x1="176.7" y1="270" x2="176.7" y2="130.6" style="stroke-dasharray:3 3"/>
@@ -405,7 +405,7 @@
 <div class="ex">
   <p class="q"><span class="n">1</span><span class="tag">基础</span><span>从 \(\delta\sqrt{-g}=-\tfrac12\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}\) 与 \(\delta R=R_{\mu\nu}\delta g^{\mu\nu}+\nabla_{\lambda}v^{\lambda}\) 出发，把 \(\delta S_{g}\) 写成“体项加<span class="term" data-cat="C" data-term="t-vol08-0049" data-block="65" data-start="172" data-end="175" tabindex="0">边界项</span>”，并说明体项为何给出 \(G_{\mu\nu}\)。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
-    <p>\(\delta(R\sqrt{-g})=\sqrt{-g}\,\delta R+R\,\delta\sqrt{-g}=\sqrt{-g}\bigl(R_{\mu\nu}\delta g^{\mu\nu}+\nabla_{\lambda}v^{\lambda}\bigr)-\tfrac12\sqrt{-g}\,R\,g_{\mu\nu}\delta g^{\mu\nu}=\sqrt{-g}\,G_{\mu\nu}\delta g^{\mu\nu}+\sqrt{-g}\,\nabla_{\lambda}v^{\lambda}\)。第二项是散度，写成 \(\partial_{\lambda}(\sqrt{-g}v^{\lambda})\)，<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="66" data-start="322" data-end="324" tabindex="0">积分</span>后用 Gauss 定理变成 \(\oint n_{\lambda}v^{\lambda}\sqrt{h}\,\mathrm d^{3}x\)。</p>
+    <p>\(\delta(R\sqrt{-g})=\sqrt{-g}\,\delta R+R\,\delta\sqrt{-g}=\sqrt{-g}\bigl(R_{\mu\nu}\delta g^{\mu\nu}+\nabla_{\lambda}v^{\lambda}\bigr)-\tfrac12\sqrt{-g}\,R\,g_{\mu\nu}\delta g^{\mu\nu}=\sqrt{-g}\,G_{\mu\nu}\delta g^{\mu\nu}+\sqrt{-g}\,\nabla_{\lambda}v^{\lambda}\)。第二项是散度，写成 \(\partial_{\lambda}(\sqrt{-g}v^{\lambda})\)，<span class="term" data-cat="C" data-term="t-vol08-0023" data-block="66" data-start="322" data-end="324" tabindex="0">积分</span>后用 Gauss 定理变成 \(\oint \epsilon n_{\lambda}v^{\lambda}\sqrt{|h|}\,\mathrm d^{3}x\)，这里沿用正文约定 \(\epsilon=n\cdot n\)。</p>
     <p>体项里 \(\delta g^{\mu\nu}\) 在内部任意，要让 \(\delta S=0\) 对一切<span class="term" data-cat="C" data-term="t-vol08-0004" data-block="67" data-start="53" data-end="55" tabindex="0">变分</span>成立，系数必须为零，于是 \(G_{\mu\nu}\propto T_{\mu\nu}\)。\(G_{\mu\nu}\) 不是新定义，就是 \(R_{\mu\nu}-\tfrac12Rg_{\mu\nu}\)。</p>
   </div></details>
 </div>
@@ -699,7 +699,7 @@
 <summary><span class="gloss-entry-name">拉格朗日密度</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">单位体积、单位时间里存的那份拉格朗日量。把它在整片空间和时间上加起来，就是作用量。</dd>
+<dt>这是什么</dt><dd class="gloss-what">在给定时刻每单位空间体积的拉格朗日量；对空间与时间积分得到作用量，不是拉格朗日量再除以时间。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写场的作用量，变分后得到场方程。</dd>
@@ -1010,7 +1010,7 @@
 <summary><span class="gloss-entry-name">边界项</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">分部积分后留在区域边界上的那一项。变分在边界固定为零时，它就消失。</dd>
+<dt>这是什么</dt><dd class="gloss-what">分部积分后留下的边界项。一阶标量理论固定边界场值常已足够；爱因斯坦–希尔伯特作用量仅固定诱导度规时仍需 GHY 项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断场方程是否只由内部决定，处理引力理论的边界修正。</dd>
@@ -1165,7 +1165,7 @@
 <summary><span class="gloss-entry-name">引力势</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">单位质量在引力场里具有的势能，取无穷远为零。它的梯度给出引力加速度。</dd>
+<dt>这是什么</dt><dd class="gloss-what">弱场、慢运动极限常用的引力势；试验粒子的坐标加速度在牛顿极限是 −∇Φ。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">算引力红移、卫星轨道和逃逸速度。</dd>
@@ -1256,7 +1256,7 @@
 <summary><span class="gloss-entry-name">坐标尺度</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">坐标刻度的疏密。同一团物质，换一套坐标刻度，局部能量读数会变。</dd>
+<dt>这是什么</dt><dd class="gloss-what">坐标尺度重标会改变张量分量和某些赝张量记账；固定观察者测得的局部标量不因换坐标改变。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">提醒别把坐标读数直接当成物理测量。</dd>

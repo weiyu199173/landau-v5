@@ -90,7 +90,7 @@
   \[ \int f(x)\,\delta_\epsilon(x-a)\,\mathrm dx=f(a)+\frac{\epsilon^2}{2}f''(a)+\cdots, \]
 </div>
 
-<p>偶数阶项留下，奇数阶项因核对称而消掉。系数 \(\epsilon^2/2\) 对应二阶矩为 \(\epsilon^2\) 的高斯核；矩形核 \(1/(2\epsilon)\) 的二阶矩是 \(\epsilon^2/3\)，系数相应换成 \(\epsilon^2/6\)。算例 9.1 会拿它核对一个具体数。</p>
+<p>对中心对称且具有有限二阶矩的核，一阶项消掉，次项由二阶矩决定。柯西核二阶矩发散，不能套用这条展开。系数 \(\epsilon^2/2\) 对应二阶矩为 \(\epsilon^2\) 的高斯核；矩形核 \(1/(2\epsilon)\) 的二阶矩是 \(\epsilon^2/3\)，系数相应换成 \(\epsilon^2/6\)。算例 9.1 会拿它核对一个具体数。</p>
 
 <p><b>缩放。</b>对 \(a\ne0\)，</p>
 
@@ -192,7 +192,7 @@
 
 <p>则 \(y=h*f\) 满足 \(L[y]=f\)。理由一行：\(L[h*f]=(Lh)*f=\delta*f=f\)。第一步用了线性与时不变，第二步用了<span class="term" data-cat="C" data-term="t-vol04-0114" data-block="41" data-start="77" data-end="79" tabindex="0">卷积</span>的<span class="term" data-cat="C" data-term="t-vol04-0010" data-block="41" data-start="80" data-end="83" tabindex="0">单位元</span>性质。解任意输入的微分方程，从此降成“解一次冲激响应，再做一次卷积”。频域里更省事：\(\hat y=\hat h\hat f\)，输出<span class="term" data-cat="C" data-term="t-vol04-0100" data-block="41" data-start="151" data-end="153" tabindex="0">频谱</span>等于<span class="term" data-cat="C" data-term="t-vol04-0129" data-block="41" data-start="155" data-end="159" tabindex="0">传递函数</span>乘输入频谱。</p>
 
-<p><b>RC 电路。</b>取 \(L=\dfrac{\mathrm d}{\mathrm dt}+\dfrac{1}{RC}\)。解 \(h'+\frac{1}{RC}h=\delta\)：\(t\gt0\) 时方程齐次，\(h=A\mathrm e^{-t/RC}\)；在 \(t=0\) 两侧积分，\(\int_{0^-}^{0^+}h'\,\mathrm dt=h(0^+)=1\)（右端 δ 的贡献），故 \(A=1\)，</p>
+<p><b>RC 电路。</b>取 \(L=\dfrac{\mathrm d}{\mathrm dt}+\dfrac{1}{RC}\)。解 \(h'+\frac{1}{RC}h=\delta\)：\(t\gt0\) 时方程齐次，\(h=A\mathrm e^{-t/RC}\)；在 \(t=0\) 两侧积分，\(\int_{0^-}^{0^+}h'\,\mathrm dt=h(0^+)=1\)（右端 δ 的贡献），故 \(A=1\)。这里 δ 是方程右侧的单位冲激；若输入定义为 RC 低通的端口电压，冲激响应须把下列响应再乘 \(1/(RC)\)：</p>
 
 <div class="eq" id="eq-4-2-9-15">
   \[ h(t)=\mathrm e^{-t/RC}\quad(t\gt0). \]
@@ -268,7 +268,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>分段：</b>\((f*g)(t)=\int_0^1\mathrm e^{-(t-\tau)}\mathbf 1_{[0,\infty)}(t-\tau)\,\mathrm d\tau\)，被积函数要求 \(\tau\lt t\)。</p>
     <p><b>\(0\lt t\lt1\)：</b>\(\int_0^{t}\mathrm e^{-(t-\tau)}\mathrm d\tau=\mathrm e^{-t}(\mathrm e^{t}-1)=1-\mathrm e^{-t}\)。</p>
-    <p><b>\(t\gt1\)：</b>\(\int_0^{1}\mathrm e^{-(t-\tau)}\mathrm d\tau=\mathrm e^{-t}(\mathrm e-1)=(1-\mathrm e^{-1})\mathrm e^{-t}\)。</p>
+    <p><b>\(t\gt1\)：</b>\(\int_0^{1}\mathrm e^{-(t-\tau)}\mathrm d\tau=\mathrm e^{-t}(\mathrm e-1)=(1-\mathrm e^{-1})\mathrm e^{-(t-1)}\)。</p>
     <p><b>\(t\lt0\)：</b>\(0\)，因果。核对：\(t\to\infty\) 时输出按 \(\mathrm e^{-t}\) 衰减，<span class="term" data-cat="C" data-term="t-vol04-0127" data-block="68" data-start="64" data-end="68" tabindex="0">矩形脉冲</span>的面积 \(1\) 被系统记住后慢慢释放，这正是 RC 电路对矩形脉冲的响应形状。</p>
   </div></details>
 </div>

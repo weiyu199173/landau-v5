@@ -304,7 +304,7 @@
   <p class="q"><span class="n">3</span><span class="tag">反例</span><span>把约束写成 \(f=(x^2+y^2-l^2)^2=0\)（与 \(f=x^2+y^2-l^2=0\) 等价），乘子与原来差多少？约束力变了吗？</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p>梯度 \(\nabla f_{\text{new}}=2(x^2+y^2-l^2)\nabla f_{\text{old}}\)。在<span class="term" data-cat="C" data-term="t-vol03-0022" data-block="72" data-start="66" data-end="69" tabindex="0">约束面</span> \(x^2+y^2=l^2\) 上，\(\nabla f_{\text{new}}=0\)——约束面成了“二重零点”，<span class="term" data-cat="C" data-term="t-vol03-0041" data-block="72" data-start="129" data-end="131" tabindex="0">法向</span>信息丢了。</p>
-    <p>后果：乘子法要求 \(\nabla f\neq0\)（<span class="term" data-cat="C" data-term="t-vol03-0190" data-block="73" data-start="27" data-end="31" tabindex="0">正则约束</span>）。用 \(f^2\) 时方程退化为 \(m\ddot{\mathbf r}=-m\mathbf g\)，没有约束力，粒子直接飞出圆。数学上“等价”，力学上不等价。</p>
+    <p>用平方后的函数，所有允许点的梯度都为零，任何有限乘子都提供不了所需的反力。若还要求粒子保持在圆上，退化的乘子方程通常不相容；若不施加原约束，它才只按真实外力运动、一般离开圆。应使用梯度非退化的原约束函数。</p>
     <p>判据：写约束要保证 \(\nabla f\) 在约束面上不为零。乘<span class="term" data-cat="C" data-term="t-vol03-0091" data-block="74" data-start="33" data-end="35" tabindex="0">常数</span> \(c\) 只让 \(\lambda\to\lambda/c\)，物理力 \(\lambda\nabla f\) 不变；平方会破坏正则性，这是两回事。</p>
   </div></details>
 </div>

@@ -254,10 +254,10 @@
 <p><b>第一，<span class="term" data-cat="C" data-term="t-vol07-0156" data-block="45" data-start="3" data-end="15" tabindex="0">爱因斯坦–希尔伯特作用量</span>。</b>场方程可以由一个<span class="term" data-cat="C" data-term="t-vol07-0104" data-block="45" data-start="24" data-end="27" tabindex="0">作用量</span>变分得到：</p>
 
 <div class="eq" id="eq-7-5-22-12">
-  \[ S_{\rm EH}=\frac{c^{4}}{16\pi G}\int (R+2\Lambda)\sqrt{-g}\,\mathrm d^{4}x. \]
+  \[ S_{\rm EH}=\frac{c^{3}}{16\pi G}\int (R+2\Lambda)\sqrt{-g}\,\mathrm d^{4}x. \]
 </div>
 
-<p>变分 \(g^{\mu\nu}\) 得到体积分项 \((G_{\mu\nu}-\Lambda g_{\mu\nu})\delta g^{\mu\nu}\) 和边界项；固定诱导度规时须加相应边界项才有良好的变分原理。引力作用量前因子 \(c^4/(16\pi G)=1/(2\kappa)\)，这是与物质变分的因子配合，并非迹反转。这里采用与物质项一致的作用量单位；若 \(x^0=ct\) 且作用量用 SI 的 J·s，应整体换成相容的因子。</p>
+<p>变分 \(g^{\mu\nu}\) 得到体积分项 \((G_{\mu\nu}-\Lambda g_{\mu\nu})\delta g^{\mu\nu}\) 和边界项；固定诱导度规时须加相应边界项才有良好的变分原理。这里用 \(x^0=ct\)、\(\mathrm d^4x=\mathrm d(ct)\,\mathrm d^3x\)，故 SI 作用量（J·s）的前因子是 \(c^3/(16\pi G)\)。若把同一积分测度写成 \(\mathrm dt\,\mathrm d^3x\)（仍用 \(x^0=ct\) 的度规分量），前因子相应为 \(c^4/(16\pi G)\)。</p>
 
 <p><b>第二，弯曲时空上的量子场论。</b>对固定背景的标量场，\(\Box_g\phi+m^2\phi=0\)（自然单位）。一般时空没有唯一优先的时间平移，正频分解可依赖观者或状态。Unruh 效应指均匀加速探测器对闵可夫斯基惯性真空有热响应；不是惯性观者测到了加速真空的温度。</p>
 
@@ -896,7 +896,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>
@@ -1236,7 +1236,7 @@
 <summary><span class="gloss-entry-name">作用量</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一条路线的“总代价”；把所有可能路线的作用量比较，取极值的那条就是真实路线。</dd>
+<dt>这是什么</dt><dd class="gloss-what">拉格朗日量沿路径的时间积分（场论中积分拉格朗日密度）。运动方程来自允许变分下一阶变化为零，不一定取最小。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 S=∫L dλ。</dd>
@@ -1251,7 +1251,7 @@
 <summary><span class="gloss-entry-name">边界项</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">变分时只出现在积分边界上的一项；固定边界时它为零，可以扔掉。</dd>
+<dt>这是什么</dt><dd class="gloss-what">分部积分后留在边界的项；是否消失取决于变分及其导数。标量一阶作用量固定场值常已足够，爱因斯坦–希尔伯特作用量仅固定诱导度规仍须配 GHY 项。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">希尔伯特作用量要加边界项。</dd>

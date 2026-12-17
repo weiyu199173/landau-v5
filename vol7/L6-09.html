@@ -263,7 +263,7 @@
   <p class="q"><span class="n">2</span><span class="tag">变形</span><span>对<span class="term" data-cat="C" data-term="t-vol07-0147" data-block="61" data-start="4" data-end="8" tabindex="0">理想流体</span> \(T^{\mu\nu}=(\rho+p)u^{\mu}u^{\nu}-pg^{\mu\nu}\)，在共动系 \(u^{\mu}=(1,0,0,0)\) 展开 \(\nabla_{\mu}T^{\mu\nu}=0\) 的时间分量，说明它给出 \(\dot\rho+3H(\rho+p)=0\)。</span></p>
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>展开：</b>\(\nabla_{\mu}T^{\mu0}=\partial_{\mu}T^{\mu0}+\Gamma^{\mu}{}_{\mu\lambda}T^{\lambda0}+\Gamma^{0}{}_{\mu\lambda}T^{\mu\lambda}\)。</p>
-    <p><b>代入 FRW：</b>\(T^{00}=\rho\)，\(T^{ij}=p\,a^{-2}\delta^{ij}\)；非零<span class="term" data-cat="C" data-term="t-vol07-0091" data-block="63" data-start="57" data-end="59" tabindex="0">联络</span>是 \(\Gamma^{0}{}_{ij}=H a^{2}\delta_{ij}\)、\(\Gamma^{i}{}_{0j}=H\delta^{i}{}_{j}\)，以及 \(\Gamma^{i}{}_{jk}\)（与<span class="term" data-cat="C" data-term="t-vol07-0154" data-block="63" data-start="168" data-end="172" tabindex="0">空间曲率</span>有关，在这一项里抵消）。</p>
+    <p><b>先以空间平直的 FRW 为例：</b>\(T^{00}=\rho\)，\(T^{ij}=p\,a^{-2}\delta^{ij}\)；非零<span class="term" data-cat="C" data-term="t-vol07-0091" data-block="63" data-start="57" data-end="59" tabindex="0">联络</span>是 \(\Gamma^{0}{}_{ij}=H a^{2}\delta_{ij}\)、\(\Gamma^{i}{}_{0j}=H\delta^{i}{}_{j}\)，以及 \(\Gamma^{i}{}_{jk}\)（与<span class="term" data-cat="C" data-term="t-vol07-0154" data-block="63" data-start="168" data-end="172" tabindex="0">空间曲率</span>有关，在这一项里抵消）。</p>
     <p><b>逐项：</b>第一项 \(\partial_{0}T^{00}=\dot\rho\)；第二项里 \(\Gamma^{\mu}{}_{\mu 0}=3H\)（三个空间方向各一份），给 \(3H\rho\)；第三项 \(\Gamma^{0}{}_{ij}T^{ij}=Ha^{2}\delta_{ij}\cdot p a^{-2}\delta^{ij}=3Hp\)。</p>
     <p><b>合并：</b>\(\dot\rho+3H\rho+3Hp=0\)，即 \(\dot\rho+3H(\rho+p)=0\)。物理读法：第一项是<span class="term" data-cat="C" data-term="t-vol07-0126" data-block="65" data-start="66" data-end="68" tabindex="0">密度</span>变化，第二项是体积膨胀（\(3H\)），第三项是<span class="term" data-cat="C" data-term="t-vol07-0138" data-block="65" data-start="92" data-end="94" tabindex="0">压强</span>做的功。\(p=0\) 时只剩前两项，积分得 \(\rho\propto a^{-3}\)。</p>
   </div></details>
@@ -274,7 +274,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>缩并：</b>\(G_{\mu\nu}=0\) 两边乘 \(g^{\mu\nu}\)，得 \(G=g^{\mu\nu}G_{\mu\nu}=R-2R=-R=0\)，故 \(R=0\)。</p>
     <p><b>代回：</b>\(G_{\mu\nu}=R_{\mu\nu}-\tfrac12Rg_{\mu\nu}=R_{\mu\nu}-0=0\)，所以 \(R_{\mu\nu}=0\)。两者不能同时“\(G=0\) 而 \(R_{\mu\nu}\ne0\)”。</p>
-    <p><b>用比安基看：</b>\(\nabla^{\mu}G_{\mu\nu}=0\) 自动成立，与 \(G_{\mu\nu}=0\) 一致；若同时 \(T_{\mu\nu}=0\)，<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="69" data-start="83" data-end="86" tabindex="0">场方程</span>满足。想描述“真空但<span class="term" data-cat="P" data-term="t-vol07-0119" data-block="69" data-start="96" data-end="98" tabindex="0">里奇</span>非零”，只能靠<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="69" data-start="105" data-end="107" tabindex="0">外尔</span>部分——而外尔不进入里奇，也不进入 \(G\)。这正是<span class="term" data-cat="C" data-term="t-vol07-0049" data-block="69" data-start="134" data-end="137" tabindex="0">引力波</span>能在真空传播的原因。</p>
+    <p><b>用比安基看：</b>\(\nabla^{\mu}G_{\mu\nu}=0\) 自动成立，与 \(G_{\mu\nu}=0\) 一致；若同时 \(T_{\mu\nu}=0\)，<span class="term" data-cat="T" data-term="t-vol07-0047" data-block="69" data-start="83" data-end="86" tabindex="0">场方程</span>满足。在 Λ=0 的真空中，“<span class="term" data-cat="P" data-term="t-vol07-0119" data-block="69" data-start="96" data-end="98" tabindex="0">里奇</span>为零”并不排除<span class="term" data-cat="P" data-term="t-vol07-0133" data-block="69" data-start="105" data-end="107" tabindex="0">外尔</span>曲率非零：它不进入里奇，也不进入 \(G\)。这正是<span class="term" data-cat="C" data-term="t-vol07-0049" data-block="69" data-start="134" data-end="137" tabindex="0">引力波</span>能在真空传播的原因。若保留 Λ，则真空里奇可为 Rμν=−Λgμν，来源是 Λ，不是外尔张量。</p>
   </div></details>
 </div>
 
@@ -946,7 +946,7 @@
 <summary><span class="gloss-entry-name">真空</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">没有物质的地方，能动张量为零；真空中里奇张量为零，但曲率不一定为零。</dd>
+<dt>这是什么</dt><dd class="gloss-what">真空取 Tμν=0。Λ=0 的爱因斯坦真空中 Ricci=0，但外尔可非零；本卷约定 Λ≠0 时真空 Ricci=−Λg。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">史瓦西时空外面是真空。</dd>
@@ -1103,7 +1103,7 @@
 <summary><span class="gloss-entry-name">标度因子</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">a(t)，描述宇宙整体被放大或缩小的倍数；今天取 1。</dd>
+<dt>这是什么</dt><dd class="gloss-what">FLRW 同一宇宙时刻切片上，共动点之间的固有距离正比于 a(t)；今天常用相对归一 a₀=1。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写 ds²=dt²-a²(t)dx²。</dd>
@@ -1246,10 +1246,10 @@
 <summary><span class="gloss-entry-name">加速膨胀</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">膨胀速度的变化率为正，宇宙越胀越快；1998 年由超新星观测发现。</dd>
+<dt>这是什么</dt><dd class="gloss-what">膨胀时尺度因子的二阶时间导数为正；不等于哈勃参数 H 增大。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when">1998 年</dd>
-<dt>用在哪里</dt><dd class="gloss-where">加速膨胀需要暗能量。</dd>
+<dt>用在哪里</dt><dd class="gloss-where">按 FLRW 加速度方程，由总有效的 ρ+3p/c² 判断；正宇宙学常数是造成加速的一种方式。</dd>
 </dl>
 <p class="gloss-source-line"><b>出处</b><span class="gloss-source is-pending">来源待考</span></p>
 <p class="gloss-occ-title">本页出现</p><ul class="gloss-occ-list">

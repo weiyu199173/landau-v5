@@ -396,7 +396,7 @@
 <summary><span class="gloss-entry-name">Sturm–Liouville</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一套统一说法：把各种二阶方程都写成“先求导再乘权”的样子，于是那些特殊数全是实数，对应的波形两两正好相抵，可以一次证完。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自伴边界条件下，Sturm–Liouville 算子可写成带正权的二阶标准形。满足相应正则性时，本征值为实数，不同本征值对应的本征函数在该权重下正交；微分表达式的形式本身并不保证这些结论。</dd>
 <dt>谁提出</dt><dd class="gloss-who">施图姆（Sturm）与刘维尔（Liouville）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">统一处理正弦、Legendre、Bessel 的展开；判断边界条件能不能用。</dd>
@@ -410,7 +410,7 @@
 <summary><span class="gloss-entry-name">正交性</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">两个函数相乘后在一个周期上积分为零。不同频率的正弦、余弦彼此都正交。</dd>
+<dt>这是什么</dt><dd class="gloss-what">两个函数在指定的内积下内积为零，就称正交。复函数通常需要对其中一个取共轭，带权问题还要乘权函数；不同整数频率的三角函数在整周期积分下是常见例子。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">求傅里叶系数；把函数看成无穷维向量。</dd>
@@ -586,7 +586,7 @@
 <summary><span class="gloss-entry-name">拉普拉斯算子</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一个“看这里比周围平均高还是低”的测量器。它等于零，说明这一点的值正好是邻居的平均值。</dd>
+<dt>这是什么</dt><dd class="gloss-what">拉普拉斯算子是各坐标方向二阶导数的和；它刻画邻域平均与中心值之差的首个二阶项。若一个函数在邻域处处满足 Δu=0，它才在该邻域内具有精确的平均值性质；仅一点 Δu=0 不够。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">写静电势方程；检查一个函数是不是调和函数。</dd>
@@ -722,7 +722,7 @@
 <summary><span class="gloss-entry-name">平方可积</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">函数平方以后在整个区间上积分得到有限数。物理上就是“总概率能算成一个正常数”。</dd>
+<dt>这是什么</dt><dd class="gloss-what">若 ∫|f(x)|² dx 有限，称函数平方可积。复波函数应积分模平方，不是直接积分 f²；归一化后总概率为 1。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断波函数能不能用；筛掉会爆掉的解。</dd>

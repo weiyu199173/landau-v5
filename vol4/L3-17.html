@@ -63,13 +63,13 @@
 <p>把一般形式写出来。二阶线性方程总有</p>
 
 <div class="eq" id="eq-4-3-17-01">
-  \[ a_2(x)\,y''+a_1(x)\,y'+a_0(x)\,y=\lambda y,\qquad a_2\gt0. \]
+  \[ a_2(x)\,y''+a_1(x)\,y'+a_0(x)\,y=\lambda_{\rm old} y,\qquad a_2\gt0. \]
 </div>
 
 <p>除以 \(a_2\)，再乘一个待定的正因子 \(p(x)\)：</p>
 
 <div class="eq" id="eq-4-3-17-02">
-  \[ p\,y''+\frac{p\,a_1}{a_2}\,y'+\frac{p\,a_0}{a_2}\,y=\lambda\frac{p}{a_2}\,y. \]
+  \[ p\,y''+\frac{p\,a_1}{a_2}\,y'+\frac{p\,a_0}{a_2}\,y=\lambda_{\rm old}\frac{p}{a_2}\,y. \]
 </div>
 
 <p>要让前两项合成 \((py')'=py''+p'y'\)，只需 \(p'/p=a_1/a_2\)。这是一个<span class="term" data-cat="C" data-term="t-vol04-0240" data-block="13" data-start="53" data-end="56" tabindex="0">可分离</span>的一阶方程，解是</p>
@@ -78,7 +78,7 @@
   \[ p(x)=\exp\int\frac{a_1(x)}{a_2(x)}\,\mathrm dx\gt0. \]
 </div>
 
-<p>这一步在常微分方程里叫<span class="term" data-cat="C" data-term="t-vol04-0241" data-block="14" data-start="11" data-end="15" tabindex="0">积分因子</span>。用上它，方程变成 \((py')'+p(a_0/a_2)y=\lambda(p/a_2)y\)。两边乘 \(-1\)，并把原方程的本征参数记为 \(\lambda_{\mathrm{old}}\)，定义新的 \(\lambda=-\lambda_{\mathrm{old}}\) 和系数</p>
+<p>这一步在常微分方程里叫<span class="term" data-cat="C" data-term="t-vol04-0241" data-block="14" data-start="11" data-end="15" tabindex="0">积分因子</span>。用上它，方程变成 \((py')'+p(a_0/a_2)y=\lambda_{\rm old}(p/a_2)y\)。两边乘 \(-1\)，并把原方程的本征参数记为 \(\lambda_{\mathrm{old}}\)，定义新的 \(\lambda=-\lambda_{\mathrm{old}}\) 和系数</p>
 
 <div class="eq" id="eq-4-3-17-04"><span class="no">(4.3.18)</span>
   \[ -\bigl(py'\bigr)'+qy=\lambda wy,\qquad q=-\frac{p\,a_0}{a_2},\quad w=\frac{p}{a_2}\gt0. \]
@@ -317,7 +317,7 @@
     <p><b>正交：</b>对 \(n\ne m\)，积化和差给 \(\frac12\int_0^L\bigl[\cos\frac{(n-m)\pi x}{L}-\cos\frac{(n+m)\pi x}{L}\bigr]\mathrm dx\)。两项在 \([0,L]\) 上都积了整数个完整周期，各自的积分为零，故整体为零。</p>
     <p><b>范数：</b>\(n=m\) 时第一项变成 \(\cos0=1\)，积分给 \(L/2\)；第二项仍积一个整周期，为零。所以 \(\int_0^L\sin^2=L/2\)。</p>
     <p><b>Rayleigh：</b>\(y_n'=(n\pi/L)\cos(n\pi x/L)\)，\(\int y_n'^2=(n\pi/L)^2L/2\)，除以 \(\int y_n^2=L/2\)，得 \(\lambda_n=n^2\pi^2/L^2\)，与直接解 \(-y''=\lambda y\) 一致。</p>
-    <p><b>要点：</b>Rayleigh 商对<span class="term" data-cat="C" data-term="t-vol04-0103" data-block="84" data-start="14" data-end="18" tabindex="0">本征函数</span>取精确值，对试探函数给上界，这是第 22 课<span class="term" data-cat="C" data-term="t-vol04-0250" data-block="84" data-start="40" data-end="42" tabindex="0">变分</span>原理的入口。</p>
+    <p><b>要点：</b>Rayleigh 商对<span class="term" data-cat="C" data-term="t-vol04-0103" data-block="84" data-start="14" data-end="18" tabindex="0">本征函数</span>取精确值，对任一满足边界域要求的非零试探函数给最低本征值的上界；第 n 个值要另用正交约束或极小极大原理。这是第 22 课<span class="term" data-cat="C" data-term="t-vol04-0250" data-block="84" data-start="40" data-end="42" tabindex="0">变分</span>原理的入口。</p>
   </div></details>
 </div>
 
@@ -337,7 +337,7 @@
   <details class="sol"><summary>看解答</summary><div class="a">
     <p><b>方程：</b>\(-y''-k^2y=\lambda y\)，即 \(y''+(\lambda+k^2)y=0\)。Dirichlet 给 \(\lambda+k^2=(n\pi/L)^2\)，故 \(\lambda_n=(n\pi/L)^2-k^2\)。</p>
     <p><b>负值条件：</b>当 \(kL\gt\pi\)，最小的 \(\lambda_1\) 已经小于零。取 \(L=1\)、\(k=4\)：\(\lambda_1=\pi^2-16=9.8696-16=-6.130\)。</p>
-    <p><b>时间行为：</b>若这是<span class="term" data-cat="C" data-term="t-vol04-0169" data-block="94" data-start="8" data-end="11" tabindex="0">热方程</span>的空间部分，时间因子是 \(\mathrm e^{-\alpha\lambda_1t}=\mathrm e^{+6.13\alpha t}\)，解指数增长。物理上是内部强反应项或负扩散导致的不稳定；数学上完全合法，因为 \(q\lt0\) 推翻了非负性的前提。</p>
+    <p><b>时间行为：</b>若这是<span class="term" data-cat="C" data-term="t-vol04-0169" data-block="94" data-start="8" data-end="11" tabindex="0">热方程</span>的空间部分，时间因子是 \(\mathrm e^{-\alpha\lambda_1t}=\mathrm e^{+6.13\alpha t}\)，解指数增长。在本例是势项对应的增长反应与正扩散竞争，并非把扩散系数取为负；数学上完全合法，因为 \(q\lt0\) 推翻了非负性的前提。</p>
     <p><b>要点：</b>SL 定理保证“实、正交、离散”，不保证非负。把前提写清楚，比记住结论更重要。</p>
   </div></details>
 </div>
@@ -412,7 +412,7 @@
 <summary><span class="gloss-entry-name">正交性</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">两个函数相乘后在一个周期上积分为零。不同频率的正弦、余弦彼此都正交。</dd>
+<dt>这是什么</dt><dd class="gloss-what">两个函数在指定的内积下内积为零，就称正交。复函数通常需要对其中一个取共轭，带权问题还要乘权函数；不同整数频率的三角函数在整周期积分下是常见例子。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">求傅里叶系数；把函数看成无穷维向量。</dd>
@@ -429,7 +429,7 @@
 <summary><span class="gloss-entry-name">Sturm–Liouville</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一套统一说法：把各种二阶方程都写成“先求导再乘权”的样子，于是那些特殊数全是实数，对应的波形两两正好相抵，可以一次证完。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自伴边界条件下，Sturm–Liouville 算子可写成带正权的二阶标准形。满足相应正则性时，本征值为实数，不同本征值对应的本征函数在该权重下正交；微分表达式的形式本身并不保证这些结论。</dd>
 <dt>谁提出</dt><dd class="gloss-who">施图姆（Sturm）与刘维尔（Liouville）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">统一处理正弦、Legendre、Bessel 的展开；判断边界条件能不能用。</dd>
@@ -616,7 +616,7 @@
 <summary><span class="gloss-entry-name">Rayleigh 恒等式</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">把那些特殊数写成一个能量比的等式。它只说大小，不说明它们一定是实数。</dd>
+<dt>这是什么</dt><dd class="gloss-what">对自伴边界下的 Sturm–Liouville 本征函数，把方程乘上共轭再分部积分，得到含边界贡献的 Rayleigh 恒等式。对实系数和正权 w，分子为实、分母严格为正，因此本征值为实。</dd>
 <dt>谁提出</dt><dd class="gloss-who">瑞利（Rayleigh）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">证明特殊数不会为负；估能量怎么分配。</dd>
@@ -700,7 +700,7 @@
 <summary><span class="gloss-entry-name">Rayleigh 商</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一个分数：分子是斜率平方的总和，分母是函数本身平方的总和。用它估特殊数的值。</dd>
+<dt>这是什么</dt><dd class="gloss-what">把算子的二次型与函数的带权模方作比。最简单的 Dirichlet 问题分子是斜率平方积分；一般还包含势项、权重及必要的 Robin 边界项。</dd>
 <dt>谁提出</dt><dd class="gloss-who">瑞利（Rayleigh）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">估算最低的振动频率；用试探函数给答案一个上界。</dd>
@@ -732,7 +732,7 @@
 <summary><span class="gloss-entry-name">平方可积</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">函数平方以后在整个区间上积分得到有限数。物理上就是“总概率能算成一个正常数”。</dd>
+<dt>这是什么</dt><dd class="gloss-what">若 ∫|f(x)|² dx 有限，称函数平方可积。复波函数应积分模平方，不是直接积分 f²；归一化后总概率为 1。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断波函数能不能用；筛掉会爆掉的解。</dd>
@@ -747,7 +747,7 @@
 <summary><span class="gloss-entry-name">自然边界条件</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">在端点只要求解有界、不发散，不硬加具体数值，让方程自己挑答案。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自然边界条件来自分部积分后的端点变分项。例如端点位置 x 固定而 y 的值自由，常得到 F_{y′}=0；它不是单纯要求解保持有界。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">处理端点上的奇性；避免把合法的多项式解删掉。</dd>
@@ -833,7 +833,7 @@
 <summary><span class="gloss-entry-name">采样定理</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">只要每秒取的样比信号最高频率的两倍还多，就能用这些样把原来的连续信号完整还原。</dd>
+<dt>这是什么</dt><dd class="gloss-what">理想的等间隔采样中，若信号严格带限、采样率高于最高频率的两倍，并拥有完整的无限采样序列，就可用 sinc 插值精确重建。有限片段或量化样本不保证在任意时间精确重建。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">定 CD、电话的采样率；设计数据采集卡。</dd>

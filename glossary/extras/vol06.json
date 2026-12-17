@@ -674,7 +674,7 @@
    "origin": "麦克斯韦引入 D，使方程只数自由电荷。",
    "history": "19世纪介质电学把束缚电荷并入 D，使方程只数自由电荷。",
    "misconception": "D 的通量只由自由电荷决定，束缚电荷不计入其中。",
-   "further": "延伸到界面上 D 法向连续的条件。",
+   "further": "界面法向 D 的跳变由自由面电荷决定；高斯制为 (D₂−D₁)·n=4πσ_free。没有自由面电荷时才连续。",
    "sources": [
     "Jackson, J. D. Classical Electrodynamics, 3rd ed., Ch. 4"
    ],
@@ -1294,7 +1294,7 @@
    "term": "涡旋电场",
    "origin": "法拉第感应实验里绕磁力线闭合的电场线被称为涡旋。",
    "history": "麦克斯韦把感应电动势写成电场的环量。",
-   "misconception": "它不由电荷发出，力线闭合，沿闭合路径做功不为零。",
+   "misconception": "旋度非零只说明存在某些闭路的环量非零；叠加无旋场后电场线也未必闭合。",
    "further": "延伸到法拉第定律的微分形式与电磁波。",
    "sources": [
     "Faraday, M. 1832. Experimental Researches in Electricity. Philosophical Transactions 122: 125–162.",
@@ -1427,7 +1427,7 @@
    "term": "单连通",
    "origin": "拓扑学概念，指区域中任一闭曲线都能缩成一点。",
    "history": "庞加莱用基本群刻画区域的洞，单连通即基本群平凡。",
-   "misconception": "有洞的区域不是单连通，矢势只能在局部单值定义。",
+   "misconception": "单连通足以把无旋的一形式全局写成梯度，却不能单独保证闭的二形式全局有矢势。R³ 去掉原点仍单连通，包住原点的球面可提供二阶拓扑障碍。",
    "further": "延伸到 A–B 效应与拓扑相位。",
    "sources": [
     "Griffiths, D. J. 2017. Introduction to Electrodynamics, 4th ed. Cambridge University Press, Ch. 10",
@@ -1600,7 +1600,7 @@
    "term": "电流线",
    "origin": "仿磁力线画出的电流方向曲线。",
    "history": "稳恒时电流线闭合的图像，促使麦克斯韦补上位移电流。",
-   "misconception": "稳恒时电流线闭合，充电时终止于极板，故安培定律需修正。",
+   "misconception": "稳恒意味着电流无散，而不是一般空间中每条线必闭合。充电极板可积累电荷，传导电流与位移电流的和才连续。",
    "further": "延伸到连续性方程与电荷堆积。",
    "sources": [
     "Griffiths, D. J. 2017. Introduction to Electrodynamics, 4th ed. Cambridge University Press, Ch. 7"
@@ -2492,7 +2492,7 @@
    "term": "驻波",
    "origin": "驻波由两列反向传播的相干波叠加形成。",
    "history": "赫兹1888年用驻波测出电磁波的波长。",
-   "misconception": "驻波不传播净能量，但局部能量在动能与势能间来回交换。",
+   "misconception": "理想等幅反向电磁驻波的时间平均净能流为零，但瞬时坡印廷矢量一般可非零；场能在电与磁两部分及相邻位置之间交换，不叫质点动能和势能。",
    "further": "延伸到波节波腹、谐振腔模式、驻波比与激光腔纵模间隔。",
    "sources": [
     "Landau & Lifshitz, The Classical Theory of Fields, 4th ed., Ch. 3–9",
@@ -2505,7 +2505,7 @@
    "term": "反射系数",
    "origin": "反射系数源于菲涅耳对界面反射与折射的振幅计算。",
    "history": "菲涅耳1823年导出振幅的反射与折射公式。",
-   "misconception": "反射系数是能量比，不是振幅比；振幅反射率要开平方。",
+   "misconception": "“反射系数”有时指振幅系数 r，也有文献用它指功率比 R。反射回同一均匀介质的常见情形有 R=|r|²；比较跨介质的传输还须计入能流归一化。",
    "further": "延伸到菲涅耳公式、增透膜、布儒斯特角与全反射。",
    "sources": [
     "Griffiths, D. J. Introduction to Electrodynamics, 4th ed., Ch. 1–11",
@@ -2603,7 +2603,7 @@
    "term": "规范不变性",
    "origin": "规范不变性指物理预言不随规范选择改变。",
    "history": "19世纪势的任意性被发现，20世纪量子理论把它提升为原理。",
-   "misconception": "它不是“随便取值都行”的许可，固定规范就会破坏它。",
+   "misconception": "固定规范限制势的表示及剩余的冗余，不改变 E、B 等规范不变量。",
    "further": "延伸到电荷守恒、沃德恒等式、量子反常与规范理论的自洽性。",
    "sources": [
     "Jackson, J. D. Classical Electrodynamics, 3rd ed., Ch. 1–9",
@@ -3231,7 +3231,7 @@
    "term": "李纳–维谢尔场",
    "origin": "李纳1898年与维谢尔1900年各自给出运动电荷的精确场。",
    "history": "20世纪把两人的结果写成协变形式，辐射场与自场被分开。",
-   "misconception": "它不是毕奥–萨伐尔定律的高速修正，而是精确解，低速才退化。",
+   "misconception": "这是运动点电荷的经典延迟解。低速本身不够恢复稳恒毕奥–萨伐尔律；还要使用稳恒源或忽略相关推迟及辐射项的准静态条件。",
    "further": "延伸到辐射场、同步辐射与相对论束流。",
    "sources": [
     "Liénard, A. 1898. Champ électrique et magnétique produit par une charge électrique... L'Éclairage Électrique 16: 5–14.",
@@ -3503,7 +3503,7 @@
    "term": "李纳–维谢尔势",
    "origin": "李纳1898年与维谢尔1900年导出运动电荷的推迟势。",
    "history": "20世纪把两人的结果写成四维势的协变形式。",
-   "misconception": "推迟时刻不是源发出场的时刻，而是到达时刻减去r/c。",
+   "misconception": "推迟时刻就是对应源事件发生的时刻，由 t−t_r=R(t_r)/c 确定，不是观测到扰动的时刻。",
    "further": "延伸到聚束因子、同步辐射与自由电子激光。",
    "sources": [
     "Liénard, A. 1898. Champ électrique et magnétique produit par une charge électrique... L'Éclairage Électrique 16: 5–14.",
@@ -3550,7 +3550,7 @@
    "term": "同步辐射",
    "origin": "1947 年在同步加速器上被发现，故名同步辐射。",
    "history": "Elder 等 1947 年测到它，此前只当作束流损失。",
-   "misconception": "它不是单色谱线，而是宽连续谱，且集中在前向窄锥。",
+   "misconception": "理想单个周期轨道产生离散谐波；超相对论时许多谐波密集，工程上用宽频连续包络近似。",
    "further": "延伸到临界频率与插入件光源。",
    "sources": [
     "Elder, F. R. et al. 1947. Radiation from electrons in a synchrotron. Physical Review 71: 829–830.",
@@ -4024,7 +4024,7 @@
    "term": "亚伯拉罕–洛伦兹力",
    "origin": "亚伯拉罕与洛伦兹各自从扩展电子模型导出，故名。",
    "history": "朗道与栗弗席兹把加速度导数换成外力，去掉病态。",
-   "misconception": "它正比于加速度的时间导数，只在平均或长时标下可用。",
+   "misconception": "非相对论点电荷自力项正比于急加速度；完整能量账还含近场端点项，不能因为周期平均才抵消就说该力只在平均意义定义。",
    "further": "延伸到三阶方程的 runaway 与预加速。",
    "sources": [
     "Abraham, M. 1903. Prinzipien der Dynamik des Elektrons. Annalen der Physik 10: 105–179.",
@@ -4069,7 +4069,7 @@
    "term": "预加速",
    "origin": "pre-acceleration 指力作用之前电荷已开始运动。",
    "history": "20世纪讨论三阶方程时把它列为违反因果的解。",
-   "misconception": "预加速指力加上之前电荷已经在动，违反因果，是模型的病态。",
+   "misconception": "预加速指外力起作用前已有加速度，原先匀速不构成预加速。",
    "further": "延伸到三阶方程的初值选取与自洽解。",
    "sources": [
     "Landau, L. D.; Lifshitz, E. M. The Classical Theory of Fields (Course of Theoretical Physics, Vol. 2), 4th rev. ed. Butterworth-Heinemann, Ch. 3–9",
@@ -4531,7 +4531,7 @@
    "term": "应力 σ_ij",
    "origin": "麦克斯韦应力张量，把场的拉压写成二阶张量。",
    "history": "19世纪麦克斯韦把场线的拉压写成二阶张量，应力记号随之固定。",
-   "misconception": "σ_ij 是动量流密度，不是能量密度；对角元才是压强或张力。",
+   "misconception": "按本书受力约定，Maxwell 力应力 σ_{ij} 与向外动量通量分量 T^{ij} 相差一个负号；σn 是牵引力密度，不要直接把二者混用。",
    "further": "延伸到闭合面受力与辐射压。",
    "sources": [
     "Maxwell, J. C. 1865. A dynamical theory of the electromagnetic field. Philosophical Transactions 155: 459–512.",

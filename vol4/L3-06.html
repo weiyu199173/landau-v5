@@ -119,7 +119,7 @@
 
 <p><b>四个基本件。</b>平移 \(z\mapsto z+b\)；旋转 \(z\mapsto\mathrm e^{\mathrm i\alpha}z\)；伸缩 \(z\mapsto rz\)（\(r\gt0\)）；<span class="term" data-cat="C" data-term="t-vol04-0011" data-block="26" data-start="100" data-end="102" tabindex="0">反演</span> \(z\mapsto1/z\)。任何一个 Möbius 变换都是这四者的复合：先平移把<span class="term" data-cat="C" data-term="t-vol04-0066" data-block="26" data-start="146" data-end="148" tabindex="0">极点</span>送到原点，再反演，再旋转伸缩，最后平移回来。手算复合时按这个顺序拆，比硬套公式可靠。</p>
 
-<p><b>换一种做法会错在哪：</b>把 Möbius 当成万能搬运工，任何区域都拿分式一次式去搬。错在 Möbius 只认广义圆：边界必须是圆或直线，搬完还是圆或直线。碰到一条平行带、一个张角 \(60^\circ\) 的楔形、一条缝，分式线性变换搬不动——带子的两条平行边没有有限远交点，楔形的两条边在顶点相交，都不是广义圆能描述的结构。这类形状得请 \(\mathrm e^z\)、\(z^{n/2}\) 出场：它们不把直线映成直线，正因如此才能把“平行”改成“径向”、把“尖角”摊成“平角”。</p>
+<p><b>换一种做法会错在哪：</b>Möbius 变换能在黎曼球面上搬动任意子域；限制是它把广义圆映成广义圆。因此一般不能只靠它把两条边界的平行带、60° 楔形或割缝域整体变成由单一广义圆围成的半平面或圆盘。可按形状改用指数或适当的幂映射。</p>
 
 <h2 id="s-L3-06-03">把上半平面装进<span class="term" data-cat="C" data-term="t-vol04-0006" data-block="28" data-start="7" data-end="10" tabindex="0">单位圆</span></h2>
 
@@ -766,7 +766,7 @@
 <summary><span class="gloss-entry-name">柯西–黎曼条件</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">复函数可导必须满足的两条偏导等式：u_x=v_y，u_y=−v_x。只满足它还不够，偏导还要连续。</dd>
+<dt>这是什么</dt><dd class="gloss-what">复可微推出 u_x=v_y、u_y=−v_x。如果实部和虚部作为实函数在该点可微，这两条关系也足以推出复可微。偏导在邻域连续是一种常见的充分条件，不是必要条件。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">判断函数是否解析；把复分析接到拉普拉斯方程。</dd>

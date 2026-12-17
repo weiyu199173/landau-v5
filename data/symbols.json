@@ -1,794 +1,1442 @@
 [
- {
-  "vol": 1,
-  "key": "dx",
-  "disp": "Δx",
-  "read": "德尔塔 x",
-  "hand": "大写 Δ 写三角，x 用斜体",
-  "meaning": "位移或坐标增量",
-  "first": "L0-01"
- },
- {
-  "vol": 1,
-  "key": "v",
-  "disp": "v",
-  "read": "速度",
-  "hand": "小写 v，一笔带钩",
-  "meaning": "位置对时间的变化率",
-  "first": "L0-02"
- },
- {
-  "vol": 1,
-  "key": "a",
-  "disp": "a",
-  "read": "加速度",
-  "hand": "小写 a，圆圈加竖钩",
-  "meaning": "速度对时间的变化率",
-  "first": "L0-03"
- },
- {
-  "vol": 1,
-  "key": "F",
-  "disp": "F",
-  "read": "力",
-  "hand": "大写 F，先竖后两横",
-  "meaning": "改变运动状态的作用",
-  "first": "L0-04"
- },
- {
-  "vol": 1,
-  "key": "theta",
-  "disp": "θ",
-  "read": "西塔（theta）",
-  "hand": "小写 θ，圆圈加一横",
-  "meaning": "角度或相位",
-  "first": "L0-05"
- },
- {
-  "vol": 1,
-  "key": "sin",
-  "disp": "sin",
-  "read": "正弦",
-  "hand": "三字母连写，s 不封口",
-  "meaning": "直角三角形对边比斜边",
-  "first": "L0-05"
- },
- {
-  "vol": 1,
-  "key": "sqrt",
-  "disp": "√",
-  "read": "根号",
-  "hand": "先写钩再拉横线，被开方数写在下面",
-  "meaning": "开平方",
-  "first": "L0-08"
- },
- {
-  "vol": 1,
-  "key": "pi",
-  "disp": "π",
-  "read": "派（pi）",
-  "hand": "小写 π，两笔写成",
-  "meaning": "圆周率，圆周长与直径之比",
-  "first": "L0-05"
- },
- {
-  "vol": 1,
-  "key": "times",
-  "disp": "×",
-  "read": "乘号",
-  "hand": "两笔斜交叉，别写成 x",
-  "meaning": "乘法",
-  "first": "L0-02"
- },
- {
-  "vol": 1,
-  "key": "approx",
-  "disp": "≈",
-  "read": "约等于",
-  "hand": "两条波浪线",
-  "meaning": "在给定精度内相等",
-  "first": "L0-08"
- },
- {
-  "vol": 1,
-  "key": "frac",
-  "disp": "a/b",
-  "read": "分数",
-  "hand": "横线要平，分子分母对齐",
-  "meaning": "除法或比例",
-  "first": "L0-03"
- },
- {
-  "vol": 2,
-  "key": "nabla",
-  "disp": "∇",
-  "read": "那布拉（nabla）",
-  "hand": "倒三角，尖朝下；先一横，再竖与撇",
-  "meaning": "梯度／散度算符，指向标量增长最快的方向",
-  "first": "L1-17"
- },
- {
-  "vol": 2,
-  "key": "partial",
-  "disp": "∂",
-  "read": "偏（partial）",
-  "hand": "反写的 d，竖笔带弯钩",
-  "meaning": "偏导数：只让一个变量动，其余按住",
-  "first": "L1-17"
- },
- {
-  "vol": 2,
-  "key": "int",
-  "disp": "∫",
-  "read": "积分号",
-  "hand": "拉长的 S，上下限写两端",
-  "meaning": "把无穷多个小量累加成总量",
-  "first": "L1-11"
- },
- {
-  "vol": 2,
-  "key": "ln",
-  "disp": "ln",
-  "read": "自然对数",
-  "hand": "小写 l 与 n，别写成 In",
-  "meaning": "以 e 为底的对数",
-  "first": "L1-05"
- },
- {
-  "vol": 2,
-  "key": "sum",
-  "disp": "∑",
-  "read": "西格玛（求和）",
-  "hand": "希腊大写 Σ，上下写起止",
-  "meaning": "离散求和",
-  "first": "L1-07"
- },
- {
-  "vol": 2,
-  "key": "lim",
-  "disp": "lim",
-  "read": "极限",
-  "hand": "三字母连写，下标写趋近方向",
-  "meaning": "变量趋近某值时的行为",
-  "first": "L1-01"
- },
- {
-  "vol": 2,
-  "key": "infty",
-  "disp": "∞",
-  "read": "无穷",
-  "hand": "卧倒的 8，一笔连写",
-  "meaning": "无界或取极限的记号",
-  "first": "L1-01"
- },
- {
-  "vol": 2,
-  "key": "Delta",
-  "disp": "Δ",
-  "read": "德尔塔（增量）",
-  "hand": "大写 Δ 是三角形，别写成 d",
-  "meaning": "有限增量，与无穷小 d 相对",
-  "first": "L1-01"
- },
- {
-  "vol": 2,
-  "key": "dx",
-  "disp": "dx",
-  "read": "微分",
-  "hand": "d 与 x 分开写，d 不斜",
-  "meaning": "无穷小增量",
-  "first": "L1-03"
- },
- {
-  "vol": 2,
-  "key": "to",
-  "disp": "→",
-  "read": "趋于",
-  "hand": "一笔箭头，尾巴短",
-  "meaning": "极限过程或映射",
-  "first": "L1-01"
- },
- {
-  "vol": 3,
-  "key": "L",
-  "disp": "L",
-  "read": "拉格朗日量",
-  "hand": "斜体大写 L，右下可带下标",
-  "meaning": "动能减势能，L=T−V",
-  "first": "L2-01"
- },
- {
-  "vol": 3,
-  "key": "q",
-  "disp": "q",
-  "read": "广义坐标",
-  "hand": "小写 q，单笔；加点表示速度",
-  "meaning": "描述系统位形的独立坐标",
-  "first": "L2-01"
- },
- {
-  "vol": 3,
-  "key": "qdot",
-  "disp": "q̇",
-  "read": "广义速度",
-  "hand": "q 上加一点，点要小",
-  "meaning": "广义坐标对时间的导数",
-  "first": "L2-02"
- },
- {
-  "vol": 3,
-  "key": "delta",
-  "disp": "δ",
-  "read": "变分（delta）",
-  "hand": "小写 δ，与微分 d 区分",
-  "meaning": "路径的虚位移",
-  "first": "L2-01"
- },
- {
-  "vol": 3,
-  "key": "dL",
-  "disp": "∂L",
-  "read": "拉氏量偏导",
-  "hand": "偏导符号后接 L",
-  "meaning": "对 q 或 q̇ 求偏导",
-  "first": "L2-03"
- },
- {
-  "vol": 3,
-  "key": "lambda",
-  "disp": "λ",
-  "read": "拉格朗日乘子",
-  "hand": "小写 λ，两笔",
-  "meaning": "处理约束的乘子",
-  "first": "L2-09"
- },
- {
-  "vol": 3,
-  "key": "omega",
-  "disp": "ω",
-  "read": "欧米伽（角频率）",
-  "hand": "小写 ω，像两个 u 相连",
-  "meaning": "振动的角频率",
-  "first": "L2-03"
- },
- {
-  "vol": 3,
-  "key": "p",
-  "disp": "p",
-  "read": "广义动量",
-  "hand": "小写 p，可带下标",
-  "meaning": "共轭动量 ∂L/∂q̇",
-  "first": "L2-03"
- },
- {
-  "vol": 3,
-  "key": "T",
-  "disp": "T",
-  "read": "动能",
-  "hand": "斜体大写 T",
-  "meaning": "系统动能",
-  "first": "L2-03"
- },
- {
-  "vol": 3,
-  "key": "V",
-  "disp": "V",
-  "read": "势能",
-  "hand": "斜体大写 V",
-  "meaning": "系统势能",
-  "first": "L2-03"
- },
- {
-  "vol": 3,
-  "key": "H",
-  "disp": "H",
-  "read": "哈密顿量",
-  "hand": "斜体大写 H",
-  "meaning": "勒让德变换后的能量函数",
-  "first": "L2-15"
- },
- {
-  "vol": 3,
-  "key": "poisson",
-  "disp": "{ , }",
-  "read": "泊松括号",
-  "hand": "一对花括号，中间留空",
-  "meaning": "相空间中的代数结构",
-  "first": "L2-18"
- },
- {
-  "vol": 4,
-  "key": "i",
-  "disp": "i",
-  "read": "虚数单位",
-  "hand": "小写 i，上面一点",
-  "meaning": "满足 i²=−1",
-  "first": "L3-01"
- },
- {
-  "vol": 4,
-  "key": "zbar",
-  "disp": "z̄",
-  "read": "z 共轭",
-  "hand": "z 上加一横",
-  "meaning": "实部不变、虚部变号",
-  "first": "L3-01"
- },
- {
-  "vol": 4,
-  "key": "oint",
-  "disp": "∮",
-  "read": "围道积分",
-  "hand": "积分号加一个小圈",
-  "meaning": "沿闭合路径积分",
-  "first": "L3-03"
- },
- {
-  "vol": 4,
-  "key": "Gamma",
-  "disp": "Γ",
-  "read": "伽马（Gamma）",
-  "hand": "大写 Γ，像门框",
-  "meaning": "围道或伽马函数",
-  "first": "L3-03"
- },
- {
-  "vol": 4,
-  "key": "Res",
-  "disp": "Res",
-  "read": "留数",
-  "hand": "字母 Res，下标写极点",
-  "meaning": "围道积分只取留数",
-  "first": "L3-05"
- },
- {
-  "vol": 4,
-  "key": "s",
-  "disp": "s",
-  "read": "复频率",
-  "hand": "小写 s，可带下标",
-  "meaning": "拉普拉斯变换变量",
-  "first": "L3-10"
- },
- {
-  "vol": 4,
-  "key": "euler",
-  "disp": "e<sup>iθ</sup>",
-  "read": "e 的 iθ 次方",
-  "hand": "指数写在右上",
-  "meaning": "单位圆上的旋转",
-  "first": "L3-01"
- },
- {
-  "vol": 4,
-  "key": "deltafn",
-  "disp": "δ(x)",
-  "read": "狄拉克 δ 函数",
-  "hand": "小写 δ 后接括号",
-  "meaning": "点源或单位脉冲",
-  "first": "L3-09"
- },
- {
-  "vol": 4,
-  "key": "omega4",
-  "disp": "ω",
-  "read": "角频率",
-  "hand": "小写 ω，两个 u 相连",
-  "meaning": "傅里叶分量的角频率",
-  "first": "L3-07"
- },
- {
-  "vol": 4,
-  "key": "Fourier",
-  "disp": "ℱ",
-  "read": "傅里叶变换",
-  "hand": "花体 F，一笔写成",
-  "meaning": "时域到频域的变换",
-  "first": "L3-08"
- },
- {
-  "vol": 4,
-  "key": "laplace",
-  "disp": "∇²",
-  "read": "拉普拉斯算符",
-  "hand": "倒三角右上写 2",
-  "meaning": "二阶空间导数之和",
-  "first": "L3-16"
- },
- {
-  "vol": 5,
-  "key": "c",
-  "disp": "c",
-  "read": "光速",
-  "hand": "小写 c，常带下标",
-  "meaning": "真空光速，时空换算因子",
-  "first": "L4-01"
- },
- {
-  "vol": 5,
-  "key": "beta",
-  "disp": "β",
-  "read": "贝塔（v/c）",
-  "hand": "小写 β，两笔",
-  "meaning": "速度比 β=v/c",
-  "first": "L4-01"
- },
- {
-  "vol": 5,
-  "key": "gamma",
-  "disp": "γ",
-  "read": "伽马因子",
-  "hand": "小写 γ，像 y 带尾",
-  "meaning": "洛伦兹因子 1/√(1−β²)",
-  "first": "L4-01"
- },
- {
-  "vol": 5,
-  "key": "s2",
-  "disp": "s²",
-  "read": "时空间隔平方",
-  "hand": "小写 s 右上写 2",
-  "meaning": "类时为正的间隔",
-  "first": "L4-01"
- },
- {
-  "vol": 5,
-  "key": "tau",
-  "disp": "Δτ",
-  "read": "固有时",
-  "hand": "大写 Δ 后接 τ",
-  "meaning": "沿世界线累计的钟时",
-  "first": "L4-02"
- },
- {
-  "vol": 5,
-  "key": "eta",
-  "disp": "η<sub>μν</sub>",
-  "read": "闵可夫斯基度规",
-  "hand": "希腊 η，带两个下标",
-  "meaning": "平直时空的度规",
-  "first": "L4-08"
- },
- {
-  "vol": 5,
-  "key": "xmu",
-  "disp": "x<sup>μ</sup>",
-  "read": "四维坐标",
-  "hand": "小写 x，上标 μ",
-  "meaning": "时间与空间统一成一个矢量",
-  "first": "L4-08"
- },
- {
-  "vol": 5,
-  "key": "fourp",
-  "disp": "p<sup>μ</sup>",
-  "read": "四维动量",
-  "hand": "小写 p 带上标 μ",
-  "meaning": "能量与三维动量的统一",
-  "first": "L4-10"
- },
- {
-  "vol": 5,
-  "key": "fourx",
-  "disp": "x<sup>μ</sup>",
-  "read": "四维坐标",
-  "hand": "小写 x 带上标 μ",
-  "meaning": "时间与空间的统一坐标",
-  "first": "L4-08"
- },
- {
-  "vol": 5,
-  "key": "dalembert",
-  "disp": "□",
-  "read": "达朗贝尔算符",
-  "hand": "方框，四边封口",
-  "meaning": "四维波动算符",
-  "first": "L4-16"
- },
- {
-  "vol": 6,
-  "key": "E",
-  "disp": "<b>E</b>",
-  "read": "电场",
-  "hand": "粗体 E，或加箭头",
-  "meaning": "电场强度矢量",
-  "first": "L5-01"
- },
- {
-  "vol": 6,
-  "key": "B",
-  "disp": "<b>B</b>",
-  "read": "磁场",
-  "hand": "粗体 B，或加箭头",
-  "meaning": "磁感应强度矢量",
-  "first": "L5-01"
- },
- {
-  "vol": 6,
-  "key": "div",
-  "disp": "∇·",
-  "read": "散度",
-  "hand": "倒三角后加点",
-  "meaning": "通量源密度",
-  "first": "L5-02"
- },
- {
-  "vol": 6,
-  "key": "curl",
-  "disp": "∇×",
-  "read": "旋度",
-  "hand": "倒三角后加叉",
-  "meaning": "环量源密度",
-  "first": "L5-02"
- },
- {
-  "vol": 6,
-  "key": "Phi",
-  "disp": "Φ",
-  "read": "斐（Phi）",
-  "hand": "大写 Φ，一个圆加竖",
-  "meaning": "通量或电势",
-  "first": "L5-02"
- },
- {
-  "vol": 6,
-  "key": "A",
-  "disp": "<b>A</b>",
-  "read": "矢势",
-  "hand": "粗体 A",
-  "meaning": "磁场的矢势",
-  "first": "L5-04"
- },
- {
-  "vol": 6,
-  "key": "eps0",
-  "disp": "ε<sub>0</sub>",
-  "read": "真空介电常数",
-  "hand": "小写 ε，下标 0",
-  "meaning": "SI 中的电常数",
-  "first": "L5-01"
- },
- {
-  "vol": 6,
-  "key": "mu0",
-  "disp": "μ<sub>0</sub>",
-  "read": "真空磁导率",
-  "hand": "小写 μ，下标 0",
-  "meaning": "SI 中的磁常数",
-  "first": "L5-02"
- },
- {
-  "vol": 6,
-  "key": "rho",
-  "disp": "ρ",
-  "read": "电荷密度",
-  "hand": "小写 ρ，竖笔带尾",
-  "meaning": "单位体积电荷",
-  "first": "L5-03"
- },
- {
-  "vol": 6,
-  "key": "J",
-  "disp": "<b>J</b>",
-  "read": "电流密度",
-  "hand": "粗体 J",
-  "meaning": "单位面积电流",
-  "first": "L5-13"
- },
- {
-  "vol": 6,
-  "key": "S",
-  "disp": "<b>S</b>",
-  "read": "坡印廷矢量",
-  "hand": "粗体 S",
-  "meaning": "电磁能流密度",
-  "first": "L5-10"
- },
- {
-  "vol": 6,
-  "key": "lap6",
-  "disp": "∇²",
-  "read": "拉普拉斯算符",
-  "hand": "倒三角右上写 2",
-  "meaning": "空间二阶导数之和",
-  "first": "L5-04"
- },
- {
-  "vol": 7,
-  "key": "g",
-  "disp": "g<sub>μν</sub>",
-  "read": "度规张量",
-  "hand": "小写 g，带两个下标",
-  "meaning": "决定长度与因果结构",
-  "first": "L6-02"
- },
- {
-  "vol": 7,
-  "key": "Christoffel",
-  "disp": "Γ<sup>λ</sup><sub>μν</sub>",
-  "read": "克里斯托费尔符号",
-  "hand": "大写 Γ，上标 λ、下标 μν",
-  "meaning": "坐标相关的“惯性力”",
-  "first": "L6-04"
- },
- {
-  "vol": 7,
-  "key": "Ricci",
-  "disp": "R<sub>μν</sub>",
-  "read": "里奇张量",
-  "hand": "大写 R，带两个下标",
-  "meaning": "曲率的缩并",
-  "first": "L6-06"
- },
- {
-  "vol": 7,
-  "key": "R",
-  "disp": "R",
-  "read": "曲率标量",
-  "hand": "大写 R，单写",
-  "meaning": "里奇张量的迹",
-  "first": "L6-06"
- },
- {
-  "vol": 7,
-  "key": "Lambda",
-  "disp": "Λ",
-  "read": "宇宙学常数",
-  "hand": "大写 Λ，像倒 V 加横",
-  "meaning": "真空能项",
-  "first": "L6-03"
- },
- {
-  "vol": 7,
-  "key": "cov",
-  "disp": "∇<sub>μ</sub>",
-  "read": "协变导数",
-  "hand": "倒三角带下标 μ",
-  "meaning": "弯曲时空中的导数",
-  "first": "L6-04"
- },
- {
-  "vol": 7,
-  "key": "ds2",
-  "disp": "ds²",
-  "read": "线元",
-  "hand": "小写 ds 右上写 2",
-  "meaning": "无穷小间隔",
-  "first": "L6-02"
- },
- {
-  "vol": 7,
-  "key": "dOmega",
-  "disp": "dΩ²",
-  "read": "球面线元",
-  "hand": "d 后接大写 Ω 的平方",
-  "meaning": "单位球面上的角度部分",
-  "first": "L6-12"
- },
- {
-  "vol": 7,
-  "key": "PhiN",
-  "disp": "Φ",
-  "read": "牛顿势",
-  "hand": "大写 Φ，圆加竖",
-  "meaning": "弱场极限的引力势",
-  "first": "L6-11"
- },
- {
-  "vol": 7,
-  "key": "Tmunu",
-  "disp": "T<sub>μν</sub>",
-  "read": "能动张量",
-  "hand": "大写 T 带两个下标",
-  "meaning": "物质侧的能量与动量",
-  "first": "L6-10"
- },
- {
-  "vol": 7,
-  "key": "kappa",
-  "disp": "κ",
-  "read": "爱因斯坦常数",
-  "hand": "小写 κ，两笔",
-  "meaning": "8πG/c⁴",
-  "first": "L6-10"
- },
- {
-  "vol": 8,
-  "key": "varphi",
-  "disp": "φ",
-  "read": "斐（phi）",
-  "hand": "小写 φ，圆圈加竖",
-  "meaning": "标量场",
-  "first": "L7-02"
- },
- {
-  "vol": 8,
-  "key": "dmu",
-  "disp": "∂<sub>μ</sub>",
-  "read": "四维偏导",
-  "hand": "偏导符号带下标 μ",
-  "meaning": "对 x<sup>μ</sup> 求导",
-  "first": "L7-01"
- },
- {
-  "vol": 8,
-  "key": "Box",
-  "disp": "□",
-  "read": "达朗贝尔算符",
-  "hand": "方框，四边封口",
-  "meaning": "波动算符 ∂<sub>μ</sub>∂<sup>μ</sup>",
-  "first": "L7-01"
- },
- {
-  "vol": 8,
-  "key": "T",
-  "disp": "T<sub>μν</sub>",
-  "read": "能动张量",
-  "hand": "大写 T，带两个下标",
-  "meaning": "能量、动量与应力",
-  "first": "L7-02"
- },
- {
-  "vol": 8,
-  "key": "G",
-  "disp": "G<sub>μν</sub>",
-  "read": "爱因斯坦张量",
-  "hand": "大写 G，带两个下标",
-  "meaning": "几何侧的组合",
-  "first": "L7-02"
- },
- {
-  "vol": 8,
-  "key": "hbar",
-  "disp": "ℏ",
-  "read": "约化普朗克常数",
-  "hand": "h 上加一横",
-  "meaning": "量子作用量的单位",
-  "first": "L7-01"
- },
- {
-  "vol": 8,
-  "key": "LagDensity",
-  "disp": "ℒ",
-  "read": "拉格朗日密度",
-  "hand": "花体 L，一笔连写",
-  "meaning": "场的拉格朗日量密度",
-  "first": "L7-01"
- },
- {
-  "vol": 8,
-  "key": "HamDensity",
-  "disp": "ℋ",
-  "read": "哈密顿密度",
-  "hand": "花体 H",
-  "meaning": "场的哈密顿量密度",
-  "first": "L7-03"
- },
- {
-  "vol": 8,
-  "key": "A_mu",
-  "disp": "A<sub>μ</sub>",
-  "read": "规范场",
-  "hand": "大写 A 带下标 μ",
-  "meaning": "电磁四维势",
-  "first": "L7-04"
- },
- {
-  "vol": 8,
-  "key": "Jmu",
-  "disp": "J<sup>μ</sup>",
-  "read": "四维电流",
-  "hand": "大写 J 带上标 μ",
-  "meaning": "电荷密度与电流的统一",
-  "first": "L7-04"
- },
- {
-  "vol": 8,
-  "key": "hmunu",
-  "disp": "h<sub>μν</sub>",
-  "read": "引力波扰动",
-  "hand": "小写 h 带两个下标",
-  "meaning": "度规对平直背景的小扰动",
-  "first": "L7-10"
- }
+  {
+    "vol": 1,
+    "key": "sqrt",
+    "disp": "√",
+    "read": "根号（square root）",
+    "hand": "先写钩，再拉横线，被开方数写在横线下",
+    "meaning": "非负数的非负平方根；实数范围内 √(ab)=√a·√b 要求 a,b≥0，不可按加法拆。",
+    "first": "L0-01"
+  },
+  {
+    "vol": 1,
+    "key": "frac",
+    "disp": "a/b",
+    "read": "分数（fraction）",
+    "hand": "横线要平，分子分母上下对齐",
+    "meaning": "除法或比例；只有因子能约，和式不能约",
+    "first": "L0-01"
+  },
+  {
+    "vol": 1,
+    "key": "times",
+    "disp": "×",
+    "read": "乘号（times）",
+    "hand": "两笔斜交叉，不要写成字母 x",
+    "meaning": "乘法；指数律里数的是因数个数",
+    "first": "L0-01"
+  },
+  {
+    "vol": 1,
+    "key": "approx",
+    "disp": "≈",
+    "read": "约等于（approximately equal）",
+    "hand": "两条波浪线，不能写成等号",
+    "meaning": "在写明的精度内相等",
+    "first": "L0-01"
+  },
+  {
+    "vol": 1,
+    "key": "disc",
+    "disp": "Δ",
+    "read": "判别式（discriminant）",
+    "hand": "大写 Δ 写三角，三边等长",
+    "meaning": "一元二次方程（a≠0）的 b²−4ac；正、零、负分别对应两个不同实根、一个重实根、无实根。",
+    "first": "L0-02"
+  },
+  {
+    "vol": 1,
+    "key": "abs",
+    "disp": "|x|",
+    "read": "x 的绝对值（absolute value）",
+    "hand": "两根竖线一样高，别写成括号",
+    "meaning": "数轴上到原点的距离，永远非负",
+    "first": "L0-02"
+  },
+  {
+    "vol": 1,
+    "key": "pi",
+    "disp": "π",
+    "read": "派（pi）",
+    "hand": "小写 π，两笔写成，不要封口",
+    "meaning": "圆周率，圆周长与直径之比，约 3.1416",
+    "first": "L0-13"
+  },
+  {
+    "vol": 1,
+    "key": "theta",
+    "disp": "θ",
+    "read": "西塔（theta）",
+    "hand": "小写 θ，圆圈中间加一横",
+    "meaning": "角度或相位；弧度制下是无量纲数",
+    "first": "L0-12"
+  },
+  {
+    "vol": 1,
+    "key": "sin",
+    "disp": "sin",
+    "read": "正弦（sine）",
+    "hand": "三个字母连写，s 不封口",
+    "meaning": "直角三角形中对边与斜边之比；单位圆上的纵坐标",
+    "first": "L0-12"
+  },
+  {
+    "vol": 1,
+    "key": "cos",
+    "disp": "cos",
+    "read": "余弦（cosine）",
+    "hand": "c、o、s 三字母连写，o 要封口",
+    "meaning": "直角三角形中邻边与斜边之比；单位圆上的横坐标",
+    "first": "L0-12"
+  },
+  {
+    "vol": 1,
+    "key": "tan",
+    "disp": "tan",
+    "read": "正切（tangent）",
+    "hand": "t、a、n 三字母连写",
+    "meaning": "直角三角形中对边与邻边之比；一般角取 sin/cos，90°+180°k（k 为整数）处无定义。",
+    "first": "L0-12"
+  },
+  {
+    "vol": 1,
+    "key": "omega",
+    "disp": "ω",
+    "read": "欧米伽（omega）",
+    "hand": "小写 ω，两个相连的圆弧",
+    "meaning": "角频率，单位时间转过的弧度",
+    "first": "L0-13"
+  },
+  {
+    "vol": 1,
+    "key": "v",
+    "disp": "v",
+    "read": "速度（velocity）",
+    "hand": "小写 v，一笔带钩，别写成 ν",
+    "meaning": "位置对时间的变化率；有方向，瞬时值靠极限定义",
+    "first": "L0-09"
+  },
+  {
+    "vol": 1,
+    "key": "a",
+    "disp": "a",
+    "read": "加速度（acceleration）",
+    "hand": "小写 a，圆圈加竖钩",
+    "meaning": "速度对时间的变化率；方向可以与速度不同",
+    "first": "L0-23"
+  },
+  {
+    "vol": 1,
+    "key": "Delta",
+    "disp": "Δx",
+    "read": "德尔塔 x（delta x）",
+    "hand": "大写 Δ 写三角，x 用斜体",
+    "meaning": "某个量的改变量；Δx 是位移，不是路程",
+    "first": "L0-23"
+  },
+  {
+    "vol": 1,
+    "key": "F",
+    "disp": "F",
+    "read": "力（force）",
+    "hand": "大写 F，先竖后两横",
+    "meaning": "物体之间的相互作用；改变速度，不维持运动",
+    "first": "L0-20"
+  },
+  {
+    "vol": 1,
+    "key": "m",
+    "disp": "m",
+    "read": "质量（mass）",
+    "hand": "小写 m，三个拱形均匀",
+    "meaning": "衡量惯性；静质量不因观察者换参考系而变。",
+    "first": "L0-24"
+  },
+  {
+    "vol": 1,
+    "key": "W",
+    "disp": "W",
+    "read": "功（work）",
+    "hand": "大写 W，四笔写成",
+    "meaning": "沿路径累计力与位移微元的点积；恒力时是 F·Δr，可正、负或为零。",
+    "first": "L0-22"
+  },
+  {
+    "vol": 1,
+    "key": "E",
+    "disp": "E",
+    "read": "能量（energy）",
+    "hand": "大写 E，先竖后三横",
+    "meaning": "表征系统状态的物理量；在相应条件下动能、势能等形式可以转换。",
+    "first": "L0-25"
+  },
+  {
+    "vol": 1,
+    "key": "p",
+    "disp": "p",
+    "read": "动量（momentum）",
+    "hand": "小写 p，竖线加右上半圆",
+    "meaning": "质量与速度的乘积，是矢量",
+    "first": "L0-26"
+  },
+  {
+    "vol": 1,
+    "key": "T",
+    "disp": "T",
+    "read": "周期（period）",
+    "hand": "大写 T，一横一竖",
+    "meaning": "完成一次完整振动或转动所需的时间",
+    "first": "L0-28"
+  },
+  {
+    "vol": 1,
+    "key": "lambda",
+    "disp": "λ",
+    "read": "拉姆达（lambda）",
+    "hand": "小写 λ，一撇一竖弯",
+    "meaning": "希腊字母；L0-06 用作直线族的组合系数，L0-29 起表示波长，按上下文区分",
+    "first": "L0-06"
+  },
+  {
+    "vol": 1,
+    "key": "f",
+    "disp": "f",
+    "read": "频率（frequency）",
+    "hand": "小写 f，一竖一横再一横",
+    "meaning": "单位时间完成的周期数，单位赫兹",
+    "first": "L0-29"
+  },
+  {
+    "vol": 2,
+    "key": "lim",
+    "disp": "lim",
+    "read": "极限（limit）",
+    "hand": "三字母连写，下标写趋近方向",
+    "meaning": "变量趋近某值时的行为",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "to",
+    "disp": "→",
+    "read": "趋于",
+    "hand": "一笔箭头，尾巴短",
+    "meaning": "极限过程或映射",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "infty",
+    "disp": "∞",
+    "read": "无穷",
+    "hand": "卧倒的 8，一笔连写",
+    "meaning": "无界或取极限的记号",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "Delta",
+    "disp": "Δ",
+    "read": "德尔塔（增量）",
+    "hand": "大写 Δ 是三角形，别写成 d",
+    "meaning": "有限增量，与无穷小 d 相对",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "forall",
+    "disp": "∀",
+    "read": "对任意（for all）",
+    "hand": "倒写的 A，两笔交叉",
+    "meaning": "后面紧跟的量可以任取",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "exists",
+    "disp": "∃",
+    "read": "存在（there exists）",
+    "hand": "反写的 E，开口朝右",
+    "meaning": "至少有一个量满足后面的条件",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "iff",
+    "disp": "⇔",
+    "read": "当且仅当",
+    "hand": "双向箭头，两个头一样大",
+    "meaning": "两边互为充要条件",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "eps",
+    "disp": "ε",
+    "read": "艾普西龙（epsilon）",
+    "hand": "反写的 3，开口朝右；小写，别与 ∈ 混",
+    "meaning": "允许误差：定义里由挑剔者给出的任意小正数",
+    "first": "L1-01"
+  },
+  {
+    "vol": 2,
+    "key": "delta",
+    "disp": "δ",
+    "read": "德尔塔（delta，小写）",
+    "hand": "小写 δ，圈在上、竖笔带尾；与大写 Δ 区分",
+    "meaning": "输入容差：x 与 a 的距离上限",
+    "first": "L1-02"
+  },
+  {
+    "vol": 2,
+    "key": "dx",
+    "disp": "dx",
+    "read": "微分",
+    "hand": "d 与 x 分开写，d 不斜",
+    "meaning": "无穷小增量",
+    "first": "L1-03"
+  },
+  {
+    "vol": 2,
+    "key": "deriv",
+    "disp": "f′(x)",
+    "read": "f 撇 x",
+    "hand": "撇号一笔，别写成上标 1",
+    "meaning": "导数：差商的极限，切线的斜率",
+    "first": "L1-03"
+  },
+  {
+    "vol": 2,
+    "key": "econst",
+    "disp": "e",
+    "read": "自然常数 e",
+    "hand": "小写 e，与自然对数的底同一个字母",
+    "meaning": "自然对数的底，约 2.71828；eˣ 的导数是 eˣ，且 e⁰=1。",
+    "first": "L1-05"
+  },
+  {
+    "vol": 2,
+    "key": "ln",
+    "disp": "ln",
+    "read": "自然对数",
+    "hand": "小写 l 与 n，别写成 In",
+    "meaning": "以 e 为底的对数",
+    "first": "L1-05"
+  },
+  {
+    "vol": 2,
+    "key": "sum",
+    "disp": "∑",
+    "read": "西格玛（求和）",
+    "hand": "希腊大写 Σ，上下写起止",
+    "meaning": "离散求和",
+    "first": "L1-07"
+  },
+  {
+    "vol": 2,
+    "key": "int",
+    "disp": "∫",
+    "read": "积分号",
+    "hand": "拉长的 S，上下限写两端",
+    "meaning": "把无穷多个小量累加成总量",
+    "first": "L1-11"
+  },
+  {
+    "vol": 2,
+    "key": "Gamma",
+    "disp": "Γ",
+    "read": "伽马（Gamma）",
+    "hand": "大写 Γ，先竖后横折，像倒 L",
+    "meaning": "对正实数由积分定义，Γ(n+1)=n!；可继续延拓，非正整数是极点。",
+    "first": "L1-16"
+  },
+  {
+    "vol": 2,
+    "key": "partial",
+    "disp": "∂",
+    "read": "偏（partial）",
+    "hand": "反写的 d，竖笔带弯钩",
+    "meaning": "偏导数：只让一个变量动，其余按住",
+    "first": "L1-17"
+  },
+  {
+    "vol": 2,
+    "key": "nabla",
+    "disp": "∇",
+    "read": "那布拉（nabla）",
+    "hand": "倒三角，尖朝下；先一横，再竖与撇",
+    "meaning": "梯度、散度和旋度中使用的微分算子。作用在标量上时给出梯度，非零梯度指局部增长最快的方向。",
+    "first": "L1-17"
+  },
+  {
+    "vol": 2,
+    "key": "Jacobian",
+    "disp": "J",
+    "read": "雅可比（Jacobian）",
+    "hand": "大写 J 带钩，别写成 I",
+    "meaning": "换元积分中局部面积或体积的比例是雅可比行列式的绝对值。",
+    "first": "L1-19"
+  },
+  {
+    "vol": 2,
+    "key": "oint",
+    "disp": "∮",
+    "read": "环路积分",
+    "hand": "积分号中间加一个圈",
+    "meaning": "沿闭曲线走一圈的积分",
+    "first": "L1-20"
+  },
+  {
+    "vol": 2,
+    "key": "divergence",
+    "disp": "∇·",
+    "read": "散度（divergence）",
+    "hand": "倒三角后跟一个点，点别丢",
+    "meaning": "单位体积内向外冒出的通量",
+    "first": "L1-21"
+  },
+  {
+    "vol": 2,
+    "key": "lambda",
+    "disp": "λ",
+    "read": "拉姆达（lambda）",
+    "hand": "小写 λ，两笔斜下",
+    "meaning": "特征方程的根，决定解是增长还是振荡",
+    "first": "L1-25"
+  },
+  {
+    "vol": 2,
+    "key": "omega",
+    "disp": "ω",
+    "read": "欧米伽（omega）",
+    "hand": "小写 ω，两个圆弧相连",
+    "meaning": "角频率：每秒转过的弧度",
+    "first": "L1-26"
+  },
+  {
+    "vol": 2,
+    "key": "iunit",
+    "disp": "i",
+    "read": "虚数单位",
+    "hand": "小写 i 带点，别与 1 混",
+    "meaning": "i² = −1，复平面上转 90°",
+    "first": "L1-27"
+  },
+  {
+    "vol": 3,
+    "key": "L",
+    "disp": "L",
+    "read": "拉格朗日量",
+    "hand": "斜体大写 L，右下可带下标",
+    "meaning": "保守力学常用 L=T−V；有速度依赖的相互作用时，拉格朗日量不一定写成这一形式。",
+    "first": "L2-01"
+  },
+  {
+    "vol": 3,
+    "key": "q",
+    "disp": "q",
+    "read": "广义坐标",
+    "hand": "小写 q，单笔；加点表示速度",
+    "meaning": "描述系统位形的独立坐标",
+    "first": "L2-01"
+  },
+  {
+    "vol": 3,
+    "key": "qdot",
+    "disp": "q̇",
+    "read": "广义速度",
+    "hand": "q 上加一点，点要小",
+    "meaning": "广义坐标对时间的导数",
+    "first": "L2-02"
+  },
+  {
+    "vol": 3,
+    "key": "delta",
+    "disp": "δ",
+    "read": "变分（delta）",
+    "hand": "小写 δ，与微分 d 区分",
+    "meaning": "固定时间的虚变分；δq 表示位形路径的一阶变分，不是实际沿轨迹的变化 dq。",
+    "first": "L2-01"
+  },
+  {
+    "vol": 3,
+    "key": "dL",
+    "disp": "∂L",
+    "read": "拉氏量偏导",
+    "hand": "偏导符号后接 L",
+    "meaning": "对 q 或 q̇ 求偏导",
+    "first": "L2-03"
+  },
+  {
+    "vol": 3,
+    "key": "lambda",
+    "disp": "λ",
+    "read": "拉格朗日乘子",
+    "hand": "小写 λ，两笔",
+    "meaning": "处理约束的乘子",
+    "first": "L2-09"
+  },
+  {
+    "vol": 3,
+    "key": "omega",
+    "disp": "ω",
+    "read": "欧米伽（角频率）",
+    "hand": "小写 ω，像两个 u 相连",
+    "meaning": "振动的角频率",
+    "first": "L2-03"
+  },
+  {
+    "vol": 3,
+    "key": "p",
+    "disp": "p",
+    "read": "广义动量",
+    "hand": "小写 p，可带下标",
+    "meaning": "共轭动量 ∂L/∂q̇",
+    "first": "L2-03"
+  },
+  {
+    "vol": 3,
+    "key": "T",
+    "disp": "T",
+    "read": "动能",
+    "hand": "斜体大写 T",
+    "meaning": "系统动能",
+    "first": "L2-03"
+  },
+  {
+    "vol": 3,
+    "key": "V",
+    "disp": "V",
+    "read": "势能",
+    "hand": "斜体大写 V",
+    "meaning": "系统势能",
+    "first": "L2-03"
+  },
+  {
+    "vol": 3,
+    "key": "H",
+    "disp": "H",
+    "read": "哈密顿量",
+    "hand": "斜体大写 H",
+    "meaning": "对广义速度作勒让德变换所得的哈密顿量；只有在适当条件下才等于机械能。",
+    "first": "L2-15"
+  },
+  {
+    "vol": 3,
+    "key": "poisson",
+    "disp": "{ , }",
+    "read": "泊松括号",
+    "hand": "一对花括号，中间留空",
+    "meaning": "相空间中的代数结构",
+    "first": "L2-18"
+  },
+  {
+    "vol": 4,
+    "key": "i",
+    "disp": "i",
+    "read": "虚数单位，英文 imaginary unit",
+    "hand": "小写 i，上面一点，不要写成 ı",
+    "meaning": "满足 i²=−1；几何上是逆时针转 90°",
+    "first": "L3-01"
+  },
+  {
+    "vol": 4,
+    "key": "zbar",
+    "disp": "z̄",
+    "read": "z 共轭，z bar",
+    "hand": "z 上加一横，横要不碰字母",
+    "meaning": "实部不变、虚部变号；z z̄=|z|²",
+    "first": "L3-01"
+  },
+  {
+    "vol": 4,
+    "key": "euler",
+    "disp": "e<sup>iθ</sup>",
+    "read": "e 的 iθ 次方",
+    "hand": "指数写在右上，θ 是弧度",
+    "meaning": "单位圆上辐角为 θ 的点",
+    "first": "L3-01"
+  },
+  {
+    "vol": 4,
+    "key": "arg",
+    "disp": "arg z",
+    "read": "z 的辐角，argument",
+    "hand": "arg 三个字母连写，后面跟 z",
+    "meaning": "从正实轴转到 z 的角，多值，差 2πk",
+    "first": "L3-01"
+  },
+  {
+    "vol": 4,
+    "key": "fprime",
+    "disp": "f′(z)",
+    "read": "f 撇 z",
+    "hand": "f 右上加一撇，别漏括号",
+    "meaning": "复差商在增量从任意方向趋于零时有同一个极限，才存在复导数。",
+    "first": "L3-02"
+  },
+  {
+    "vol": 4,
+    "key": "oint",
+    "disp": "∮",
+    "read": "围道积分，contour integral",
+    "hand": "积分号加一个小圈，圈封口",
+    "meaning": "沿闭合路径积分；按选定的方向，正向围道通常为逆时针。",
+    "first": "L3-03"
+  },
+  {
+    "vol": 4,
+    "key": "Gamma",
+    "disp": "Γ",
+    "read": "伽马，Gamma",
+    "hand": "大写 Γ，像门框，左竖右弯",
+    "meaning": "本卷中多指闭合围道；也作伽马函数",
+    "first": "L3-03"
+  },
+  {
+    "vol": 4,
+    "key": "z0",
+    "disp": "z<sub>0</sub>",
+    "read": "z 零",
+    "hand": "z 右下写 0，字号小一号",
+    "meaning": "展开点或奇点所在的复位置",
+    "first": "L3-04"
+  },
+  {
+    "vol": 4,
+    "key": "aminus1",
+    "disp": "a<sub>−1</sub>",
+    "read": "a 负一",
+    "hand": "a 右下写 −1，负号用短横",
+    "meaning": "洛朗级数中 (z−z₀)⁻¹ 的系数，即留数",
+    "first": "L3-04"
+  },
+  {
+    "vol": 4,
+    "key": "Res",
+    "disp": "Res",
+    "read": "留数，residue",
+    "hand": "字母 Res，下标写极点位置",
+    "meaning": "洛朗展开的 a₋₁；闭合围道积分按绕数加总内部奇点的留数，再乘 2πi。",
+    "first": "L3-05"
+  },
+  {
+    "vol": 4,
+    "key": "omega4",
+    "disp": "ω",
+    "read": "角频率，omega",
+    "hand": "小写 ω，两个 u 相连，开口朝右",
+    "meaning": "傅里叶分量的角频率，单位 rad/s",
+    "first": "L3-07"
+  },
+  {
+    "vol": 4,
+    "key": "Fourier",
+    "disp": "ℱ",
+    "read": "傅里叶变换，Fourier transform",
+    "hand": "花体 F，一笔写成，别写成普通 F",
+    "meaning": "时域函数到频域函数的映射",
+    "first": "L3-08"
+  },
+  {
+    "vol": 4,
+    "key": "deltafn",
+    "disp": "δ(x)",
+    "read": "狄拉克 δ 函数，Dirac delta",
+    "hand": "小写 δ 后接括号，δ 的圈要封口",
+    "meaning": "集中在零点且总权重为 1 的分布：∫δ(x)f(x)dx=f(0)，不是某点有无穷函数值的普通函数。",
+    "first": "L3-09"
+  },
+  {
+    "vol": 4,
+    "key": "conv",
+    "disp": "∗",
+    "read": "卷积，convolution",
+    "hand": "六角星号，写在两函数之间",
+    "meaning": "(f∗g)(t)=∫f(τ)g(t−τ)dτ",
+    "first": "L3-09"
+  },
+  {
+    "vol": 4,
+    "key": "sinc",
+    "disp": "sinc",
+    "read": "辛格函数，sinc",
+    "hand": "四个字母连写，不加点",
+    "meaning": "本卷约定 sinc x=sin x/x，x=0 取 1",
+    "first": "L3-09"
+  },
+  {
+    "vol": 4,
+    "key": "s",
+    "disp": "s",
+    "read": "复频率，complex frequency",
+    "hand": "小写 s，可带下标；与 σ、ω 区分",
+    "meaning": "拉普拉斯变换变量，s=σ+iω",
+    "first": "L3-10"
+  },
+  {
+    "vol": 4,
+    "key": "sigma",
+    "disp": "σ",
+    "read": "西格玛，sigma",
+    "hand": "小写 σ，一笔弯成，尾巴向右",
+    "meaning": "拉普拉斯变量 s 的实部；收敛域另由原函数决定。也可在其他语境表示标准差。",
+    "first": "L3-10"
+  },
+  {
+    "vol": 4,
+    "key": "fs",
+    "disp": "f<sub>s</sub>",
+    "read": "采样率，sampling frequency",
+    "hand": "f 右下写 s，字号小一号",
+    "meaning": "每秒采样点数；奈奎斯特频率是 f_s/2",
+    "first": "L3-12"
+  },
+  {
+    "vol": 4,
+    "key": "laplace",
+    "disp": "∇²",
+    "read": "拉普拉斯算符，Laplacian",
+    "hand": "倒三角右上写 2",
+    "meaning": "二阶空间导数之和，∂²/∂x²+∂²/∂y²+∂²/∂z²",
+    "first": "L3-16"
+  },
+  {
+    "vol": 4,
+    "key": "dalem",
+    "disp": "□",
+    "read": "达朗贝尔算符，d'Alembertian",
+    "hand": "一个方框，四边封口",
+    "meaning": "∂²/∂t²−c²∇²，波动方程的算子",
+    "first": "L3-14"
+  },
+  {
+    "vol": 4,
+    "key": "lambdaN",
+    "disp": "λ<sub>n</sub>",
+    "read": "拉姆达 n，lambda n",
+    "hand": "λ 的斜笔要写出，右下写 n",
+    "meaning": "第 n 个本征值，决定衰减率或频率",
+    "first": "L3-15"
+  },
+  {
+    "vol": 4,
+    "key": "Ggreen",
+    "disp": "G(x,x′)",
+    "read": "格林函数，Green's function",
+    "hand": "大写 G，括号里两个 x，第二个加撇",
+    "meaning": "x′ 处单位点源在 x 处产生的响应",
+    "first": "L3-18"
+  },
+  {
+    "vol": 4,
+    "key": "phi",
+    "disp": "φ",
+    "read": "斐，phi",
+    "hand": "小写 φ，一笔圆加一竖",
+    "meaning": "场的取值；本卷多指弦的位移或温度",
+    "first": "L3-23"
+  },
+  {
+    "vol": 4,
+    "key": "Pl",
+    "disp": "P<sub>l</sub>",
+    "read": "P 下标 l，Legendre 多项式",
+    "hand": "大写 P，右下写 l，l 不要写成 1",
+    "meaning": "满足勒让德方程、归一化 P_l(1)=1 的 l 阶多项式；球坐标轴对称角向问题常见。",
+    "first": "L3-19"
+  },
+  {
+    "vol": 4,
+    "key": "Jn",
+    "disp": "J<sub>n</sub>",
+    "read": "J 下标 n，Bessel 函数",
+    "hand": "大写 J，右下写 n",
+    "meaning": "第一类贝塞尔函数；整数 n≥0 时在原点有限。",
+    "first": "L3-19"
+  },
+  {
+    "vol": 4,
+    "key": "Hn",
+    "disp": "H<sub>n</sub>",
+    "read": "H 下标 n，Hermite 多项式",
+    "hand": "大写 H，右下写 n，横竖要分清",
+    "meaning": "谐振子波函数的多项式部分，权 e<sup>−x²</sup>",
+    "first": "L3-20"
+  },
+  {
+    "vol": 4,
+    "key": "Ln",
+    "disp": "L<sub>n</sub>",
+    "read": "L 下标 n，Laguerre 多项式",
+    "hand": "大写 L，右下写 n",
+    "meaning": "拉盖尔多项式族；氢原子径向解用缔合拉盖尔多项式，正交权含 e⁻ρ 和适当的 ρ 幂。",
+    "first": "L3-20"
+  },
+  {
+    "vol": 4,
+    "key": "Sact",
+    "disp": "S",
+    "read": "作用量，action",
+    "hand": "大写 S，斜体；与熵、面积区分",
+    "meaning": "拉格朗日量对时间的积分，变分为零给出运动",
+    "first": "L3-22"
+  },
+  {
+    "vol": 4,
+    "key": "dS",
+    "disp": "δS",
+    "read": "作用量的变分",
+    "hand": "δ 与 S 之间不空格，δ 的圈封口",
+    "meaning": "曲线微扰引起的作用量一阶改变",
+    "first": "L3-22"
+  },
+  {
+    "vol": 4,
+    "key": "asymp",
+    "disp": "∼",
+    "read": "渐近等于，asymptotic to",
+    "hand": "一条波浪线，比等号弯",
+    "meaning": "大参数下比值趋于 1，不代表差值趋于 0",
+    "first": "L3-21"
+  },
+  {
+    "vol": 4,
+    "key": "kvec",
+    "disp": "k",
+    "read": "波数，wavenumber",
+    "hand": "小写 k，斜体；与弹簧劲度区分",
+    "meaning": "每单位长度的相位变化，k=2π/λ",
+    "first": "L3-14"
+  },
+  {
+    "vol": 4,
+    "key": "omegaK",
+    "disp": "ω(k)",
+    "read": "色散关系，dispersion relation",
+    "hand": "ω 后接括号里的 k",
+    "meaning": "色散关系 ω(k)；斜率为窄带波包的群速度，不自动等于信号前沿速度。",
+    "first": "L3-23"
+  },
+  {
+    "vol": 5,
+    "key": "c",
+    "disp": "c",
+    "read": "光速",
+    "hand": "小写 c，常带下标",
+    "meaning": "真空光速，时空换算因子",
+    "first": "L4-01"
+  },
+  {
+    "vol": 5,
+    "key": "beta",
+    "disp": "β",
+    "read": "贝塔（v/c）",
+    "hand": "小写 β，两笔",
+    "meaning": "速度比 β=v/c",
+    "first": "L4-01"
+  },
+  {
+    "vol": 5,
+    "key": "gamma",
+    "disp": "γ",
+    "read": "伽马因子",
+    "hand": "小写 γ，像 y 带尾",
+    "meaning": "洛伦兹因子 1/√(1−β²)",
+    "first": "L4-01"
+  },
+  {
+    "vol": 5,
+    "key": "tau",
+    "disp": "Δτ",
+    "read": "固有时",
+    "hand": "大写 Δ 后接 τ",
+    "meaning": "两事件间沿同一类时世界线由随行钟测得的时间差。",
+    "first": "L4-02"
+  },
+  {
+    "vol": 5,
+    "key": "phi",
+    "disp": "φ",
+    "read": "fai，快度",
+    "hand": "小写 φ，一个圆圈加一竖",
+    "meaning": "boost 的双曲角，tanh φ=β",
+    "first": "L4-05"
+  },
+  {
+    "vol": 5,
+    "key": "Lambda",
+    "disp": "Λ<sup>μ</sup><sub>ν</sub>",
+    "read": "拉姆达，洛伦兹矩阵",
+    "hand": "大写 Λ，上下各挂一个指标",
+    "meaning": "把旧系分量换成新系分量的矩阵",
+    "first": "L4-05"
+  },
+  {
+    "vol": 5,
+    "key": "s2",
+    "disp": "s²",
+    "read": "时空间隔平方",
+    "hand": "小写 s 右上写 2",
+    "meaning": "类时为正的间隔",
+    "first": "L4-07"
+  },
+  {
+    "vol": 5,
+    "key": "eta",
+    "disp": "η<sub>μν</sub>",
+    "read": "闵可夫斯基度规",
+    "hand": "希腊 η，带两个下标",
+    "meaning": "平直时空的度规",
+    "first": "L4-08"
+  },
+  {
+    "vol": 5,
+    "key": "xmu",
+    "disp": "x<sup>μ</sup>",
+    "read": "四维坐标",
+    "hand": "小写 x，上标 μ",
+    "meaning": "时间与空间统一成一个矢量",
+    "first": "L4-08"
+  },
+  {
+    "vol": 5,
+    "key": "fourx",
+    "disp": "x<sup>μ</sup>",
+    "read": "四维坐标",
+    "hand": "小写 x 带上标 μ",
+    "meaning": "时间与空间的统一坐标",
+    "first": "L4-08"
+  },
+  {
+    "vol": 5,
+    "key": "u4",
+    "disp": "u<sup>μ</sup>",
+    "read": "四维速度",
+    "hand": "小写 u，上标 μ",
+    "meaning": "坐标对固有时的导数",
+    "first": "L4-09"
+  },
+  {
+    "vol": 5,
+    "key": "fourp",
+    "disp": "p<sup>μ</sup>",
+    "read": "四维动量",
+    "hand": "小写 p 带上标 μ",
+    "meaning": "能量与三维动量的统一",
+    "first": "L4-10"
+  },
+  {
+    "vol": 5,
+    "key": "E",
+    "disp": "E",
+    "read": "能量",
+    "hand": "大写 E，必要时带下标",
+    "meaning": "四维动量时间分量乘 c",
+    "first": "L4-10"
+  },
+  {
+    "vol": 5,
+    "key": "m",
+    "disp": "m",
+    "read": "静质量",
+    "hand": "小写 m，斜体",
+    "meaning": "不随参考系改变的静止质量",
+    "first": "L4-10"
+  },
+  {
+    "vol": 5,
+    "key": "F",
+    "disp": "F<sup>μν</sup>",
+    "read": "场强张量",
+    "hand": "大写 F，两个上标",
+    "meaning": "电场与磁场排成的反对称表",
+    "first": "L4-14"
+  },
+  {
+    "vol": 5,
+    "key": "j",
+    "disp": "j<sup>μ</sup>",
+    "read": "四维电流",
+    "hand": "小写 j，上标 μ",
+    "meaning": "电荷密度与电流密度的统一",
+    "first": "L4-15"
+  },
+  {
+    "vol": 5,
+    "key": "rho",
+    "disp": "ρ",
+    "read": "电荷密度",
+    "hand": "小写 ρ，像 p 带长尾",
+    "meaning": "指定参考系中单位体积的带符号电荷；一般随参考系变。",
+    "first": "L4-15"
+  },
+  {
+    "vol": 5,
+    "key": "A",
+    "disp": "A<sup>μ</sup>",
+    "read": "四维势",
+    "hand": "大写 A，上标 μ",
+    "meaning": "标量势与矢量势的统一",
+    "first": "L4-16"
+  },
+  {
+    "vol": 5,
+    "key": "dalembert",
+    "disp": "□",
+    "read": "达朗贝尔算符",
+    "hand": "方框，四边封口",
+    "meaning": "四维波动算符",
+    "first": "L4-16"
+  },
+  {
+    "vol": 5,
+    "key": "T",
+    "disp": "T<sup>μν</sup>",
+    "read": "能动张量",
+    "hand": "大写 T，两个上标",
+    "meaning": "能量、动量与应力的统一",
+    "first": "L4-20"
+  },
+  {
+    "vol": 5,
+    "key": "P",
+    "disp": "P",
+    "read": "压强",
+    "hand": "大写 P，与动量小写 p 区分",
+    "meaning": "流体静止系里的各向同性压力",
+    "first": "L4-22"
+  },
+  {
+    "vol": 6,
+    "key": "E",
+    "disp": "<b>E</b>",
+    "read": "电场",
+    "hand": "粗体 E，或加箭头",
+    "meaning": "电场强度矢量",
+    "first": "L5-01"
+  },
+  {
+    "vol": 6,
+    "key": "B",
+    "disp": "<b>B</b>",
+    "read": "磁场",
+    "hand": "粗体 B，或加箭头",
+    "meaning": "磁感应强度矢量",
+    "first": "L5-01"
+  },
+  {
+    "vol": 6,
+    "key": "div",
+    "disp": "∇·",
+    "read": "散度",
+    "hand": "倒三角后加点",
+    "meaning": "通量密度的局部净流出率：把小闭合面的净外通量除以包围体积，再取局部极限。",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "curl",
+    "disp": "∇×",
+    "read": "旋度",
+    "hand": "倒三角后加叉",
+    "meaning": "沿小回路的环量除以面积的局部极限；方向按右手规则，反映局部涡旋。",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "Phi",
+    "disp": "Φ",
+    "read": "斐（Phi）",
+    "hand": "大写 Φ，一个圆加竖",
+    "meaning": "本卷通常表示穿过指定表面的通量；电势另写为 φ，注意大小写。",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "A",
+    "disp": "<b>A</b>",
+    "read": "矢势",
+    "hand": "粗体 A",
+    "meaning": "磁场的矢势",
+    "first": "L5-04"
+  },
+  {
+    "vol": 6,
+    "key": "eps0",
+    "disp": "ε<sub>0</sub>",
+    "read": "真空介电常数",
+    "hand": "小写 ε，下标 0",
+    "meaning": "国际单位制的真空电容率；高斯制的方程写法不显式使用它。",
+    "first": "L5-01"
+  },
+  {
+    "vol": 6,
+    "key": "mu0",
+    "disp": "μ<sub>0</sub>",
+    "read": "真空磁导率",
+    "hand": "小写 μ，下标 0",
+    "meaning": "国际单位制的真空磁导率；高斯制的方程写法不显式使用它。",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "rho",
+    "disp": "ρ",
+    "read": "电荷密度",
+    "hand": "小写 ρ，竖笔带尾",
+    "meaning": "单位体积电荷",
+    "first": "L5-03"
+  },
+  {
+    "vol": 6,
+    "key": "J",
+    "disp": "<b>J</b>",
+    "read": "电流密度",
+    "hand": "粗体 J",
+    "meaning": "单位时间穿过垂直于电流方向的单位面积的带符号电荷量，是矢量。",
+    "first": "L5-13"
+  },
+  {
+    "vol": 6,
+    "key": "S",
+    "disp": "<b>S</b>",
+    "read": "坡印廷矢量",
+    "hand": "粗体 S",
+    "meaning": "电磁能流密度",
+    "first": "L5-10"
+  },
+  {
+    "vol": 6,
+    "key": "lap6",
+    "disp": "∇²",
+    "read": "拉普拉斯算符",
+    "hand": "倒三角右上写 2",
+    "meaning": "空间二阶导数之和",
+    "first": "L5-04"
+  },
+  {
+    "vol": 6,
+    "key": "D",
+    "disp": "D",
+    "read": "电位移",
+    "hand": "大写 D，不加粗",
+    "meaning": "介质中与自由电荷直接挂钩的场",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "P",
+    "disp": "P",
+    "read": "极化强度",
+    "hand": "大写 P",
+    "meaning": "单位体积的电偶极矩",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "chi",
+    "disp": "χ",
+    "read": "卡（chi）",
+    "hand": "小写 χ，像叉开的 x",
+    "meaning": "极化率",
+    "first": "L5-02"
+  },
+  {
+    "vol": 6,
+    "key": "sigma",
+    "disp": "σ",
+    "read": "西格玛",
+    "hand": "小写 σ，一笔绕回",
+    "meaning": "面电荷密度或电导率，按上下文区分",
+    "first": "L5-08"
+  },
+  {
+    "vol": 6,
+    "key": "lambda",
+    "disp": "λ",
+    "read": "拉姆达",
+    "hand": "小写 λ，斜笔带尾",
+    "meaning": "线电荷密度或波长，按上下文区分",
+    "first": "L5-03"
+  },
+  {
+    "vol": 6,
+    "key": "EMF",
+    "disp": "ℰ",
+    "read": "电动势",
+    "hand": "花体 E",
+    "meaning": "沿给定回路每单位电荷的驱动功；运动回路要计入导体运动项，并非力。",
+    "first": "L5-07"
+  },
+  {
+    "vol": 6,
+    "key": "L",
+    "disp": "L",
+    "read": "自感",
+    "hand": "大写 L",
+    "meaning": "自感系数；在线性情形，SI 有磁链 LI，本卷高斯制约定磁链 (L/c)I。",
+    "first": "L5-16"
+  },
+  {
+    "vol": 6,
+    "key": "M",
+    "disp": "M",
+    "read": "互感",
+    "hand": "大写 M",
+    "meaning": "互感系数；在线性情形，SI 有磁链 MI，本卷高斯制约定磁链 (M/c)I。",
+    "first": "L5-16"
+  },
+  {
+    "vol": 6,
+    "key": "Fmunu",
+    "disp": "F<sup>μν</sup>",
+    "read": "电磁场张量",
+    "hand": "大写 F，右上两个指标",
+    "meaning": "把 E 与 B 装进一张反对称表",
+    "first": "L5-19"
+  },
+  {
+    "vol": 6,
+    "key": "Amu",
+    "disp": "A<sup>μ</sup>",
+    "read": "四维势",
+    "hand": "大写 A，右上指标 μ",
+    "meaning": "标势与矢势拼成的四维矢量",
+    "first": "L5-19"
+  },
+  {
+    "vol": 6,
+    "key": "jmu",
+    "disp": "j<sup>μ</sup>",
+    "read": "四维电流",
+    "hand": "小写 j，右上指标 μ",
+    "meaning": "电荷密度与电流密度拼成的四维矢量",
+    "first": "L5-19"
+  },
+  {
+    "vol": 6,
+    "key": "Tmunu",
+    "disp": "T<sup>μν</sup>",
+    "read": "能动张量",
+    "hand": "大写 T，右上两个指标",
+    "meaning": "能量密度、能流与动量流的统一账本",
+    "first": "L5-21"
+  },
+  {
+    "vol": 6,
+    "key": "beta",
+    "disp": "β",
+    "read": "贝塔",
+    "hand": "小写 β，下笔带圈",
+    "meaning": "v/c，速度与光速之比",
+    "first": "L5-19"
+  },
+  {
+    "vol": 6,
+    "key": "gamma",
+    "disp": "γ",
+    "read": "伽马",
+    "hand": "小写 γ，像倒过来的 y",
+    "meaning": "洛伦兹因子 1/√(1−β²)",
+    "first": "L5-19"
+  },
+  {
+    "vol": 7,
+    "key": "g",
+    "disp": "g<sub>μν</sub>",
+    "read": "度规张量",
+    "hand": "小写 g，带两个下标",
+    "meaning": "决定长度与因果结构",
+    "first": "L6-02"
+  },
+  {
+    "vol": 7,
+    "key": "Christoffel",
+    "disp": "Γ<sup>λ</sup><sub>μν</sub>",
+    "read": "克里斯托费尔符号",
+    "hand": "大写 Γ，上标 λ、下标 μν",
+    "meaning": "坐标基下联络的系数；用于协变导数和测地线方程，不是张量，也不是力。",
+    "first": "L6-04"
+  },
+  {
+    "vol": 7,
+    "key": "Ricci",
+    "disp": "R<sub>μν</sub>",
+    "read": "里奇张量",
+    "hand": "大写 R，带两个下标",
+    "meaning": "由黎曼张量缩并得到的二阶张量；不包含全部曲率信息。",
+    "first": "L6-06"
+  },
+  {
+    "vol": 7,
+    "key": "R",
+    "disp": "R",
+    "read": "曲率标量",
+    "hand": "大写 R，单写",
+    "meaning": "里奇张量按逆度规缩并后的标量 R=g^{μν}R_{μν}。",
+    "first": "L6-06"
+  },
+  {
+    "vol": 7,
+    "key": "Lambda",
+    "disp": "Λ",
+    "read": "宇宙学常数",
+    "hand": "大写 Λ，像倒 V 加横",
+    "meaning": "宇宙学常数，量纲为长度的负二次方。本卷采用 G_{μν}−Λg_{μν}=κT_{μν}。",
+    "first": "L6-10"
+  },
+  {
+    "vol": 7,
+    "key": "cov",
+    "disp": "∇<sub>μ</sub>",
+    "read": "协变导数",
+    "hand": "倒三角带下标 μ",
+    "meaning": "弯曲时空中的导数",
+    "first": "L6-04"
+  },
+  {
+    "vol": 7,
+    "key": "ds2",
+    "disp": "ds²",
+    "read": "线元",
+    "hand": "小写 ds 右上写 2",
+    "meaning": "无穷小间隔",
+    "first": "L6-02"
+  },
+  {
+    "vol": 7,
+    "key": "dOmega",
+    "disp": "dΩ²",
+    "read": "球面线元",
+    "hand": "d 后接大写 Ω 的平方",
+    "meaning": "单位二球面的无穷小线元：dΩ²=dθ²+sin²θ·dφ²。",
+    "first": "L6-12"
+  },
+  {
+    "vol": 7,
+    "key": "PhiN",
+    "disp": "Φ",
+    "read": "牛顿势",
+    "hand": "大写 Φ，圆加竖",
+    "meaning": "弱场极限的引力势",
+    "first": "L6-11"
+  },
+  {
+    "vol": 7,
+    "key": "Tmunu",
+    "disp": "T<sub>μν</sub>",
+    "read": "能动张量",
+    "hand": "大写 T 带两个下标",
+    "meaning": "物质侧的能量与动量",
+    "first": "L6-10"
+  },
+  {
+    "vol": 7,
+    "key": "kappa",
+    "disp": "κ",
+    "read": "爱因斯坦常数",
+    "hand": "小写 κ，两笔",
+    "meaning": "8πG/c⁴",
+    "first": "L6-10"
+  },
+  {
+    "vol": 8,
+    "key": "varphi",
+    "disp": "φ",
+    "read": "斐（phi）",
+    "hand": "小写 φ，圆圈加竖",
+    "meaning": "标量场",
+    "first": "L7-02"
+  },
+  {
+    "vol": 8,
+    "key": "dmu",
+    "disp": "∂<sub>μ</sub>",
+    "read": "四维偏导",
+    "hand": "偏导符号带下标 μ",
+    "meaning": "对 x<sup>μ</sup> 求导",
+    "first": "L7-01"
+  },
+  {
+    "vol": 8,
+    "key": "Box",
+    "disp": "□",
+    "read": "达朗贝尔算符",
+    "hand": "方框，四边封口",
+    "meaning": "波动算符 ∂<sub>μ</sub>∂<sup>μ</sup>",
+    "first": "L7-01"
+  },
+  {
+    "vol": 8,
+    "key": "T",
+    "disp": "T<sub>μν</sub>",
+    "read": "能动张量",
+    "hand": "大写 T，带两个下标",
+    "meaning": "能量、动量与应力",
+    "first": "L7-02"
+  },
+  {
+    "vol": 8,
+    "key": "G",
+    "disp": "G<sub>μν</sub>",
+    "read": "爱因斯坦张量",
+    "hand": "大写 G，带两个下标",
+    "meaning": "爱因斯坦张量：G_{μν}=R_{μν}−(1/2)g_{μν}R。",
+    "first": "L7-02"
+  },
+  {
+    "vol": 8,
+    "key": "hbar",
+    "disp": "ℏ",
+    "read": "约化普朗克常数",
+    "hand": "h 上加一横",
+    "meaning": "约化普朗克常数 h/(2π)，量纲为作用量。",
+    "first": "L7-01"
+  },
+  {
+    "vol": 8,
+    "key": "LagDensity",
+    "disp": "ℒ",
+    "read": "拉格朗日密度",
+    "hand": "花体 L，一笔连写",
+    "meaning": "每个时刻单位空间体积的拉格朗日量；对空间和时间积分得到作用量。",
+    "first": "L7-01"
+  },
+  {
+    "vol": 8,
+    "key": "HamDensity",
+    "disp": "ℋ",
+    "read": "哈密顿密度",
+    "hand": "花体 H",
+    "meaning": "哈密顿量的空间密度；由拉格朗日密度对场的时间导数作勒让德变换（约束须另处理）。",
+    "first": "L7-03"
+  },
+  {
+    "vol": 8,
+    "key": "A_mu",
+    "disp": "A<sub>μ</sub>",
+    "read": "规范场",
+    "hand": "大写 A 带下标 μ",
+    "meaning": "电磁四维势",
+    "first": "L7-04"
+  },
+  {
+    "vol": 8,
+    "key": "Jmu",
+    "disp": "J<sup>μ</sup>",
+    "read": "四维电流",
+    "hand": "大写 J 带上标 μ",
+    "meaning": "电荷密度与电流的统一",
+    "first": "L7-04"
+  },
+  {
+    "vol": 8,
+    "key": "hmunu",
+    "disp": "h<sub>μν</sub>",
+    "read": "引力波扰动",
+    "hand": "小写 h 带两个下标",
+    "meaning": "度规对平直背景的小扰动",
+    "first": "L7-10"
+  }
 ]

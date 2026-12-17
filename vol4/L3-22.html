@@ -281,7 +281,7 @@
     <p><b>EL：</b>\(F=-y'^2\)，\(F_y=0\)，\(F_{y'}=-2y'\)，故 \(\frac{\mathrm d}{\mathrm d x}(-2y')=0\)，即 \(y''=0\)，解为 \(y=x\)。</p>
     <p><b>值：</b>\(J[y]=-\int_0^1 1\,\mathrm d x=-1\)。</p>
     <p><b>极大：</b>取扰动 \(y=x+\epsilon\sin\pi x\)，端点仍满足；\(y'=1+\epsilon\pi\cos\pi x\)，则 \(\int_0^1 y'^2\,\mathrm d x=1+\tfrac12\epsilon^2\pi^2\)，故 \(J=-1-\tfrac12\epsilon^2\pi^2<-1\)。任何扰动都让 \(J\) 更小，所以 \(y=x\) 是极大，不是极小。</p>
-    <p><b>结论：</b>变分原理只保证“驻定”。判断极小要看二阶变分 \(\delta^2J\ge0\)（<span class="term" data-cat="C" data-term="t-vol04-0310" data-block="75" data-start="44" data-end="55" tabindex="0">Legendre 条件</span> \(F_{y'y'}\ge0\)）；本题 \(F_{y'y'}=-2<0\)，故为极大。物理上的“最小作用量”之所以成立，是因为拉格朗日量 \(T-V\) 对速度是凸的（\(T\) 是二次型），不是随便什么泛函都行。</p>
+    <p><b>结论：</b>本题 \(J[y]=-\int_0^1(y')^2dx\le-(\int_0^1y'dx)^2=-1\)，仅线性曲线取等，故是严格全局最大。一般泛函的驻定不保证最小：速度凸性只是局部必要条件之一，二阶变分还含位势项与端点条件。例如谐振子在长于半周期的固定时间区间上，驻定作用量可以有下降方向。</p>
   </div></details>
 </div>
 
@@ -317,7 +317,7 @@
 <summary><span class="gloss-entry-name">Sturm–Liouville</span><span class="gloss-entry-cat" data-cat="T">定理·法则</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一套统一说法：把各种二阶方程都写成“先求导再乘权”的样子，于是那些特殊数全是实数，对应的波形两两正好相抵，可以一次证完。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自伴边界条件下，Sturm–Liouville 算子可写成带正权的二阶标准形。满足相应正则性时，本征值为实数，不同本征值对应的本征函数在该权重下正交；微分表达式的形式本身并不保证这些结论。</dd>
 <dt>谁提出</dt><dd class="gloss-who">施图姆（Sturm）与刘维尔（Liouville）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">统一处理正弦、Legendre、Bessel 的展开；判断边界条件能不能用。</dd>
@@ -372,7 +372,7 @@
 <summary><span class="gloss-entry-name">Rayleigh 商</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">一个分数：分子是斜率平方的总和，分母是函数本身平方的总和。用它估特殊数的值。</dd>
+<dt>这是什么</dt><dd class="gloss-what">把算子的二次型与函数的带权模方作比。最简单的 Dirichlet 问题分子是斜率平方积分；一般还包含势项、权重及必要的 Robin 边界项。</dd>
 <dt>谁提出</dt><dd class="gloss-who">瑞利（Rayleigh）</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">估算最低的振动频率；用试探函数给答案一个上界。</dd>
@@ -665,7 +665,7 @@
 <summary><span class="gloss-entry-name">自然边界条件</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">在端点只要求解有界、不发散，不硬加具体数值，让方程自己挑答案。</dd>
+<dt>这是什么</dt><dd class="gloss-what">自然边界条件来自分部积分后的端点变分项。例如端点位置 x 固定而 y 的值自由，常得到 F_{y′}=0；它不是单纯要求解保持有界。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">处理端点上的奇性；避免把合法的多项式解删掉。</dd>
@@ -826,7 +826,7 @@
 <summary><span class="gloss-entry-name">Legendre 条件</span><span class="gloss-entry-cat" data-cat="C">概念</span></summary>
 <div class="gloss-item-body">
 <dl class="gloss-fields">
-<dt>这是什么</dt><dd class="gloss-what">判断驻值是极小还是极大的检查：被积函数对 y′ 的二阶导要非负，而且每一点都要成立。</dd>
+<dt>这是什么</dt><dd class="gloss-what">固定端的光滑弱极小需要满足 Legendre 必要条件 F_{y′y′}≥0（极大时反号）。它不单独决定极值类型，仍须检查完整二阶变分等条件。</dd>
 <dt>谁提出</dt><dd class="gloss-who is-pending">来源待考</dd>
 <dt>什么时候</dt><dd class="gloss-when is-pending">来源待考</dd>
 <dt>用在哪里</dt><dd class="gloss-where">分辨极小与极大；避免把马鞍当成最小值。</dd>
