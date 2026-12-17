@@ -43,8 +43,7 @@ with s["host"]() as url, sync_playwright() as p:
         expect(page.locator('#film h1')).to_have_text(re.compile("数理炼气篇"))
         assert page.locator("#film :is(input,video,canvas:not(#sky))").count()==0
         if args.shots:
-            page.evaluate("Promise.all([...document.querySelectorAll('.journey-layer img')].map(img=>img.decode()))")
-            page.wait_for_function("LandauHomeJourney.getState()?.ready.every(Boolean)")
+            page.wait_for_function("LandauHomeJourney.getState()?.ready[0]")
             page.screenshot(path=str(args.shots/f"{width}-01.png"))
         anchors=[]
         for n,eid in enumerate(chapters[1:],2):

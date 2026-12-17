@@ -132,6 +132,11 @@ def go(browser, args, width, motion):
         expect(sky.locator(".journey-layer[data-journey-scene]")).to_have_count(len(SCENES))
         for scene in SCENES:
             expect(sky.locator(f'.journey-layer[data-journey-scene="{scene}"]')).to_have_count(1)
+        # Warm each shot by moving through the native sections; do not undo lazy delivery for the test.
+        for frame in home.locator(":scope > [data-frame]").all():
+            frame.evaluate("(el)=>el.scrollIntoView({behavior:'instant'})")
+            page.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
+        page.evaluate("scrollTo({top:0,behavior:'instant'})")
         page.wait_for_function(
             """() => {
               const state=window.LandauHomeJourney?.getState();

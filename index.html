@@ -2,57 +2,74 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LANDAU V · 数理炼气篇</title>
 <meta name="description" content="从一个负号，到弯曲的时空。朱纯的交互数理课程。">
-<link rel="stylesheet" href="v4/studio.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v4/center.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v4/space.css?release=1b60cff3417b">
-<link rel="stylesheet" href="sample/assets/katex.css?release=1b60cff3417b"><link rel="stylesheet" href="v4/reading.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v4/cinema.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/experience.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/reading-map.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/home-cinema.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/home-observatory.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/home-journey.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/cosmic-cut.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/nine-home.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/celestial-motion.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/celestial-layout.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/review-preview.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/section-checks.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/scene-system.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/spacetime/player.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/spacetime/classroom.css?release=1b60cff3417b">
-<link rel="stylesheet" href="v5/classrooms.css?release=1b60cff3417b">
-<meta name="landau-release" content="1b60cff3417b">
+<link rel="stylesheet" href="v4/studio.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v4/center.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v4/space.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v4/reading.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v4/cinema.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/experience.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/reading-map.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/home-cinema.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/home-observatory.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/home-journey.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/cosmic-cut.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/nine-home.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/celestial-motion.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/celestial-layout.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/review-preview.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/section-checks.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/scene-system.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/spacetime/player.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/spacetime/classroom.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/classrooms.css?release=acd16470c6d3">
+<link rel="stylesheet" href="v5/finale.css?release=acd16470c6d3">
+<script>
+(function(){
+ document.documentElement.classList.add('aperture-js');
+ function mathStyle(){
+   if(!/^#(?:L[0-7]-[0-9]{2}|me)/.test(location.hash)||document.getElementById('landauCourseMathCSS'))return;
+   var l=document.createElement('link'),m=document.querySelector('meta[name=landau-release]');
+   l.id='landauCourseMathCSS';l.rel='stylesheet';l.href='sample/assets/katex.css'+(m?'?release='+m.content:'');document.head.appendChild(l);
+ }
+ window.addEventListener('hashchange',mathStyle);
+ mathStyle();
+})();
+</script>
+<meta name="landau-release" content="acd16470c6d3">
 <body data-v5-scene="deep">
-<a class="v5Skip" href="#waves">跳到时空观测</a><header class="v5Header"><a class="brand" href="index.html#home"><i>◎</i> LANDAU <em>V</em></a><nav aria-label="主要页面"><a href="#lessons">互动课程</a><a href="#waves">时空观测</a><a href="#finder">全书</a><a href="#me">我的学习</a></nav><details class="v5Nav"><summary>菜单</summary><nav aria-label="站点菜单"><a href="#home">首页</a><a href="#lessons">波形实验</a><a href="#lessons">互动课程</a><a href="#finder">全书目录</a><a href="#me">我的学习</a></nav></details><a id="courseBack" href="#lessons">← 返回课程</a><a class="go" id="resume" href="sample/L0-01.html">开始学习 ↗</a><button id="filmMotionDock" class="journeyMotionDock" type="button" aria-label="改用静态观览" title="改用静态观览" aria-pressed="false" hidden><span aria-hidden="true"></span></button></header>
+<a class="v5Skip" href="#lessons">跳到第一个实验</a><header class="v5Header"><a class="brand" href="index.html#home"><i aria-hidden="true">◉</i> LANDAU <em>V</em></a><nav aria-label="主要页面"><a href="#lessons">八幕</a><a href="#volumes">八卷目录</a><a href="#me">我的学习</a></nav><details class="v5Nav"><summary>菜单</summary><nav aria-label="站点菜单"><a href="#home">首页</a><a href="#lessons">波形实验</a><a href="#lessons">互动课程</a><a href="#finder">全书目录</a><a href="#me">我的学习</a></nav></details><a id="courseBack" href="#lessons">← 返回课程</a><a class="go" id="resume" href="sample/L0-01.html">开始学习 ↗</a><button id="filmMotionDock" class="journeyMotionDock" type="button" aria-label="改用静态观览" title="改用静态观览" aria-pressed="false" hidden><span aria-hidden="true"></span></button><button id="apertureSound" class="apertureSound" type="button" aria-pressed="false" aria-label="开启配乐" title="开启配乐">
+<svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M3.5 11h5L14 6v16l-5.5-5h-5z" fill="none" stroke="currentColor" stroke-linejoin="round"/><path class="sound-on" d="M18 10a6 6 0 0 1 0 8m2.5-10a9 9 0 0 1 0 12" fill="none" stroke="currentColor" stroke-linecap="round"/><path class="sound-off" d="m18 11 6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-linecap="round"/></svg><span>配乐</span></button></header>
 <div id="saveAlert" role="alert" hidden></div>
 <main id="me" class="wrap" hidden></main>
-<main id="home" class="journey-home nine-home" data-celestial-live>
+<main id="home" class="journey-home nine-home final-aperture" data-celestial-live>
 
 <div class="journey-sky" aria-hidden="true">
-<div class="journey-layer" data-journey-scene="black-hole" style="--journey-focus-x:75%;--journey-focus-y:58%"><picture><source media="(max-width:700px)" srcset="v5/sky/horizon-mobile.webp?release=1b60cff3417b"><img src="v5/sky/horizon.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="high"></picture></div>
-<div class="journey-layer" data-journey-scene="moon" style="--journey-focus-x:72%;--journey-focus-y:52%"><picture><source media="(max-width:700px)" srcset="v5/sky/moon-mobile.webp?release=1b60cff3417b"><img src="v5/sky/moon.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="comet" style="--journey-focus-x:75%;--journey-focus-y:48%"><picture><source media="(max-width:700px)" srcset="v5/sky/comet-mobile.webp?release=1b60cff3417b"><img src="v5/sky/comet.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="rings" style="--journey-focus-x:66%;--journey-focus-y:53%"><picture><source media="(max-width:700px)" srcset="v5/sky/rings-mobile.webp?release=1b60cff3417b"><img src="v5/sky/rings.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="binary" style="--journey-focus-x:75%;--journey-focus-y:52%"><picture><source media="(max-width:700px)" srcset="v5/sky/binary-mobile.webp?release=1b60cff3417b"><img src="v5/sky/binary.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="neutron-star" style="--journey-focus-x:69%;--journey-focus-y:57%"><picture><source media="(max-width:700px)" srcset="v5/sky/neutron-mobile.webp?release=1b60cff3417b"><img src="v5/sky/neutron.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="pillars" style="--journey-focus-x:75%;--journey-focus-y:54%"><picture><source media="(max-width:700px)" srcset="v5/sky/pillars-mobile.webp?release=1b60cff3417b"><img src="v5/sky/pillars.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="lens" style="--journey-focus-x:74%;--journey-focus-y:54%"><picture><source media="(max-width:700px)" srcset="v5/sky/lens-mobile.webp?release=1b60cff3417b"><img src="v5/sky/lens.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
-<div class="journey-layer" data-journey-scene="galaxy" style="--journey-focus-x:72%;--journey-focus-y:55%"><picture><source media="(max-width:700px)" srcset="v5/sky/galaxy-mobile.webp?release=1b60cff3417b"><img src="v5/sky/galaxy.webp?release=1b60cff3417b" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="black-hole" style="--journey-focus-x:75%;--journey-focus-y:58%"><picture><source media="(max-width:700px)" srcset="v5/finale/horizon-mobile.webp?release=acd16470c6d3"><img src="v5/finale/horizon.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="high"></picture><video id="apertureHeroVideo" muted loop playsinline preload="none" data-film-src="v5/finale/aperture.webm?release=acd16470c6d3" aria-hidden="true" tabindex="-1"></video></div>
+<div class="journey-layer" data-journey-scene="moon" style="--journey-focus-x:72%;--journey-focus-y:52%"><picture><source media="(max-width:700px)" srcset="v5/finale/moon-mobile.webp?release=acd16470c6d3"><img src="v5/finale/moon.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="comet" style="--journey-focus-x:75%;--journey-focus-y:48%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/comet-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/comet.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="rings" style="--journey-focus-x:66%;--journey-focus-y:53%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/rings-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/rings.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="binary" style="--journey-focus-x:75%;--journey-focus-y:52%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/binary-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/binary.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="neutron-star" style="--journey-focus-x:69%;--journey-focus-y:57%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/neutron-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/neutron.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="pillars" style="--journey-focus-x:75%;--journey-focus-y:54%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/pillars-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/pillars.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="lens" style="--journey-focus-x:74%;--journey-focus-y:54%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/lens-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/lens.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
+<div class="journey-layer" data-journey-scene="galaxy" style="--journey-focus-x:72%;--journey-focus-y:55%"><picture><source media="(max-width:700px)" data-aperture-srcset="v5/sky/galaxy-mobile.webp?release=acd16470c6d3"><img data-aperture-src="v5/sky/galaxy.webp?release=acd16470c6d3" alt="" width="1536" height="864" decoding="async" fetchpriority="low"></picture></div>
 </div>
 <div id="film" class="hobsOpening v5Cinema nineCover" data-frame="01" aria-labelledby="nineBookTitle">
  <div class="frame"><canvas id="sky" aria-hidden="true"></canvas><div class="veil" aria-hidden="true"></div>
   <div class="hero wrap hobsHero nineIntro">
-   <div class="eyebrow hobsKicker"><span></span> LANDAU V <i></i> 朱纯 著</div>
-   <h1 id="nineBookTitle">数理炼气篇<span>。</span></h1>
-   <p>从初中数学，到朗道场论。八卷由数轴、波和运动走向电磁场与弯曲时空。</p>
-   <p class="nineSubtitle">每卷先玩一个问题，再决定往哪里读。</p>
-   <a class="nineStart quiet" href="#lessons">从第一卷开始 <span aria-hidden="true">↓</span></a>
+   <div class="eyebrow hobsKicker"><span></span> LANDAU / FIELD NOTES <i></i> 朱纯 著</div>
+   <p class="aperturePrint"><i></i> 卷首 · 事件视界 · 00:00</p>
+   <h1 id="nineBookTitle">数理<br><em>炼气篇</em><span>。</span></h1>
+   <p class="apertureDeck">从初中到朗道场论。</p>
+   <p class="nineSubtitle">从一条数轴出发，穿过光、距离和时间。最后看看，能不能让时空起一道波。</p>
+   <div class="apertureActions"><a class="nineStart quiet" href="#lessons">开始第一幕 <span aria-hidden="true">↓</span></a><a class="apertureGhost" href="#volumes">翻开八卷 <span aria-hidden="true">↗</span></a></div>
+   <ul class="apertureMeta" aria-label="项目规模"><li><b>08</b> 卷</li><li><b>178</b> 互动课堂</li><li><b>1,330</b> 原文小节</li></ul>
   </div>
-  <div class="caption wrap hobsFilmCaption"><a href="#lessons">第一卷 ↓</a><small>序幕 / 黑洞 · 概念影像</small><button id="filmMotion" type="button">改用静态观览</button></div>
+  <div class="apertureReticle" aria-hidden="true"><i></i><b></b><span>ARC 00 / EVENT HORIZON</span></div>
+  <div class="caption wrap hobsFilmCaption"><a href="#lessons">第一卷 ↓</a><small>摄影手记 01 / 原创概念影像 · 非观测资料</small><button id="filmMotion" type="button">改用静态观览</button></div>
  </div>
 </div>
-<section id="lessons" data-frame="02" class="nineChapter nine-waveset" aria-labelledby="nineTitle1"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 01 卷 / 从数轴到波</span><span>天幕 · 月面</span></div><h2 id="nineTitle1">两列波，<br>怎样叠成零<span>？</span></h2><p>把相位拨到 180°，再把一列波的振幅减半。合成波还会消失吗？</p></div><div class="nineBench"><div class="nineMode"><i></i>波形实测</div><div class="nineExperiment nineWave" id="waveComparison"><div class="v5Wave cinemaInstrument" data-v5-card="orbit"><div id="waveStage">
+<section id="lessons" data-frame="02" class="nineChapter nine-waveset" aria-labelledby="nineTitle1" data-aperture="signal"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 01 卷 / 从数轴到波</span><span>天幕 · 月面</span></div><h2 id="nineTitle1">两列波，<br>一条<span>平线。</span></h2><p>调成反相，再把第二列振幅减半。还剩多少？</p><small class="apertureCode">01 / SUPERPOSITION</small></div><div class="nineBench"><div class="nineMode"><i></i>波形实测</div><div class="nineExperiment nineWave" id="waveComparison"><div class="v5Wave cinemaInstrument" data-v5-card="orbit"><div id="waveStage">
 <div class="v5StageTop"><span><i aria-hidden="true"></i> 二维观测</span><span>同频 · 同向</span></div>
 <h3>两列波的叠加</h3>
 <p class="v5StageHint">先试等幅时的 180°，再把第二列振幅减半。</p>
@@ -65,12 +82,12 @@
 <noscript><p>这是 90° 的静态对照。若等幅且反相，每点的位移相反，合成振幅为零；若第二列减半，剩下 0.50 A。</p></noscript>
 <div class="v5StageActions"><a id="waveEnter" href="sample/L0-15.html">进《一列波，四个字母》 ↗</a><button type="button" id="motion" data-v5-icon="play" disabled>播放波形</button><button type="button" id="stepWave" data-v5-icon="step" disabled>前进一步</button><button type="button" id="resetWave" data-v5-icon="reset" disabled>复位</button></div>
 <div id="waveShare" hidden><details id="waveSharePanel"><summary>分享这个实验状态</summary><p>只分享已显示的相位差和相对振幅，不包含笔记、答案或学习记录。</p><label for="waveShareValue">可复现链接</label><div class="v5ShareInput"><input id="waveShareValue" type="url" readonly><button type="button" id="waveCopy" data-v5-icon="link">复制</button></div><p role="status" id="waveShareStatus"></p></details></div>
-</div></div></div><div class="nineLinks"><a href="#L0-15">读对应课节 <span aria-hidden="true">↗</span></a><a href="sample/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>02 / 09</span><span>月面</span></div></div></section>
-<section id="volume-2" data-frame="03" class="nineChapter nine-calculus" aria-labelledby="nineTitle2"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 02 卷 / 从极限到方程</span><span>天幕 · 彗星</span></div><h2 id="nineTitle2">一个瞬间，<br>怎么量速度<span>？</span></h2><p>横轴是时间，纵轴是位置。把两点拉近；重合时差商不能再算，切线斜率仍在。</p></div><div class="nineBench"><div class="nineMode"><i></i>割线与切线</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="2"><noscript><p>启用 JavaScript 后可拖点并区分割线与切线。</p></noscript></div></div><div class="nineLinks"><a href="vol2/L1-03.html#s-L1-03-03">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol2/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>03 / 09</span><span>彗星</span></div></div></section>
-<section id="volume-3" data-frame="04" class="nineChapter nine-orbit" aria-labelledby="nineTitle3"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 03 卷 / 从约束到相空间</span><span>天幕 · 环行星</span></div><h2 id="nineTitle3">走得一样久，<br>扫过一样大<span>？</span></h2><p>让模型里的行星走过同样长的时间，比较近处和远处扫过的面积。</p></div><div class="nineBench"><div class="nineMode"><i></i>等时航图</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="3"><noscript><p>启用 JavaScript 后可选择等时段并测量面积。</p></noscript></div></div><div class="nineLinks"><a href="vol3/L2-10.html#s-L2-10-04">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol3/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>04 / 09</span><span>环行星</span></div></div></section>
-<section id="volume-4" data-frame="05" class="nineChapter nine-harmonic" aria-labelledby="nineTitle4"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 04 卷 / 从复平面到特殊函数</span><span>天幕 · 双星</span></div><h2 id="nineTitle4">用光滑的波，<br>拼出方角<span>。</span></h2><p>把奇次谐波一条条加进去。图形越来越像方波，跳变旁的突起却不跟着消失。</p></div><div class="nineBench"><div class="nineMode"><i></i>谐波合成台</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="4"><noscript><p>启用 JavaScript 后可叠加谐波。</p></noscript></div></div><div class="nineLinks"><a href="vol4/L3-07.html#s-L3-07-01">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol4/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>05 / 09</span><span>双星</span></div></div></section>
-<section id="volume-5" data-frame="06" class="nineChapter nine-relativity" aria-labelledby="nineTitle5"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 05 卷 / 从光速到四维时空</span><span>天幕 · 中子星</span></div><h2 id="nineTitle5">同时发生，<br>对谁来说<span>？</span></h2><p>两次闪光在地面参考系同时发生。把坐标系换成一艘匀速飞船，比较两次闪光的坐标时刻，不是飞船看见它们的时刻。</p></div><div class="nineBench"><div class="nineMode"><i></i>参考系切换</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="5"><noscript><p>在地面系这两次闪光同时发生；启用 JavaScript 后可切换参考系。</p></noscript></div></div><div class="nineLinks"><a href="#L4-02">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol5/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>06 / 09</span><span>中子星</span></div></div></section>
-<section id="waves" data-frame="07" class="nineChapter nine-field" aria-labelledby="nineTitle6"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 06 卷 / 从场到电磁波</span><span>天幕 · 创生之柱</span></div><h2 id="nineTitle6">一束光，<br>要走多久<span>？</span></h2><p>把乙站移远，再拖动时间，看看甲和乙何时收到信号。星云是背景，实验在理想真空中。</p></div><div class="nineBench"><div class="nineMode"><i></i>信号观测</div><div class="nineExperiment nineReceiver"><span id="v5Cross" class="nineAnchor"></span><div id="homeObservatory" class="hobsStation" data-v5-card="orbit">
+</div></div></div><div class="nineLinks"><a href="sample/L0-15.html#s-L0-15-02" data-v5-class="L0-15">读对应课节 <span aria-hidden="true">↗</span></a><a href="sample/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="sample/L0-15.html#s-L0-15-02">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>02 / 09</span><span>月面</span></div></div></section>
+<section id="volume-2" data-frame="03" class="nineChapter nine-calculus" aria-labelledby="nineTitle2" data-aperture="reticle"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 02 卷 / 从极限到方程</span><span>天幕 · 彗星</span></div><h2 id="nineTitle2">一个瞬间，<br>怎么量<span>速度？</span></h2><p>把抛物线上的 B 点推向 A，看割线斜率逼近哪里。换成位置—时间图，同一方法就能算瞬时速度。</p><small class="apertureCode">02 / LIMIT</small></div><div class="nineBench"><div class="nineMode"><i></i>割线与切线</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="2"><noscript><p>启用 JavaScript 后可拖点并区分割线与切线。</p></noscript></div></div><div class="nineLinks"><a href="vol2/L1-03.html#s-L1-03-03">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol2/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol2/L1-03.html#s-L1-03-03">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>03 / 09</span><span>彗星</span></div></div></section>
+<section id="volume-3" data-frame="04" class="nineChapter nine-orbit" aria-labelledby="nineTitle3" data-aperture="orbit"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 03 卷 / 从约束到相空间</span><span>天幕 · 环行星</span></div><h2 id="nineTitle3">近处飞得快，<br>扫得<span>一样大。</span></h2><p>在同一条中心力轨道上，从近日点和远日点各截一段相同时间，比较扫过的面积。</p><small class="apertureCode">03 / ORBIT</small></div><div class="nineBench"><div class="nineMode"><i></i>等时航图</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="3"><noscript><p>启用 JavaScript 后可选择等时段并测量面积。</p></noscript></div></div><div class="nineLinks"><a href="vol3/L2-10.html#s-L2-10-04">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol3/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol3/L2-10.html#s-L2-10-04">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>04 / 09</span><span>环行星</span></div></div></section>
+<section id="volume-4" data-frame="05" class="nineChapter nine-harmonic" aria-labelledby="nineTitle4" data-aperture="spectral"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 04 卷 / 从复平面到特殊函数</span><span>天幕 · 双星</span></div><h2 id="nineTitle4">用光滑的波，<br>拼一道<span>硬边。</span></h2><p>逐项加入奇次谐波。跳变旁的峰越来越靠近边缘，超出平台的高度却不趋零。</p><small class="apertureCode">04 / HARMONICS</small></div><div class="nineBench"><div class="nineMode"><i></i>谐波合成台</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="4"><noscript><p>启用 JavaScript 后可叠加谐波。</p></noscript></div></div><div class="nineLinks"><a href="vol4/L3-07.html#s-L3-07-01">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol4/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol4/L3-07.html#s-L3-07-03">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>05 / 09</span><span>双星</span></div></div></section>
+<section id="volume-5" data-frame="06" class="nineChapter nine-relativity" aria-labelledby="nineTitle5" data-aperture="flight"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 05 卷 / 从光速到四维时空</span><span>天幕 · 中子星</span></div><h2 id="nineTitle5">两道闪光，<br>谁先<span>发生？</span></h2><p>地面上，两道闪光同时发出。切换匀速飞船，只比较发生时刻，不比看见的时刻。</p><small class="apertureCode">05 / SIMULTANEITY</small></div><div class="nineBench"><div class="nineMode"><i></i>参考系切换</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="5"><noscript><p>在地面系这两次闪光同时发生；启用 JavaScript 后可切换参考系。</p></noscript></div></div><div class="nineLinks"><a href="vol5/L4-02.html#s-L4-02-02" data-v5-class="L4-02">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol5/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol5/L4-02.html#s-L4-02-02">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>06 / 09</span><span>中子星</span></div></div></section>
+<section id="waves" data-frame="07" class="nineChapter nine-field" aria-labelledby="nineTitle6" data-aperture="station"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 06 卷 / 从场到电磁波</span><span>天幕 · 创生之柱</span></div><h2 id="nineTitle6">连光，<br>也得走<span>一段路。</span></h2><p>把乙站移远，再推进时间。两站谁先收到光？转动镜头，看读数会不会跟着变。</p><small class="apertureCode">06 / SIGNAL DELAY</small><details class="apertureCredit"><summary>创生之柱影像署名</summary><p>NASA、ESA、CSA、STScI。图像处理：Joseph DePasquale、Anton Koekemoer、Alyssa Pagan（STScI）。这里为裁切、调色和人工暗区延展的视觉背景；不用于实验测量。 <a href="https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/">查看 Webb 原图</a></p></details></div><div class="nineBench"><div class="nineMode"><i></i>信号观测</div><div class="nineExperiment nineReceiver"><span id="v5Cross" class="nineAnchor"></span><div id="homeObservatory" class="hobsStation" data-v5-card="orbit">
    <div class="hobsStationTop"><span><i></i> LIVE MODEL <b>真空 · 平直时空</b></span><span>发射源 / 甲 / 乙</span></div>
    <div class="hobsViewport" data-hobs-stage>
     <canvas width="900" height="470" data-hobs-canvas aria-hidden="true"></canvas>
@@ -93,19 +110,19 @@
    <p class="v5SrOnly" role="status" data-hobs-status></p>
   </div><div class="nineFilm"><details id="homeFilmDisclosure">
     <summary>
-     <img src="v5/spacetime/media/retarded-light-poster.webp?release=1b60cff3417b" width="960" height="540" loading="lazy" alt="">
+     <img src="v5/spacetime/media/retarded-light-poster.webp?release=acd16470c6d3" width="960" height="540" loading="lazy" alt="">
      <span class="hobsFilmBadge">15 秒 <i></i> 原创影像</span>
      <span class="hobsFilmAction"><b aria-hidden="true">▶</b><span>观看《两座探测站》</span></span>
     </summary>
-    <video controls playsinline preload="none" poster="v5/spacetime/media/retarded-light-poster.webp?release=1b60cff3417b" aria-label="两座探测站，多久收到光？">
-     <source src="v5/spacetime/media/retarded-light.webm?release=1b60cff3417b" type="video/webm">
-     <track kind="captions" src="v5/spacetime/media/retarded-light.vtt?release=1b60cff3417b" srclang="zh" label="简体中文" default>
+    <video controls playsinline preload="none" poster="v5/spacetime/media/retarded-light-poster.webp?release=acd16470c6d3" aria-label="两座探测站，多久收到光？">
+     <source src="v5/spacetime/media/retarded-light.webm?release=acd16470c6d3" type="video/webm">
+     <track kind="captions" src="v5/spacetime/media/retarded-light.vtt?release=acd16470c6d3" srclang="zh" label="简体中文" default>
      <p>你的浏览器不支持该视频。下方有文字解说。</p>
     </video>
     <p class="hobsFilmTranscript">片中甲＝1 光秒、乙＝2 光秒，分别在发射后 1 秒和 2 秒收到光。它不是上面滑块的回放。</p>
-   </details></div></div><div class="nineLinks"><a href="#L5-01">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol6/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>07 / 09</span><span>创生之柱</span></div></div></section>
-<section id="volume-7" data-frame="08" class="nineChapter nine-geometry" aria-labelledby="nineTitle7"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 07 卷 / 从等效原理到弯曲时空</span><span>天幕 · 引力透镜</span></div><h2 id="nineTitle7">沿着表面走，<br>还是穿过去<span>？</span></h2><p>在理想球面上选两点，分别量大圆弧和直线弦。两条路线共享端点，却不是同一条路。</p></div><div class="nineBench"><div class="nineMode"><i></i>球面测地</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="7"><noscript><p>启用 JavaScript 可改半径和夹角。</p></noscript></div></div><div class="nineLinks"><a href="vol7/L6-05.html#s-L6-05-01">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol7/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>08 / 09</span><span>引力透镜</span></div></div></section>
-<section id="books" data-frame="09" class="nineChapter nine-gravity" aria-labelledby="nineTitle8"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 08 卷 / 从作用量到场方程</span><span>天幕 · 螺旋星系</span></div><h2 id="nineTitle8">时空起皱，<br>环会怎么变<span>？</span></h2><p>切换「＋」和「×」偏振。在固定位置推进相位，对照一圈测试点怎样横向伸缩。</p></div><div class="nineBench"><div class="nineMode"><i></i>引力波偏振</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="8"><noscript><p>启用 JavaScript 可切换偏振与相位。</p></noscript></div></div><div class="nineLinks"><a href="vol8/L7-10.html#s-L7-10-02">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol8/index.html">进入本卷 <span aria-hidden="true">⇢</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>09 / 09</span><span>螺旋星系</span></div></div><div class="wrap nineAppendix">
+   </details></div></div><div class="nineLinks"><a href="vol6/L5-01.html#s-L5-01-01" data-v5-class="L5-01">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol6/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol6/L5-01.html#s-L5-01-01">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>07 / 09</span><span>创生之柱</span></div></div></section>
+<section id="volume-7" data-frame="08" class="nineChapter nine-geometry" aria-labelledby="nineTitle7" data-aperture="chart"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 07 卷 / 从等效原理到弯曲时空</span><span>天幕 · 引力透镜</span></div><h2 id="nineTitle7">沿着球面走，<br>最短有<span>多长？</span></h2><p>给同一对端点量两次：沿球面走短大圆弧，再穿过球体量直弦。背后的天幕不是这个实验的模型。</p><small class="apertureCode">07 / GEODESIC</small></div><div class="nineBench"><div class="nineMode"><i></i>球面测地</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="7"><noscript><p>启用 JavaScript 可改半径和夹角。</p></noscript></div></div><div class="nineLinks"><a href="vol7/L6-05.html#s-L6-05-01">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol7/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol7/L6-05.html#s-L6-05-06">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>08 / 09</span><span>引力透镜</span></div></div></section>
+<section id="books" data-frame="09" class="nineChapter nine-gravity" aria-labelledby="nineTitle8" data-aperture="strain"><div class="wrap nineGrid"><div class="nineCopy"><div class="nineKicker"><span>第 08 卷 / 从作用量到场方程</span><span>天幕 · 螺旋星系</span></div><h2 id="nineTitle8">时空起皱，<br>圆环怎么<span>变形？</span></h2><p>固定一个截面，切换 ＋／× 偏振，再推进半周期。哪一个方向由伸长变成缩短？</p><small class="apertureCode">08 / STRAIN</small></div><div class="nineBench"><div class="nineMode"><i></i>引力波偏振</div><div class="nineExperiment"><div class="nineUnit" data-nine-lab="8"><noscript><p>启用 JavaScript 可切换偏振与相位。</p></noscript></div></div><div class="nineLinks"><a href="vol8/L7-10.html#s-L7-10-02">读对应课节 <span aria-hidden="true">↗</span></a><a href="vol8/index.html">进入本卷 <span aria-hidden="true">⇢</span></a><a class="apertureSource" href="vol8/L7-10.html#s-L7-10-02">读原文 <span aria-hidden="true">↗</span></a></div></div><div class="nineSkyNote" aria-hidden="true"><span>09 / 09</span><span>螺旋星系</span></div></div><div class="wrap nineAppendix">
    <div class="nineAppendixLinks"><a href="#me">我的学习 ↗</a><a href="search.html">全文搜索 ↗</a><a href="symbols.html">符号表 ↗</a><a href="#home">回到封面 ↑</a></div>
    <details id="nineIndex"><summary>展开八卷目录、课程索引与审核说明</summary><div id="cards"></div><button id="moreLessons" aria-controls="cards" hidden>查看全部互动短课</button><div id="atlas" hidden></div><div id="finder" hidden>
 <div class="filters"><input id="query" type="search" aria-label="检索全书" placeholder="输入标题、知识点或课号，如 光速、L1-03">
@@ -123,28 +140,29 @@
 <button id="pinText">定位原文段落</button><a id="fullText">独立阅读 ↗</a></div>
 <div class="columns"><aside id="left" aria-label="本课步骤与目录"></aside><article id="paper" tabindex="-1"></article><div id="original"></div><aside id="right" aria-label="课堂工具"></aside></div></main>
 <noscript>互动实验需要 JavaScript。<a href="sample/index.html">阅读第一卷</a></noscript>
-<script src="v5/experience.js?release=1b60cff3417b"></script>
-<script src="v4/catalog.js?release=1b60cff3417b"></script>
-<script src="v4/learning.js?release=1b60cff3417b"></script>
-<script src="v4/center.js?release=1b60cff3417b"></script>
-<script src="v4/courses.js?release=1b60cff3417b"></script>
-<script src="v4/experiments.js?release=1b60cff3417b"></script>
-<script src="sample/assets/katex.min.js?release=1b60cff3417b"></script><script src="v4/math.js?release=1b60cff3417b"></script><script src="v4/reading.js?release=1b60cff3417b"></script>
-<script src="v4/cinema.js?release=1b60cff3417b"></script><script src="v5/classroom-extra.js?release=1b60cff3417b"></script><script src="v5/vol1-wave-sequencer.js?release=1b60cff3417b"></script><script src="v5/vol2-labs.js?release=1b60cff3417b"></script><script src="v5/vol3-labs.js?release=1b60cff3417b"></script><script src="v5/vol4-labs.js?release=1b60cff3417b"></script><script src="v5/vol5-labs.js?release=1b60cff3417b"></script><script src="v5/vol6-labs.js?release=1b60cff3417b"></script><script src="v5/vol7-labs.js?release=1b60cff3417b"></script><script src="v5/vol8-labs.js?release=1b60cff3417b"></script><script src="v5/classrooms.js?release=1b60cff3417b"></script><script src="v4/studio.js?release=1b60cff3417b"></script>
-<script src="v5/worksheets.generated.js?release=1b60cff3417b"></script>
-<script src="v5/lesson-map.generated.js?release=1b60cff3417b"></script>
-<script src="v5/authored.generated.js?release=1b60cff3417b"></script>
-<script src="v5/section-checks.js?release=1b60cff3417b"></script>
-<script src="v5/reading-map.js?release=1b60cff3417b"></script>
-<script src="v5/review-preview.js?release=1b60cff3417b"></script>
-<script src="v5/home-cinema.js?release=1b60cff3417b"></script><script defer src="v5/scene-system.js?release=1b60cff3417b"></script><script defer src="v5/spacetime/models.js?release=1b60cff3417b"></script>
-<script defer src="v5/spacetime/geometry.js?release=1b60cff3417b"></script>
-<script defer src="v5/spacetime/player.js?release=1b60cff3417b"></script>
-<script defer src="v5/spacetime/classroom.js?release=1b60cff3417b"></script>
-<script defer src="v5/home-observatory.js?release=1b60cff3417b"></script>
-<script defer src="v5/home-journey.js?release=1b60cff3417b"></script>
-<script defer src="v5/celestial-motion.js?release=1b60cff3417b"></script>
-<script defer src="v5/nine-labs-234.js?release=1b60cff3417b"></script>
-<script defer src="v5/nine-labs-5.js?release=1b60cff3417b"></script>
-<script defer src="v5/nine-labs-78.js?release=1b60cff3417b"></script>
+<script src="v5/experience.js?release=acd16470c6d3"></script>
+<script src="v4/catalog.js?release=acd16470c6d3"></script>
+<script src="v4/learning.js?release=acd16470c6d3"></script>
+<script src="v4/center.js?release=acd16470c6d3"></script>
+<script src="v4/courses.js?release=acd16470c6d3"></script>
+<script src="v4/experiments.js?release=acd16470c6d3"></script>
+<script src="sample/assets/katex.min.js?release=acd16470c6d3"></script><script src="v4/math.js?release=acd16470c6d3"></script><script src="v4/reading.js?release=acd16470c6d3"></script>
+<script src="v4/cinema.js?release=acd16470c6d3"></script><script src="v5/classroom-extra.js?release=acd16470c6d3"></script><script src="v5/vol1-wave-sequencer.js?release=acd16470c6d3"></script><script src="v5/vol2-labs.js?release=acd16470c6d3"></script><script src="v5/vol3-labs.js?release=acd16470c6d3"></script><script src="v5/vol4-labs.js?release=acd16470c6d3"></script><script src="v5/vol5-labs.js?release=acd16470c6d3"></script><script src="v5/vol6-labs.js?release=acd16470c6d3"></script><script src="v5/vol7-labs.js?release=acd16470c6d3"></script><script src="v5/vol8-labs.js?release=acd16470c6d3"></script><script src="v5/classrooms.js?release=acd16470c6d3"></script><script src="v4/studio.js?release=acd16470c6d3"></script>
+<script src="v5/worksheets.generated.js?release=acd16470c6d3"></script>
+<script src="v5/lesson-map.generated.js?release=acd16470c6d3"></script>
+<script src="v5/authored.generated.js?release=acd16470c6d3"></script>
+<script src="v5/section-checks.js?release=acd16470c6d3"></script>
+<script src="v5/reading-map.js?release=acd16470c6d3"></script>
+<script src="v5/review-preview.js?release=acd16470c6d3"></script>
+<script src="v5/home-cinema.js?release=acd16470c6d3"></script><script defer src="v5/scene-system.js?release=acd16470c6d3"></script><script defer src="v5/spacetime/models.js?release=acd16470c6d3"></script>
+<script defer src="v5/spacetime/geometry.js?release=acd16470c6d3"></script>
+<script defer src="v5/spacetime/player.js?release=acd16470c6d3"></script>
+<script defer src="v5/spacetime/classroom.js?release=acd16470c6d3"></script>
+<script defer src="v5/home-observatory.js?release=acd16470c6d3"></script>
+<script defer src="v5/home-journey.js?release=acd16470c6d3"></script>
+<script defer src="v5/celestial-motion.js?release=acd16470c6d3"></script>
+<script defer src="v5/finale.js?release=acd16470c6d3"></script>
+<script defer src="v5/nine-labs-234.js?release=acd16470c6d3"></script>
+<script defer src="v5/nine-labs-5.js?release=acd16470c6d3"></script>
+<script defer src="v5/nine-labs-78.js?release=acd16470c6d3"></script>
 </body></html>

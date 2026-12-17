@@ -116,6 +116,16 @@ function mount(home){
  const cancel=w.cancelAnimationFrame?.bind(w)??w.clearTimeout.bind(w);
  const off=[],states=layers.map(layer=>({ready:false,failed:!layer,since:0}));
  const older=new WeakMap();
+ const release=doc.querySelector('meta[name=landau-release]')?.content;
+ function usePoster(layer){
+  const img=layer?.querySelector('img[data-aperture-src]');
+  if(!img||img.hasAttribute('src'))return;
+  const url=path=>path+(release?'?release='+release:'');
+  const source=layer.querySelector('source[data-aperture-srcset]');
+  if(source)source.srcset=url(source.dataset.apertureSrcset);
+  img.src=url(img.dataset.apertureSrc);
+ }
+
  let disposed=false,raf=0,dirty=true,observer=null,visibility=null,anchors=[],viewport=0,nativeHeight=0,nativeWidth=0,inView=true;
  let value={phase:0,progress:0,chapter:'01',weights:opening(),scene:scenes[0],mode:'static'};
  const listen=(el,type,callback,opts)=>{if(!el)return;el.addEventListener(type,callback,opts);off.push(()=>el.removeEventListener(type,callback,opts));};
@@ -152,6 +162,10 @@ function mount(home){
   const scroll=w.scrollY||doc.documentElement.scrollTop||0;
   if(dirty)measure(scroll);
   const phase=clamp(interpolate(anchors,scroll+viewport*.54),0,endPhase),reduced=!!media?.matches||stillMode;
+  if(phase>.32){
+   const a=Math.floor(phase),b=Math.ceil(phase);
+   for(let i=Math.max(0,a-1);i<=Math.min(endPhase,b+1);i++)usePoster(layers[i]);
+  }
   const target=desired(phase,reduced,scenes.length),ready=states.map(x=>x.ready);
   const stamp=Number.isFinite(time)?time:now();
   const admit=states.map(x=>!x.ready?0:reduced||x.since===0?1:smooth(stamp-x.since,0,220));
