@@ -113,6 +113,25 @@ hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
 <li>P2 按影响排序：<code>summary</code> 名称不含可见文字（新引入）＞ 390 工具菜单仍叫「进度」＞ 第三条失败句内联 <code>err.message</code>＞ symbols 空态未对齐。</li>
 </ul>
 <p class="small">复验方式：静态读码 + 本机 chromium／firefox 实测（1280／390），未改文件、未提交、未推送；AX 名称取自 chromium CDP <code>Accessibility.getFullAXTree</code> 与 firefox <code>ariaSnapshot</code>，两份结果不一致处以对照实验（同一 span 加 <code>role="link"</code> 后名称出现）定位原因。</p>
+
+<hr>
+<h2>四、第三轮复验 @56aa16b（2026-12-18）</h2>
+<p class="sub">目标 SHA <code>56aa16bab955d09f629ddbe1d3c803fe2506a492</code>　上接 <code>04752ea</code>　只测上述三项，未重跑全站</p>
+<p><b>判定：<span class="tag ok">PASS</span> —— 两条 P1 与一条 P2 全部落实，可放行。</b></p>
+<table>
+<tr><th style="width:26px">#</th><th>项</th><th style="width:66px">判定</th><th>实测</th></tr>
+<tr><td>1</td><td>Firefox 占位读屏名</td><td><span class="tag ok">PASS</span></td><td>firefox <code>ariaSnapshot</code>：<code>text: 上一课 （这一页没有上一课链接）</code>——整句可读，不再只剩「上一课」；<code>.v51-sr-only</code> 实测 1×1、<code>clip-path:inset(50%)</code>，打印模式 0×0，不显形。chromium 同步暴露两段静态文本，阅读顺序一致。</td></tr>
+<tr><td>2</td><td>搜索结果量词与 0 命中</td><td><span class="tag ok">PASS</span></td><td>「找到 62 个小节」「找到 1272 个小节，显示前 80 个」；0 命中时 <code>#meta</code> 为空串、<code>#out</code> 带 <code>aria-live="polite"</code> 且承载空态句；全页核查不再出现「处」。清空后回到空闲句。</td></tr>
+<tr><td>3</td><td>小节入口名称含「本课小节」</td><td><span class="tag ok">PASS</span></td><td>无 <code>aria-label</code>，可见串即名称：chromium <code>DisclosureTriangle name=本课小节：6 个</code>，firefox 同串；390 宽下 82px、未截断、文档无横溢，上一轮「名称不含可见串」的 2.5.3 问题消失。</td></tr>
+</table>
+<p><b>残留（均不阻塞放行）</b></p>
+<ul>
+<li><span class="tag p2">P2 新</span> <code>search.html</code> 的 <code>#out</code> 整块成为 live 区：每次输入重渲染最多 80 条结果链接，读屏可能整段播报。建议 polite 只挂空态段落（<code>role="status"</code>），或仅 0 命中时设 <code>polite</code>、有结果时设 <code>off</code>。</li>
+<li><span class="tag p2">P2 旧</span> 390 工具菜单枚举仍写「进度」（链接名已是「学习进度」）。</li>
+<li><span class="tag p2">P2 旧</span> <code>symbols</code> 空态仍是「看全部」（本轮只修了 390 换行：实测 84px 完整显示、无截断）。</li>
+<li><span class="tag p2">P2 旧</span> progress 第三条失败句仍内联 <code>err.message</code> 原文。</li>
+<li><span class="tag p3">P3 旧</span> 搜索空闲句「节课」「检索」；progress 的 noscript 仍在 <code>aria-busy</code> 容器内。</li>
+</ul>
 </main>
 </body>
 </html>
