@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>landau-beta 20261218-07 轮 · 文案与可访问名审校</title>
+<style>
+:root{--ink:#1b1f24;--ink2:#4a5560;--muted:#6b7784;--rule:#dcdfe4;--bg:#fbfaf7;--p1:#a8341f;--p2:#8a6a30;--p3:#4b6172;--ok:#1f6b45}
+*{box-sizing:border-box}
+body{margin:0;padding:40px 22px 90px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1080px;margin:0 auto}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 26px}
+h2{font-size:18px;margin:38px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:15.5px;margin:26px 0 8px}
+p{margin:8px 0}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.6px;background:#eceef1;padding:1px 4px;border-radius:3px;word-break:break-all}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:13.6px}
+th,td{border:1px solid var(--rule);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f0efea;font-weight:600;white-space:nowrap}
+td.now{color:#7a2f22;background:#fdf4f1}
+td.sug{color:#1f4d33;background:#f2f8f2}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;padding:1px 6px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.p1{color:var(--p1)}.p2{color:var(--p2)}.p3{color:var(--p3)}.pass{color:var(--ok)}
+.box{border:1px solid var(--rule);background:#fff;padding:14px 16px;margin:14px 0}
+.verdict{font-weight:700}
+ul{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.small{font-size:12.8px;color:var(--ink2)}
+hr{border:0;border-top:1px solid var(--rule);margin:30px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>landau-beta 20261218-07 轮 · 文案与可访问名审校</h1>
+<p class="sub">分支 <code>polish/20261218-07</code> @ <code>2161ce669a8900139d611b6bfb332a94d50d0b00</code>　基线 <code>main</code> @ <code>9273399</code>　审校日期 2026-12-18　版本 v1　只审不改代码</p>
+
+<div class="box">
+<p class="verdict">总体判定：<span class="tag p1">FAIL · 不放行</span></p>
+<p class="small">六项硬指标全部达标（同一句、178+1280、空态公共前缀 7 字且含「换」「清空」、有重试按钮、有 aria-label、词条卡无新增播报）。判 FAIL 的原因不在指标缺失，而在 <b>8 条 P1</b>：progress 失败态三句诊断与一个按钮对不上（且无播报、无回执）；顶栏上一课／下一课丢了课名；两处占位提示把卷内位置说错、且读屏听不到原因；「进度」入口名与 h1「学习进度」不统一并与阅读进度条撞名。</p>
+<p class="small">改完 P1 即可放行；P2/P3 可随下一轮。所有建议均未改数字、结论与课程正文。</p>
+</div>
+
+<table>
+<tr><th>项</th><th>主题</th><th>判定</th><th>P1</th><th>P2</th><th>P3</th></tr>
+<tr><td>1</td><td>search.html <code>#meta</code> 空闲句</td><td class="pass">PASS（指标达成）</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>2</td><td>搜索无结果句 / symbols 空态</td><td class="pass">PASS（指标达成）</td><td>0</td><td>2</td><td>0</td></tr>
+<tr><td>3</td><td>progress 失败文案与重试</td><td><span class="tag p1">FAIL</span></td><td>4</td><td>2</td><td>0</td></tr>
+<tr><td>4</td><td>小节入口 / 上一课下一课可访问名</td><td><span class="tag p1">FAIL</span></td><td>3</td><td>2</td><td>2</td></tr>
+<tr><td>5</td><td>「进度」入口命名</td><td><span class="tag p1">FAIL</span></td><td>1</td><td>2</td><td>0</td></tr>
+<tr><td>6</td><td>E1 词条卡播报 / noscript</td><td class="pass">PASS（无回归）</td><td>0</td><td>1</td><td>3</td></tr>
+</table>
+
+<h2>1）search.html <code>#meta</code> 空闲句</h2>
+<p>实测（chromium 1280）：首屏 <code>#meta</code> = 「全书 178 节课，共 1280 个小节；输入关键词后开始检索」；加载索引完成、清空输入后 <code>#meta</code> 逐字相同（同一常量 <code>IDLE_META</code>）。178 与 1280 均在句中。索引实测 1280 条 / 178 节，数字对得上。<b>硬指标 PASS。</b></p>
+
+<h3><span class="tag p1">P1</span> 结果计数换了量词，且 0 命中时先说一句冷话</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>search.html</code> <code>run()</code> 结果计数（<code>#meta</code>）</td>
+<td class="now">找到 88 处<br>找到 88 处，显示前 80 处<br>找到 0 处</td>
+<td class="sug">找到 88 个小节<br>找到 88 个小节，显示前 80 个<br>（0 命中时不写这句，交给空态；<code>#out</code> 加 <code>aria-live="polite"</code> 让空态句自己被读出来）</td></tr>
+</table>
+<p class="small"><b>理由</b>：同一个槽位，空闲态说「1280 个小节」，结果态说「88 处」，空态正文又说「没有找到匹配的小节」——一个数三种叫法。另外 0 命中时读屏先播「找到 0 处」、紧接着才是空态句，等于先说一句机器话再补救；把 0 命中的播报交给空态段（放进 live 区）可以一句话说完。</p>
+
+<h3><span class="tag p2">P2</span> 「节课」是全站第三种单位名；「检索」与「搜索」混用</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>search.html</code> <code>#meta</code> 初始 HTML + <code>IDLE_META</code>（两处需同步）</td>
+<td class="now">全书 178 节课，共 1280 个小节；输入关键词后开始检索</td>
+<td class="sug">全书 8 卷 178 节、1280 个小节；输入关键词开始搜索<br><span class="small">（不加卷数的最小改法：全书 178 节、1280 个小节；输入关键词开始搜索）</span></td></tr>
+</table>
+<p class="small"><b>理由</b>：「节课」在别处不存在——progress 页是「共 178 节」，本页导语是「索引由 178 节正文生成」，单数单位一律写作「节」；「节课」既像课堂节次，又和「小节」并列时看不出层级。改后 8 卷 → 178 节 → 1280 小节 由大到小，包含关系一眼可见。另：「检索」在 h1「全书搜索」、输入框 <code>aria-label="搜索全书"</code>、noscript「搜索需要启用 JavaScript」里都不出现，一页两词，统一为「搜索」。</p>
+
+<h2>2）搜索无结果句与 symbols 空态</h2>
+<p>实测：两句公共前缀 7 字（「没有找到匹配的」），都含「换」「清空」。<b>硬指标 PASS。</b></p>
+
+<h3><span class="tag p2">P2</span> 搜索空态承诺了一个不会发生的动作</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>search.html</code> <code>#out</code> 空态 <code>.sr-empty</code></td>
+<td class="now">没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。</td>
+<td class="sug">没有找到匹配的小节。换个词试试，或清空搜索框回到初始状态；也可以从总目录按卷翻。</td></tr>
+</table>
+<p class="small"><b>理由</b>：实测清空输入框后 <code>#meta</code> 回到空闲句、<code>#out</code> 变空——它不会「重新检索」，只是回到初始态。文案承诺了浏览器不会做的事。第三，用户在空态真正缺的是「还有别的路吗」，补一句「从总目录按卷翻」才是可执行的下一步（保留了「换」「清空」和公共前缀）。</p>
+
+<h3><span class="tag p2">P2</span> symbols 空态宾语省略、与搜索句不对仗</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>assets/symbols.js</code> <code>emptyTable()</code> <code>.sym-empty</code></td>
+<td class="now">没有找到匹配的符号。换个词试试，或清空搜索框看全部。</td>
+<td class="sug">没有找到匹配的符号。换个词试试，或清空搜索框查看全部符号。</td></tr>
+</table>
+<p class="small"><b>理由</b>：「看全部」的宾语要读者自己补（全部符号？全部卷？）；补出宾语后与搜索句尾结构一致（「清空搜索框 + 动作」），两个空态读起来是一套话。这条差异很小，若担心改动收益，可不改。</p>
+
+<h2>3）progress.html 数据失败文案与「重试」按钮</h2>
+<p>实测（拦截 manifest.js / store.js）：<code>#prog</code> = 「课程目录未加载：notes/data/manifest.js 缺失或被拦截。」+ 按钮「重新加载课程目录」；焦点自动落到按钮；<code>#prog</code> 无 <code>role</code>、无 <code>aria-live</code>。<b>FAIL。</b></p>
+
+<h3><span class="tag p1">P1</span> 按钮名只覆盖三种失败中的一种</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>progress.html</code> <code>fail()</code> → <code>.prog-retry</code> 按钮名</td>
+<td class="now">重新加载课程目录</td>
+<td class="sug">重新加载本页</td></tr>
+</table>
+<p class="small"><b>理由</b>：三种失败分别是「课程目录未加载（manifest.js）」「笔记数据层未加载（store.js）」「笔记数据读取失败」；后两种跟课程目录无关，按字面点「重新加载课程目录」修不了笔记层。按钮实际执行 <code>location.reload()</code>（整页重载），叫「本页」才与动作一致，且三种失败都成立。</p>
+
+<h3><span class="tag p1">P1</span> 失败句没有下一步，也不提按钮</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>progress.html</code> 第 192 行 <code>fail(...)</code></td>
+<td class="now">课程目录未加载：notes/data/manifest.js 缺失或被拦截。</td>
+<td class="sug">课程目录没加载出来（notes/data/manifest.js 缺失，或被浏览器拦了）。点下面的“重新加载本页”再试一次。</td></tr>
+</table>
+<p class="small"><b>理由</b>：全站同类状态已有先例——search.html 的失败句是「…点下面的“重新加载索引”再试一次。」，把下一步写进句子里；progress 只有诊断 + 一个按钮，用户不知道该不该点、点了会怎样。两页同类状态应同句式。</p>
+
+<h3><span class="tag p1">P1</span> 「数据层」是开发词</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>progress.html</code> 第 193 行 <code>fail(...)</code></td>
+<td class="now">笔记数据层未加载：notes/store.js 缺失或被拦截。</td>
+<td class="sug">笔记功能没加载出来（notes/store.js 缺失，或被浏览器拦了）。点下面的“重新加载本页”再试一次。</td></tr>
+</table>
+<p class="small"><b>理由</b>：整页正文用的是「笔记／自测／答对」这套学习者语言（chips 与 <code>.standfirst</code>），失败句突然换成「数据层」。术语从正文到错误态应保持一致。</p>
+
+<h3><span class="tag p1">P1</span> 失败不播报，成功无回执</h3>
+<table>
+<tr><th>位置</th><th>现文案 / 现状</th><th>建议</th></tr>
+<tr><td><code>progress.html</code> <code>#prog</code> 与 <code>fail()</code></td>
+<td class="now">失败段落是普通 <code>&lt;p class="prog-empty"&gt;</code>；焦点被移到按钮；<code>#prog</code> 无 <code>role</code>／<code>aria-live</code></td>
+<td class="sug">失败段落加 <code>role="alert"</code>；成功渲染后补一句回执，例如「已读取 178 节的学习状态，下面按卷列出。」放进 <code>role="status"</code> 或 <code>aria-live="polite"</code> 的 sr-only 区</td></tr>
+</table>
+<p class="small"><b>理由</b>：实测焦点落在按钮上，读屏第一句是「重新加载本页，按钮」——失败原因整段没被念到，用户只知道有个按钮。成功路径则完全静默：点完重试、页面刷新后没有任何「好了」的回执，只能靠眼睛重新扫一遍判断是否恢复。要求里的「成功后是否有回执句」——<b>现在没有</b>。</p>
+
+<h3><span class="tag p2">P2</span> 原始异常拼进可见文案</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>progress.html</code> 第 200 行</td>
+<td class="now">笔记数据读取失败：+ <code>String(err &amp;&amp; err.message || err)</code></td>
+<td class="sug">可见文案只留「本机笔记没读出来（可能是浏览器禁用了本机存储）。点下面的“重新加载本页”再试一次。」；<code>err.message</code> 只进 <code>console.error</code></td></tr>
+</table>
+<p class="small"><b>理由</b>：浏览器抛的是英文技术串，直接落在正文里既不可读也不稳定（不同浏览器不同措辞），还可能出现本机路径。同一页另外两句都已经是中文短句，第三种风格不该混进来。</p>
+
+<h3><span class="tag p2">P2</span> 加载句与失败句不是一回事</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>progress.html</code> 第 43 行 <code>.prog-loading</code></td>
+<td class="now">正在读取各卷笔记数据……</td>
+<td class="sug">正在读取课程目录与笔记……</td></tr>
+</table>
+<p class="small"><b>理由</b>：失败首句抱怨的是「课程目录」，加载句说的是「笔记数据」，读者会以为是两件事；改后与失败句的「课程目录／笔记」两个词对齐。</p>
+
+<h2>4）「本课小节」入口与上一课／下一课可访问名</h2>
+<p>实测（vol3/L2-01、vol5/L4-08，chromium 1280）：<code>nav.topnav[aria-label="课节导航"]</code> 内容为 上一课（<code>&lt;span&gt;</code>）／当前课号／下一课（<code>aria-label="下一课：L2-02"</code>）／目录／总目录／搜索／符号／笔记／进度 + <code>summary[aria-label="本课小节：共 6 节"]</code>。<b>可访问名已建立，但信息有缺、有错。FAIL。</b></p>
+
+<h3><span class="tag p1">P1</span> 上一课／下一课只剩课号，课名丢了</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>v51/shell.js</code> <code>lessonItem()</code> <code>aria-label</code></td>
+<td class="now">下一课：L2-02<br><span class="small">（源链接本身是「下一课 · L2-02　广义坐标与位形空间 →」）</span></td>
+<td class="sug">下一课 L2-02：广义坐标与位形空间<br><span class="small">（课名取源链接 <code>.to</code> 文本）</span></td></tr>
+</table>
+<p class="small"><b>理由</b>：源 <code>.lesson-nav</code> 里课号与课名都有，外壳重建时只保留课号，信息被丢掉；课号是内部编号，学习者认的是课名。审校要求是「含课号与小节名」，现在只有课号。</p>
+
+<h3><span class="tag p1">P1</span> 占位提示把卷内位置说错了（32 页）</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>v51/shell.js</code> <code>lessonItem()</code> 的 <code>title</code>（prev／next 占位）</td>
+<td class="now">已是本卷第一课<br>已是本卷最后一课</td>
+<td class="sug">这一页没有上一课链接<br>这一页没有下一课链接<br><span class="small">（若要保留位置判断，得按卷内课号判断，不能按「有没有链接」判断）</span></td></tr>
+</table>
+<p class="small"><b>理由</b>：外壳把「<code>.lesson-nav</code> 里没有链接」当成「本卷第一课／最后一课」。实测 178 页里 25 页缺上一课链接，其中 17 页不在卷首（L1-17、L2-06、L3-07、L4-08、L5-13、L6-22、L7-08 …）；21 页缺下一课链接，其中 15 页不在卷末（L1-16、L2-05、L4-07、L5-18 …）。例：vol5/L4-08（第五卷第 8 课）顶栏提示「已是本卷第一课」。这是把缺链接当成了位置事实，属事实性文案错误，只标注不改结论；要不要补齐这些页的源链接属内容/逻辑，另案。</p>
+
+<h3><span class="tag p1">P1</span> 占位是 <code>&lt;span&gt;</code>，读屏听不到为什么不可用</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>v51/shell.js</code> <code>lessonItem()</code> else 分支</td>
+<td class="now">&lt;span class="ld-lesson-off" aria-disabled="true"&gt;上一课&lt;/span&gt;　（说明只在 <code>title</code> 里，鼠标悬停才看得到）</td>
+<td class="sug">&lt;span class="ld-lesson-off" <b>aria-label="上一课：这一页没有上一课链接"</b>&gt;上一课&lt;/span&gt;，或内置一段 sr-only 说明</td></tr>
+</table>
+<p class="small"><b>理由</b>：<code>aria-disabled</code> 对非交互的 <code>span</code> 不生效；实测该项 <code>aria-label</code> 为空。读屏在「课节导航」里只会念一个孤零零的「上一课」，分不清是禁用、是漏写、还是就是纯文字。把 <code>title</code> 里的原因同时给到可访问名即可。</p>
+
+<h3><span class="tag p2">P2</span> 当前课项只有一个课号</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>v51/shell.js</code> <code>lessonNav()</code> 当前项</td>
+<td class="now">&lt;a aria-current="page"&gt;L2-01&lt;/a&gt;（无 <code>aria-label</code>）</td>
+<td class="sug">aria-label="当前课 L2-01：单摆的切向加速度"（页面 h1 即课名）</td></tr>
+</table>
+<p class="small"><b>理由</b>：读屏念「L2-01，链接，当前页」；课号不是学习者认得出的名字。顶栏这一项实际上是面包屑，应能替代「我在哪一课」。</p>
+
+<h3><span class="tag p2">P2</span> 「本课小节：共 6 节」把「小节」又叫成「节」</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>v51/shell.js</code> <code>sectionMenu()</code> <code>summary[aria-label]</code></td>
+<td class="now">本课小节：共 6 节</td>
+<td class="sug">本课小节：共 6 个<br><span class="small">（或「本课小节（6 个）」）</span></td></tr>
+</table>
+<p class="small"><b>理由</b>：与第 1 项同一条术语规则——同一页里「小节」不能同时被叫作「节」。<b>另需核</b>：搜索页的「1280 个小节」是索引条目数，而全站 <code>h2[id]</code> 实测 1508 个；两个数都自称「小节」，口径不同。只标注，不改数，建议由架构侧定口径后统一叫法（例如索引条目改称「条」）。</p>
+
+<h3><span class="tag p3">P3</span> 浮层条目没有序号；浮层没有可见标题</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议</th></tr>
+<tr><td><code>.top-sections-panel a</code>；<code>nav[aria-label="本课小节"]</code></td>
+<td class="now">条目可访问名 = h2 原文；序号 01／02 由 CSS <code>counter</code> 生成，读屏不念；浮层无可见标题行</td>
+<td class="sug">条目 <code>aria-label="第 1 节：张力是结果，不是原因"</code>；浮层加一行可见标题「本课小节」</td></tr>
+</table>
+<p class="small"><b>理由</b>：视觉上有 01–06，读屏只有标题；<code>&lt;ol&gt;</code> 能给出「6 项中第 1 项」，但不是同一套编号。浮层没有可见标题，纯视觉用户看到一列标题也不知道这是本课目录。</p>
+
+<h3><span class="tag p3">P3</span> 「课节导航」里装了工具入口</h3>
+<p class="small">现：<code>nav[aria-label="课节导航"]</code> 含 搜索／符号／笔记／进度。建议：「课节与工具」，或把工具入口移出该 <code>nav</code>。理由：本轮把「进度」加进同一个 <code>nav</code> 后，这个标签已经不覆盖内容；读屏用户按地标跳转时会以为里面全是课节。</p>
+
+<h2>5）「进度」入口可访问名</h2>
+
+<h3><span class="tag p1">P1</span> 三个入口三个名字，且与阅读进度条撞名</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>assets/landau-pack.js</code> <code>LINK_DEF</code>；<code>progress.html</code> 顶栏静态项；390 工具面板</td>
+<td class="now">进度（可见文本与可访问名相同，无 <code>aria-label</code>）</td>
+<td class="sug">保留可见文本「进度」，加 <code>aria-label="学习进度"</code></td></tr>
+</table>
+<p class="small"><b>理由</b>：同一功能四个名字——页面 <code>h1</code>「学习进度」、首页「我的学习」里是「学习进度 ↗」（<code>v4/center.js</code>）、顶栏与工具面板是「进度」。而且课页顶栏本身有一条阅读进度条（<code>.topbar .readbar</code>），在课页语境里「进度，链接」很容易被读成「阅读进度条」。加 <code>aria-label</code> 后仍满足「可见文字出现在可访问名内」，不必改可见文本、不撑顶栏宽度。</p>
+
+<h3><span class="tag p2">P2</span> 工具菜单的枚举名要跟着改</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td>390 <code>.top-tools &gt; summary[aria-label]</code></td>
+<td class="now">工具菜单：搜索、符号、笔记、进度、目录、总目录</td>
+<td class="sug">工具菜单：搜索、符号、笔记、学习进度、目录、总目录</td></tr>
+</table>
+<p class="small"><b>理由</b>：枚举来自各项可见文本（<code>labels.join('、')</code>）；若只给链接加 <code>aria-label</code>，这里会与链接名不一致，读屏对同一入口听到两个名字。</p>
+
+<h3><span class="tag p2">P2</span> progress 页自身的当前项</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>progress.html</code> 第 28 行</td>
+<td class="now">&lt;a href="progress.html" aria-current="page"&gt;进度&lt;/a&gt;</td>
+<td class="sug">同上，加 <code>aria-label="学习进度"</code></td></tr>
+</table>
+<p class="small"><b>理由</b>：读屏念「进度，链接，当前页」，紧接着 <code>h1</code> 是「学习进度」，要用户自己对应。<code>details</code> 类可跳过，但导航项与页面标题同名是最低成本的一致性。</p>
+
+<h2>6）E1 词条卡开合与禁用 JS 的 noscript</h2>
+<p>本轮 <code>assets/glossary.js</code> 的改动只有滚动（<code>scrollToY</code>／<code>revealTerm</code>／<code>savedScroll</code> 判空），没有新增提示句、没有新增 <code>aria-live</code>／<code>role</code>、没有新增可见文案；面板仍是 <code>role="dialog"</code> <code>aria-modal="false"</code> <code>aria-labelledby="gloss-panel-title"</code>。<b>PASS（无新增播报、无回归）。</b></p>
+
+<h3><span class="tag p2">P2</span> 课页静态兜底句首句在无脚本时落空</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td>每课 <code>.gloss-intro</code>（178 页同一句）</td>
+<td class="now">点正文里带下划线的词可打开解释卡；下面按出现顺序列出本页词条，没有脚本时也能逐条展开阅读。</td>
+<td class="sug">启用脚本时，点正文里带下划线的词可打开解释卡；没有脚本时，下面按出现顺序列出的本页词条也能逐条展开。</td></tr>
+</table>
+<p class="small"><b>理由</b>：无脚本时「点正文里带下划线的词可打开解释卡」不成立（点了没反应），只有后半句有效；两句挤在一行，读者要自己判断哪句适用于自己。改成条件句式后，无论脚本开没开这首句都真。本轮把面板改成覆盖浮层后这句话仍然准确（不再挤压正文），所以不算新问题，可顺手说清前提。</p>
+
+<h3><span class="tag p3">P3</span> 开卡时读屏第一句是「关闭词条卡」</h3>
+<p class="small">现：<code>openTerm()</code> 把焦点直接交给 <code>.gloss-close</code>。建议：焦点先给面板标题（<code>h2 tabindex="-1"</code>），或让标题参与播报。理由：词条名在 <code>h2</code> 里，但读屏先念的是关闭按钮，用户要再往回跳才知道打开了哪个词。既有行为，非本轮引入。</p>
+
+<h3><span class="tag p3">P3</span> 四个页面 noscript 复核；progress 的 <code>aria-busy</code> 无脚本时卡住</h3>
+<ul>
+<li><code>search.html</code>：「搜索需要启用 JavaScript 才能加载索引；课节页内可用浏览器查找（Ctrl／⌘+F）。」——准确。</li>
+<li><code>symbols.html</code>：「符号表由本站脚本在浏览器里生成，关闭 JavaScript 时这张表不会显示；顶栏、目录与各课正文仍可正常阅读。启用 JavaScript 后即可筛选，并点开每个符号的说明。」——准确。</li>
+<li><code>progress.html</code>：「…各卷课节正文仍可阅读，只是公式会显示成 LaTeX 源码…」——准确（课页 KaTeX 由本地脚本渲染）。</li>
+<li>待改：progress 的 noscript 段落位于 <code>#prog aria-busy="true"</code> 内部，无脚本时该属性永远不被移除，读屏会认为这块一直忙。建议把 noscript 移出 <code>#prog</code>。</li>
+<li>课页没有 <code>&lt;noscript&gt;</code>（只有静态 <code>.gloss-intro</code> + <code>details</code> 词条块），与 F6-2 一并处理即可。</li>
+</ul>
+
+<hr>
+<h2>附：本轮建议固化的术语（供风格表）</h2>
+<table>
+<tr><th>词</th><th>含义</th><th>量词／写法</th><th>禁用</th></tr>
+<tr><td>卷</td><td>第一至第八卷</td><td>8 卷／第五卷</td><td>—</td></tr>
+<tr><td>课／节</td><td>课页，编号 L4-08</td><td>178 节；不要写「节课」</td><td>节课、课节（作单位时）</td></tr>
+<tr><td>小节</td><td>课页里的 h2 段</td><td>6 个小节、1280 个小节（口径待核）</td><td>用「节」指代小节</td></tr>
+<tr><td>搜索</td><td>站内检索</td><td>搜索、搜索框</td><td>检索（正文提示语中）</td></tr>
+<tr><td>学习进度</td><td>progress.html 与入口</td><td>学习进度；顶栏可见文本可缩为「进度」+ <code>aria-label</code></td><td>单独「进度」（入口名）</td></tr>
+</table>
+<p class="small">审校依据：静态读码 + 本机 chromium 实测（1280／390），未改任何文件、未提交、未推送。取证要点：<code>#meta</code> 两态逐字相同；索引 1280 条 / 178 节；空态公共前缀 7 字；<code>.prog-retry</code> 名与焦点；<code>nav[aria-label="课节导航"]</code> 各项 <code>aria-label</code>；17＋15 页占位提示与卷内位置不符。</p>
+</main>
+</body>
+</html>
