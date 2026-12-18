@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>landau-beta · 20261218-07 视觉审校</title>
+<style>
+  :root{
+    --bg:#0a111a; --panel:#101a26; --panel2:#0c1420; --line:#233246;
+    --ink:#eef2f6; --ink2:#c2cedb; --muted:#8698ad;
+    --gold:#eacd9e; --gold2:#8a6a30; --teal:#9fe3e0;
+    --p1:#ff8c7a; --p2:#ffc46b; --p3:#9fb6d0;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:radial-gradient(1200px 600px at 70% -10%,#142437,#0a111a 60%);
+    color:var(--ink);font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  }
+  .page{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:56px 0 90px}
+  .kicker{font:11.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+  h1{font-family:Georgia,"Noto Serif CJK SC","Songti SC",serif;font-size:clamp(30px,4.2vw,46px);line-height:1.25;margin:10px 0 14px;letter-spacing:.01em}
+  h2{font-family:Georgia,"Noto Serif CJK SC",serif;font-size:24px;margin:56px 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  h3{font-size:16px;margin:0 0 6px}
+  p{margin:8px 0}
+  small,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;font-size:13px;color:var(--muted)}
+  .meta b{color:var(--ink2);font-weight:600}
+  .verdict{
+    margin:34px 0 0;border:1px solid #5b2a24;border-left:4px solid var(--p1);
+    background:linear-gradient(110deg,#251413,#151b24);border-radius:6px;padding:20px 22px;
+  }
+  .verdict strong{font-size:19px;color:#ffd0c8;display:block;margin-bottom:6px}
+  .verdict p{margin:4px 0;color:var(--ink2);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  figure{margin:0;background:var(--panel2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  figure img{display:block;width:100%;height:auto;background:#060b12}
+  figcaption{font-size:12px;line-height:1.6;color:var(--muted);padding:9px 12px;border-top:1px solid var(--line)}
+  figcaption b{color:var(--ink2);font-weight:600}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11.5px;letter-spacing:.08em;color:var(--muted);font-weight:600;text-transform:uppercase}
+  td.lv{white-space:nowrap;font-weight:700}
+  .tag{display:inline-block;font:10.5px/1.5 ui-monospace,monospace;letter-spacing:.06em;padding:1px 7px;border-radius:999px;border:1px solid currentColor;vertical-align:1px}
+  .p1{color:var(--p1)} .p2{color:var(--p2)} .p3{color:var(--p3)}
+  .new{color:#ffd9b0;border-color:#8a5a22;background:#2a1d10}
+  .old{color:#b6c3d2;border-color:#3d4d61;background:#141d28}
+  .issue{border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin:16px 0;background:linear-gradient(180deg,#101a26,#0d1622)}
+  .issue h3{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .issue .where{font-size:12px;color:var(--muted);font-family:ui-monospace,monospace;margin:0 0 8px}
+  .issue ul{margin:8px 0 0;padding-left:20px}
+  .issue li{margin:4px 0;color:var(--ink2)}
+  .fix{border-left:2px solid var(--teal);padding:2px 0 2px 12px;margin:12px 0 0;color:var(--ink2);font-size:14px}
+  .fix b{color:var(--teal);font-weight:600;letter-spacing:.04em;font-size:12px}
+  .pass{border:1px solid #1d3f42;background:#0c1a1e;border-radius:6px;padding:16px 20px;margin:16px 0}
+  .pass li{color:var(--ink2)}
+  code{font-family:ui-monospace,monospace;font-size:12.5px;background:#0a1420;border:1px solid #1e2c3d;border-radius:4px;padding:1px 5px;color:#d7e4f0}
+  .urls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;font-size:13px;margin:14px 0}
+  @media(max-width:820px){.urls{grid-template-columns:1fr}}
+  .urls a{color:var(--teal);text-decoration:none;border-bottom:1px solid #2c4a4c}
+  .foot{margin-top:60px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+  .num{font-family:ui-monospace,monospace;color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="kicker">landau-beta · visual review · 2026-12-18</div>
+  <h1>20261218-07 轮视觉审校</h1>
+  <div class="meta">
+    <span>分支 <b class="mono">polish/20261218-07</b></span>
+    <span>审校对象 <b class="mono">2161ce6</b></span>
+    <span>基线 <b class="mono">9273399</b>（main）</span>
+    <span>断点 <b>1280×900 / 390×844</b> · 深/浅 · DPR 2</span>
+    <span>只读审校，未改仓库文件</span>
+  </div>
+
+  <div class="verdict">
+    <strong>结论：不放行</strong>
+    <p>E1/E2/E4/E5 的主目标基本达成（覆盖浮层不再重排、失败态重试与搜索一致、search meta 四态零跳动）。但 E3「本课小节」在 390 上浮层整体左移出屏 54px，编号与每行开头被裁，属于必修；另有 5 项 P2（公式标题重复、首页链接被推开、面板不点外关闭、45 页死档、768 裁切）。修 P1 + P2-1/2/3/4/5 后复审即可。</p>
+    <p>本轮引入 1×P1、3×P2（P2-1/2/3）、8×P3；既有 4 条，其中 P2-4、P2-5 被本轮放大，P3-4、P3-8 维持原状。</p>
+  </div>
+
+  <h2>一、清单</h2>
+  <table>
+    <thead><tr><th>等级</th><th>问题</th><th>页面 / 断点 / 色</th><th>来源</th></tr></thead>
+    <tbody>
+      <tr><td class="lv p1">P1-1</td><td>「本课小节」浮层在 390 左侧溢出屏外 54px，编号与行首文字被裁</td><td>全部课页 · 390 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p2">P2-1</td><td>h2 含 KaTeX 时，小节菜单出现重复源码（<code>1/r1/r1/r</code>）</td><td>28 课 / 37 个 h2 · 双端 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p2">P2-2</td><td>首页「浏览互动课程」被新增的「学习进度」推到页面中部（x 1088→643）</td><td>index.html#me · 1280 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p2">P2-3</td><td>「本课小节」点击面板外不关闭；工具面板会关闭</td><td>全部课页 · 双端 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p2">P2-4</td><td>「上一课/下一课」在 45 页为死档，且 title 写死「本卷第一课/最后一课」与事实不符</td><td>24+20+1 课页 · 双端</td><td><span class="tag old">既有</span> <span class="tag new">本轮放大</span></td></tr>
+      <tr><td class="lv p2">P2-5</td><td>761–815px 顶栏裁切：768 下「笔记」半字、「进度」整项不可见且无渐隐</td><td>课页 · 768 · 深</td><td><span class="tag old">既有</span> <span class="tag new">本轮加重</span></td></tr>
+      <tr><td class="lv p3">P3-1</td><td>390 课节三项 gap:0，金胶囊贴住「上一课/下一课」；nav 右侧空 120px</td><td>课页 · 390</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-2</td><td>金色：小节入口常态金描边、展开变实心金，390 同时两块实心金</td><td>课页 · 双端 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-3</td><td>禁用「上一课」对比度 2.44:1（深）/ 1.58:1（浅），10.5px 近不可读</td><td>390/1280 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-4</td><td>浅色 2px 进度条对比 1.34–1.42，且起点透明，前段不可见</td><td>课页 · 双端 · 浅</td><td><span class="tag old">既有配色</span></td></tr>
+      <tr><td class="lv p3">P3-5</td><td>小节浮层顶边压住 readbar 3.5–4.5px</td><td>课页 · 双端</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-6</td><td>「本节词条…」被当作小节列出；foundation.html 也挂「本课小节」</td><td>全部课页 + 基座页</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-7</td><td>工具面板在 search/symbols/progress 页 3 列排 4 项，第二行孤儿</td><td>工具页 · 390</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-8</td><td>进度失败文案 12.5px vs 搜索 14px（按钮本身一致）</td><td>progress/search · 双端</td><td><span class="tag old">既有</span></td></tr>
+      <tr><td class="lv p3">P3-9</td><td>小节焦点环用金色，顶栏其余用 teal；小节/工具 summary 无 hover</td><td>课页 · 双端</td><td><span class="tag new">本轮</span></td></tr>
+      <tr><td class="lv p3">P3-10</td><td>search 首屏自动聚焦即显示焦点环（移动端可能拉起键盘）</td><td>search · 390 · 深浅</td><td><span class="tag new">本轮</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>二、问题细节</h2>
+
+  <div class="issue">
+    <h3><span class="tag p1">P1-1</span>本课小节浮层在 390 被裁掉左半边<span class="tag new">本轮引入</span></h3>
+    <p class="where">页面：全部课页（vol2/L1-01、sample/L0-01、vol6/L5-18） · 断点：390×844 · 深浅均复现</p>
+    <p>面板 <code>position:absolute; right:0</code> 相对触发按钮（x 258–298）定位，宽 <code>min(22rem, 100vw−24px)=352</code>，于是左边界落到 <b>−53.8px</b>：01–09 编号与每行开头 2–3 字被裁，右边缘停在 298，右侧反而空出 92px。</p>
+    <div class="grid">
+      <figure><img src="shots/sections-open-m-night-crop.png" alt="390 小节浮层被裁"><figcaption><b>390·深</b> 左侧出屏：编号消失，行首「三次/把这句话/精度带」被截</figcaption></figure>
+      <figure><img src="shots/sections-open-m-light-crop.png" alt="浅色同样被裁"><figcaption><b>390·浅</b> 同样裁切；白底浮层又没有渐隐，边界更突兀</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 改成相对视口定位：<code>position:fixed; left:12px; right:12px; top:calc(var(--topbar-h,56px) + 6px); width:auto</code>；或保留 absolute 时加 <code>left:max(12px, calc(100vw - 24px - width))</code> 的钳制。顺带解决 P3-5。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p2">P2-1</span>公式标题在菜单里变成重复源码<span class="tag new">本轮引入</span></h3>
+    <p class="where">页面：28 个课页 / 37 个 h2（如 vol6/L5-18、vol4/L3-19、vol3/L2-14、vol8/L7-05） · 双端 · 深浅</p>
+    <p>菜单取 <code>h.textContent</code>，KaTeX 同时输出 HTML 与 MathML（含 <code>&lt;annotation&gt;</code>），于是文本被读三遍。<code>1/r</code> 显示为 <b>1/r1/r1/r</b>，<code>E、B、n</code> 显示为 <b>E\mathbf EE、B\mathbf BB、n^\hat{\mathbf n}n^</b>。</p>
+    <div class="grid">
+      <figure><img src="shots/sections-long-panel.png" alt="公式标题重复"><figcaption><b>1280·深</b> vol6/L5-18：01 项「1/r1/r1/r…」，02 项「E\mathbf EE…」；纯文本标题正常</figcaption></figure>
+      <figure><img src="shots/sections-short-panel.png" alt="短标题正常"><figcaption><b>对照</b> sample/L0-01（最短「练习」与纯文本标题）无破版，说明问题只在含公式的 37 条</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 生成菜单文本时克隆节点、删掉 <code>.katex-mathml</code> 后再取 <code>textContent</code>；或优先用 <code>data-title</code>/aria-label。修完对 37 条做一次快照断言。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p2">P2-2</span>首页新增「学习进度」把既有链接推到版面中部<span class="tag new">本轮引入</span></h3>
+    <p class="where">页面：index.html#me · 1280×900 · 深浅一致；390 不受影响</p>
+    <p><code>.line</code> 继承 <code>justify-content:space-between</code>。从 2 个子项变 3 个子项后，「浏览互动课程 ↗」从右端 x=1088 移到 x=643（页面中部），与「学习进度 ↗」(x=1119) 拉开 361px，两个同级工具链接被拆成两处。</p>
+    <div class="grid">
+      <figure><img src="shots-base/home-line-base.png" alt="基线首页"><figcaption><b>基线 9273399</b> 单一链接贴右端，h1 与链接两端对齐</figcaption></figure>
+      <figure><img src="shots/home-line-new.png" alt="本轮首页"><figcaption><b>2161ce6</b>「浏览互动课程」漂到中部，右端只剩「学习进度」；390 下两链接相邻，正常</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 把两个链接包一层 <code>.lineLinks{display:flex;gap:16px}</code>（字号 16/14px 与现状一致），保持 h1 左、链接组右。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p2">P2-3</span>小节浮层点外部不关闭<span class="tag new">本轮引入</span></h3>
+    <p class="where">页面：全部课页 · 1280 与 390 均复现（实测 open=true → 点正文 → 仍 true）</p>
+    <p>现有 <code>document.click</code> 只处理 <code>top-tools</code>；<code>.top-sections</code> 只挂了 Esc 与 summary 自身。覆盖式浮层（无遮罩）不点外关闭，在 390 会一直压住半屏，且用户不知道要再点一次「小节」。</p>
+    <p class="fix"><b>建议</b> 在同一个 click 处理器里加 <code>sections.open=false</code>（<code>!sections.contains(e.target)</code>），与工具面板行为对齐；Esc 已正确回焦。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p2">P2-4</span>45 个课页出现「死档」上一课/下一课<span class="tag old">既有</span> <span class="tag new">本轮 UI 放大</span></h3>
+    <p class="where">24 页仅 next（含 vol2/L1-17、vol3/L2-06…）、20 页仅 prev、1 页 lesson-nav 为空（vol7/L6-22） · 双端</p>
+    <p>课页自带的 <code>.lesson-nav</code> 只在章内链接，顶栏据此判定邻课：章首页显示禁用「上一课」并 title「已是本卷第一课」，章尾页显示禁用「下一课」并 title「已是本卷最后一课」——与事实不符（L1-17 的上一课 L1-16 存在）。基线用 01–06 数字邻居，不会出现「整侧不可用」。</p>
+    <div class="grid">
+      <figure><img src="shots/lesson-top-d-night.png" alt="L1-01 上一课禁用"><figcaption><b>1280·深</b> L1-01：上一课为禁用态（此处事实正确，但同一形态也出现在章首页/章尾页）</figcaption></figure>
+      <figure><img src="shots/lesson-top-m-L1-02-crop.png" alt="双向可用"><figcaption><b>390·深</b> L1-02 双向可用时的形态；请与 L1-17/L1-16 对照</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 邻课改从卷内课序（manifest / 课程索引）取，而不是页面内的 lesson-nav；确实没有时把该侧降级为「目录」，title 改为「本章第一节」等真实表述。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p2">P2-5</span>761–815px 顶栏裁切加重<span class="tag old">既有</span> <span class="tag new">本轮加重</span></h3>
+    <p class="where">课页 · 768（iPad 竖屏） · 深；实测 nav 内容 322 / 可视 270，裁 52px</p>
+    <p>工具收纳断点是 760，761–815 仍走桌面布局：本轮新增「本课小节」(75.7px) 与「进度」(43px)，使 768 下裁切量从基线 36px 增至 52px；该区间又没有 ≤760 才生效的右缘渐隐，「笔记」被切半个字、「进度」整项消失。</p>
+    <div class="grid">
+      <figure><img src="shots/topbar-768.png" alt="768 裁切"><figcaption><b>768·深（本轮）</b>「笔记」只剩半个字，「进度」不可见，无渐隐提示</figcaption></figure>
+      <figure><img src="shots/topbar-820.png" alt="820 正常"><figcaption><b>820·深（本轮）</b> 同一组入口刚好放下；问题带约 761–815</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 把工具收纳断点从 760 提到 860（或 900），或在 761–900 补 mask 并把「本课小节」收成图标。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-1/2/3</span>390 顶栏的间距与金色<span class="tag new">本轮</span></h3>
+    <div class="grid">
+      <figure><img src="shots/crop-m-topbar-night.png" alt="390 深顶栏"><figcaption><b>390·深</b> 三项 gap:0，金胶囊贴住两侧文字；nav 226 宽但内容仅 136，右侧空 120px</figcaption></figure>
+      <figure><img src="shots/crop-m-topbar-light.png" alt="390 浅顶栏"><figcaption><b>390·浅</b> 禁用「上一课」1.58:1，几乎读不出；当前课金块是唯一实心强调</figcaption></figure>
+    </div>
+    <div class="grid">
+      <figure><img src="shots/sections-open-m-night-crop.png" alt="打开时两块实心金"><figcaption><b>展开态</b> 当前课 + 小节同时实心金（两块 240,212,164 相邻），金色强调被摊薄</figcaption></figure>
+      <figure><img src="shots/lesson-top-m-crop.png" alt="常态"><figcaption><b>常态</b> 只有当前课是实心金，小节为金描边</figcaption></figure>
+    </div>
+    <ul>
+      <li>间距：给 <code>.topnav</code> 在 ≤480 加 <code>gap:6px</code>；或让 nav <code>flex:0 1 auto</code>，把空余让给「小节/工具/日读」，避免左挤右空。</li>
+      <li>金色：实心金当前课是基线既有约定（基线「01」同样实心），建议保留；「本课小节」常态改 <code>border:1px solid var(--ap-line); color:var(--ink-2)</code>，仅 hover/open 用金，展开态用金色文字+淡金底而非实心块。</li>
+      <li>禁用项：浅色用不透明 <code>#6f7d8c</code>（约 3.5:1）或改为图标；至少不要 10.5px + .55 opacity。</li>
+    </ul>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-4</span>浅色进度条读不出来<span class="tag old">既有配色</span> <span class="tag new">1px→2px 未改善</span></h3>
+    <p class="where">课页 · 1280/390 · 浅色；对比度 1.42（金）/1.34（青）</p>
+    <div class="grid">
+      <figure><img src="shots/crop-bar-d-light.png" alt="浅色进度条"><figcaption><b>1280·浅</b> 2px 条在 #fbf6ec 上仅剩一条淡痕；渐变起点透明，前 15% 完全不可见</figcaption></figure>
+      <figure><img src="shots/crop-bar-m-night.png" alt="深色进度条"><figcaption><b>390·深</b> 同一元素对比 12:1，清晰但不抢眼；2px 与 1px 边框可区分</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 浅色模式把渐变换成 <code>#8a6a30 → #1b5b60</code>（对比 ≥4.5），并给条一条 <code>background:var(--ap-line)</code> 的 2px track，使未读段也能看出「这是一条进度」；深色维持现状。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-5</span>小节浮层压住 readbar<span class="tag new">本轮</span></h3>
+    <p class="where">课页 · 双端 · 1280 面板顶 59.5 / 顶栏 64；390 面板顶 52.5 / 顶栏 56</p>
+    <p><code>top:calc(100% + 6px)</code> 相对 38–44px 高的 summary，而不是顶栏底边，展开时把 2px 进度条盖掉 3.5–4.5px。P1-1 改成 fixed 并锚到 <code>--topbar-h</code> 可一并解决。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-6</span>菜单层级里混入非小节项<span class="tag new">本轮</span></h3>
+    <p class="where">全部课页末尾；foundation.html（基座说明）也出现「本课小节」</p>
+    <p>列表第 09 项是「本节词条 52 处 · 26 个词条」（<code>.glossary-block h2</code>），它不是小节；<code>article.lesson</code> 的判定也让非课页 <code>foundation.html</code> 挂上「本课小节」（4 个 h2）。</p>
+    <p class="fix"><b>建议</b> 排除 <code>.glossary-block h2</code>，或在末尾单列「本课词条」；非 <code>L\d+-\d+</code> 页面不挂该入口，或文案改为「本页小节」。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-7</span>工具面板 3 列排 4 项留下孤儿<span class="tag new">本轮</span></h3>
+    <p class="where">search.html / symbols.html / progress.html · 390</p>
+    <div class="grid">
+      <figure><img src="shots/tools-orphan-m-night-crop.png" alt="工具面板孤儿"><figcaption><b>390·深</b> 搜索页：搜索自身被排除后剩 4 项，3 列 → 第二行「总目录」单独一项</figcaption></figure>
+      <figure><img src="shots/tools-open-m-night-crop.png" alt="课页工具面板"><figcaption><b>390·深</b> 课页 6 项刚好 3×2，是正常形态</figcaption></figure>
+    </div>
+    <p class="fix"><b>建议</b> 面板列数随项数：4 项用 2×2，或统一 2 列（宽 15rem 时每项 110px，仍够 3 字）。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-8</span>失败态错误文案字号不一致<span class="tag old">既有</span></h3>
+    <p class="where">progress.html / search.html · 双端</p>
+    <div class="grid">
+      <figure><img src="shots/progress-fail-d-night.png" alt="进度失败态"><figcaption><b>1280·深</b> 错误文案 12.5px，重试按钮 36px 胶囊（与搜索同 class）</figcaption></figure>
+      <figure><img src="shots/search-fail-m-night-crop.png" alt="搜索失败态"><figcaption><b>390·深</b> 搜索错误文案 14px，按钮 44px；按钮规格完全一致，仅文案字号不同</figcaption></figure>
+    </div>
+    <p>按钮本身通过：同一 <code>.sr-retry</code>，1280 36px / 390 44px，深浅一致。建议错误段落统一到 13.5–14px。</p>
+  </div>
+
+  <div class="issue">
+    <h3><span class="tag p3">P3-9/10</span>焦点与自动聚焦<span class="tag new">本轮</span></h3>
+    <ul>
+      <li>「本课小节」<code>:focus-visible</code> 是金色 2px，顶栏其余元素（当前课/日读/导航项）都是 teal 2px；且小节/工具 summary 没有 hover（日读有）。建议统一焦点色并补 hover。</li>
+      <li>search 首屏 <code>q.focus()</code> 让输入框一进页就带焦点环；桌面像「默认选中」，移动端部分浏览器会拉起键盘。索引仍是按需加载（已验证 idle 文案不变、无额外请求），如保留，建议仅桌面自动聚焦，或用 <code>:focus-visible</code> 抑制程序聚焦的环。</li>
+    </ul>
+  </div>
+
+  <h2>三、通过项（已实测）</h2>
+  <div class="pass">
+    <ul>
+      <li><b>E1 覆盖不重排（达成）</b>：开卡前后 <code>article.lesson</code> 宽 1180、scrollHeight 9122、被点 term 位置 470.6 完全不变；基线是 772 宽 + 408px 位移。390 仅按设计上移 19px（revealTerm），文档高度不变。</li>
+      <li><b>E1 与公式卡同一套语言（达成）</b>：两者 radius 0 / 同一 box-shadow / 同一 <code>--page</code> 背景 / 标题 22px·700 / 正文 16px·1.82 / 关闭钮 30×30·r3；宽度 380 vs 400 属既有令牌差异。手机端同为 520px 高、16px 顶圆角、40×4 handle。</li>
+      <li><b>E1 390 间距（达成）</b>：sheet 顶 324 / 被点词底 313.5 → 间隙 10.5px，高于 8px 验收线；关闭后滚动精确还原（19→0）。</li>
+      <li><b>E2 状态（达成）</b>：当前课是唯一 <code>aria-current="page"</code>；Tab 16 站全部有 2px 焦点环；hover 有金色文字+4% 底；Esc 关闭并回焦。</li>
+      <li><b>E3 不占排版（达成）</b>：面板 absolute，开合前后 docH 11931 不变；点小节跳到 top=70，顶栏 64，留 6px。</li>
+      <li><b>E4 入口与重试（达成）</b>：顶栏/工具「进度」与既有工具同为 12px mono、44px 高；首页链接 16/14px 与既有链接一致；失败态按钮与搜索同 class、同尺寸。</li>
+      <li><b>E5 两态同句（达成）</b>：<code>#meta</code> 在 idle / results / empty / 清空四态恒为 21.4px，#out 顶 391.2（1280）/344.9（390）不变，无跳动；空态与符号表文案同构。</li>
+      <li><b>基础面</b>：7 个被测页面 0 外部请求、0 pageerror；1280/390 均无横向溢出（除 390 小节浮层自身裁切）。</li>
+    </ul>
+  </div>
+
+  <h3 style="margin:26px 0 0">E1 视觉对照</h3>
+  <div class="grid">
+    <figure><img src="shots/gloss-open-d-night.png" alt="词条浮层"><figcaption><b>词条卡 · 1280·深</b> 覆盖在正文上，不重排；方形折页、细边框、右下投影</figcaption></figure>
+    <figure><img src="shots/formula-open-d-night.png" alt="公式卡浮层"><figcaption><b>公式卡 · 1280·深</b> 同一套令牌：仅宽度 380 vs 400；标题/正文/徽章/关闭钮规格一致</figcaption></figure>
+  </div>
+  <div class="grid">
+    <figure><img src="shots/gloss-sheet-m-night.png" alt="390 底部 sheet"><figcaption><b>词条卡 · 390·深</b> 底部 sheet，16px 顶圆角 + handle；遮罩 0.28 压暗顶栏与正文</figcaption></figure>
+    <figure><img src="shots/crop-sheet-top-night.png" alt="sheet 顶与词间距"><figcaption><b>局部</b> 被点词底 313.5 → sheet 顶 324，间隙 10.5px；被点词所在行完整露出</figcaption></figure>
+  </div>
+
+  <h2>四、环境与预览</h2>
+  <p>本地静态服务（只读检出 <code>/tmp/lbeta</code>，未改仓库文件；克隆后 remote 已还原为无凭据地址）：</p>
+  <div class="urls">
+    <a href="http://127.0.0.1:8931/vol2/L1-01.html">127.0.0.1:8931/vol2/L1-01.html</a>
+    <a href="http://127.0.0.1:8931/vol6/L5-18.html">127.0.0.1:8931/vol6/L5-18.html</a>
+    <a href="http://127.0.0.1:8931/sample/L0-01.html">127.0.0.1:8931/sample/L0-01.html</a>
+    <a href="http://127.0.0.1:8931/index.html#me">127.0.0.1:8931/index.html#me</a>
+    <a href="http://127.0.0.1:8931/search.html">127.0.0.1:8931/search.html</a>
+    <a href="http://127.0.0.1:8931/progress.html">127.0.0.1:8931/progress.html</a>
+    <a href="http://127.0.0.1:8931/vol2/index.html">127.0.0.1:8931/vol2/index.html</a>
+    <a href="http://127.0.0.1:8932/vol2/L1-01.html">基线 127.0.0.1:8932/vol2/L1-01.html</a>
+  </div>
+  <p class="mono" style="font-size:12px;color:var(--muted)">复现：390×844 打开任一课页 → 点顶栏「小节」；1280 打开 vol6/L5-18 → 点「本课小节」看 01/02 项；index.html#me 看标题行；768 宽看顶栏。</p>
+
+  <div class="foot">
+    审校对象 2161ce6 · 基线 9273399 · 截图 DPR2，存于 <code>review-20261218-07/shots</code>（本轮）与 <code>shots-base</code>（基线） · 本报告只读产出，未修改 landau-beta 任何文件。
+  </div>
+</div>
+</body>
+</html>
