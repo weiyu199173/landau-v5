@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>landau-beta 20261218-07 · 第二轮复验 @04752ea</title>
+<style>
+:root{--ink:#1b1f24;--ink2:#4a5560;--muted:#6b7784;--rule:#dcdfe4;--bg:#fbfaf7;--p1:#a8341f;--p2:#8a6a30;--p3:#4b6172;--ok:#1f6b45}
+*{box-sizing:border-box}
+body{margin:0;padding:40px 22px 90px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1080px;margin:0 auto}
+h1{font-size:25px;line-height:1.35;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 24px}
+h2{font-size:18px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:15.5px;margin:24px 0 8px}
+p{margin:8px 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.6px;background:#eceef1;padding:1px 4px;border-radius:3px;word-break:break-all}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:13.5px}
+th,td{border:1px solid var(--rule);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f0efea;font-weight:600}
+td.now{color:#7a2f22;background:#fdf4f1}
+td.sug{color:#1f4d33;background:#f2f8f2}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;padding:1px 6px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.p1{color:var(--p1)}.p2{color:var(--p2)}.p3{color:var(--p3)}.ok{color:var(--ok)}
+.box{border:1px solid var(--rule);background:#fff;padding:14px 16px;margin:14px 0}
+ul{margin:8px 0;padding-left:22px}li{margin:4px 0}
+.small{font-size:12.8px;color:var(--ink2)}
+hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>landau-beta 20261218-07 · 第二轮复验</h1>
+<p class="sub">目标 SHA <code>04752ea6fe9498a6a9954c8197aeccb937ddb0f2</code>（在 <code>2161ce6</code> 上追加）　分支 <code>polish/20261218-07</code>　复验日期 2026-12-18　版本 v1　只审不改</p>
+
+<div class="box">
+<p><b>总体判定：<span class="tag p1">FAIL · 仍不放行</span></b>（两轮合计 P1 9 条：本轮落实 7 条、半落实 1 条、未落实 1 条）</p>
+<p class="small">上一轮我给出 8 条 P1 清单，另在报告表里把「搜索结果计数量词／0 命中冷句」也标了 P1（那条没进 8 条清单，本轮一并复验）。本轮新增文案整体质量明显提升：失败三句、回执句、顶栏四个可访问名都逐字达标，并且顺带修掉了「本节词条」被当小节计数的问题。剩下的两处都不大：一处是 aria-label 载体选错（换行内 sr-only 即可，跨浏览器才生效），一处是搜索结果仍用「处」并且 0 命中先说「找到 0 处」。</p>
+</div>
+
+<h2>一、8 条 P1 逐条复验</h2>
+<table>
+<tr><th style="width:28px">#</th><th>条目</th><th style="width:78px">状态</th><th>实测证据</th></tr>
+<tr><td>1</td><td>3-1 按钮名只覆盖三种失败中的一种</td><td><span class="tag ok">落实</span></td><td><code>progress.html</code> 按钮实测「重新加载本页」；失败句引号内同名，动作（<code>location.reload()</code>）与名一致，三种失败都成立。</td></tr>
+<tr><td>2</td><td>3-2 失败句缺下一步</td><td><span class="tag ok">落实</span></td><td>实测「课程目录没加载出来（notes/data/manifest.js 缺失，或被浏览器拦了）。点下面的“重新加载本页”再试一次。」与 search.html 既有失败句式同构。</td></tr>
+<tr><td>3</td><td>3-3 「数据层」是开发词</td><td><span class="tag ok">落实</span></td><td>实测「笔记功能没加载出来（notes/store.js 缺失，或被浏览器拦了）…」，与页面「笔记／自测／答对」同一套词。</td></tr>
+<tr><td>4</td><td>3-4 失败不播报、成功无回执</td><td><span class="tag ok">落实</span></td><td>失败段 <code>role="alert"</code>（实测）；新增 <code>#prog-status role="status"</code>，成功实测「已读取 178 节的学习状态，下面按卷列出。」，位于 chips 与列表之间，「下面」成立。<span class="small">残留 P2：第三种失败仍把 <code>err.message</code> 拼进可见句。</span></td></tr>
+<tr><td>5</td><td>4-1 上课／下课丢了课名</td><td><span class="tag ok">落实</span></td><td>实测 <code>下一课 L1-18：全微分与链式法则</code>、<code>下一课 L2-02：广义坐标与位形空间</code>；当前项 <code>当前课 L1-17：多元函数、偏导数与梯度</code>。课名取 <code>.to</code> 并剥掉箭头，178 页 <code>.lesson-nav</code> 全部含 <code>.to</code>（0 缺），不存在回退成整段「下一课 · L2-02 …」的风险。</td></tr>
+<tr><td>6</td><td>4-2 占位提示把卷内位置说错（32 页）</td><td><span class="tag ok">落实</span></td><td>17 页「已是本卷第一课」、15 页「已是本卷最后一课」的假位置说法全部消失，改为「这一页没有上一课链接／没有下一课链接」；不再拿「有没有链接」当位置事实。</td></tr>
+<tr><td>7</td><td>4-3 占位没有可访问名</td><td><span class="tag p2">半落实</span></td><td>chromium：AX 树 <code>generic</code> 名称 = 「上一课：这一页没有上一课链接」（生效）；<b>firefox：同一节点只剩文本「上一课」，<code>aria-label</code> 未生效</b>。对照实验：同一 span 加 <code>role="link"</code> 后 firefox 立刻取到名称。原因：<code>&lt;span&gt;</code> 映射到 <code>role=generic</code>，ARIA 1.2 该角色「名称禁止」，Gecko 严格执行。</td></tr>
+<tr><td>8</td><td>5-1 「进度」入口与 h1 不统一、与阅读进度条歧义</td><td><span class="tag ok">落实</span></td><td>四处一致：<code>assets/landau-pack.js</code> <code>LINK_DEF</code> 第四列、<code>v51/shell.js</code> <code>navLabels()</code>、<code>progress.html</code> 静态项、首页 <code>#me</code>「学习进度 ↗」。AX 树 link 名称实测「学习进度」，可见文本仍是「进度」（满足可见文字含于名称）。</td></tr>
+</table>
+
+<h3><span class="tag p1">P1 残留</span> 搜索结果仍用「处」，0 命中仍先说冷话</h3>
+<table>
+<tr><th>位置</th><th>现文案</th><th>建议文案</th></tr>
+<tr><td><code>search.html</code> <code>run()</code> 结果计数</td>
+<td class="now">找到 88 处，显示前 80 处<br>找到 0 处</td>
+<td class="sug">找到 88 个小节，显示前 80 个<br>（0 命中不写这句；<code>#out</code> 加 <code>aria-live="polite"</code>，让空态句自己被读出）</td></tr>
+</table>
+<p class="small"><b>理由</b>：同一槽位三种量词没变——空闲句「1280 个小节」、结果「88 处」、空态「没有找到匹配的小节」。本轮把空闲句改成了「索引收录 1280 个小节」，「小节」这一侧更明确了，反而让「处」更突兀。0 命中时读屏仍是先播「找到 0 处」、再出现空态句。</p>
+
+<h2>二、本轮新增字符串审校</h2>
+
+<h3>1. <code>search.html</code> 空闲句 <span class="tag ok">PASS</span>（2 处 P2 残留）</h3>
+<p>实测：首屏与加载完成后逐字相同——「全书 178 节课，索引收录 1280 个小节；输入关键词后开始检索」；178／1280 都在；禁用 JS 时静态同一句仍在。</p>
+<p class="small"><b>「索引收录」这个改法是对的</b>：它把 1280 明确挂到索引上。实测索引 1280 条；全站 <code>h2[id]</code> 去掉词条块后是 <b>1330</b> 个——上一轮「1280 还是 1508」的口径冲突，靠加限定语解决了，不必再改数字。剩余 50 的差是索引取舍，标注即可。</p>
+<table>
+<tr><th>级别</th><th>现文案</th><th>建议文案</th><th>理由</th></tr>
+<tr><td><span class="tag p2">P2</span></td><td class="now">全书 178 <b>节课</b>，…；输入关键词后开始<b>检索</b></td><td class="sug">全书 178 <b>节</b>，…；输入关键词开始<b>搜索</b></td><td>「节课」仍是全站唯一一处（progress 页「共 178 节」、本页导语「索引由 178 节正文生成」都写「节」）；「检索」与 h1「全书搜索」、<code>aria-label="搜索全书"</code>、noscript「搜索需要启用」不同词，一页两套。</td></tr>
+<tr><td><span class="tag p3">P3</span></td><td class="now">索引收录 1280 个小节（同页小结入口按 <code>h2</code> 计数，合计 1330）</td><td class="sug">—（不改数，仅备案）</td><td>两处「小节」口径不同：索引 1280 条 vs 全站小节 1330 个。若日后要对齐，建议索引侧叫「条」。</td></tr>
+</table>
+
+<h3>2. 空态「…或清空搜索框重新开始。」 <span class="tag ok">PASS</span>（1 P2 残留、1 P3）</h3>
+<p>实测「没有找到匹配的小节。换个词试试，或清空搜索框重新开始。」；与 symbols 空态公共前缀仍是 7 字，仍含「换」「清空」，硬指标未回退。</p>
+<p class="small"><b>关键改进</b>：上一版「清空搜索框后重新检索」承诺了一个不会发生的动作（实测清空只回到空闲句、<code>#out</code> 清空），这版「重新开始」与实测行为一致，<b>语义与动作不再打架</b>。</p>
+<table>
+<tr><th>级别</th><th>现文案</th><th>建议文案</th><th>理由</th></tr>
+<tr><td><span class="tag p3">P3</span></td><td class="now">…或清空搜索框重新开始。</td><td class="sug">…或清空搜索框回到初始状态，也可以从总目录按卷翻。</td><td>「重新开始」没说清了之后有什么；给一条真能走的路（按卷翻）比「重新开始」更有用。可留到下一轮。</td></tr>
+<tr><td><span class="tag p2">P2</span></td><td class="now">symbols：「…或清空搜索框看全部。」（未改）</td><td class="sug">「…或清空搜索框查看全部符号。」</td><td>两句尾巴体例分叉（重新开始／看全部），且「看全部」宾语省略。上一轮 P2 未处理。</td></tr>
+</table>
+
+<h3>3. <code>progress.html</code> 三句失败文案 <span class="tag ok">PASS</span>（1 P2 残留）</h3>
+<p>实测两句逐字符合；第三句「笔记数据没读出来（<code>err.message</code>）。点下面的“重新加载本页”再试一次。」——句式对，但括号里仍塞浏览器原始英文串（如 <code>Error: …</code>），与前两句的「中文短句 + 括号里写原因」不是一种语体，也可能带出本机路径。</p>
+<table>
+<tr><th>级别</th><th>现文案</th><th>建议文案</th><th>理由</th></tr>
+<tr><td><span class="tag p2">P2</span></td><td class="now">笔记数据没读出来（Error: …）。点下面的“重新加载本页”再试一次。</td><td class="sug">笔记没读出来（本机存储被禁用或被拦了）。点下面的“重新加载本页”再试一次。<span class="small">（<code>err.message</code> 只进 <code>console.error</code>）</span></td><td>可见文案不该出现运行时异常原文；同页另两句已统一成中文原因，第三句例外。</td></tr>
+<tr><td><span class="tag p3">P3</span></td><td class="now">「笔记数据没读出来」／「笔记功能没加载出来」／「笔记数据层…」</td><td class="sug">统称「笔记」：笔记没加载出来／笔记没读出来</td><td>「笔记数据／笔记功能」两说，读者难分辨是组件没到还是读取出错。</td></tr>
+</table>
+
+<h3>4. 回执「已读取 178 节的学习状态，下面按卷列出。」 <span class="tag ok">PASS</span></h3>
+<p>实测：<code>#prog-status</code> 有 <code>role="status"</code>，文案逐字如上，数值来自 <code>manifest</code> 求和（178，与 chips「共 178 节」一致）；DOM 顺序是 chips → 回执 → 列表，所以「下面按卷列出」指代正确；失败态该行留空。</p>
+<p class="small">P3（可留）：① 与 chips「共 178 节」重复报同一个数，视觉上略啰嗦，可只在读屏里保留（sr-only）；② 失败时该段仍占 <code>min-height:18.75px</code>，chips 与错误之间会空一行。</p>
+
+<h3>5. 顶栏 aria「下一课 L1-18：全微分与链式法则」「学习进度」 <span class="tag ok">PASS</span>（1 新 P2）</h3>
+<p>实测（chromium AX 树）：<code>link "下一课 L1-18：全微分与链式法则"</code>、<code>link "当前课 L1-17：多元函数、偏导数与梯度"</code>、<code>link "学习进度"</code>，均为 link 角色、名称正确；firefox 侧三个链接名称同样正确。<b>课号与课名都在，符合上一轮要求。</b></p>
+<p class="small">顺带确认两件小事：① 小节入口现在排除了 <code>.glossary-block</code> 里的「本节词条」标题，L2-01 由「共 6 节」变「共 5 个小节」，是计数修正，方向对；② KaTeX 的 MathML 残片不再进小节列表，也对。</p>
+<table>
+<tr><th>级别</th><th>位置</th><th>现文案</th><th>建议文案</th><th>理由</th></tr>
+<tr><td><span class="tag p2">P2</span></td><td><code>v51/shell.js</code> <code>sectionMenu()</code> <code>summary</code></td><td class="now">名称「本课共 6 个小节」，可见文字「本课小节」</td><td class="sug">本课小节：共 6 个</td><td>名称里不含可见串「本课小节」，语音控制用户喊「本课小节」点不中（WCAG 2.5.3）；上一版是「本课小节：共 6 节」，可见串在、但节／小节混用——这次把一个毛病换成了另一个。用「本课小节：共 6 个」两条都满足（「个」作量词，避开「节」）。另：firefox 侧该 <code>aria-label</code> 实测未生效，只读到「本课小节」，说明这一处跨浏览器也不一致。</td></tr>
+<tr><td><span class="tag p2">P2</span></td><td>390 <code>.top-tools &gt; summary</code></td><td class="now">工具菜单：搜索、符号、笔记、<b>进度</b>、目录、总目录</td><td class="sug">…笔记、学习进度、目录、总目录</td><td>枚举取自各项可见文本，链接名已改「学习进度」，菜单里仍说「进度」——同一入口两个名字。上一轮 P2 未处理。</td></tr>
+<tr><td><span class="tag p3">P3</span></td><td><code>v51/shell.js</code> <code>lessonItem()</code> 占位 span</td><td class="now"><code>&lt;span aria-label="上一课：这一页没有上一课链接"&gt;上一课&lt;/span&gt;</code></td><td class="sug"><code>&lt;span&gt;上一课&lt;span class="sr-only"&gt;（这一页没有上一课链接）&lt;/span&gt;&lt;/span&gt;</code>　或 <code>role="link" aria-disabled="true"</code></td><td>见第一节第 7 条：<code>role=generic</code> 在 ARIA 1.2 里禁止取名，Gecko 因此丢名字；行内 sr-only 文本或补一个支持命名的角色，两个引擎都稳。</td></tr>
+</table>
+
+<h3>6. 禁用 JS 复核 <span class="tag ok">PASS</span>（1 P3 残留）</h3>
+<p>search.html 静态 <code>#meta</code> 与脚本内常量仍是同一句（实测禁用 JS 读到同一串）；无脚本时不注入小节浮层、不注入词条面板，与上一轮一致。残留：progress 的 <code>&lt;noscript&gt;</code> 仍嵌在 <code>#prog aria-busy="true"</code> 里，禁用 JS 时该属性永不移除（实测 <code>busy='true'</code>），读屏会认为这块一直忙 —— 上一轮 P3，未处理。</p>
+
+<hr>
+<h2>三、结论与放行条件</h2>
+<ul>
+<li><b>判定：FAIL（差 2 处 P1）</b> —— ① 占位说明在 firefox 不生效（改载体即可，不动文案）；② 搜索结果「找到 N 处」与 0 命中先说「找到 0 处」（改量词 + 把 0 命中交给空态播报）。</li>
+<li>其余 7 条 P1 落实到位，新增文案无事实错误、无新的冷句、无新的播报噪音；「索引收录」这一改把上一轮 1280／1508 的口径冲突就地解决了。</li>
+<li>P2 按影响排序：<code>summary</code> 名称不含可见文字（新引入）＞ 390 工具菜单仍叫「进度」＞ 第三条失败句内联 <code>err.message</code>＞ symbols 空态未对齐。</li>
+</ul>
+<p class="small">复验方式：静态读码 + 本机 chromium／firefox 实测（1280／390），未改文件、未提交、未推送；AX 名称取自 chromium CDP <code>Accessibility.getFullAXTree</code> 与 firefox <code>ariaSnapshot</code>，两份结果不一致处以对照实验（同一 span 加 <code>role="link"</code> 后名称出现）定位原因。</p>
+</main>
+</body>
+</html>
