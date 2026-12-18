@@ -1,0 +1,794 @@
+{
+ "cls": {
+  "chromium": {
+   "1280": {
+    "supported": true,
+    "runs": [
+     0.0013,
+     0.0001,
+     0.0013,
+     0.0001,
+     0.0001,
+     0.0001,
+     0.0001,
+     0.0013,
+     0.0001,
+     0.0013
+    ],
+    "median": 0.0001,
+    "worst": 0.0013,
+    "thresholds": [
+     0.0095,
+     0.0678
+    ],
+    "pass": true
+   },
+   "390": {
+    "supported": true,
+    "runs": [
+     0.0037,
+     0.0,
+     0.0,
+     0.0037,
+     0.0039,
+     0.0,
+     0.0,
+     0.0039,
+     0.0037,
+     0.0039
+    ],
+    "median": 0.0037,
+    "worst": 0.0039,
+    "thresholds": [
+     0.0115,
+     0.0213
+    ],
+    "pass": true
+   }
+  },
+  "firefox": {
+   "1280": {
+    "supported": false,
+    "runs": [],
+    "median": null,
+    "worst": null,
+    "thresholds": [
+     0.0095,
+     0.0678
+    ],
+    "pass": false
+   },
+   "390": {
+    "supported": false,
+    "runs": [],
+    "median": null,
+    "worst": null,
+    "thresholds": [
+     0.0115,
+     0.0213
+    ],
+    "pass": false
+   }
+  }
+ },
+ "heights": {
+  "chromium": [
+   {
+    "browser": "chromium",
+    "width": 1280,
+    "page": "sample/L0-01.html",
+    "new": {
+     "doc": 9471,
+     "body": 9471,
+     "bar": 64
+    },
+    "old": {
+     "doc": 9471,
+     "body": 9471,
+     "bar": 64
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "chromium",
+    "width": 1280,
+    "page": "vol4/L3-08.html",
+    "new": {
+     "doc": 12586,
+     "body": 12586,
+     "bar": 64
+    },
+    "old": {
+     "doc": 12586,
+     "body": 12586,
+     "bar": 64
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "chromium",
+    "width": 1280,
+    "page": "vol8/L7-07.html",
+    "new": {
+     "doc": 14485,
+     "body": 14485,
+     "bar": 64
+    },
+    "old": {
+     "doc": 14485,
+     "body": 14485,
+     "bar": 64
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "chromium",
+    "width": 390,
+    "page": "sample/L0-01.html",
+    "new": {
+     "doc": 11596,
+     "body": 11596,
+     "bar": 56
+    },
+    "old": {
+     "doc": 11596,
+     "body": 11596,
+     "bar": 56
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "chromium",
+    "width": 390,
+    "page": "vol4/L3-08.html",
+    "new": {
+     "doc": 15593,
+     "body": 15593,
+     "bar": 56
+    },
+    "old": {
+     "doc": 15593,
+     "body": 15593,
+     "bar": 56
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "chromium",
+    "width": 390,
+    "page": "vol8/L7-07.html",
+    "new": {
+     "doc": 20283,
+     "body": 20283,
+     "bar": 56
+    },
+    "old": {
+     "doc": 20283,
+     "body": 20283,
+     "bar": 56
+    },
+    "delta": 0,
+    "pass": true
+   }
+  ],
+  "firefox": [
+   {
+    "browser": "firefox",
+    "width": 1280,
+    "page": "sample/L0-01.html",
+    "new": {
+     "doc": 9393,
+     "body": 9393,
+     "bar": 64
+    },
+    "old": {
+     "doc": 9393,
+     "body": 9393,
+     "bar": 64
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "firefox",
+    "width": 1280,
+    "page": "vol4/L3-08.html",
+    "new": {
+     "doc": 12632,
+     "body": 12632,
+     "bar": 64
+    },
+    "old": {
+     "doc": 12632,
+     "body": 12632,
+     "bar": 64
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "firefox",
+    "width": 1280,
+    "page": "vol8/L7-07.html",
+    "new": {
+     "doc": 14334,
+     "body": 14334,
+     "bar": 64
+    },
+    "old": {
+     "doc": 14334,
+     "body": 14334,
+     "bar": 64
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "firefox",
+    "width": 390,
+    "page": "sample/L0-01.html",
+    "new": {
+     "doc": 11312,
+     "body": 11312,
+     "bar": 56
+    },
+    "old": {
+     "doc": 11312,
+     "body": 11312,
+     "bar": 56
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "firefox",
+    "width": 390,
+    "page": "vol4/L3-08.html",
+    "new": {
+     "doc": 15363,
+     "body": 15363,
+     "bar": 56
+    },
+    "old": {
+     "doc": 15363,
+     "body": 15363,
+     "bar": 56
+    },
+    "delta": 0,
+    "pass": true
+   },
+   {
+    "browser": "firefox",
+    "width": 390,
+    "page": "vol8/L7-07.html",
+    "new": {
+     "doc": 19940,
+     "body": 19940,
+     "bar": 56
+    },
+    "old": {
+     "doc": 19940,
+     "body": 19940,
+     "bar": 56
+    },
+    "delta": 0,
+    "pass": true
+   }
+  ]
+ },
+ "nojs": {
+  "chromium": [
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 5803,
+    "h1": 1,
+    "h2": 10,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 390,
+    "page": "sample/L0-01.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 139,
+    "h1": 1,
+    "h2": 0,
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 390,
+    "page": "search.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 207,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 390,
+    "page": "symbols.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 212,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 1,
+    "browser": "chromium",
+    "width": 390,
+    "page": "progress.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 146,
+    "h1": 1,
+    "h2": 1,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 390,
+    "page": "notes/manage.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 1481,
+    "h1": 1,
+    "h2": 8,
+    "meta": null,
+    "noscript": 9,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 390,
+    "page": "index.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 5831,
+    "h1": 1,
+    "h2": 10,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 1280,
+    "page": "sample/L0-01.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 151,
+    "h1": 1,
+    "h2": 0,
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 1280,
+    "page": "search.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 221,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 1280,
+    "page": "symbols.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 232,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 1,
+    "browser": "chromium",
+    "width": 1280,
+    "page": "progress.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 160,
+    "h1": 1,
+    "h2": 1,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 1280,
+    "page": "notes/manage.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 1627,
+    "h1": 1,
+    "h2": 8,
+    "meta": null,
+    "noscript": 9,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "chromium",
+    "width": 1280,
+    "page": "index.html",
+    "ok": true,
+    "overflow": 0
+   }
+  ],
+  "firefox": [
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 5761,
+    "h1": 1,
+    "h2": 10,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 390,
+    "page": "sample/L0-01.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 139,
+    "h1": 1,
+    "h2": 0,
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 390,
+    "page": "search.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 207,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 390,
+    "page": "symbols.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 212,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 1,
+    "browser": "firefox",
+    "width": 390,
+    "page": "progress.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 146,
+    "h1": 1,
+    "h2": 1,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 390,
+    "page": "notes/manage.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 390,
+    "cw": 390,
+    "text": 1481,
+    "h1": 1,
+    "h2": 8,
+    "meta": null,
+    "noscript": 9,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 390,
+    "page": "index.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 5789,
+    "h1": 1,
+    "h2": 10,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 1280,
+    "page": "sample/L0-01.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 151,
+    "h1": 1,
+    "h2": 0,
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 1280,
+    "page": "search.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 221,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 1280,
+    "page": "symbols.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 232,
+    "h1": 1,
+    "h2": 0,
+    "meta": null,
+    "noscript": 1,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 1,
+    "browser": "firefox",
+    "width": 1280,
+    "page": "progress.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 160,
+    "h1": 1,
+    "h2": 1,
+    "meta": null,
+    "noscript": 0,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 1280,
+    "page": "notes/manage.html",
+    "ok": true,
+    "overflow": 0
+   },
+   {
+    "sw": 1280,
+    "cw": 1280,
+    "text": 1627,
+    "h1": 1,
+    "h2": 8,
+    "meta": null,
+    "noscript": 9,
+    "gloss": false,
+    "sections": false,
+    "progressLinks": 0,
+    "browser": "firefox",
+    "width": 1280,
+    "page": "index.html",
+    "ok": true,
+    "overflow": 0
+   }
+  ]
+ },
+ "failpaths": {
+  "chromium": [
+   {
+    "text": "没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。",
+    "h": 88.1,
+    "sw": 390,
+    "cw": 390,
+    "path": "search-empty",
+    "ok": true,
+    "browser": "chromium"
+   },
+   {
+    "text": "没有找到匹配的符号。换个词试试，或清空搜索框看全部。",
+    "h": 60.3,
+    "sw": 390,
+    "cw": 390,
+    "path": "symbols-empty",
+    "ok": true,
+    "browser": "chromium"
+   },
+   {
+    "text": "索引没有加载：data/search-index.js 没取到，可能是断网、文件缺失或浏览器拦截。点下面的“重新加载索引”再试一次。",
+    "btn": "重新加载索引",
+    "box": {
+     "w": 101.8,
+     "h": 44
+    },
+    "sw": 390,
+    "cw": 390,
+    "ok": true,
+    "path": "search-index-error",
+    "browser": "chromium"
+   },
+   {
+    "text": "课程目录未加载：notes/data/manifest.js 缺失或被拦截。",
+    "btn": "重新加载课程目录",
+    "box": {
+     "w": 125.7,
+     "h": 44
+    },
+    "focus": true,
+    "sw": 390,
+    "cw": 390,
+    "ok": true,
+    "path": "progress-manifest-error",
+    "browser": "chromium"
+   }
+  ],
+  "firefox": [
+   {
+    "text": "没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。",
+    "h": 88.1,
+    "sw": 390,
+    "cw": 390,
+    "path": "search-empty",
+    "ok": true,
+    "browser": "firefox"
+   },
+   {
+    "text": "没有找到匹配的符号。换个词试试，或清空搜索框看全部。",
+    "h": 60.3,
+    "sw": 390,
+    "cw": 390,
+    "path": "symbols-empty",
+    "ok": true,
+    "browser": "firefox"
+   },
+   {
+    "text": "索引没有加载：data/search-index.js 没取到，可能是断网、文件缺失或浏览器拦截。点下面的“重新加载索引”再试一次。",
+    "btn": "重新加载索引",
+    "box": {
+     "w": 101.8,
+     "h": 44
+    },
+    "sw": 390,
+    "cw": 390,
+    "ok": true,
+    "path": "search-index-error",
+    "browser": "firefox"
+   },
+   {
+    "text": "课程目录未加载：notes/data/manifest.js 缺失或被拦截。",
+    "btn": "重新加载课程目录",
+    "box": {
+     "w": 125.7,
+     "h": 44
+    },
+    "focus": true,
+    "sw": 390,
+    "cw": 390,
+    "ok": true,
+    "path": "progress-manifest-error",
+    "browser": "firefox"
+   }
+  ]
+ }
+}

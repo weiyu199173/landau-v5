@@ -1,0 +1,2340 @@
+{
+ "static": {
+  "h2_total": 1508,
+  "missing_id": 0,
+  "dup_id": 0,
+  "pages": 178,
+  "bad_pages": {}
+ },
+ "runs": [
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "page": "sample/L0-01.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L0-01-01",
+     "s-L0-01-02",
+     "s-L0-01-03",
+     "s-L0-01-04",
+     "s-L0-01-05",
+     "s-L0-01-06",
+     "s-L0-01-07",
+     "s-L0-01-08",
+     "s-L0-01-09",
+     "glossary-title-L0-01"
+    ],
+    "items": [
+     {
+      "href": "#s-L0-01-01",
+      "sec": "s-L0-01-01"
+     },
+     {
+      "href": "#s-L0-01-02",
+      "sec": "s-L0-01-02"
+     },
+     {
+      "href": "#s-L0-01-03",
+      "sec": "s-L0-01-03"
+     },
+     {
+      "href": "#s-L0-01-04",
+      "sec": "s-L0-01-04"
+     },
+     {
+      "href": "#s-L0-01-05",
+      "sec": "s-L0-01-05"
+     },
+     {
+      "href": "#s-L0-01-06",
+      "sec": "s-L0-01-06"
+     },
+     {
+      "href": "#s-L0-01-07",
+      "sec": "s-L0-01-07"
+     },
+     {
+      "href": "#s-L0-01-08",
+      "sec": "s-L0-01-08"
+     },
+     {
+      "href": "#s-L0-01-09",
+      "sec": "s-L0-01-09"
+     },
+     {
+      "href": "#glossary-title-L0-01",
+      "sec": "glossary-title-L0-01"
+     }
+    ],
+    "sh": 9471,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 69.66,
+     "open": false,
+     "sh": 9471
+    },
+    {
+     "k": 5,
+     "top": 69.8,
+     "open": false,
+     "sh": 9471
+    },
+    {
+     "k": 8,
+     "top": 69.83,
+     "open": false,
+     "sh": 9471
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 9471
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "page": "vol2/L1-03.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L1-03-01",
+     "s-L1-03-02",
+     "s-L1-03-03",
+     "s-L1-03-04",
+     "s-L1-03-05",
+     "s-L1-03-06",
+     "s-L1-03-07",
+     "glossary-title-L1-03"
+    ],
+    "items": [
+     {
+      "href": "#s-L1-03-01",
+      "sec": "s-L1-03-01"
+     },
+     {
+      "href": "#s-L1-03-02",
+      "sec": "s-L1-03-02"
+     },
+     {
+      "href": "#s-L1-03-03",
+      "sec": "s-L1-03-03"
+     },
+     {
+      "href": "#s-L1-03-04",
+      "sec": "s-L1-03-04"
+     },
+     {
+      "href": "#s-L1-03-05",
+      "sec": "s-L1-03-05"
+     },
+     {
+      "href": "#s-L1-03-06",
+      "sec": "s-L1-03-06"
+     },
+     {
+      "href": "#s-L1-03-07",
+      "sec": "s-L1-03-07"
+     },
+     {
+      "href": "#glossary-title-L1-03",
+      "sec": "glossary-title-L1-03"
+     }
+    ],
+    "sh": 8910,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 69.84,
+     "open": false,
+     "sh": 8910
+    },
+    {
+     "k": 4,
+     "top": 70.48,
+     "open": false,
+     "sh": 8910
+    },
+    {
+     "k": 6,
+     "top": 69.64,
+     "open": false,
+     "sh": 8910
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 8910
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "page": "vol4/L3-08.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L3-08-01",
+     "s-L3-08-02",
+     "s-L3-08-03",
+     "s-L3-08-04",
+     "s-L3-08-05",
+     "s-L3-08-06",
+     "s-L3-08-07",
+     "s-L3-08-08",
+     "glossary-title-L3-08"
+    ],
+    "items": [
+     {
+      "href": "#s-L3-08-01",
+      "sec": "s-L3-08-01"
+     },
+     {
+      "href": "#s-L3-08-02",
+      "sec": "s-L3-08-02"
+     },
+     {
+      "href": "#s-L3-08-03",
+      "sec": "s-L3-08-03"
+     },
+     {
+      "href": "#s-L3-08-04",
+      "sec": "s-L3-08-04"
+     },
+     {
+      "href": "#s-L3-08-05",
+      "sec": "s-L3-08-05"
+     },
+     {
+      "href": "#s-L3-08-06",
+      "sec": "s-L3-08-06"
+     },
+     {
+      "href": "#s-L3-08-07",
+      "sec": "s-L3-08-07"
+     },
+     {
+      "href": "#s-L3-08-08",
+      "sec": "s-L3-08-08"
+     },
+     {
+      "href": "#glossary-title-L3-08",
+      "sec": "glossary-title-L3-08"
+     }
+    ],
+    "sh": 12586,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 69.73,
+     "open": false,
+     "sh": 12586
+    },
+    {
+     "k": 4,
+     "top": 70.05,
+     "open": false,
+     "sh": 12586
+    },
+    {
+     "k": 7,
+     "top": 69.8,
+     "open": false,
+     "sh": 12586
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 12586
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "page": "vol5/L4-15.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L4-15-01",
+     "s-L4-15-02",
+     "s-L4-15-03",
+     "s-L4-15-04",
+     "s-L4-15-05",
+     "s-L4-15-06",
+     "s-L4-15-07",
+     "glossary-title-L4-15"
+    ],
+    "items": [
+     {
+      "href": "#s-L4-15-01",
+      "sec": "s-L4-15-01"
+     },
+     {
+      "href": "#s-L4-15-02",
+      "sec": "s-L4-15-02"
+     },
+     {
+      "href": "#s-L4-15-03",
+      "sec": "s-L4-15-03"
+     },
+     {
+      "href": "#s-L4-15-04",
+      "sec": "s-L4-15-04"
+     },
+     {
+      "href": "#s-L4-15-05",
+      "sec": "s-L4-15-05"
+     },
+     {
+      "href": "#s-L4-15-06",
+      "sec": "s-L4-15-06"
+     },
+     {
+      "href": "#s-L4-15-07",
+      "sec": "s-L4-15-07"
+     },
+     {
+      "href": "#glossary-title-L4-15",
+      "sec": "glossary-title-L4-15"
+     }
+    ],
+    "sh": 10463,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 69.52,
+     "open": false,
+     "sh": 10463
+    },
+    {
+     "k": 4,
+     "top": 69.64,
+     "open": false,
+     "sh": 10463
+    },
+    {
+     "k": 6,
+     "top": 69.95,
+     "open": false,
+     "sh": 10463
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 10463
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "page": "vol7/L6-13.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L6-13-01",
+     "s-L6-13-02",
+     "s-L6-13-03",
+     "s-L6-13-04",
+     "s-L6-13-05",
+     "s-L6-13-06",
+     "s-L6-13-07",
+     "s-L6-13-08",
+     "s-L6-13-09",
+     "glossary-title-L6-13"
+    ],
+    "items": [
+     {
+      "href": "#s-L6-13-01",
+      "sec": "s-L6-13-01"
+     },
+     {
+      "href": "#s-L6-13-02",
+      "sec": "s-L6-13-02"
+     },
+     {
+      "href": "#s-L6-13-03",
+      "sec": "s-L6-13-03"
+     },
+     {
+      "href": "#s-L6-13-04",
+      "sec": "s-L6-13-04"
+     },
+     {
+      "href": "#s-L6-13-05",
+      "sec": "s-L6-13-05"
+     },
+     {
+      "href": "#s-L6-13-06",
+      "sec": "s-L6-13-06"
+     },
+     {
+      "href": "#s-L6-13-07",
+      "sec": "s-L6-13-07"
+     },
+     {
+      "href": "#s-L6-13-08",
+      "sec": "s-L6-13-08"
+     },
+     {
+      "href": "#s-L6-13-09",
+      "sec": "s-L6-13-09"
+     },
+     {
+      "href": "#glossary-title-L6-13",
+      "sec": "glossary-title-L6-13"
+     }
+    ],
+    "sh": 16087,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 70.44,
+     "open": false,
+     "sh": 16087
+    },
+    {
+     "k": 5,
+     "top": 70.13,
+     "open": false,
+     "sh": 16087
+    },
+    {
+     "k": 8,
+     "top": 69.7,
+     "open": false,
+     "sh": 16087
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 16087
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "page": "vol8/L7-07.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L7-07-01",
+     "s-L7-07-02",
+     "s-L7-07-03",
+     "s-L7-07-04",
+     "s-L7-07-05",
+     "s-L7-07-06",
+     "s-L7-07-07",
+     "s-L7-07-08",
+     "glossary-title-L7-07"
+    ],
+    "items": [
+     {
+      "href": "#s-L7-07-01",
+      "sec": "s-L7-07-01"
+     },
+     {
+      "href": "#s-L7-07-02",
+      "sec": "s-L7-07-02"
+     },
+     {
+      "href": "#s-L7-07-03",
+      "sec": "s-L7-07-03"
+     },
+     {
+      "href": "#s-L7-07-04",
+      "sec": "s-L7-07-04"
+     },
+     {
+      "href": "#s-L7-07-05",
+      "sec": "s-L7-07-05"
+     },
+     {
+      "href": "#s-L7-07-06",
+      "sec": "s-L7-07-06"
+     },
+     {
+      "href": "#s-L7-07-07",
+      "sec": "s-L7-07-07"
+     },
+     {
+      "href": "#s-L7-07-08",
+      "sec": "s-L7-07-08"
+     },
+     {
+      "href": "#glossary-title-L7-07",
+      "sec": "glossary-title-L7-07"
+     }
+    ],
+    "sh": 14485,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 70.28,
+     "open": false,
+     "sh": 14485
+    },
+    {
+     "k": 4,
+     "top": 69.66,
+     "open": false,
+     "sh": 14485
+    },
+    {
+     "k": 7,
+     "top": 70,
+     "open": false,
+     "sh": 14485
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 14485
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "page": "sample/L0-01.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L0-01-01",
+     "s-L0-01-02",
+     "s-L0-01-03",
+     "s-L0-01-04",
+     "s-L0-01-05",
+     "s-L0-01-06",
+     "s-L0-01-07",
+     "s-L0-01-08",
+     "s-L0-01-09",
+     "glossary-title-L0-01"
+    ],
+    "items": [
+     {
+      "href": "#s-L0-01-01",
+      "sec": "s-L0-01-01"
+     },
+     {
+      "href": "#s-L0-01-02",
+      "sec": "s-L0-01-02"
+     },
+     {
+      "href": "#s-L0-01-03",
+      "sec": "s-L0-01-03"
+     },
+     {
+      "href": "#s-L0-01-04",
+      "sec": "s-L0-01-04"
+     },
+     {
+      "href": "#s-L0-01-05",
+      "sec": "s-L0-01-05"
+     },
+     {
+      "href": "#s-L0-01-06",
+      "sec": "s-L0-01-06"
+     },
+     {
+      "href": "#s-L0-01-07",
+      "sec": "s-L0-01-07"
+     },
+     {
+      "href": "#s-L0-01-08",
+      "sec": "s-L0-01-08"
+     },
+     {
+      "href": "#s-L0-01-09",
+      "sec": "s-L0-01-09"
+     },
+     {
+      "href": "#glossary-title-L0-01",
+      "sec": "glossary-title-L0-01"
+     }
+    ],
+    "sh": 11596,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 67.67,
+     "open": false,
+     "sh": 11596
+    },
+    {
+     "k": 5,
+     "top": 67.81,
+     "open": false,
+     "sh": 11596
+    },
+    {
+     "k": 8,
+     "top": 67.77,
+     "open": false,
+     "sh": 11596
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 11596
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "page": "vol2/L1-03.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L1-03-01",
+     "s-L1-03-02",
+     "s-L1-03-03",
+     "s-L1-03-04",
+     "s-L1-03-05",
+     "s-L1-03-06",
+     "s-L1-03-07",
+     "glossary-title-L1-03"
+    ],
+    "items": [
+     {
+      "href": "#s-L1-03-01",
+      "sec": "s-L1-03-01"
+     },
+     {
+      "href": "#s-L1-03-02",
+      "sec": "s-L1-03-02"
+     },
+     {
+      "href": "#s-L1-03-03",
+      "sec": "s-L1-03-03"
+     },
+     {
+      "href": "#s-L1-03-04",
+      "sec": "s-L1-03-04"
+     },
+     {
+      "href": "#s-L1-03-05",
+      "sec": "s-L1-03-05"
+     },
+     {
+      "href": "#s-L1-03-06",
+      "sec": "s-L1-03-06"
+     },
+     {
+      "href": "#s-L1-03-07",
+      "sec": "s-L1-03-07"
+     },
+     {
+      "href": "#glossary-title-L1-03",
+      "sec": "glossary-title-L1-03"
+     }
+    ],
+    "sh": 10597,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.45,
+     "open": false,
+     "sh": 10597
+    },
+    {
+     "k": 4,
+     "top": 67.84,
+     "open": false,
+     "sh": 10597
+    },
+    {
+     "k": 6,
+     "top": 68.17,
+     "open": false,
+     "sh": 10597
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 10597
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "page": "vol4/L3-08.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L3-08-01",
+     "s-L3-08-02",
+     "s-L3-08-03",
+     "s-L3-08-04",
+     "s-L3-08-05",
+     "s-L3-08-06",
+     "s-L3-08-07",
+     "s-L3-08-08",
+     "glossary-title-L3-08"
+    ],
+    "items": [
+     {
+      "href": "#s-L3-08-01",
+      "sec": "s-L3-08-01"
+     },
+     {
+      "href": "#s-L3-08-02",
+      "sec": "s-L3-08-02"
+     },
+     {
+      "href": "#s-L3-08-03",
+      "sec": "s-L3-08-03"
+     },
+     {
+      "href": "#s-L3-08-04",
+      "sec": "s-L3-08-04"
+     },
+     {
+      "href": "#s-L3-08-05",
+      "sec": "s-L3-08-05"
+     },
+     {
+      "href": "#s-L3-08-06",
+      "sec": "s-L3-08-06"
+     },
+     {
+      "href": "#s-L3-08-07",
+      "sec": "s-L3-08-07"
+     },
+     {
+      "href": "#s-L3-08-08",
+      "sec": "s-L3-08-08"
+     },
+     {
+      "href": "#glossary-title-L3-08",
+      "sec": "glossary-title-L3-08"
+     }
+    ],
+    "sh": 15593,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 67.83,
+     "open": false,
+     "sh": 15593
+    },
+    {
+     "k": 4,
+     "top": 67.67,
+     "open": false,
+     "sh": 15593
+    },
+    {
+     "k": 7,
+     "top": 67.55,
+     "open": false,
+     "sh": 15593
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 15593
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "page": "vol5/L4-15.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L4-15-01",
+     "s-L4-15-02",
+     "s-L4-15-03",
+     "s-L4-15-04",
+     "s-L4-15-05",
+     "s-L4-15-06",
+     "s-L4-15-07",
+     "glossary-title-L4-15"
+    ],
+    "items": [
+     {
+      "href": "#s-L4-15-01",
+      "sec": "s-L4-15-01"
+     },
+     {
+      "href": "#s-L4-15-02",
+      "sec": "s-L4-15-02"
+     },
+     {
+      "href": "#s-L4-15-03",
+      "sec": "s-L4-15-03"
+     },
+     {
+      "href": "#s-L4-15-04",
+      "sec": "s-L4-15-04"
+     },
+     {
+      "href": "#s-L4-15-05",
+      "sec": "s-L4-15-05"
+     },
+     {
+      "href": "#s-L4-15-06",
+      "sec": "s-L4-15-06"
+     },
+     {
+      "href": "#s-L4-15-07",
+      "sec": "s-L4-15-07"
+     },
+     {
+      "href": "#glossary-title-L4-15",
+      "sec": "glossary-title-L4-15"
+     }
+    ],
+    "sh": 14086,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.34,
+     "open": false,
+     "sh": 14086
+    },
+    {
+     "k": 4,
+     "top": 68.42,
+     "open": false,
+     "sh": 14086
+    },
+    {
+     "k": 6,
+     "top": 68.47,
+     "open": false,
+     "sh": 14086
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 14086
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "page": "vol7/L6-13.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L6-13-01",
+     "s-L6-13-02",
+     "s-L6-13-03",
+     "s-L6-13-04",
+     "s-L6-13-05",
+     "s-L6-13-06",
+     "s-L6-13-07",
+     "s-L6-13-08",
+     "s-L6-13-09",
+     "glossary-title-L6-13"
+    ],
+    "items": [
+     {
+      "href": "#s-L6-13-01",
+      "sec": "s-L6-13-01"
+     },
+     {
+      "href": "#s-L6-13-02",
+      "sec": "s-L6-13-02"
+     },
+     {
+      "href": "#s-L6-13-03",
+      "sec": "s-L6-13-03"
+     },
+     {
+      "href": "#s-L6-13-04",
+      "sec": "s-L6-13-04"
+     },
+     {
+      "href": "#s-L6-13-05",
+      "sec": "s-L6-13-05"
+     },
+     {
+      "href": "#s-L6-13-06",
+      "sec": "s-L6-13-06"
+     },
+     {
+      "href": "#s-L6-13-07",
+      "sec": "s-L6-13-07"
+     },
+     {
+      "href": "#s-L6-13-08",
+      "sec": "s-L6-13-08"
+     },
+     {
+      "href": "#s-L6-13-09",
+      "sec": "s-L6-13-09"
+     },
+     {
+      "href": "#glossary-title-L6-13",
+      "sec": "glossary-title-L6-13"
+     }
+    ],
+    "sh": 20966,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 67.92,
+     "open": false,
+     "sh": 20966
+    },
+    {
+     "k": 5,
+     "top": 67.72,
+     "open": false,
+     "sh": 20966
+    },
+    {
+     "k": 8,
+     "top": 68.33,
+     "open": false,
+     "sh": 20966
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 20966
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "page": "vol8/L7-07.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L7-07-01",
+     "s-L7-07-02",
+     "s-L7-07-03",
+     "s-L7-07-04",
+     "s-L7-07-05",
+     "s-L7-07-06",
+     "s-L7-07-07",
+     "s-L7-07-08",
+     "glossary-title-L7-07"
+    ],
+    "items": [
+     {
+      "href": "#s-L7-07-01",
+      "sec": "s-L7-07-01"
+     },
+     {
+      "href": "#s-L7-07-02",
+      "sec": "s-L7-07-02"
+     },
+     {
+      "href": "#s-L7-07-03",
+      "sec": "s-L7-07-03"
+     },
+     {
+      "href": "#s-L7-07-04",
+      "sec": "s-L7-07-04"
+     },
+     {
+      "href": "#s-L7-07-05",
+      "sec": "s-L7-07-05"
+     },
+     {
+      "href": "#s-L7-07-06",
+      "sec": "s-L7-07-06"
+     },
+     {
+      "href": "#s-L7-07-07",
+      "sec": "s-L7-07-07"
+     },
+     {
+      "href": "#s-L7-07-08",
+      "sec": "s-L7-07-08"
+     },
+     {
+      "href": "#glossary-title-L7-07",
+      "sec": "glossary-title-L7-07"
+     }
+    ],
+    "sh": 20283,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.38,
+     "open": false,
+     "sh": 20283
+    },
+    {
+     "k": 4,
+     "top": 68.19,
+     "open": false,
+     "sh": 20283
+    },
+    {
+     "k": 7,
+     "top": 67.52,
+     "open": false,
+     "sh": 20283
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 20283
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "page": "sample/L0-01.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L0-01-01",
+     "s-L0-01-02",
+     "s-L0-01-03",
+     "s-L0-01-04",
+     "s-L0-01-05",
+     "s-L0-01-06",
+     "s-L0-01-07",
+     "s-L0-01-08",
+     "s-L0-01-09",
+     "glossary-title-L0-01"
+    ],
+    "items": [
+     {
+      "href": "#s-L0-01-01",
+      "sec": "s-L0-01-01"
+     },
+     {
+      "href": "#s-L0-01-02",
+      "sec": "s-L0-01-02"
+     },
+     {
+      "href": "#s-L0-01-03",
+      "sec": "s-L0-01-03"
+     },
+     {
+      "href": "#s-L0-01-04",
+      "sec": "s-L0-01-04"
+     },
+     {
+      "href": "#s-L0-01-05",
+      "sec": "s-L0-01-05"
+     },
+     {
+      "href": "#s-L0-01-06",
+      "sec": "s-L0-01-06"
+     },
+     {
+      "href": "#s-L0-01-07",
+      "sec": "s-L0-01-07"
+     },
+     {
+      "href": "#s-L0-01-08",
+      "sec": "s-L0-01-08"
+     },
+     {
+      "href": "#s-L0-01-09",
+      "sec": "s-L0-01-09"
+     },
+     {
+      "href": "#glossary-title-L0-01",
+      "sec": "glossary-title-L0-01"
+     }
+    ],
+    "sh": 9393,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 69.93,
+     "open": false,
+     "sh": 9393
+    },
+    {
+     "k": 5,
+     "top": 69.7,
+     "open": false,
+     "sh": 9393
+    },
+    {
+     "k": 8,
+     "top": 69.82,
+     "open": false,
+     "sh": 9393
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 9393
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.4999
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "page": "vol2/L1-03.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L1-03-01",
+     "s-L1-03-02",
+     "s-L1-03-03",
+     "s-L1-03-04",
+     "s-L1-03-05",
+     "s-L1-03-06",
+     "s-L1-03-07",
+     "glossary-title-L1-03"
+    ],
+    "items": [
+     {
+      "href": "#s-L1-03-01",
+      "sec": "s-L1-03-01"
+     },
+     {
+      "href": "#s-L1-03-02",
+      "sec": "s-L1-03-02"
+     },
+     {
+      "href": "#s-L1-03-03",
+      "sec": "s-L1-03-03"
+     },
+     {
+      "href": "#s-L1-03-04",
+      "sec": "s-L1-03-04"
+     },
+     {
+      "href": "#s-L1-03-05",
+      "sec": "s-L1-03-05"
+     },
+     {
+      "href": "#s-L1-03-06",
+      "sec": "s-L1-03-06"
+     },
+     {
+      "href": "#s-L1-03-07",
+      "sec": "s-L1-03-07"
+     },
+     {
+      "href": "#glossary-title-L1-03",
+      "sec": "glossary-title-L1-03"
+     }
+    ],
+    "sh": 8890,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 70.27,
+     "open": false,
+     "sh": 8890
+    },
+    {
+     "k": 4,
+     "top": 69.65,
+     "open": false,
+     "sh": 8890
+    },
+    {
+     "k": 6,
+     "top": 69.5,
+     "open": false,
+     "sh": 8890
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 8890
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "page": "vol4/L3-08.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L3-08-01",
+     "s-L3-08-02",
+     "s-L3-08-03",
+     "s-L3-08-04",
+     "s-L3-08-05",
+     "s-L3-08-06",
+     "s-L3-08-07",
+     "s-L3-08-08",
+     "glossary-title-L3-08"
+    ],
+    "items": [
+     {
+      "href": "#s-L3-08-01",
+      "sec": "s-L3-08-01"
+     },
+     {
+      "href": "#s-L3-08-02",
+      "sec": "s-L3-08-02"
+     },
+     {
+      "href": "#s-L3-08-03",
+      "sec": "s-L3-08-03"
+     },
+     {
+      "href": "#s-L3-08-04",
+      "sec": "s-L3-08-04"
+     },
+     {
+      "href": "#s-L3-08-05",
+      "sec": "s-L3-08-05"
+     },
+     {
+      "href": "#s-L3-08-06",
+      "sec": "s-L3-08-06"
+     },
+     {
+      "href": "#s-L3-08-07",
+      "sec": "s-L3-08-07"
+     },
+     {
+      "href": "#s-L3-08-08",
+      "sec": "s-L3-08-08"
+     },
+     {
+      "href": "#glossary-title-L3-08",
+      "sec": "glossary-title-L3-08"
+     }
+    ],
+    "sh": 12632,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 70.1,
+     "open": false,
+     "sh": 12632
+    },
+    {
+     "k": 4,
+     "top": 70.37,
+     "open": false,
+     "sh": 12632
+    },
+    {
+     "k": 7,
+     "top": 70.38,
+     "open": false,
+     "sh": 12632
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 12632
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "page": "vol5/L4-15.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L4-15-01",
+     "s-L4-15-02",
+     "s-L4-15-03",
+     "s-L4-15-04",
+     "s-L4-15-05",
+     "s-L4-15-06",
+     "s-L4-15-07",
+     "glossary-title-L4-15"
+    ],
+    "items": [
+     {
+      "href": "#s-L4-15-01",
+      "sec": "s-L4-15-01"
+     },
+     {
+      "href": "#s-L4-15-02",
+      "sec": "s-L4-15-02"
+     },
+     {
+      "href": "#s-L4-15-03",
+      "sec": "s-L4-15-03"
+     },
+     {
+      "href": "#s-L4-15-04",
+      "sec": "s-L4-15-04"
+     },
+     {
+      "href": "#s-L4-15-05",
+      "sec": "s-L4-15-05"
+     },
+     {
+      "href": "#s-L4-15-06",
+      "sec": "s-L4-15-06"
+     },
+     {
+      "href": "#s-L4-15-07",
+      "sec": "s-L4-15-07"
+     },
+     {
+      "href": "#glossary-title-L4-15",
+      "sec": "glossary-title-L4-15"
+     }
+    ],
+    "sh": 10378,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 70.03,
+     "open": false,
+     "sh": 10378
+    },
+    {
+     "k": 4,
+     "top": 70.02,
+     "open": false,
+     "sh": 10378
+    },
+    {
+     "k": 6,
+     "top": 69.77,
+     "open": false,
+     "sh": 10378
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 10378
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "page": "vol7/L6-13.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L6-13-01",
+     "s-L6-13-02",
+     "s-L6-13-03",
+     "s-L6-13-04",
+     "s-L6-13-05",
+     "s-L6-13-06",
+     "s-L6-13-07",
+     "s-L6-13-08",
+     "s-L6-13-09",
+     "glossary-title-L6-13"
+    ],
+    "items": [
+     {
+      "href": "#s-L6-13-01",
+      "sec": "s-L6-13-01"
+     },
+     {
+      "href": "#s-L6-13-02",
+      "sec": "s-L6-13-02"
+     },
+     {
+      "href": "#s-L6-13-03",
+      "sec": "s-L6-13-03"
+     },
+     {
+      "href": "#s-L6-13-04",
+      "sec": "s-L6-13-04"
+     },
+     {
+      "href": "#s-L6-13-05",
+      "sec": "s-L6-13-05"
+     },
+     {
+      "href": "#s-L6-13-06",
+      "sec": "s-L6-13-06"
+     },
+     {
+      "href": "#s-L6-13-07",
+      "sec": "s-L6-13-07"
+     },
+     {
+      "href": "#s-L6-13-08",
+      "sec": "s-L6-13-08"
+     },
+     {
+      "href": "#s-L6-13-09",
+      "sec": "s-L6-13-09"
+     },
+     {
+      "href": "#glossary-title-L6-13",
+      "sec": "glossary-title-L6-13"
+     }
+    ],
+    "sh": 15964,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 69.9,
+     "open": false,
+     "sh": 15964
+    },
+    {
+     "k": 5,
+     "top": 70.3,
+     "open": false,
+     "sh": 15964
+    },
+    {
+     "k": 8,
+     "top": 69.67,
+     "open": false,
+     "sh": 15964
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 15964
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "page": "vol8/L7-07.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L7-07-01",
+     "s-L7-07-02",
+     "s-L7-07-03",
+     "s-L7-07-04",
+     "s-L7-07-05",
+     "s-L7-07-06",
+     "s-L7-07-07",
+     "s-L7-07-08",
+     "glossary-title-L7-07"
+    ],
+    "items": [
+     {
+      "href": "#s-L7-07-01",
+      "sec": "s-L7-07-01"
+     },
+     {
+      "href": "#s-L7-07-02",
+      "sec": "s-L7-07-02"
+     },
+     {
+      "href": "#s-L7-07-03",
+      "sec": "s-L7-07-03"
+     },
+     {
+      "href": "#s-L7-07-04",
+      "sec": "s-L7-07-04"
+     },
+     {
+      "href": "#s-L7-07-05",
+      "sec": "s-L7-07-05"
+     },
+     {
+      "href": "#s-L7-07-06",
+      "sec": "s-L7-07-06"
+     },
+     {
+      "href": "#s-L7-07-07",
+      "sec": "s-L7-07-07"
+     },
+     {
+      "href": "#s-L7-07-08",
+      "sec": "s-L7-07-08"
+     },
+     {
+      "href": "#glossary-title-L7-07",
+      "sec": "glossary-title-L7-07"
+     }
+    ],
+    "sh": 14334,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 70.1,
+     "open": false,
+     "sh": 14334
+    },
+    {
+     "k": 4,
+     "top": 69.73,
+     "open": false,
+     "sh": 14334
+    },
+    {
+     "k": 7,
+     "top": 70.03,
+     "open": false,
+     "sh": 14334
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 14334
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "page": "sample/L0-01.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L0-01-01",
+     "s-L0-01-02",
+     "s-L0-01-03",
+     "s-L0-01-04",
+     "s-L0-01-05",
+     "s-L0-01-06",
+     "s-L0-01-07",
+     "s-L0-01-08",
+     "s-L0-01-09",
+     "glossary-title-L0-01"
+    ],
+    "items": [
+     {
+      "href": "#s-L0-01-01",
+      "sec": "s-L0-01-01"
+     },
+     {
+      "href": "#s-L0-01-02",
+      "sec": "s-L0-01-02"
+     },
+     {
+      "href": "#s-L0-01-03",
+      "sec": "s-L0-01-03"
+     },
+     {
+      "href": "#s-L0-01-04",
+      "sec": "s-L0-01-04"
+     },
+     {
+      "href": "#s-L0-01-05",
+      "sec": "s-L0-01-05"
+     },
+     {
+      "href": "#s-L0-01-06",
+      "sec": "s-L0-01-06"
+     },
+     {
+      "href": "#s-L0-01-07",
+      "sec": "s-L0-01-07"
+     },
+     {
+      "href": "#s-L0-01-08",
+      "sec": "s-L0-01-08"
+     },
+     {
+      "href": "#s-L0-01-09",
+      "sec": "s-L0-01-09"
+     },
+     {
+      "href": "#glossary-title-L0-01",
+      "sec": "glossary-title-L0-01"
+     }
+    ],
+    "sh": 11312,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.25,
+     "open": false,
+     "sh": 11312
+    },
+    {
+     "k": 5,
+     "top": 67.7,
+     "open": false,
+     "sh": 11312
+    },
+    {
+     "k": 8,
+     "top": 67.87,
+     "open": false,
+     "sh": 11312
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 11312
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "page": "vol2/L1-03.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L1-03-01",
+     "s-L1-03-02",
+     "s-L1-03-03",
+     "s-L1-03-04",
+     "s-L1-03-05",
+     "s-L1-03-06",
+     "s-L1-03-07",
+     "glossary-title-L1-03"
+    ],
+    "items": [
+     {
+      "href": "#s-L1-03-01",
+      "sec": "s-L1-03-01"
+     },
+     {
+      "href": "#s-L1-03-02",
+      "sec": "s-L1-03-02"
+     },
+     {
+      "href": "#s-L1-03-03",
+      "sec": "s-L1-03-03"
+     },
+     {
+      "href": "#s-L1-03-04",
+      "sec": "s-L1-03-04"
+     },
+     {
+      "href": "#s-L1-03-05",
+      "sec": "s-L1-03-05"
+     },
+     {
+      "href": "#s-L1-03-06",
+      "sec": "s-L1-03-06"
+     },
+     {
+      "href": "#s-L1-03-07",
+      "sec": "s-L1-03-07"
+     },
+     {
+      "href": "#glossary-title-L1-03",
+      "sec": "glossary-title-L1-03"
+     }
+    ],
+    "sh": 10415,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.23,
+     "open": false,
+     "sh": 10415
+    },
+    {
+     "k": 4,
+     "top": 68.22,
+     "open": false,
+     "sh": 10415
+    },
+    {
+     "k": 6,
+     "top": 67.5,
+     "open": false,
+     "sh": 10415
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 10415
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.4999
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "page": "vol4/L3-08.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L3-08-01",
+     "s-L3-08-02",
+     "s-L3-08-03",
+     "s-L3-08-04",
+     "s-L3-08-05",
+     "s-L3-08-06",
+     "s-L3-08-07",
+     "s-L3-08-08",
+     "glossary-title-L3-08"
+    ],
+    "items": [
+     {
+      "href": "#s-L3-08-01",
+      "sec": "s-L3-08-01"
+     },
+     {
+      "href": "#s-L3-08-02",
+      "sec": "s-L3-08-02"
+     },
+     {
+      "href": "#s-L3-08-03",
+      "sec": "s-L3-08-03"
+     },
+     {
+      "href": "#s-L3-08-04",
+      "sec": "s-L3-08-04"
+     },
+     {
+      "href": "#s-L3-08-05",
+      "sec": "s-L3-08-05"
+     },
+     {
+      "href": "#s-L3-08-06",
+      "sec": "s-L3-08-06"
+     },
+     {
+      "href": "#s-L3-08-07",
+      "sec": "s-L3-08-07"
+     },
+     {
+      "href": "#s-L3-08-08",
+      "sec": "s-L3-08-08"
+     },
+     {
+      "href": "#glossary-title-L3-08",
+      "sec": "glossary-title-L3-08"
+     }
+    ],
+    "sh": 15363,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.17,
+     "open": false,
+     "sh": 15363
+    },
+    {
+     "k": 4,
+     "top": 67.93,
+     "open": false,
+     "sh": 15363
+    },
+    {
+     "k": 7,
+     "top": 68.22,
+     "open": false,
+     "sh": 15363
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 15363
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "page": "vol5/L4-15.html",
+   "base": {
+    "h2": 8,
+    "ids": [
+     "s-L4-15-01",
+     "s-L4-15-02",
+     "s-L4-15-03",
+     "s-L4-15-04",
+     "s-L4-15-05",
+     "s-L4-15-06",
+     "s-L4-15-07",
+     "glossary-title-L4-15"
+    ],
+    "items": [
+     {
+      "href": "#s-L4-15-01",
+      "sec": "s-L4-15-01"
+     },
+     {
+      "href": "#s-L4-15-02",
+      "sec": "s-L4-15-02"
+     },
+     {
+      "href": "#s-L4-15-03",
+      "sec": "s-L4-15-03"
+     },
+     {
+      "href": "#s-L4-15-04",
+      "sec": "s-L4-15-04"
+     },
+     {
+      "href": "#s-L4-15-05",
+      "sec": "s-L4-15-05"
+     },
+     {
+      "href": "#s-L4-15-06",
+      "sec": "s-L4-15-06"
+     },
+     {
+      "href": "#s-L4-15-07",
+      "sec": "s-L4-15-07"
+     },
+     {
+      "href": "#glossary-title-L4-15",
+      "sec": "glossary-title-L4-15"
+     }
+    ],
+    "sh": 13761,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.33,
+     "open": false,
+     "sh": 13761
+    },
+    {
+     "k": 4,
+     "top": 68.2,
+     "open": false,
+     "sh": 13761
+    },
+    {
+     "k": 6,
+     "top": 68.03,
+     "open": false,
+     "sh": 13761
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 13761
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "page": "vol7/L6-13.html",
+   "base": {
+    "h2": 10,
+    "ids": [
+     "s-L6-13-01",
+     "s-L6-13-02",
+     "s-L6-13-03",
+     "s-L6-13-04",
+     "s-L6-13-05",
+     "s-L6-13-06",
+     "s-L6-13-07",
+     "s-L6-13-08",
+     "s-L6-13-09",
+     "glossary-title-L6-13"
+    ],
+    "items": [
+     {
+      "href": "#s-L6-13-01",
+      "sec": "s-L6-13-01"
+     },
+     {
+      "href": "#s-L6-13-02",
+      "sec": "s-L6-13-02"
+     },
+     {
+      "href": "#s-L6-13-03",
+      "sec": "s-L6-13-03"
+     },
+     {
+      "href": "#s-L6-13-04",
+      "sec": "s-L6-13-04"
+     },
+     {
+      "href": "#s-L6-13-05",
+      "sec": "s-L6-13-05"
+     },
+     {
+      "href": "#s-L6-13-06",
+      "sec": "s-L6-13-06"
+     },
+     {
+      "href": "#s-L6-13-07",
+      "sec": "s-L6-13-07"
+     },
+     {
+      "href": "#s-L6-13-08",
+      "sec": "s-L6-13-08"
+     },
+     {
+      "href": "#s-L6-13-09",
+      "sec": "s-L6-13-09"
+     },
+     {
+      "href": "#glossary-title-L6-13",
+      "sec": "glossary-title-L6-13"
+     }
+    ],
+    "sh": 20536,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 68.07,
+     "open": false,
+     "sh": 20536
+    },
+    {
+     "k": 5,
+     "top": 68.22,
+     "open": false,
+     "sh": 20536
+    },
+    {
+     "k": 8,
+     "top": 68.3,
+     "open": false,
+     "sh": 20536
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 20536
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "page": "vol8/L7-07.html",
+   "base": {
+    "h2": 9,
+    "ids": [
+     "s-L7-07-01",
+     "s-L7-07-02",
+     "s-L7-07-03",
+     "s-L7-07-04",
+     "s-L7-07-05",
+     "s-L7-07-06",
+     "s-L7-07-07",
+     "s-L7-07-08",
+     "glossary-title-L7-07"
+    ],
+    "items": [
+     {
+      "href": "#s-L7-07-01",
+      "sec": "s-L7-07-01"
+     },
+     {
+      "href": "#s-L7-07-02",
+      "sec": "s-L7-07-02"
+     },
+     {
+      "href": "#s-L7-07-03",
+      "sec": "s-L7-07-03"
+     },
+     {
+      "href": "#s-L7-07-04",
+      "sec": "s-L7-07-04"
+     },
+     {
+      "href": "#s-L7-07-05",
+      "sec": "s-L7-07-05"
+     },
+     {
+      "href": "#s-L7-07-06",
+      "sec": "s-L7-07-06"
+     },
+     {
+      "href": "#s-L7-07-07",
+      "sec": "s-L7-07-07"
+     },
+     {
+      "href": "#s-L7-07-08",
+      "sec": "s-L7-07-08"
+     },
+     {
+      "href": "#glossary-title-L7-07",
+      "sec": "glossary-title-L7-07"
+     }
+    ],
+    "sh": 19940,
+    "sec": true,
+    "readbar": {
+     "h": 2,
+     "ratio": 0
+    }
+   },
+   "fail": [],
+   "landings": [
+    {
+     "k": 1,
+     "top": 67.77,
+     "open": false,
+     "sh": 19940
+    },
+    {
+     "k": 4,
+     "top": 67.78,
+     "open": false,
+     "sh": 19940
+    },
+    {
+     "k": 7,
+     "top": 68.35,
+     "open": false,
+     "sh": 19940
+    }
+   ],
+   "items_ok": true,
+   "enter_open": {
+    "open": true,
+    "sh": 19940
+   },
+   "esc": {
+    "open": false,
+    "focus": true
+   },
+   "readbar": {
+    "h": 2,
+    "ratio": 0.5
+   }
+  }
+ ],
+ "failures": []
+}

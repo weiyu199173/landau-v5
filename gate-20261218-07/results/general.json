@@ -1,0 +1,4946 @@
+[
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "index.html",
+  "console_errors": [],
+  "requests": 73,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 2,
+   "sample": [
+    {
+     "tag": "i",
+     "cls": "celestial-tracer",
+     "left": 554,
+     "right": 1281.4
+    },
+    {
+     "tag": "span",
+     "cls": "celestial-dissolve",
+     "left": -115.2,
+     "right": 1395.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 14,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "LANDAU V · 数理炼气篇"
+  },
+  "contrast_dark": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgba(0, 0, 0, 0)",
+  "tabbable": 97,
+  "focus_seq": 97,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到第一个实验",
+    "w": 144,
+    "h": 48,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "LANDAU V 首页",
+    "w": 178.3,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11",
+    "text": "首页",
+    "w": 35.6,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "12",
+    "text": "八幕实验",
+    "w": 67.3,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "940",
+    "text": "06 · 光的传播",
+    "w": 36,
+    "h": 34.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "942",
+    "text": "07 · 球面测地",
+    "w": 36,
+    "h": 34.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "944",
+    "text": "08 · 引力波偏振",
+    "w": 36,
+    "h": 34.4,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": null,
+   "articleH": 0,
+   "textLen": 659
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "sample/L0-01.html",
+  "console_errors": [],
+  "requests": 29,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 44,
+   "sample": [
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 732.2,
+     "right": 8519
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 925,
+     "right": 8711.8
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 974.8,
+     "right": 8761.6
+    },
+    {
+     "tag": "semantics",
+     "cls": "",
+     "left": 640.5,
+     "right": 1330.1
+    },
+    {
+     "tag": "mrow",
+     "cls": "",
+     "left": 640.5,
+     "right": 1330.1
+    },
+    {
+     "tag": "mo",
+     "cls": "",
+     "left": 1274.5,
+     "right": 1281.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L0-01 负号管到哪儿 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 299,
+   "unmeasured": 84,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 299,
+   "unmeasured": 74,
+   "violations": 1,
+   "min": {
+    "ratio": 4.31,
+    "tag": "a",
+    "cls": "",
+    "text": "L0-01",
+    "need": 4.5
+   },
+   "sample": [
+    {
+     "tag": "a",
+     "cls": "",
+     "text": "L0-01",
+     "ratio": 4.31,
+     "need": 4.5,
+     "fs": 12,
+     "fw": 400
+    }
+   ]
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 70,
+  "focus_seq": 70,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 1 卷",
+    "w": 289.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L0-01",
+    "w": 50.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "8",
+    "text": "下一课：L0-02",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "7016",
+    "text": "反应时间概念",
+    "w": 1058.3,
+    "h": 30.4,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "7037",
+    "text": "平方差公式定理·法则",
+    "w": 1058.3,
+    "h": 30.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7058",
+    "text": "下一课 · L0-02球什么时候到 15 米 →",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 9116.6,
+   "textLen": 6889
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "vol4/L3-08.html",
+  "console_errors": [],
+  "requests": 28,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 15,
+   "sample": [
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 974.3,
+     "right": 8761.1
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 432.7,
+     "right": 8219.5
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 654.9,
+     "right": 8441.6
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 774.4,
+     "right": 8561.2
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 625.4,
+     "right": 8725.3
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 1058.3,
+     "right": 8845.1
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L3-08 傅里叶变换 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 575,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 575,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 141,
+  "focus_seq": 141,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 4 卷",
+    "w": 289.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L3-07",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L3-08",
+    "w": 50.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "11699",
+    "text": "离散谱概念",
+    "w": 1058.3,
+    "h": 30.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11720",
+    "text": "上一课 · L3-07← 傅里叶级数与正交函数系",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11723",
+    "text": "下一课 · L3-09狄拉克 δ 函数与卷积 →",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 12433.7,
+   "textLen": 11221
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "vol8/L7-07.html",
+  "console_errors": [],
+  "requests": 30,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 37,
+   "sample": [
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 880.4,
+     "right": 7803.3
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 1054.4,
+     "right": 8841.1
+    },
+    {
+     "tag": "semantics",
+     "cls": "",
+     "left": 640.5,
+     "right": 1317.5
+    },
+    {
+     "tag": "mrow",
+     "cls": "",
+     "left": 640.5,
+     "right": 1317.5
+    },
+    {
+     "tag": "mfrac",
+     "cls": "",
+     "left": 1274.1,
+     "right": 1286.3
+    },
+    {
+     "tag": "mn",
+     "cls": "",
+     "left": 1275.1,
+     "right": 1285.3
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 4,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L7-07 电磁波与光的传播：从平面波到程函 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 1075,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 1075,
+   "unmeasured": 80,
+   "violations": 1,
+   "min": {
+    "ratio": 1.71,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": [
+    {
+     "tag": "a",
+     "cls": "",
+     "text": "L7-07",
+     "ratio": 1.71,
+     "need": 4.5,
+     "fs": 12,
+     "fw": 400
+    }
+   ]
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 244,
+  "focus_seq": 244,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 8 卷",
+    "w": 289.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L7-06",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L7-07",
+    "w": 50.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "17896",
+    "text": "史瓦西人物·史实",
+    "w": 1058.3,
+    "h": 30.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17917",
+    "text": "上一课 · L7-06← 恒定场与多极展开",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17920",
+    "text": "下一课 · L7-08引力场作为场论：作用量与场方程 →",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 15914.8,
+   "textLen": 16303
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "search.html",
+  "console_errors": [],
+  "requests": 13,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站搜索 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 9,
+   "unmeasured": 3,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 9,
+   "unmeasured": 3,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 9,
+  "focus_seq": 9,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论搜索",
+    "w": 208,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "全站总目录",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "符号",
+    "w": 43,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "10",
+    "text": "进度",
+    "w": 43,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "13",
+    "text": "切换到浅色纸感模式",
+    "w": 56.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "input",
+    "dom": "21",
+    "text": "搜索全书",
+    "w": 769.4,
+    "h": 24,
+    "id": "q"
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 172.1,
+   "textLen": 86
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "symbols.html",
+  "console_errors": [],
+  "requests": 14,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站符号汇总 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 494,
+   "unmeasured": 486,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 494,
+   "unmeasured": 18,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 99,
+  "focus_seq": 99,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论符号汇总",
+    "w": 231.9,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "全站总目录",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第 2 卷",
+    "w": 62.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "730",
+    "text": "符号 Aμ 的说明",
+    "w": 27.4,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "738",
+    "text": "符号 Jμ 的说明",
+    "w": 24,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "746",
+    "text": "符号 hμν 的说明",
+    "w": 30.5,
+    "h": 24,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 5049.3,
+   "textLen": 3316
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "progress.html",
+  "console_errors": [],
+  "requests": 23,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "学习进度 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 376,
+   "unmeasured": 366,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 376,
+   "unmeasured": 366,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 368,
+  "focus_seq": 368,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 学习进度",
+    "w": 293.2,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "全站总目录",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第五卷",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "957",
+    "text": "切换 L7-09 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "960",
+    "text": "引力波、宇宙学与结课",
+    "w": 804.3,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "962",
+    "text": "切换 L7-10 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 9870.9,
+   "textLen": 7045
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "vol4/index.html",
+  "console_errors": [],
+  "requests": 17,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "第四卷 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 111,
+   "unmeasured": 39,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 111,
+   "unmeasured": 39,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 53,
+  "focus_seq": 53,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第四卷",
+    "w": 281.3,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "01–06",
+    "w": 50.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "07–12",
+    "w": 50.8,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "319",
+    "text": "第三卷目录",
+    "w": 722,
+    "h": 50.7,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "320",
+    "text": "第二卷目录",
+    "w": 85,
+    "h": 20,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "321",
+    "text": "第一卷目录",
+    "w": 85,
+    "h": 20,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 3051.5,
+   "textLen": 2640
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "index.html",
+  "console_errors": [],
+  "requests": 71,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 10,
+   "sample": [
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 394.3,
+     "right": 474.3
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 484.3,
+     "right": 564.4
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 574.4,
+     "right": 654.4
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 664.4,
+     "right": 744.4
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 754.4,
+     "right": 834.4
+    },
+    {
+     "tag": "span",
+     "cls": "celestial-effect",
+     "left": 145.8,
+     "right": 406.1
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 14,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "LANDAU V · 数理炼气篇"
+  },
+  "contrast_dark": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgba(0, 0, 0, 0)",
+  "tabbable": 82,
+  "focus_seq": 82,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到第一个实验",
+    "w": 144,
+    "h": 48,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "LANDAU V 首页",
+    "w": 114.6,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "16",
+    "text": "菜单",
+    "w": 44,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "32",
+    "text": "开启配乐",
+    "w": 44,
+    "h": 44,
+    "id": "apertureSound"
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "679",
+    "text": "回到封面 ↑",
+    "w": 72.6,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "681",
+    "text": "八卷目录与课程索引",
+    "w": 358.8,
+    "h": 76,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "926",
+    "text": "NASA、ESA、CSA、STScI",
+    "w": 140.1,
+    "h": 17,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": null,
+   "articleH": 0,
+   "textLen": 659
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "sample/L0-01.html",
+  "console_errors": [],
+  "requests": 29,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 220,
+   "sample": [
+    {
+     "tag": "nav",
+     "cls": "top-sections-panel",
+     "left": -53.8,
+     "right": 298.2
+    },
+    {
+     "tag": "ol",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L0-01 负号管到哪儿 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 293,
+   "unmeasured": 90,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 293,
+   "unmeasured": 68,
+   "violations": 1,
+   "min": {
+    "ratio": 4.31,
+    "tag": "a",
+    "cls": "",
+    "text": "L0-01",
+    "need": 4.5
+   },
+   "sample": [
+    {
+     "tag": "a",
+     "cls": "",
+     "text": "L0-01",
+     "ratio": 4.31,
+     "need": 4.5,
+     "fs": 10.5,
+     "fw": 400
+    }
+   ]
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 70,
+  "focus_seq": 75,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 1 卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L0-01",
+    "w": 32.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "8",
+    "text": "下一课：L0-02",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "7027",
+    "text": "反应时间概念",
+    "w": 330,
+    "h": 30.2,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "7048",
+    "text": "平方差公式定理·法则",
+    "w": 330,
+    "h": 30.2,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7069",
+    "text": "下一课 · L0-02球什么时候到 15 米 →",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 12417.1,
+   "textLen": 6889
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "vol4/L3-08.html",
+  "console_errors": [],
+  "requests": 28,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 454,
+   "sample": [
+    {
+     "tag": "nav",
+     "cls": "top-sections-panel",
+     "left": -53.8,
+     "right": 298.2
+    },
+    {
+     "tag": "ol",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L3-08 傅里叶变换 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 576,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 576,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 143,
+  "focus_seq": 173,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 4 卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L3-07",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L3-08",
+    "w": 32.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "11711",
+    "text": "离散谱概念",
+    "w": 330,
+    "h": 30.2,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11732",
+    "text": "上一课 · L3-07← 傅里叶级数与正交函数系",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11735",
+    "text": "下一课 · L3-09狄拉克 δ 函数与卷积 →",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 16570.3,
+   "textLen": 11221
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "vol8/L7-07.html",
+  "console_errors": [],
+  "requests": 30,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 633,
+   "sample": [
+    {
+     "tag": "nav",
+     "cls": "top-sections-panel",
+     "left": -53.8,
+     "right": 298.2
+    },
+    {
+     "tag": "ol",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 4,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L7-07 电磁波与光的传播：从平面波到程函 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 1076,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 1076,
+   "unmeasured": 74,
+   "violations": 1,
+   "min": {
+    "ratio": 1.71,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": [
+    {
+     "tag": "a",
+     "cls": "",
+     "text": "L7-07",
+     "ratio": 1.71,
+     "need": 4.5,
+     "fs": 10.5,
+     "fw": 400
+    }
+   ]
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 249,
+  "focus_seq": 282,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 8 卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L7-06",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L7-07",
+    "w": 32.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "17913",
+    "text": "史瓦西人物·史实",
+    "w": 330,
+    "h": 30.2,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17934",
+    "text": "上一课 · L7-06← 恒定场与多极展开",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17937",
+    "text": "下一课 · L7-08引力场作为场论：作用量与场方程 →",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 22883.5,
+   "textLen": 16303
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "search.html",
+  "console_errors": [],
+  "requests": 13,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站搜索 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 10,
+   "unmeasured": 7,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 10,
+   "unmeasured": 7,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 6,
+  "focus_seq": 6,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论搜索",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "搜索",
+    "w": 25.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "8",
+    "text": "工具菜单：符号、笔记、进度、总目录",
+    "w": 45.8,
+    "h": 40,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "8",
+    "text": "工具菜单：符号、笔记、进度、总目录",
+    "w": 45.8,
+    "h": 40,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "16",
+    "text": "切换到浅色纸感模式",
+    "w": 34,
+    "h": 38,
+    "id": ""
+   },
+   {
+    "tag": "input",
+    "dom": "24",
+    "text": "搜索全书",
+    "w": 276,
+    "h": 24,
+    "id": "q"
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 148.8,
+   "textLen": 86
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "symbols.html",
+  "console_errors": [],
+  "requests": 14,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站符号汇总 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 495,
+   "unmeasured": 490,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 495,
+   "unmeasured": 14,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 96,
+  "focus_seq": 97,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论符号汇总",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "第 2 卷",
+    "w": 42.9,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第 8 卷",
+    "w": 42.9,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "733",
+    "text": "符号 Aμ 的说明",
+    "w": 27.4,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "741",
+    "text": "符号 Jμ 的说明",
+    "w": 24,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "749",
+    "text": "符号 hμν 的说明",
+    "w": 30.5,
+    "h": 24,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 9021.3,
+   "textLen": 3316
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "progress.html",
+  "console_errors": [],
+  "requests": 23,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "学习进度 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 365,
+  "focus_seq": 365,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 学习进度",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "第五卷",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第六卷",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "960",
+    "text": "切换 L7-09 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "963",
+    "text": "引力波、宇宙学与结课",
+    "w": 324,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "965",
+    "text": "切换 L7-10 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 15540.6,
+   "textLen": 7045
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "vol4/index.html",
+  "console_errors": [],
+  "requests": 17,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 26,
+   "sample": [
+    {
+     "tag": "thead",
+     "cls": "",
+     "left": 33.4,
+     "right": 440.5
+    },
+    {
+     "tag": "tr",
+     "cls": "",
+     "left": 33.4,
+     "right": 440.5
+    },
+    {
+     "tag": "th",
+     "cls": "",
+     "left": 360.5,
+     "right": 440.5
+    },
+    {
+     "tag": "tbody",
+     "cls": "",
+     "left": 33.4,
+     "right": 440.5
+    },
+    {
+     "tag": "tr",
+     "cls": "",
+     "left": 33.4,
+     "right": 440.5
+    },
+    {
+     "tag": "td",
+     "cls": "sym-first",
+     "left": 360.5,
+     "right": 440.5
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "第四卷 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 112,
+   "unmeasured": 44,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 112,
+   "unmeasured": 44,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 49,
+  "focus_seq": 49,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第四卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "01–06",
+    "w": 32.7,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "07–12",
+    "w": 32.7,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "322",
+    "text": "第三卷目录",
+    "w": 85,
+    "h": 20,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "323",
+    "text": "第二卷目录",
+    "w": 85,
+    "h": 20,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "324",
+    "text": "第一卷目录",
+    "w": 85,
+    "h": 20,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 5486.7,
+   "textLen": 2640
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "index.html",
+  "console_errors": [],
+  "requests": 73,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 2,
+   "sample": [
+    {
+     "tag": "i",
+     "cls": "celestial-tracer",
+     "left": 554,
+     "right": 1281.4
+    },
+    {
+     "tag": "span",
+     "cls": "celestial-dissolve",
+     "left": -115.2,
+     "right": 1395.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 14,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "LANDAU V · 数理炼气篇"
+  },
+  "contrast_dark": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgba(0, 0, 0, 0)",
+  "tabbable": 97,
+  "focus_seq": 97,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到第一个实验",
+    "w": 144,
+    "h": 48,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "LANDAU V 首页",
+    "w": 178.2,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11",
+    "text": "首页",
+    "w": 35.6,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "12",
+    "text": "八幕实验",
+    "w": 67.3,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "940",
+    "text": "06 · 光的传播",
+    "w": 36,
+    "h": 34.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "942",
+    "text": "07 · 球面测地",
+    "w": 36,
+    "h": 34.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "944",
+    "text": "08 · 引力波偏振",
+    "w": 36,
+    "h": 34.4,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": null,
+   "articleH": 0,
+   "textLen": 659
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "sample/L0-01.html",
+  "console_errors": [],
+  "requests": 29,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 46,
+   "sample": [
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 704.2,
+     "right": 8496.8
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 897.8,
+     "right": 8690.4
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 948,
+     "right": 8740.6
+    },
+    {
+     "tag": "semantics",
+     "cls": "",
+     "left": 640.5,
+     "right": 1364.2
+    },
+    {
+     "tag": "mrow",
+     "cls": "",
+     "left": 640.5,
+     "right": 1364.2
+    },
+    {
+     "tag": "mo",
+     "cls": "",
+     "left": 1273.4,
+     "right": 1294.6
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L0-01 负号管到哪儿 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 301,
+   "unmeasured": 84,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 301,
+   "unmeasured": 76,
+   "violations": 0,
+   "min": {
+    "ratio": 4.76,
+    "tag": "p",
+    "cls": "note-body note-check",
+    "text": "若 −a² 表示 −(a²)，那么 (−a)² 与 −a",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 72,
+  "focus_seq": 72,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 1 卷",
+    "w": 289.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L0-01",
+    "w": 50.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "8",
+    "text": "下一课：L0-02",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "7018",
+    "text": "反应时间概念",
+    "w": 1058.3,
+    "h": 31.4,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "7039",
+    "text": "平方差公式定理·法则",
+    "w": 1058.3,
+    "h": 31.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7060",
+    "text": "下一课 · L0-02球什么时候到 15 米 →",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 8830.7,
+   "textLen": 6072
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "vol4/L3-08.html",
+  "console_errors": [],
+  "requests": 28,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 20,
+   "sample": [
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 892.5,
+     "right": 8685.2
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 432.8,
+     "right": 8225.4
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 648.3,
+     "right": 8440.9
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 768.3,
+     "right": 8561
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 625.5,
+     "right": 8727.3
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 994.8,
+     "right": 8787.4
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L3-08 傅里叶变换 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 575,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 575,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 141,
+  "focus_seq": 141,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 4 卷",
+    "w": 289.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L3-07",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L3-08",
+    "w": 50.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "11699",
+    "text": "离散谱概念",
+    "w": 1058.3,
+    "h": 31.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11720",
+    "text": "上一课 · L3-07← 傅里叶级数与正交函数系",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11723",
+    "text": "下一课 · L3-09狄拉克 δ 函数与卷积 →",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 12309.3,
+   "textLen": 9342
+  },
+  "reduced_motion": {
+   "animations": 1827,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "vol8/L7-07.html",
+  "console_errors": [],
+  "requests": 30,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 53,
+   "sample": [
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 857.3,
+     "right": 7784.1
+    },
+    {
+     "tag": "semantics",
+     "cls": "",
+     "left": 640.5,
+     "right": 1289.7
+    },
+    {
+     "tag": "mrow",
+     "cls": "",
+     "left": 640.5,
+     "right": 1289.7
+    },
+    {
+     "tag": "mn",
+     "cls": "",
+     "left": 1272.9,
+     "right": 1289.7
+    },
+    {
+     "tag": "path",
+     "cls": "[object SVGAnimatedString]",
+     "left": 1012.9,
+     "right": 8805.5
+    },
+    {
+     "tag": "semantics",
+     "cls": "",
+     "left": 640.5,
+     "right": 1363.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 4,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L7-07 电磁波与光的传播：从平面波到程函 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 1077,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 1077,
+   "unmeasured": 82,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 246,
+  "focus_seq": 246,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 8 卷",
+    "w": 289.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L7-06",
+    "w": 55.5,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L7-07",
+    "w": 50.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "17898",
+    "text": "史瓦西人物·史实",
+    "w": 1058.3,
+    "h": 31.4,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17919",
+    "text": "上一课 · L7-06← 恒定场与多极展开",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17922",
+    "text": "下一课 · L7-08引力场作为场论：作用量与场方程 →",
+    "w": 523.1,
+    "h": 83,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 15624.1,
+   "textLen": 13614
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "search.html",
+  "console_errors": [],
+  "requests": 13,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站搜索 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 9,
+   "unmeasured": 3,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 9,
+   "unmeasured": 3,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 9,
+  "focus_seq": 9,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论搜索",
+    "w": 207.9,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "全站总目录",
+    "w": 55.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "符号",
+    "w": 43,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "10",
+    "text": "进度",
+    "w": 43,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "13",
+    "text": "切换到浅色纸感模式",
+    "w": 56.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "input",
+    "dom": "21",
+    "text": "搜索全书",
+    "w": 769.4,
+    "h": 25,
+    "id": "q"
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 140.6,
+   "textLen": 86
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "symbols.html",
+  "console_errors": [],
+  "requests": 14,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站符号汇总 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 494,
+   "unmeasured": 486,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 494,
+   "unmeasured": 18,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 99,
+  "focus_seq": 99,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论符号汇总",
+    "w": 231.9,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "全站总目录",
+    "w": 55.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第 2 卷",
+    "w": 62.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "730",
+    "text": "符号 Aμ 的说明",
+    "w": 28.8,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "738",
+    "text": "符号 Jμ 的说明",
+    "w": 24,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "746",
+    "text": "符号 hμν 的说明",
+    "w": 36.7,
+    "h": 24,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 5226.8,
+   "textLen": 3316
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "progress.html",
+  "console_errors": [],
+  "requests": 23,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "学习进度 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 376,
+   "unmeasured": 366,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 376,
+   "unmeasured": 366,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 368,
+  "focus_seq": 368,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 学习进度",
+    "w": 293.2,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "全站总目录",
+    "w": 55.4,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第五卷",
+    "w": 55.4,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "957",
+    "text": "切换 L7-09 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "960",
+    "text": "引力波、宇宙学与结课",
+    "w": 804.3,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "962",
+    "text": "切换 L7-10 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 9872.9,
+   "textLen": 7045
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "vol4/index.html",
+  "console_errors": [],
+  "requests": 17,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "第四卷 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 111,
+   "unmeasured": 39,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 111,
+   "unmeasured": 39,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 53,
+  "focus_seq": 53,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第四卷",
+    "w": 281.2,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "01–06",
+    "w": 50.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "07–12",
+    "w": 50.9,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "319",
+    "text": "第三卷目录",
+    "w": 709.5,
+    "h": 50.7,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "320",
+    "text": "第二卷目录",
+    "w": 82.5,
+    "h": 20,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "321",
+    "text": "第一卷目录",
+    "w": 82.5,
+    "h": 20,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 1280,
+   "cw": 1280,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 3028.5,
+   "textLen": 2632
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "index.html",
+  "console_errors": [],
+  "requests": 71,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 10,
+   "sample": [
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 394.3,
+     "right": 474.3
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 484.3,
+     "right": 564.3
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 574.3,
+     "right": 654.3
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 664.3,
+     "right": 744.3
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": 754.3,
+     "right": 834.3
+    },
+    {
+     "tag": "span",
+     "cls": "celestial-effect",
+     "left": 145.9,
+     "right": 406.1
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 14,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "LANDAU V · 数理炼气篇"
+  },
+  "contrast_dark": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgba(0, 0, 0, 0)",
+  "tabbable": 82,
+  "focus_seq": 82,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到第一个实验",
+    "w": 144,
+    "h": 48,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "LANDAU V 首页",
+    "w": 114.6,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "16",
+    "text": "菜单",
+    "w": 44,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "32",
+    "text": "开启配乐",
+    "w": 44,
+    "h": 44,
+    "id": "apertureSound"
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "679",
+    "text": "回到封面 ↑",
+    "w": 72.6,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "681",
+    "text": "八卷目录与课程索引",
+    "w": 358.8,
+    "h": 81,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "926",
+    "text": "NASA、ESA、CSA、STScI",
+    "w": 140.1,
+    "h": 18,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": null,
+   "articleH": 0,
+   "textLen": 659
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "sample/L0-01.html",
+  "console_errors": [],
+  "requests": 29,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 232,
+   "sample": [
+    {
+     "tag": "nav",
+     "cls": "top-sections-panel",
+     "left": -53.8,
+     "right": 298.2
+    },
+    {
+     "tag": "ol",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L0-01 负号管到哪儿 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 295,
+   "unmeasured": 90,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 295,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 4.76,
+    "tag": "p",
+    "cls": "note-body note-check",
+    "text": "若 −a² 表示 −(a²)，那么 (−a)² 与 −a",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 70,
+  "focus_seq": 75,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 1 卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L0-01",
+    "w": 32.3,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "8",
+    "text": "下一课：L0-02",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "7027",
+    "text": "反应时间概念",
+    "w": 330,
+    "h": 31.1,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "7048",
+    "text": "平方差公式定理·法则",
+    "w": 330,
+    "h": 31.1,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7069",
+    "text": "下一课 · L0-02球什么时候到 15 米 →",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 12039,
+   "textLen": 6072
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "vol4/L3-08.html",
+  "console_errors": [],
+  "requests": 28,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 551,
+   "sample": [
+    {
+     "tag": "nav",
+     "cls": "top-sections-panel",
+     "left": -53.8,
+     "right": 298.2
+    },
+    {
+     "tag": "ol",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 3,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L3-08 傅里叶变换 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 576,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 576,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 143,
+  "focus_seq": 173,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 4 卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L3-07",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L3-08",
+    "w": 32.3,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "11710",
+    "text": "离散谱概念",
+    "w": 330,
+    "h": 31.2,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11731",
+    "text": "上一课 · L3-07← 傅里叶级数与正交函数系",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "11734",
+    "text": "下一课 · L3-09狄拉克 δ 函数与卷积 →",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 16071.7,
+   "textLen": 9342
+  },
+  "reduced_motion": {
+   "animations": 1832,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "vol8/L7-07.html",
+  "console_errors": [],
+  "requests": 30,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 682,
+   "sample": [
+    {
+     "tag": "nav",
+     "cls": "top-sections-panel",
+     "left": -53.8,
+     "right": 298.2
+    },
+    {
+     "tag": "ol",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "li",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    },
+    {
+     "tag": "a",
+     "cls": "",
+     "left": -46.8,
+     "right": 291.2
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 4,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "L7-07 电磁波与光的传播：从平面波到程函 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 1076,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 1076,
+   "unmeasured": 74,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 249,
+  "focus_seq": 282,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第 8 卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "上一课：L7-06",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "L7-07",
+    "w": 32.3,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "summary",
+    "dom": "17913",
+    "text": "史瓦西人物·史实",
+    "w": 330,
+    "h": 31.2,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17934",
+    "text": "上一课 · L7-06← 恒定场与多极展开",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "17937",
+    "text": "下一课 · L7-08引力场作为场论：作用量与场方程 →",
+    "w": 332,
+    "h": 82.5,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 21954.8,
+   "textLen": 13614
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "search.html",
+  "console_errors": [],
+  "requests": 13,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站搜索 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 10,
+   "unmeasured": 7,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 10,
+   "unmeasured": 7,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 6,
+  "focus_seq": 6,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论搜索",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "搜索",
+    "w": 25.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "8",
+    "text": "工具菜单：符号、笔记、进度、总目录",
+    "w": 45.8,
+    "h": 40,
+    "id": ""
+   },
+   {
+    "tag": "summary",
+    "dom": "8",
+    "text": "工具菜单：符号、笔记、进度、总目录",
+    "w": 45.8,
+    "h": 40,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "16",
+    "text": "切换到浅色纸感模式",
+    "w": 34,
+    "h": 38,
+    "id": ""
+   },
+   {
+    "tag": "input",
+    "dom": "24",
+    "text": "搜索全书",
+    "w": 276,
+    "h": 25,
+    "id": "q"
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 148.8,
+   "textLen": 86
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "symbols.html",
+  "console_errors": [],
+  "requests": 14,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "全站符号汇总 · 从初中到朗道场论"
+  },
+  "contrast_dark": {
+   "measured": 495,
+   "unmeasured": 490,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 495,
+   "unmeasured": 14,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(247, 242, 231)",
+  "tabbable": 96,
+  "focus_seq": 96,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论符号汇总",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "第 2 卷",
+    "w": 42.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第 8 卷",
+    "w": 42.8,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "733",
+    "text": "符号 Aμ 的说明",
+    "w": 28.8,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "741",
+    "text": "符号 Jμ 的说明",
+    "w": 24,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "749",
+    "text": "符号 hμν 的说明",
+    "w": 36.7,
+    "h": 24,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 9021,
+   "textLen": 3316
+  },
+  "reduced_motion": {
+   "animations": 0,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "progress.html",
+  "console_errors": [],
+  "requests": 23,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 0,
+   "sample": []
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 0,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "学习进度 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 365,
+  "focus_seq": 365,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 学习进度",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "第五卷",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "第六卷",
+    "w": 36.8,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "button",
+    "dom": "960",
+    "text": "切换 L7-09 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "963",
+    "text": "引力波、宇宙学与结课",
+    "w": 324,
+    "h": 24,
+    "id": ""
+   },
+   {
+    "tag": "button",
+    "dom": "965",
+    "text": "切换 L7-10 的阅读状态",
+    "w": 46,
+    "h": 32,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 15430.6,
+   "textLen": 7045
+  },
+  "reduced_motion": {
+   "animations": 2,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "vol4/index.html",
+  "console_errors": [],
+  "requests": 17,
+  "external": [],
+  "failed": [],
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "docOverflow": 0,
+   "offenders": 26,
+   "sample": [
+    {
+     "tag": "thead",
+     "cls": "",
+     "left": 33.4,
+     "right": 433.4
+    },
+    {
+     "tag": "tr",
+     "cls": "",
+     "left": 33.4,
+     "right": 433.4
+    },
+    {
+     "tag": "th",
+     "cls": "",
+     "left": 353.4,
+     "right": 433.4
+    },
+    {
+     "tag": "tbody",
+     "cls": "",
+     "left": 33.4,
+     "right": 433.4
+    },
+    {
+     "tag": "tr",
+     "cls": "",
+     "left": 33.4,
+     "right": 433.4
+    },
+    {
+     "tag": "td",
+     "cls": "sym-first",
+     "left": 353.4,
+     "right": 433.4
+    }
+   ]
+  },
+  "head": {
+   "h1": 1,
+   "jumps": 0,
+   "jumpSample": [],
+   "img": 0,
+   "imgNoAlt": 0,
+   "svgImg": 1,
+   "svgImgNoName": 0,
+   "lang": "zh-CN",
+   "title": "第四卷 · 从初中到朗道场论 第二版"
+  },
+  "contrast_dark": {
+   "measured": 112,
+   "unmeasured": 44,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "contrast_light": {
+   "measured": 112,
+   "unmeasured": 44,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "mode_light_bg": "rgb(5, 8, 14)",
+  "tabbable": 49,
+  "focus_seq": 50,
+  "focus_zero_size": 0,
+  "focus_noname": 0,
+  "focus_order_inversions": 0,
+  "focus_sample": [
+   {
+    "tag": "a",
+    "dom": "0",
+    "text": "跳到正文",
+    "w": 80,
+    "h": 43.3,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "2",
+    "text": "从初中到朗道场论第二版 · 第四卷",
+    "w": 24,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "6",
+    "text": "01–06",
+    "w": 32.7,
+    "h": 44,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "7",
+    "text": "07–12",
+    "w": 32.7,
+    "h": 44,
+    "id": ""
+   },
+   "...",
+   {
+    "tag": "a",
+    "dom": "322",
+    "text": "第三卷目录",
+    "w": 350.6,
+    "h": 50.7,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "323",
+    "text": "第二卷目录",
+    "w": 82.5,
+    "h": 20,
+    "id": ""
+   },
+   {
+    "tag": "a",
+    "dom": "324",
+    "text": "第一卷目录",
+    "w": 82.5,
+    "h": 20,
+    "id": ""
+   }
+  ],
+  "focus_unreached_vs_tabbable": 0,
+  "print": {
+   "sw": 390,
+   "cw": 390,
+   "overflow": 0,
+   "topbar": "none",
+   "articleH": 5327.3,
+   "textLen": 2632
+  },
+  "reduced_motion": {
+   "animations": 2,
+   "longAnimations": 0,
+   "maxTransitionMs": 0,
+   "example": "topbar",
+   "scrollBehavior": "auto"
+  }
+ }
+]

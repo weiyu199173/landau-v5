@@ -1,0 +1,1090 @@
+[
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "index.html",
+  "mode_light": null,
+  "bg_light": "rgba(0, 0, 0, 0)",
+  "light_reachable": false,
+  "dark": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "sample/L0-01.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 299,
+   "unmeasured": 84,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 299,
+   "unmeasured": 74,
+   "violations": 0,
+   "min": {
+    "ratio": 4.76,
+    "tag": "p",
+    "cls": "note-body note-check",
+    "text": "若 −a² 表示 −(a²)，那么 (−a)² 与 −a",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "vol4/L3-08.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 575,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 575,
+   "unmeasured": 83,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L3-08",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "vol8/L7-07.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 1075,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 1075,
+   "unmeasured": 80,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "search.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 9,
+   "unmeasured": 3,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 9,
+   "unmeasured": 8,
+   "violations": 0,
+   "min": {
+    "ratio": 6.23,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "夜读",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "symbols.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 494,
+   "unmeasured": 486,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 494,
+   "unmeasured": 18,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "progress.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 376,
+   "unmeasured": 366,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 376,
+   "unmeasured": 374,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "进度",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 1280,
+  "page": "vol4/index.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 111,
+   "unmeasured": 39,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 111,
+   "unmeasured": 9,
+   "violations": 0,
+   "min": {
+    "ratio": 4.62,
+    "tag": "small",
+    "cls": "",
+    "text": "弦模态 · 场展开 · 能量 · 通往第五卷",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "index.html",
+  "mode_light": null,
+  "bg_light": "rgba(0, 0, 0, 0)",
+  "light_reachable": false,
+  "dark": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "sample/L0-01.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 293,
+   "unmeasured": 90,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 293,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 4.76,
+    "tag": "p",
+    "cls": "note-body note-check",
+    "text": "若 −a² 表示 −(a²)，那么 (−a)² 与 −a",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "vol4/L3-08.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 576,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 576,
+   "unmeasured": 77,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L3-08",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "vol8/L7-07.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 1076,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 1076,
+   "unmeasured": 74,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "search.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 10,
+   "unmeasured": 7,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 10,
+   "unmeasured": 4,
+   "violations": 0,
+   "min": {
+    "ratio": 6.23,
+    "tag": "summary",
+    "cls": "",
+    "text": "工具",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "symbols.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 495,
+   "unmeasured": 490,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 495,
+   "unmeasured": 14,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "progress.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "进度",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "chromium",
+  "width": 390,
+  "page": "vol4/index.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 112,
+   "unmeasured": 44,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 112,
+   "unmeasured": 5,
+   "violations": 0,
+   "min": {
+    "ratio": 4.62,
+    "tag": "small",
+    "cls": "",
+    "text": "弦模态 · 场展开 · 能量 · 通往第五卷",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "index.html",
+  "mode_light": null,
+  "bg_light": "rgba(0, 0, 0, 0)",
+  "light_reachable": false,
+  "dark": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 128,
+   "unmeasured": 67,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "sample/L0-01.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 301,
+   "unmeasured": 84,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 301,
+   "unmeasured": 76,
+   "violations": 0,
+   "min": {
+    "ratio": 4.76,
+    "tag": "p",
+    "cls": "note-body note-check",
+    "text": "若 −a² 表示 −(a²)，那么 (−a)² 与 −a",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "vol4/L3-08.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 575,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 575,
+   "unmeasured": 83,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L3-08",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "vol8/L7-07.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 1077,
+   "unmeasured": 85,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 1077,
+   "unmeasured": 82,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "search.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 9,
+   "unmeasured": 3,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 9,
+   "unmeasured": 8,
+   "violations": 0,
+   "min": {
+    "ratio": 6.23,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "夜读",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "symbols.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 494,
+   "unmeasured": 486,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 494,
+   "unmeasured": 18,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "progress.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 376,
+   "unmeasured": 366,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 376,
+   "unmeasured": 374,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "进度",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 1280,
+  "page": "vol4/index.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 111,
+   "unmeasured": 39,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 111,
+   "unmeasured": 9,
+   "violations": 0,
+   "min": {
+    "ratio": 4.62,
+    "tag": "small",
+    "cls": "",
+    "text": "弦模态 · 场展开 · 能量 · 通往第五卷",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "index.html",
+  "mode_light": null,
+  "bg_light": "rgba(0, 0, 0, 0)",
+  "light_reachable": false,
+  "dark": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 127,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 9.83,
+    "tag": "p",
+    "cls": "journey-credit",
+    "text": "封面与各幕天体为艺术构想，画面不代表真实尺度或演化顺序。",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "sample/L0-01.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 295,
+   "unmeasured": 90,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 295,
+   "unmeasured": 68,
+   "violations": 0,
+   "min": {
+    "ratio": 4.76,
+    "tag": "p",
+    "cls": "note-body note-check",
+    "text": "若 −a² 表示 −(a²)，那么 (−a)² 与 −a",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "vol4/L3-08.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 576,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 576,
+   "unmeasured": 77,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L3-08",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "vol8/L7-07.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 1076,
+   "unmeasured": 91,
+   "violations": 0,
+   "min": {
+    "ratio": 8.78,
+    "tag": "dt",
+    "cls": "",
+    "text": "这是什么",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 1076,
+   "unmeasured": 74,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "L7-07",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "search.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 10,
+   "unmeasured": 7,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 10,
+   "unmeasured": 4,
+   "violations": 0,
+   "min": {
+    "ratio": 6.23,
+    "tag": "summary",
+    "cls": "",
+    "text": "工具",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "symbols.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 495,
+   "unmeasured": 490,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 495,
+   "unmeasured": 14,
+   "violations": 0,
+   "min": {
+    "ratio": 5.07,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "progress.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 11.09,
+    "tag": "button",
+    "cls": "tool theme-toggle",
+    "text": "日读",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 377,
+   "unmeasured": 370,
+   "violations": 0,
+   "min": {
+    "ratio": 4.94,
+    "tag": "a",
+    "cls": "",
+    "text": "进度",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ },
+ {
+  "browser": "firefox",
+  "width": 390,
+  "page": "vol4/index.html",
+  "mode_light": "light",
+  "bg_light": "rgb(247, 242, 231)",
+  "light_reachable": true,
+  "dark": {
+   "measured": 112,
+   "unmeasured": 44,
+   "violations": 0,
+   "min": {
+    "ratio": 8.04,
+    "tag": "th",
+    "cls": "",
+    "text": "符号",
+    "need": 4.5
+   },
+   "sample": []
+  },
+  "light": {
+   "measured": 112,
+   "unmeasured": 5,
+   "violations": 0,
+   "min": {
+    "ratio": 4.62,
+    "tag": "small",
+    "cls": "",
+    "text": "弦模态 · 场展开 · 能量 · 通往第五卷",
+    "need": 4.5
+   },
+   "sample": []
+  }
+ }
+]

@@ -1,0 +1,221 @@
+{
+ "runs": [
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "fail": [],
+   "initial": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "focus": "q",
+    "idx": false,
+    "aria": "polite"
+   },
+   "initial_index_requests": 0,
+   "idle": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "idx": true
+   },
+   "same_sentence": true,
+   "has_178": true,
+   "has_1280": true,
+   "empty": {
+    "search": "没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。",
+    "symbols": "没有找到匹配的符号。换个词试试，或清空搜索框看全部。",
+    "prefix": 7,
+    "search_has": [
+     "换",
+     "清空"
+    ],
+    "symbols_has": [
+     "换",
+     "清空"
+    ]
+   },
+   "enter": {
+    "n": 62,
+    "meta": "找到 62 处",
+    "first": "vol5/L4-01.html#s-L4-01-02"
+   },
+   "error_state": {
+    "n": 1,
+    "text": "重新加载索引",
+    "box": {
+     "w": 101.8,
+     "h": 36
+    },
+    "msg": "索引没有加载：data/search-index.js 没取到，可能是断网、文件缺失或浏览器拦截。点下面的“重新加载索引”再试一次。",
+    "sw": 1280,
+    "cw": 1280
+   },
+   "retry": {
+    "n": 62,
+    "focus": "q",
+    "retry": 0,
+    "meta": "找到 62 处"
+   }
+  },
+  {
+   "browser": "chromium",
+   "width": 390,
+   "fail": [],
+   "initial": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "focus": "q",
+    "idx": false,
+    "aria": "polite"
+   },
+   "initial_index_requests": 0,
+   "idle": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "idx": true
+   },
+   "same_sentence": true,
+   "has_178": true,
+   "has_1280": true,
+   "empty": {
+    "search": "没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。",
+    "symbols": "没有找到匹配的符号。换个词试试，或清空搜索框看全部。",
+    "prefix": 7,
+    "search_has": [
+     "换",
+     "清空"
+    ],
+    "symbols_has": [
+     "换",
+     "清空"
+    ]
+   },
+   "enter": {
+    "n": 62,
+    "meta": "找到 62 处",
+    "first": "vol5/L4-01.html#s-L4-01-02"
+   },
+   "error_state": {
+    "n": 1,
+    "text": "重新加载索引",
+    "box": {
+     "w": 101.8,
+     "h": 44
+    },
+    "msg": "索引没有加载：data/search-index.js 没取到，可能是断网、文件缺失或浏览器拦截。点下面的“重新加载索引”再试一次。",
+    "sw": 390,
+    "cw": 390
+   },
+   "retry": {
+    "n": 62,
+    "focus": "q",
+    "retry": 0,
+    "meta": "找到 62 处"
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 1280,
+   "fail": [],
+   "initial": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "focus": "q",
+    "idx": false,
+    "aria": "polite"
+   },
+   "initial_index_requests": 0,
+   "idle": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "idx": true
+   },
+   "same_sentence": true,
+   "has_178": true,
+   "has_1280": true,
+   "empty": {
+    "search": "没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。",
+    "symbols": "没有找到匹配的符号。换个词试试，或清空搜索框看全部。",
+    "prefix": 7,
+    "search_has": [
+     "换",
+     "清空"
+    ],
+    "symbols_has": [
+     "换",
+     "清空"
+    ]
+   },
+   "enter": {
+    "n": 62,
+    "meta": "找到 62 处",
+    "first": "vol5/L4-01.html#s-L4-01-02"
+   },
+   "error_state": {
+    "n": 1,
+    "text": "重新加载索引",
+    "box": {
+     "w": 101.8,
+     "h": 36
+    },
+    "msg": "索引没有加载：data/search-index.js 没取到，可能是断网、文件缺失或浏览器拦截。点下面的“重新加载索引”再试一次。",
+    "sw": 1280,
+    "cw": 1280
+   },
+   "retry": {
+    "n": 62,
+    "focus": "q",
+    "retry": 0,
+    "meta": "找到 62 处"
+   }
+  },
+  {
+   "browser": "firefox",
+   "width": 390,
+   "fail": [],
+   "initial": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "focus": "q",
+    "idx": false,
+    "aria": "polite"
+   },
+   "initial_index_requests": 0,
+   "idle": {
+    "meta": "全书 178 节课，共 1280 个小节；输入关键词后开始检索",
+    "idx": true
+   },
+   "same_sentence": true,
+   "has_178": true,
+   "has_1280": true,
+   "empty": {
+    "search": "没有找到匹配的小节。换个词试试，或清空搜索框后重新检索。",
+    "symbols": "没有找到匹配的符号。换个词试试，或清空搜索框看全部。",
+    "prefix": 7,
+    "search_has": [
+     "换",
+     "清空"
+    ],
+    "symbols_has": [
+     "换",
+     "清空"
+    ]
+   },
+   "enter": {
+    "n": 62,
+    "meta": "找到 62 处",
+    "first": "vol5/L4-01.html#s-L4-01-02"
+   },
+   "error_state": {
+    "n": 1,
+    "text": "重新加载索引",
+    "box": {
+     "w": 101.8,
+     "h": 44
+    },
+    "msg": "索引没有加载：data/search-index.js 没取到，可能是断网、文件缺失或浏览器拦截。点下面的“重新加载索引”再试一次。",
+    "sw": 390,
+    "cw": 390
+   },
+   "retry": {
+    "n": 62,
+    "focus": "q",
+    "retry": 0,
+    "meta": "找到 62 处"
+   }
+  }
+ ],
+ "failures": []
+}
