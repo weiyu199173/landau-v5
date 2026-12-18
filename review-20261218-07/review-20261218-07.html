@@ -71,6 +71,7 @@
   <div class="meta">
     <span>分支 <b class="mono">polish/20261218-07</b></span>
     <span>审校对象 <b class="mono">2161ce6</b></span>
+    <span>复验 <b class="mono">04752ea</b></span>
     <span>基线 <b class="mono">9273399</b>（main）</span>
     <span>断点 <b>1280×900 / 390×844</b> · 深/浅 · DPR 2</span>
     <span>只读审校，未改仓库文件</span>
@@ -81,6 +82,27 @@
     <p>E1/E2/E4/E5 的主目标基本达成（覆盖浮层不再重排、失败态重试与搜索一致、search meta 四态零跳动）。但 E3「本课小节」在 390 上浮层整体左移出屏 54px，编号与每行开头被裁，属于必修；另有 5 项 P2（公式标题重复、首页链接被推开、面板不点外关闭、45 页死档、768 裁切）。修 P1 + P2-1/2/3/4/5 后复审即可。</p>
     <p>本轮引入 1×P1、3×P2（P2-1/2/3）、8×P3；既有 4 条，其中 P2-4、P2-5 被本轮放大，P3-4、P3-8 维持原状。</p>
   </div>
+
+  <div class="verdict" style="border-color:#2c5a4a;border-left-color:#6fd6a8;background:linear-gradient(110deg,#0e231c,#111a24);margin-top:16px">
+    <strong style="color:#b9f2d6">复验 04752ea：4 项阻断全部 PASS</strong>
+    <p><b>① 390 小节浮层 PASS</b> — fixed，x=12 / right=378 / top=62 / w=366；readbar 54–56 未被覆盖；8 项 <code>scrollWidth−clientWidth</code> 全 0；首项 x=19、编号 x=17（未出屏）；doc 宽 390 无横向溢出；深浅一致。</p>
+    <p><b>② 首页链接成组 PASS</b> — <code>.meLinks</code> flex gap 18；组右缘 1203.2 与基线 1203.2 完全一致；「浏览」x=986（基线 1088，差 −101.6，是为容纳第二个链接，已不再落到 643）。</p>
+    <p><b>③ 761/768/815 顶栏 PASS</b> — 断点 860：三档均走工具菜单，nav 仅「上一课/当前课/下一课」且裁切 0；工具面板含 搜索/符号/笔记/进度/目录/总目录；768 无半字。861/880 回桌面布局，裁切仍为 0。</p>
+    <p><b>④ 点外关闭 PASS</b> — 390 与 1280 点正文后 <code>sections.open=false</code>，与工具面板一致；Esc 回焦仍正常。</p>
+    <p>顺带确认：P2-1 公式标题重复已消除（显示为「1/r 从推迟的时刻里掉出来」「横向：E、B、n^ 两两垂直」，仅 <code>\hat</code> 仍留一个「^」）；P3-6「本节词条」已移出小节列表，foundation 不再挂按钮。</p>
+  </div>
+
+  <h3 style="margin:24px 0 0">复验截图</h3>
+  <div class="grid">
+    <figure><img src="shots/final-panel390-night.png" alt="390 小节浮层深色"><figcaption><b>390·深</b> 左右 12px，01–08 编号与行首完整，顶部留出进度条</figcaption></figure>
+    <figure><img src="shots/final-panel390-light.png" alt="390 小节浮层浅色"><figcaption><b>390·浅</b> 同上；浮层 3% 透明会透出大标题（既有面板配色，见残留 P3）</figcaption></figure>
+  </div>
+  <div class="grid">
+    <figure><img src="shots/final-topbar-768.png" alt="768 顶栏"><figcaption><b>768</b> 无半字裁切；笔记/进度已进「工具」</figcaption></figure>
+    <figure><img src="shots/final-home-1280.png" alt="首页链接成组"><figcaption><b>1280</b> 两链接成组贴右，组右缘与基线一致</figcaption></figure>
+  </div>
+
+  <p class="fix" style="border-left-color:#6fd6a8"><b>残留</b> P2-4 仍在：45 个章首/章尾页的「上一课/下一课」依旧是死档，本轮只把 title/aria 改成「这一页没有上一课链接」（不再谎称本卷第一课），功能未补。其余 P3 见下，均为上轮已列项，无新增阻断。</p>
 
   <h2>一、清单</h2>
   <table>
