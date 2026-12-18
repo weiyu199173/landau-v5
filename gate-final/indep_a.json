@@ -1,0 +1,44 @@
+{
+ "targeted": {
+  "chromium": {
+   "ax": "- text: 上一课 （这一页没有上一课链接）",
+   "visible": "上一课 （这一页没有上一课链接）",
+   "ax_ok": true,
+   "pix": {
+    "night": 12.53,
+    "light": 8.49
+   },
+   "readbar": {
+    "h": 2,
+    "th": 2,
+    "fill": "rgb(138, 106, 48)",
+    "track": "rgb(230, 220, 196)",
+    "img": "none",
+    "ratio": 4.49,
+    "text": "本课小节：9 个",
+    "summary_ax": "- text: 本课小节：9 个",
+    "summary_ok": true
+   }
+  },
+  "firefox": {
+   "ax": "- text: 上一课 （这一页没有上一课链接）",
+   "visible": "上一课 （这一页没有上一课链接）",
+   "ax_ok": true,
+   "pix": {
+    "night": 12.53,
+    "light": 8.51
+   },
+   "readbar": {
+    "h": 2,
+    "th": 2,
+    "fill": "rgb(138, 106, 48)",
+    "track": "rgb(230, 220, 196)",
+    "img": "none",
+    "ratio": 4.49,
+    "text": "本课小节：9 个",
+    "summary_ax": "- text: 本课小节：9 个",
+    "summary_ok": true
+   }
+  }
+ }
+}
