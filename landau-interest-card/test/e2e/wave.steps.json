@@ -1,0 +1,23 @@
+[
+  ["open", "--scene", "post", "--viewport", "375x812", "--expect", "text:2.00A"],
+  ["shot", "--name", "wave-post-initial"],
+  ["act", "click", "--target", "text:90°", "--expect", "text:1.41A"],
+  ["act", "click", "--target", "text:A/2", "--expect", "text:1.12A"],
+  ["act", "click", "--target", "text:180°", "--expect", "text:0.50A"],
+  ["act", "click", "--target", "text:A", "--expect", "text:0.00A"],
+  ["shot", "--area", "face", "--name", "wave-card-180-equal"],
+  ["act", "click", "--target", "text:0°", "--expect", "text:2.00A"],
+  ["act", "click", "--target", "text:A/2", "--expect", "text:1.50A"],
+  ["act", "click", "--target", "text:90°", "--expect", "text:1.12A"],
+  ["act", "click", "--target", "text:A", "--expect", "text:1.41A"],
+  ["act", "click", "--target", "text:180°", "--expect", "text:0.00A"],
+  ["act", "click", "--target", "text:带着当前读数进入实验室", "--expect", "stable"],
+  ["open", "--page", "pages/index/index?phase=180&ratio=1", "--expect", "text:相位差 180° · 第二列振幅 A", "--expect", "text:0.00A"],
+  ["shot", "--name", "wave-landing-restored"],
+  ["act", "click", "--target", "text:90°", "--expect", "text:1.41A"],
+  ["act", "click", "--target", "text:A/2 · 减半", "--expect", "text:1.12A"],
+  ["act", "click", "--target", "text:复位到同相等幅", "--expect", "text:2.00A"],
+  ["shot", "--full", "--name", "wave-landing-full"],
+  ["open", "--page", "pages/index/index?phase=bad&ratio=bad", "--expect", "text:相位差 0° · 第二列振幅 A", "--expect", "text:2.00A"],
+  ["read", "console", "--level", "error"]
+]

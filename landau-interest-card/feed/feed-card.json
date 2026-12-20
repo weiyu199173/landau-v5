@@ -1,0 +1,25 @@
+{
+  "AppID": "tt71c2077fefb5560301",
+  "CardAppID": "tt51cc2771cfbb760322",
+  "PlanName": "数理炼气篇 - 波的叠加投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7721481018108316452_ext/45e19eba2bcc.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7721481018108316452_ext/1a35af314eb8.mp3",
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  },
+  "Button": "进入实验室",
+  "RecommendReasonPrefix": "数理",
+  "RecommendReasonSuffix": "炼气篇",
+  "PrimaryColor": "#0c111a",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=OTVGMzdFRTQ3REVENzZqdmp3MjB1&share_channel=copy"
+    }
+  ]
+}
